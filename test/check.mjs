@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs'; import path from 'node:path';
 import {catalog,custom,featured} from '../src/collections.mjs';
+import {outcomes} from '../src/exhibit-outcomes.mjs';
 const allRows=new Map([...custom,...fs.readFileSync('src/editorial.jsonl','utf8').trim().split('\n').map(JSON.parse)].map(row=>[row[0],row]));
 const root=path.resolve('dist'), maps=new Map(), preview=fs.readFileSync(path.join(root,'robots.txt'),'utf8').includes('Disallow: /');
 const count=(str,re)=>[...str.matchAll(re)].length;
@@ -12,6 +13,8 @@ function walk(dir){
 }
 walk(root);
 assert.equal(maps.size,66);
+assert.equal(Object.keys(outcomes).length,Object.keys(catalog).length);
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 const canonical=new Map(), titles=new Set, alt=(s,l)=>s.match(new RegExp('hreflang="'+l+'" href="([^"]+)"'))?.[1];
 for(const [p,s] of maps){
  const isEN=p.startsWith('/en/'), lg=isEN?'en':'ja', counterpart=isEN?p.slice(3):'/en'+p;
@@ -32,6 +35,8 @@ for(const [p,s] of maps){
  if(p.includes('/hobbies/')){
   const slug=p.split('/').at(-2), gallery=featured.includes(slug), selected=allRows.get(slug)[4];
   assert.doesNotMatch(s,/data-study|data-scene|DIAGRAM \/ THREE STAGES|AI生成の展示イメージ|<figcaption>/);
+  const payoff=outcomes[slug][isEN?1:0];
+  assert.ok(payoff.length>28 && s.indexOf(esc(payoff))>s.indexOf('<h1>') && s.indexOf(esc(payoff))<s.indexOf('id="story"'),p+' is missing its opening benefit');
   const opening=s.match(/<div class="story-opening">([^]*?)<\/div>/)[1];
   assert.equal(count(opening,/<p>/g),slug==='moss-terrarium'?3:gallery?2:1);
   assert.match(s,/class="variants count-[23]"/);
@@ -53,8 +58,9 @@ for(const [p,s] of maps){
   }
   const gear=s.match(/<section id="gear"[^]*?<\/section>/)[0];
   const sponsored=gear.includes('rel="sponsored ');
-  assert.equal(gear.includes('class="affiliate-notice"'),sponsored);
-  if(sponsored)assert.match(gear,/class="affiliate-notice"[^]*?<\/p><ul class="kit-list">/);
+  assert.equal(gear.includes('class="link-disclosure"'),sponsored);
+  assert.doesNotMatch(s,/広告｜楽天アフィリエイト|Advertisement · Rakuten affiliate links/);
+  if(sponsored)assert.match(gear,/<\/ul><details class="link-disclosure"><summary>/);
   if(preview)assert.ok(!sponsored);
   if(gallery){
    for(const k of ['room','making'])if(fs.existsSync(path.join(root,'assets',slug+'-'+k+'.webp')))assert.ok(s.includes('/assets/'+slug+'-'+k+'.webp'),p+' gallery missing '+k);
