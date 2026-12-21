@@ -1,0 +1,74 @@
+{
+  "nature-bonsai-larch": {
+    "author": "Jeffrey O. Gustafson",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=2680328",
+    "file": "nature-bonsai-larch.webp",
+    "width": 1280,
+    "height": 1146
+  },
+  "nature-bonsai-spruce": {
+    "author": "Ragesoss",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=4508680",
+    "file": "nature-bonsai-spruce.webp",
+    "width": 1280,
+    "height": 1024
+  },
+  "nature-kusamono-overhead": {
+    "author": "Sage Ross",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusamono_with_fern_and_strawberry,_top_view,_4_July_2009.jpg",
+    "file": "nature-kusamono-overhead.webp",
+    "width": 1280,
+    "height": 1279
+  },
+  "nature-kusamono-ferns": {
+    "author": "Sage Ross",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_fern_accent_planting,_2011-05-29.jpg",
+    "file": "nature-kusamono-ferns.webp",
+    "width": 1280,
+    "height": 855
+  },
+  "nature-orchid-show": {
+    "author": "Daderot",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orchid_display_-_Chelsea_Flower_Show_2024_-_DSC02464.jpg",
+    "file": "nature-orchid-show.webp",
+    "width": 1280,
+    "height": 879
+  },
+  "nature-orchid-ten": {
+    "author": "阿橋 HQ",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=91929581",
+    "file": "nature-orchid-ten.webp",
+    "width": 1280,
+    "height": 994
+  },
+  "nature-alpine-rock": {
+    "author": "Daderot",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=15300831",
+    "file": "nature-alpine-rock.webp",
+    "width": 1280,
+    "height": 960
+  },
+  "nature-alpine-eleven": {
+    "author": "Daderot",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=51229313",
+    "file": "nature-alpine-eleven.webp",
+    "width": 1280,
+    "height": 853
+  }
+}

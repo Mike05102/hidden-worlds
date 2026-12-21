@@ -5134,18 +5134,18 @@
     "thumbWidth": 480
    },
    {
-    "file": "bicycle-trials-close.webp",
-    "alt": [
-     "人工台で前輪を上げる選手",
-     "Front wheel raised on a built platform"
-    ],
-    "author": "Nicola",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_UEC_Track_Jun_%26_U23_European_Championships_195.jpg",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/2026_UEC_Track_Jun_%26_U23_European_Championships_195.jpg",
-    "width": 1600,
-    "height": 1240
+     "file": "bike-trials-platform.webp",
+     "alt": [
+       "自転車トライアル大会で台に向かって跳ぶ選手",
+       "Rider jumping by the platform at a bicycle trials event"
+     ],
+     "author": "Carlos Delgado",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festibike2006TresCantos-Trial.jpg",
+     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Festibike2006TresCantos-Trial.jpg",
+     "width": 1290,
+     "height": 1720
    }
   ]
  },

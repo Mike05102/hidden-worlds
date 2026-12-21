@@ -1,10 +1,12 @@
 import {existsSync} from 'node:fs';
 const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const P=(file,width,height,author,license,licenseUrl,sourceUrl,alt)=>({file:file+'.webp',width,height,author,license,licenseUrl,sourceUrl,alt});
-const W=(file,width,height,author,ver,filename,alt)=>P(file,width,height,author,'CC BY-SA '+ver,'https://creativecommons.org/licenses/by-sa/'+ver+'/','https://commons.wikimedia.org/wiki/File:'+filename,alt);
-const scene=(id,label,title,copy,photo)=>({id,label,title,copy,photo});
+import {W,P,scene} from './journey-helpers.mjs';
+import {morningMotion} from './journey-motion.mjs';
+import {morningCrafts} from './journey-crafts.mjs';
+import {morningNature} from './journey-nature.mjs';
 const focalPhoto=(file,alt)=>({...W(file,1200,1200,'Muhammad Mahdi Karim','3.0','Focus_stacking_Tachinid_fly.jpg',alt),cropped:true});
 export const photoJourneys={
+ ...morningMotion, ...morningCrafts, ...morningNature,
  'paper-making':{
   tone:'paper',title:['水から生まれた一枚を、1,000倍までのぞく。','From a sheet lifted out of water to 1,000×.'],
   deck:['越前和紙の漉き枠から、濡れたままの紙の縁、物干しに並ぶ手すき紙へ。最後は別の素材、絹繊維の紙を電子顕微鏡でのぞきます。','Start with an Echizen washi screen, then see the edge of a wet sheet and paper drying on a line. Finally, use an electron microscope to look at a different material: paper made from silk fibers.'],
@@ -97,7 +99,7 @@ export const photoJourneys={
   ]
  }
 };
-const photosFor=(r,d)=>[r.photos[0],...d.scenes.flatMap(s=>[typeof s.photo==='number'?r.photos[s.photo]:s.photo,...(s.compare||[]).slice(1).map(x=>x[2])])];
+const photosFor=(r,d)=>[...new Map([r.photos[0],...d.scenes.flatMap(s=>[typeof s.photo==='number'?r.photos[s.photo]:s.photo,...(s.compare||[]).slice(1).map(x=>x[2])])].map(p=>[p.file,p])).values()];
 export function journeyPhotos(r){
  const d=photoJourneys[r.slug];
  return d?photosFor(r,d):r.photos;
@@ -115,11 +117,11 @@ export function journeyContent(l,r){
   const still=photograph(p);
   if(s.video&&!existsSync(new URL('../assets/'+s.video,import.meta.url)))throw Error('Missing motion source '+s.video);
   const jumps=s.jump?'<div class="journey-video-steps" data-journey-video-steps hidden role="group" aria-label="'+t('映像を止めて模様を見る','Pause on different patterns')+'">'+s.jump.map(([sec,label])=>'<button type="button" data-video-cue="'+sec+'" aria-pressed="false">'+j(label)+'</button>').join('')+'</div>':'';
-  const sources=s.compare?[...new Set(s.compare.map(x=>(x[2]||p).sourceUrl))]:[];
-  const creditSources=sources.length>1?s.compare.map(([label,,photo])=>'<a href="'+E((photo||p).sourceUrl)+'">'+j(label)+'</a>').join(' / '):'<a href="'+E(p.sourceUrl)+'">'+E(p.author)+'</a>';
-  const comparison=s.compare?'<div class="journey-image focus-display"><fieldset class="focus-selector"><legend>'+(s.legend?j(s.legend):t('同じ一匹のピントを切り替える','Change focus on the same fly'))+'</legend>'+s.compare.map(([label],i)=>'<input type="radio" name="'+s.id+'" id="'+s.id+'-'+i+'"'+(i===0?' checked':'')+'><label for="'+s.id+'-'+i+'">'+j(label)+'</label>').join('')+'<div class="focus-frames">'+s.compare.map(([label,note,item],i)=>'<figure data-focus-frame="'+i+'">'+photograph(item||p)+'<figcaption><strong>'+j(label)+'</strong> · '+j(note)+'</figcaption></figure>').join('')+'</div></fieldset><p class="focus-credit">'+(sources.length>1?E(p.author)+' · ':'')+creditSources+' · <a href="'+E(p.licenseUrl)+'">'+E(p.license)+'</a> · '+(s.compareNote?j(s.compareNote):t('比較用に3コマを切り出し・WebP変換','Three frames cropped and encoded as WebP'))+'</p></div>':'';
+  const creditPhotos=s.compare?[...new Map(s.compare.map(x=>{const q=x[2]||p; return [JSON.stringify([q.sourceUrl,q.author,q.licenseUrl]),q]})).values()]:[];
+  const creditSources=creditPhotos.map(q=>'<a href="'+E(q.sourceUrl)+'">'+E(q.author)+'</a> · <a href="'+E(q.licenseUrl)+'">'+E(q.license)+'</a>').join(' / ');
+  const comparison=s.compare?'<div class="journey-image focus-display"><fieldset class="focus-selector"><legend>'+(s.legend?j(s.legend):t('同じ一匹のピントを切り替える','Change focus on the same fly'))+'</legend>'+s.compare.map(([label],i)=>'<input type="radio" name="'+s.id+'" id="'+s.id+'-'+i+'"'+(i===0?' checked':'')+'><label for="'+s.id+'-'+i+'">'+j(label)+'</label>').join('')+'<div class="focus-frames">'+s.compare.map(([label,note,item],i)=>'<figure data-focus-frame="'+i+'">'+photograph(item||p)+'<figcaption><strong>'+j(label)+'</strong> · '+j(note)+'</figcaption></figure>').join('')+'</div></fieldset><p class="focus-credit">'+creditSources+' · '+(s.compareNote?j(s.compareNote):t('比較用に画像を調整・WebP変換','Images prepared for comparison and encoded as WebP'))+'</p></div>':'';
   const media=s.video?'<div class="journey-image journey-motion"><video aria-label="'+j(p.alt)+'" aria-describedby="'+s.id+'-description" width="'+p.width+'" height="'+p.height+'" poster="/assets/'+p.file+'" controls playsinline preload="none"><source src="/assets/'+s.video+'" type="video/mp4"></video>'+jumps+'<a class="text-link motion-still" href="/assets/'+p.file+'">'+t('静止画で見る','Open the still frame')+' ↗</a></div>':(comparison||still);
   return '<article class="journey-frame'+(portrait?' journey-portrait':'')+'" id="'+s.id+'">'+media+'<div class="journey-copy"><span class="eyebrow">0'+(i+1)+' / '+j(s.label)+'</span><h3>'+j(s.title)+'</h3><p id="'+s.id+'-description">'+j(s.copy)+'</p>'+(s.reveal?'<details class="journey-reveal"><summary>'+j(s.reveal[0])+'</summary><p>'+j(s.reveal[1])+'</p></details>':'')+(p.illustration?'<small>'+t('参考イメージ（生成画像）','Illustrative image (AI-generated)')+'</small>':'')+'</div></article>';
  }).join('');
- return {label:r.slug==='kaleidoscope-collecting'?t('万華鏡をのぞく','Look inside the kaleidoscope'):all.some(s=>s.video)?t('走る風景を見に行く','See the railway in motion'):t('写真で見に行く','Explore the photo story'),photos:photosFor(r,d),render:'<section id="try-it" data-atlas-spread data-photo-journey="'+r.slug+'" class="section photo-journey journey-'+d.tone+'" aria-labelledby="journey-title"><header class="journey-heading"><span class="eyebrow">IN FOCUS</span><h2 id="journey-title">'+j(d.title)+'</h2><p>'+j(d.deck)+'</p><nav aria-label="'+t('写真展示の見どころ','Highlights in the photo story')+'">'+labels+'</nav></header>'+frames+'</section>'};
+ return {label:d.label?j(d.label):r.slug==='kaleidoscope-collecting'?t('万華鏡をのぞく','Look inside the kaleidoscope'):all.some(s=>s.video)?t('走る風景を見に行く','See the railway in motion'):t('写真で見に行く','Explore the photo story'),photos:photosFor(r,d),render:'<section id="try-it" data-atlas-spread data-photo-journey="'+r.slug+'" class="section photo-journey journey-'+d.tone+'" aria-labelledby="journey-title"><header class="journey-heading"><span class="eyebrow">IN FOCUS</span><h2 id="journey-title">'+j(d.title)+'</h2><p>'+j(d.deck)+'</p><nav aria-label="'+t('写真展示の見どころ','Highlights in the photo story')+'">'+labels+'</nav></header>'+frames+'</section>'};
 }
