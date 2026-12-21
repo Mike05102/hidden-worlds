@@ -104,3 +104,17 @@ for(const study of document.querySelectorAll('[data-try-study]')){
  frame.addEventListener('touchstart',e=>{const p=e.touches[0];touch=e.touches.length===1?[p.clientX,p.clientY]:null;},{passive:true});
  frame.addEventListener('touchend',e=>{if(!touch)return;const p=e.changedTouches[0];const dx=p.clientX-touch[0],dy=p.clientY-touch[1];if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.7)(dx>0?prev:next)();touch=null;},{passive:true});
 })();
+
+// Let visitors stop real footage at specific points; native controls work without JS.
+for(const nav of document.querySelectorAll('[data-journey-video-steps]')){
+ const clip=nav.parentElement.querySelector('video');
+ const buttons=[...nav.querySelectorAll('[data-video-cue]')];
+ if(!clip||!clip.canPlayType('video/mp4; codecs="avc1.42001E"'))continue;
+ let pending=null;
+ const apply=()=>{if(!pending||clip.readyState===0)return;clip.pause();clip.currentTime=Number(pending.dataset.videoCue);buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===pending)));pending=null;};
+ clip.addEventListener('loadedmetadata',apply);
+ clip.addEventListener('play',()=>buttons.forEach(b=>b.setAttribute('aria-pressed','false')));
+ clip.addEventListener('error',()=>{nav.hidden=true;});
+ for(const b of buttons)b.addEventListener('click',()=>{pending=b;if(clip.readyState===0){if(clip.preload==='none'){clip.preload='metadata';clip.load();}}else apply();});
+ nav.hidden=false;
+}

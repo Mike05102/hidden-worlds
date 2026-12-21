@@ -16,6 +16,11 @@ for(const [s,d] of Object.entries(photoJourneys)){
   for(const scene of d.scenes){assert.ok(html.includes('href="#'+scene.id+'"'));assert.ok(html.includes('id="'+scene.id+'"'));}
   const schema=JSON.parse(html.match(/application\/ld\+json">([^<]+)<\/script>/)[1]);
   assert.equal(schema['@graph'][0].image.length,photo.length);
+  if(s==='kaleidoscope-collecting'){
+   assert.equal((html.match(/data-video-cue=/g)||[]).length,3);
+   assert.ok(html.includes('src="/assets/kaleido-view.mp4"')&&html.includes('Clément Bucco-Lechat'));
+   assert.ok(statSync(new URL('../dist/assets/kaleido-view.mp4',import.meta.url)).size<800000);
+  }
   if(s==='shibori')assert.equal((html.match(/<details class="journey-reveal">/g)||[]).length,3);
   if(s==='model-railways'){
    assert.match(html,/<video[^>]*poster="\/assets\/rail-freight.webp" controls playsinline preload="none">/);
