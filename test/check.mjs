@@ -1,3 +1,4 @@
+import {essayPath} from '../src/opening-essay.mjs';
 import {columnTopics} from '../src/field-columns.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs'; import path from 'node:path';
@@ -16,7 +17,7 @@ function walk(dir){
  }
 }
 walk(root);
-assert.equal(maps.size,Object.keys(catalog).length*2+6+Object.keys(guideData).length*2+Object.values(columnTopics).reduce((n,x)=>n+Object.keys(x.articles).length*2,0));
+assert.equal(maps.size,Object.keys(catalog).length*2+8+Object.keys(guideData).length*2+Object.values(columnTopics).reduce((n,x)=>n+Object.keys(x.articles).length*2,0));
 assert.equal(Object.keys(intros).length,Object.keys(catalog).length);
 assert.equal(Object.keys(benefits).length,Object.keys(catalog).length);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
@@ -116,6 +117,18 @@ for(const lang of ['','en/']){
   for(const [slug, [g]] of Object.entries(catalog))if(g===group)assert.ok(archive.includes('href="/'+lang+'hobbies/'+slug+'/"'));
  }
 }
+assert.deepEqual(Object.keys(columnTopics).sort(),Object.keys(catalog).sort(),'All exhibit topics must have columns');
+for(const [subject,meta] of Object.entries(columnTopics)){
+ assert.equal(Object.keys(meta.articles).length,3,subject+' needs three distinct guides');
+ for(const [key,d] of Object.entries(meta.articles)){
+  const pair=a=>Array.isArray(a)&&a.length===2&&a.every(x=>typeof x==='string'&&x.trim().length>0);
+  for(const f of ['title','heading','link','lead','alt'])assert.ok(pair(d[f]),subject+'/'+key+' '+f);
+  assert.ok(d.sections.length>=2&&d.sections.every(x=>x.length===2&&x.every(pair)),subject+'/'+key+' sections');
+  assert.ok(d.sources.length>0&&d.sources.every(([label,href])=>label&&new URL(href).protocol==='https:'),subject+'/'+key+' sources');
+  assert.ok(['#gear','#styles','#moss-room'].includes(d.cta[2]),subject+'/'+key+' CTA');
+  assert.ok(fs.existsSync(path.join(root,'assets',d.photo+'.webp')),subject+'/'+key+' photo');
+ }
+}
 for(const lang of ['', '/en'])for(const [subject,meta] of Object.entries(columnTopics)){
  const base=lang+'/guides/'+subject+'/', exhibit=lang+'/hobbies/'+subject+'/';
  assert.ok(maps.get(exhibit).includes('href="#'+meta.anchor+'"'));
@@ -125,10 +138,16 @@ for(const lang of ['', '/en'])for(const [subject,meta] of Object.entries(columnT
   assert.ok(maps.get(exhibit).includes('id="'+guide.cta[2].slice(1)+'"'));
   assert.ok(html.includes('src="/assets/'+guide.photo+'.webp"'));
   assert.ok(html.includes('property="og:type" content="article"'));
-  for(const route of [exhibit,lang+'/collections/'+catalog[subject][0]+'/',lang+'/start/',...Object.keys(meta.articles).filter(x=>x!==key).map(x=>base+x+'/')]){
+  for(const route of [exhibit,lang+'/collections/'+catalog[subject][0]+'/',...(['moss-terrarium','cyanotype','book-nook'].includes(subject)?[lang+'/start/']:[]),...Object.keys(meta.articles).filter(x=>x!==key).map(x=>base+x+'/')]){
    assert.ok(maps.get(route).includes('href="'+base+key+'/"'),route+' missing '+key);
   }
  }
+}
+for(const lang of ['', '/en']){
+ const home=maps.get(lang+'/'), essay=maps.get(lang+'/'+essayPath);
+ assert.ok(home.includes('id="new-world"')&&home.includes('href="'+lang+'/'+essayPath+'"'));
+ assert.ok(essay.includes('class="essay-ending"')&&essay.includes('href="'+lang+'/#new-world"'));
+ for(const id of ['attention','conversation','work'])assert.ok(essay.includes('id="'+id+'"'));
 }
 const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');assert.equal(count(xml,/<loc>/g),preview?0:maps.size);
 if(!preview){

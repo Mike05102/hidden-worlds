@@ -159,3 +159,32 @@
 .field-reading li a{display:inline-block;padding:.34rem 0;text-underline-offset:.24em;color:#294b37}
 .field-column-sources{margin:1.3rem 0 .6rem;color:#425449;font-size:.9em}
 .field-column-sources summary{cursor:pointer;padding:.5rem 0}
+
+/* The editor's letter: one familiar room, then three concrete ways to look again. */
+.opening-essay{margin-block:18px 2px;padding-block:32px 28px}
+.essay-home-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;gap:clamp(22px,5vw,72px)}
+.essay-home-grid h2,.opening-feature h1{font-size:clamp(29px,5vw,58px);line-height:1.16;margin:.34em 0;overflow-wrap:anywhere}
+.essay-home-grid p,.essay-home-cards p,.opening-feature p{line-height:1.8}
+.essay-home-grid figure,.essay-chapter figure{margin:0;background:#e9e6d9;border-radius:4px;overflow:hidden}
+.essay-home-grid img,.essay-chapter img{display:block;width:100%;aspect-ratio:1.55;object-fit:cover}
+.essay-home-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,38px);margin-top:26px}
+.essay-home-cards article{border-top:1px solid #c9c7b8;padding-top:12px}
+.essay-home-cards h3{font-size:clamp(17px,2.3vw,23px);line-height:1.38;margin:.32em 0}
+.essay-home-cards p{font-size:.92em;margin:.4em 0}
+.essay-home-cards a,.essay-links a{color:#294b37;text-underline-offset:.24em}
+.opening-feature .intro{margin-bottom:28px}
+.essay-chapter{border-top:1px solid #c9c7b8;margin:35px 0 22px;padding:20px 0 0}
+.essay-chapter h2{font-size:clamp(23px,4vw,38px);line-height:1.35;margin:.42em 0}
+.essay-chapter figure{margin:14px 0}
+.essay-links{list-style:none;padding:0;line-height:1.9}
+.essay-ending{font-size:clamp(18px,2.6vw,24px);border-top:1px solid #c9c7b8;padding-top:18px}
+@media(max-width:690px){.essay-home-grid,.essay-home-cards{grid-template-columns:1fr}.opening-essay{padding-block:22px 18px}.essay-home-cards{margin-top:18px;gap:12px}.essay-home-grid{gap:14px}}
+.detail-column-link{display:inline-block;margin:8px 0 0 12px;color:inherit;text-underline-offset:4px;font-size:.86em}
+.subject-notes{margin:25px 0 30px}
+.subject-notes-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px}
+.subject-notes details{border-bottom:1px solid #ded8c9}
+.subject-notes summary{font-weight:650;cursor:pointer;padding:10px 0}
+.subject-notes ul{padding-left:21px;line-height:1.55}
+.subject-notes li{margin:.32em 0}
+.subject-notes a{color:#294b37;text-underline-offset:.22em}
+@media(max-width:620px){.subject-notes-grid{grid-template-columns:minmax(0,1fr)}.detail-column-link{margin-left:8px}}
