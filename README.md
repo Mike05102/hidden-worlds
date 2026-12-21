@@ -21,10 +21,10 @@
 {"siteVerified":"https://実際の本番オリジン","links":{"moss-terrarium":{"0":"楽天公式のリンクURL"}}}
 ```
 
-公開オリジンが一致した場合のみ、対象のPR表示と `rel=sponsored` を有効化する。計測: Search Consoleで非ブランド検索の表示回数とサイト訪問、楽天のテーマ別レポートで計測済みクリックと確定注文。まず3テーマで合計100クリックを観察する。これは達成目標で、流入・収益の予測ではない。楽天のページから商品画像は転載しない。
+公開オリジンが一致した場合のみ、道具欄の広告表示と `rel=sponsored` を有効化する。計測: Search Consoleで非ブランド検索の表示回数とサイト訪問、楽天のテーマ別レポートで計測済みクリックと確定注文。まず3テーマで合計100クリックを観察する。これは達成目標で、流入・収益の予測ではない。楽天のページから商品画像は転載しない。
 
 ## 編集と画像
 
-- `src/collections.mjs` と `src/editorial.jsonl` が個別記事のデータ。 `src/pilot.mjs` は主力3テーマのキット・単品の比較。「ここに注目」の日英テキストは `src/exhibit-notes.mjs`、主力テーマの図解と画像キャプションは `src/exhibit-visuals.mjs`。追加画像は `assets/<slug>-room.webp` と `assets/<slug>-making.webp` に保存すると自動で掲載される。新しいスラッグとカテゴリを追加したら、固定30件のローンチ検証条件を新しい件数に合わせて更新する。
+- `src/collections.mjs` と `src/editorial.jsonl` が個別記事のデータ。 `src/pilot.mjs` は主力3テーマのキット・単品の比較。日英の読み物は `src/exhibit-stories.mjs`、観察のポイントは `src/exhibit-notes.mjs`、主力テーマの画像の代替テキストは `src/exhibit-visuals.mjs`。追加画像は `assets/<slug>-room.webp`、`assets/<slug>-making.webp`、種類別の写真は編集データ順に `assets/<slug>-variant-1.webp`、`-2.webp` などと保存すると自動で掲載される。新しいスラッグとカテゴリを追加したら、固定30件のローンチ検証条件を新しい件数に合わせて更新する。
 - 全展示画像はこのプロジェクト用のオリジナルAI生成イメージで、実物の商品画像ではない。商品仕様と画像から推定した特徴を混同しない。
 - 画像は解像度別WebPとして `assets/` に収録。 `src/prepare-art.sh` は元の画像シートからWebPを作ったときに使った再現用コマンドで、通常ビルドには不要。

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs'; import path from 'node:path';
-import {catalog,featured} from '../src/collections.mjs';
+import {catalog,custom,featured} from '../src/collections.mjs';
+const allRows=new Map([...custom,...fs.readFileSync('src/editorial.jsonl','utf8').trim().split('\n').map(JSON.parse)].map(row=>[row[0],row]));
 const root=path.resolve('dist'), maps=new Map(), preview=fs.readFileSync(path.join(root,'robots.txt'),'utf8').includes('Disallow: /');
 const count=(str,re)=>[...str.matchAll(re)].length;
 function walk(dir){
@@ -15,6 +16,7 @@ const canonical=new Map(), titles=new Set, alt=(s,l)=>s.match(new RegExp('hrefla
 for(const [p,s] of maps){
  const isEN=p.startsWith('/en/'), lg=isEN?'en':'ja', counterpart=isEN?p.slice(3):'/en'+p;
  assert.match(s,new RegExp('<html lang="'+lg+'"'));assert.equal(count(s,/<h1>/g),1);
+ assert.doesNotMatch(s,/class="commercial"/);
  const title=s.match(/<title>([^<]+)<\/title>/)?.[1];assert.ok(title);assert.ok(!titles.has(title),p+' duplicate title');titles.add(title);
  assert.match(s,/<meta name="description" content=".{28,}"/);
  assert.match(s,preview?/content="noindex,nofollow"/:/content="index,follow,max-image-preview:large"/);
@@ -28,16 +30,33 @@ for(const [p,s] of maps){
  for(const [,id] of s.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(id),p+' missing anchor '+id);
  assert.ok(!s.includes('art-missing'),p+' missing art');
  if(p.includes('/hobbies/')){
-  const slug=p.split('/').at(-2), interactive=featured.includes(slug);
+  const slug=p.split('/').at(-2), gallery=featured.includes(slug), selected=allRows.get(slug)[4];
+  assert.doesNotMatch(s,/data-study|data-scene|DIAGRAM \/ THREE STAGES|AI生成の展示イメージ|<figcaption>/);
+  const opening=s.match(/<div class="story-opening">([^]*?)<\/div>/)[1];
+  assert.equal(count(opening,/<p>/g),slug==='moss-terrarium'?3:gallery?2:1);
+  assert.match(s,/class="variants count-[23]"/);
   assert.match(s,/class="look-closer"/);
   assert.match(s,/class="context-note"/);
   assert.doesNotMatch(s,/id="first"|href="#first"|03 \/ FIRST PROJECT/);
   assert.equal(count(s,/<ol class="steps">/g),1);
   assert.match(s,/id="gear"[^]*<details class="quick-start">/);
   assert.ok(s.includes('search.rakuten.co.jp')||s.includes('rel="sponsored '));
-  assert.equal(count(s,/<button type="button" data-scene-button=/g),interactive?3:0);
-  if(interactive){
-   for(let i=0;i<3;i++)assert.match(s,new RegExp('aria-controls="study-'+i+'"[^]*?id="study-'+i+'"'));
+  const variants=s.match(/<ul class="variants count-[23]">([^]*?)<\/ul>/)[1];
+  assert.equal(count(variants,/<li(?: |>)/g),selected.length);
+  for(const [i, item] of selected.entries()){
+   const filename=slug+'-variant-'+(i+1)+'.webp';
+   assert.ok(variants.includes(item[isEN?1:0]));
+   if(fs.existsSync(path.join(root,'assets',filename))){
+    assert.match(variants,new RegExp(filename+'" alt="[^"]{8,}"'));
+    assert.ok(fs.statSync(path.join(root,'assets',filename)).size < 350000);
+   }else assert.ok(!variants.includes(filename),p+' fakes missing variant image');
+  }
+  const gear=s.match(/<section id="gear"[^]*?<\/section>/)[0];
+  const sponsored=gear.includes('rel="sponsored ');
+  assert.equal(gear.includes('class="affiliate-notice"'),sponsored);
+  if(sponsored)assert.match(gear,/class="affiliate-notice"[^]*?<\/p><ul class="kit-list">/);
+  if(preview)assert.ok(!sponsored);
+  if(gallery){
    for(const k of ['room','making'])if(fs.existsSync(path.join(root,'assets',slug+'-'+k+'.webp')))assert.ok(s.includes('/assets/'+slug+'-'+k+'.webp'),p+' gallery missing '+k);
   }
  }
@@ -49,4 +68,4 @@ for(const lang of ['','en/']){
 const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');assert.equal(count(xml,/<loc>/g),preview?0:66);
 if(!preview)for(const can of canonical.values())assert.ok(xml.includes('<loc>'+can+'</loc>'));
 for(const name of ['hero',...Object.keys(catalog)])for(const size of ['small','large'])assert.ok(fs.statSync(path.join(root,'assets',name+'-'+size+'.webp')).size<275000);
-console.log('PASS: 66 HTML routes, 30 entries × 2 languages; anchors and local assets; reciprocal hreflang, unique SEO metadata, robots/sitemap, 62 WebP size checks, shopping disclosure/link separation, one home catalog per language, 60 close-looking notes, toolkit migration, and six interactive exhibits.');
+console.log('PASS: 66 HTML routes, 30 entries × 2 languages; anchors and local assets; reciprocal hreflang, unique SEO metadata, robots/sitemap, 62 WebP size checks, shopping disclosure/link separation, one home catalog per language, 60 close-looking notes, toolkit migration, story openings, unlabelled galleries, variant fallbacks, no diagrams, and localized ad disclosures.');
