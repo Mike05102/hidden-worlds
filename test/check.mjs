@@ -1,4 +1,4 @@
-import {mossColumns} from '../src/moss-columns.mjs';
+import {columnTopics} from '../src/field-columns.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs'; import path from 'node:path';
 import {catalog,custom,featured,groups} from '../src/collections.mjs';
@@ -16,7 +16,7 @@ function walk(dir){
  }
 }
 walk(root);
-assert.equal(maps.size,Object.keys(catalog).length*2+6+Object.keys(guideData).length*2+Object.keys(mossColumns).length*2);
+assert.equal(maps.size,Object.keys(catalog).length*2+6+Object.keys(guideData).length*2+Object.values(columnTopics).reduce((n,x)=>n+Object.keys(x.articles).length*2,0));
 assert.equal(Object.keys(intros).length,Object.keys(catalog).length);
 assert.equal(Object.keys(benefits).length,Object.keys(catalog).length);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
@@ -116,15 +116,16 @@ for(const lang of ['','en/']){
   for(const [slug, [g]] of Object.entries(catalog))if(g===group)assert.ok(archive.includes('href="/'+lang+'hobbies/'+slug+'/"'));
  }
 }
-for(const lang of ['', '/en']){
- const base=lang+'/guides/moss-terrarium/', exhibit=lang+'/hobbies/moss-terrarium/';
- for(const [key,guide] of Object.entries(mossColumns)){
+for(const lang of ['', '/en'])for(const [subject,meta] of Object.entries(columnTopics)){
+ const base=lang+'/guides/'+subject+'/', exhibit=lang+'/hobbies/'+subject+'/';
+ assert.ok(maps.get(exhibit).includes('href="#'+meta.anchor+'"'));
+ for(const [key,guide] of Object.entries(meta.articles)){
   const html=maps.get(base+key+'/');
   assert.ok(html.includes('href="'+exhibit+guide.cta[2]+'"'));
   assert.ok(maps.get(exhibit).includes('id="'+guide.cta[2].slice(1)+'"'));
   assert.ok(html.includes('src="/assets/'+guide.photo+'.webp"'));
   assert.ok(html.includes('property="og:type" content="article"'));
-  for(const route of [exhibit,lang+'/collections/nature/',lang+'/start/',...Object.keys(mossColumns).filter(x=>x!==key).map(x=>base+x+'/')]){
+  for(const route of [exhibit,lang+'/collections/'+catalog[subject][0]+'/',lang+'/start/',...Object.keys(meta.articles).filter(x=>x!==key).map(x=>base+x+'/')]){
    assert.ok(maps.get(route).includes('href="'+base+key+'/"'),route+' missing '+key);
   }
  }
