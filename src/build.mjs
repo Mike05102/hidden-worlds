@@ -1,5 +1,6 @@
-import {photoProof,compareNotes,observations} from './photo-proof.mjs';
-import {bismuthScale} from './bismuth-scale.mjs';
+import {compareNotes,observations} from './photo-proof.mjs';
+import {atlasOpening,atlasSpread,chooseAtlas} from './exhibit-atlas.mjs';
+import {bismuthCinema} from './bismuth-cinema.mjs';
 import {kintsugiProof} from './kintsugi-proof.mjs';
 import {letterpressProof} from './letterpress-proof.mjs';
 import {fluorExhibit,fluorFiles} from './fluor-exhibit.mjs';
@@ -22,9 +23,9 @@ const preview=process.env.PREVIEW==='1';
 const bundleName=(file)=>{const ext=path.extname(file), digest=createHash('sha256').update(fs.readFileSync(path.join(root,'assets',file))).digest('hex').slice(0,12);return file.slice(0,-ext.length)+'.'+digest+ext;};
 const cssName=bundleName('style.css'), jsName=bundleName('site.js'), rcName=bundleName('rc-rock.mjs'),tryName=bundleName('study-view.mjs'),inkName=bundleName('study-ink.mjs');
 const labFiles={
- proof:['photo-proof.mjs'],
+
  fluorescence:['fluor-exhibit.css','fluor-exhibit.js'],
- bismuth:['bismuth-scale.css','bismuth-scale.mjs'],
+ bismuth:['bismuth-cinema.mjs'],
  kintsugi:['kintsugi-proof.css','kintsugi-proof.js'],
  letterpress:['letterpress-proof.css','letterpress-proof.mjs']
 };
@@ -168,21 +169,15 @@ function variations(l,s,r){
  if(!variants.length)return '';
  return '<section id="styles"><span class="eyebrow">02 / THE VARIATIONS</span><h2>'+t(l,'どんな種類がある？','Ways to explore it')+'</h2><ul class="variants count-'+variants.length+'">'+variants.map(v=>'<li'+(v.image?'':' class="variant-text"')+'>'+v.image+'<span>'+E(v.name)+'</span></li>').join('')+'</ul></section>';
 }
-function proofPhotos(l,s,r){
- return r[4].flatMap((item,i)=>{
-  const key='variant-'+(i+1),label=j(item,l);
-  if(!artExt(s,key))return [];
-  return [{file:s+'-'+key,label,alt:j(variantAlts[s]?.[i],l)||t(l,label+'の作例',label+' editorial example')}];
- }).slice(0,2);
-}
 function detail(l,s){
  const r=items.get(s), [g]=catalog[s], name=j(r[1],l), desc=j(r[2],l), ttl=(searchTitles[s]||seo[s]?j(searchTitles[s]||seo[s],l):name+t(l,'の魅力と始め方',': A Beginner’s Guide'))+' | HIDDEN WORLDS';
  const p='hobbies/'+s+'/', ordinal=String(all.indexOf(s)+1).padStart(2,'0');
  const related=all.filter(x=>x!==s&&catalog[x][0]===g).slice(0,3);
+ const row=chooseAtlas(s,k=>fs.existsSync(path.join(root,'assets',k+'.webp')));if(!row)throw Error('Missing photo-led sequence: '+s);
  const room=s==='moss-terrarium'?mossRoomSection(l,(id,state)=>fs.existsSync(path.join(root,'assets','moss-room-'+id+'-'+state+'.webp'))):'';
  const trial=s==='rc-crawling'?rcSection(l,rcName):'';
  let lab=null,experience='',experienceAnchor='try-it';
- if(s==='bismuth-crystals'){lab='bismuth';experience=bismuthScale(l);}
+ if(s==='bismuth-crystals'){lab='bismuth';experience=bismuthCinema(l,k=>fs.existsSync(path.join(root,'assets',k+'.webp')));}
  else if(s==='kintsugi'){lab='kintsugi';experience='<div class="section" id="try-it">'+kintsugiProof(l)+'</div>';}
  else if(s==='letterpress'){lab='letterpress';experience='<div class="section" id="try-it">'+letterpressProof(l)+'</div>';}
  else if(s==='fluorescent-minerals'){
@@ -193,15 +188,18 @@ function detail(l,s){
   const source=studies[s], plates=[['making',['水面に墨を置く筆先','Brush tips placing ink on water']],null,['room',['輪が重なる墨流しの作例','An example of overlapping ink rings']]];
   experience=study(l,s,{...source,scenes:source.scenes.map((x,i)=>{const p=plates[i];return p&&artExt(s,p[0])?{...x,art:{src:'/assets/'+s+'-'+p[0]+'.webp',alt:p[1]}}:x;})},picture(s,l,'try-img'),tryName,inkName);
  }
- else if(!room&&!trial){lab='proof';experience=photoProof(l,s,proofPhotos(l,s,r));}
- if(!room&&!trial&&!experience)throw Error('Missing evidence for exhibit: '+s);
- if(['letterpress','kintsugi','book-nook','stamp-carving','paper-clay-miniatures','wire-sculpture','intaglio-drypoint'].includes(s))experience='<span id="object-study" class="legacy-exhibit-anchor" aria-hidden="true"></span>'+experience;
- const compare=['moss-terrarium','rc-crawling','suminagashi','fluorescent-minerals'].includes(s)?compareNotes(l,s):'';
+ const special=Boolean(room||trial||experience);
+ const spread=atlasSpread(l,row,{anchor:!special,compact:special});
+ const oldAnchor=['letterpress','kintsugi','book-nook','stamp-carving','paper-clay-miniatures','wire-sculpture','intaglio-drypoint'].includes(s)?'<span id="object-study" class="legacy-exhibit-anchor" aria-hidden="true"></span>':'';
+ const compare=compareNotes(l,s);
  const variants=variations(l,s,r);
- const roomLink=room?'<a class="detail-moss-link" href="#moss-room">'+t(l,'部屋に置いてみる','Try it in a room')+' <span aria-hidden="true">↓</span></a>':trial?'<a class="detail-moss-link" href="#rc-trial">'+t(l,'岩越えを試す','Try a rock crawl')+' <span aria-hidden="true">↓</span></a>':experience?'<a class="detail-moss-link" href="#'+experienceAnchor+'">'+(s==='bismuth-crystals'?t(l,'原子までのぞく','Zoom toward the atoms'):s==='fluorescent-minerals'?t(l,'暗がりに光を当てる','Move a beam through the dark'):t(l,'この趣味を試す','Try this hobby'))+' <span aria-hidden="true">↓</span></a>':'';
+ const anchor=room?'moss-room':trial?'rc-trial':s==='bismuth-crystals'?'try-it':'try-it';
+ const label=room?t(l,'部屋に置いてみる','Try it in a room'):trial?t(l,'岩越えを試す','Try a rock crawl'):s==='bismuth-crystals'?t(l,'標本から原子の層へ','From specimen to atomic layers'):s==='fluorescent-minerals'?t(l,'同じ標本に光を当てる','Illuminate the same specimen'):special?t(l,'展示を体験する','Explore the close-up'):t(l,'作例をもっと見る','See more examples');
+ const action='<div class="atlas-jumps"><a href="#'+anchor+'">'+label+' ↓</a>'+(columnTopics[s]?'<a href="#'+columnTopics[s].anchor+'">'+t(l,'コラムを読む','Read field notes')+' ↓</a>':'')+'</div>';
+ const mast=atlasOpening(l,{row,name,definition:j(intros[s],l),ordinal,family:groups[g][1].toUpperCase(),group:g,origin:url(l),trail:[guideUrl(l,g),tag(s,l)],action,subject:s});
  const crumb=[{'@type':'ListItem',position:1,name:t(l,'趣味図鑑','Collection'),item:origin+url(l)},{'@type':'ListItem',position:2,name:j(guideData[g].title,l),item:origin+guideUrl(l,g)},{'@type':'ListItem',position:3,name,item:origin+url(l,p)}];
  const schema={'@context':'https://schema.org','@graph':[{'@type':'Article',headline:ttl,description:desc,image:origin+'/assets/'+(artExt(s,'large')?s:'hero')+'-large.webp',inLanguage:l,mainEntityOfPage:origin+url(l,p),author:{'@type':'Organization',name:'HIDDEN WORLDS'},publisher:{'@type':'Organization',name:'HIDDEN WORLDS'}},{'@type':'BreadcrumbList',itemListElement:crumb}]};
- return shell(l,p,ttl,desc,'<div class="detail-head section"><nav class="crumb" aria-label="'+t(l,'パンくず','Breadcrumb')+'"><a href="'+url(l)+'#index">'+t(l,'趣味図鑑','Collection')+'</a><span aria-hidden="true"> / </span><a href="'+guideUrl(l,g)+'">'+tag(s,l)+'</a></nav><div class="detail-plate" style="--room:'+groupColor(s)+'"><div class="detail-intro"><span class="eyebrow">EXHIBIT '+ordinal+' / '+E(groups[g][1].toUpperCase())+'</span><h1>'+E(name)+'</h1><p class="exhibit-definition">'+E(j(intros[s],l))+'</p>'+roomLink+(columnTopics[s]?'<a class="detail-column-link" href="#'+columnTopics[s].anchor+'">'+t(l,'コラムを読む','Read field notes')+' ↓</a>':'')+'</div><figure>'+picture(s,l,'detail-image',true)+'</figure></div></div>'+room+trial+experience+compare+'<div class="article-wrap section"><article class="article">'+story(l,s,r)+variants+(s!=='moss-terrarium'&&columnTopics[s]?columnLinks(l,s):'')+productList(l,s,r)+(s==='moss-terrarium'?columnLinks(l,s):'')+'</article><aside class="contents"><span class="eyebrow">IN THIS EXHIBIT</span><a href="#story">'+t(l,'魅力と背景','Why it’s interesting')+'</a>'+(variants?'<a href="#styles">'+t(l,'種類','Variations')+'</a>':'')+'<a href="#gear">'+t(l,'道具の選び方','Choosing tools')+'</a>'+(columnTopics[s]?'<a href="#'+columnTopics[s].anchor+'">'+E(j(columnTopics[s].short,l))+'</a>':'')+'</aside></div><section class="section related"><div class="section-heading"><span class="eyebrow">KEEP EXPLORING</span><h2>'+t(l,'同じ展示室から','From the same collection')+'</h2></div><div class="grid">'+related.map(x=>card(l,x,all.indexOf(x))).join('')+'</div><p><a class="text-link" href="'+guideUrl(l,g)+'">'+E(j(guideData[g].title,l))+' ↗</a></p></section>',{image:artExt(s,'large')?s:'hero',schema,lab});
+ return shell(l,p,ttl,desc,mast+oldAnchor+spread+room+trial+experience+compare+'<div class="article-wrap section"><article class="article">'+story(l,s,r)+variants+(s!=='moss-terrarium'&&columnTopics[s]?columnLinks(l,s):'')+productList(l,s,r)+(s==='moss-terrarium'?columnLinks(l,s):'')+'</article><aside class="contents"><span class="eyebrow">IN THIS EXHIBIT</span><a href="#story">'+t(l,'魅力と背景','Why it’s interesting')+'</a>'+(variants?'<a href="#styles">'+t(l,'種類','Variations')+'</a>':'')+'<a href="#gear">'+t(l,'道具の選び方','Choosing tools')+'</a>'+(columnTopics[s]?'<a href="#'+columnTopics[s].anchor+'">'+E(j(columnTopics[s].short,l))+'</a>':'')+'</aside></div><section class="section related"><div class="section-heading"><span class="eyebrow">KEEP EXPLORING</span><h2>'+t(l,'同じ展示室から','From the same collection')+'</h2></div><div class="grid">'+related.map(x=>card(l,x,all.indexOf(x))).join('')+'</div><p><a class="text-link" href="'+guideUrl(l,g)+'">'+E(j(guideData[g].title,l))+' ↗</a></p></section>',{image:artExt(s,'large')?s:'hero',schema,lab});
 }
 function start(l){
  return shell(l,'start/',t(l,'珍しい趣味の始め方｜最初の3つを比較','Three Unusual Hobbies to Try First')+' | HIDDEN WORLDS',t(l,'苔テラリウム、青写真、墨流しを、材料と最初の作品で比較。','Compare moss terrariums, cyanotype and suminagashi by materials and first projects.'),'<section class="section utility"><span class="eyebrow">BEGINNER’S ROOM</span><h1>'+t(l,'最初は、何をつくる？','What will you make first?')+'</h1><p class="intro">'+t(l,'完成品の好みだけでなく、どんな時間を過ごしたいかで選んでみる。','Choose for the time you want to spend, not just the object you’d like to have.')+'</p><dl class="compare start-compare"><div><dt>'+t(l,'少しずつ景色を組み立てたい','If you want to arrange a tiny landscape')+'</dt><dd>'+t(l,'苔テラリウム。素材を置き直しながら、瓶の中の景色を整えられます。','Start with a moss terrarium. You can move small pieces around until the view feels right.')+'</dd></div><div><dt>'+t(l,'手順が短い実験をしたい','If you want a short experiment')+'</dt><dd>'+t(l,'青写真。感光済みの紙と葉で始められ、二枚で露光の違いを比べられます。','Try cyanotype on pre-coated paper. Print the same leaf twice and compare exposure.')+'</dd></div><div><dt>'+t(l,'偶然できる模様が好き','If you like getting a surprise')+'</dt><dd>'+t(l,'墨流し。道具は少なくても、水面の模様は一回ごとに違います。','Choose suminagashi. Each floating pattern differs even with the same small set of tools.')+'</dd></div></dl><div class="grid">'+featured.map(s=>card(l,s,all.indexOf(s))).join('')+'</div>'+starterColumns.map(x=>columnLinks(l,x)).join('')+'<h2>'+t(l,'気になる分野から探す','Explore by subject')+'</h2>'+guideLinks(l)+'</section>');

@@ -1,4 +1,5 @@
 import {observations} from '../src/photo-proof.mjs';
+import {atlasPlates,chooseAtlas} from '../src/exhibit-atlas.mjs';
 import {essayPath} from '../src/opening-essay.mjs';
 import {columnTopics} from '../src/field-columns.mjs';
 import assert from 'node:assert/strict';
@@ -65,29 +66,28 @@ for(const [p,s] of maps){
    assert.doesNotMatch(s,/data-try-study/,p+' still has the old generic experience');
    const specific={
     'moss-terrarium':'data-room-after','rc-crawling':'data-rc-study','fluorescent-minerals':'data-fluor-exhibit',
-    'bismuth-crystals':'data-bi-scale','kintsugi':'data-kt-proof','letterpress':'data-lp-proof'
+    'bismuth-crystals':'data-crystal-cinema','kintsugi':'data-kt-proof','letterpress':'data-lp-proof'
    }[slug];
-   assert.ok(s.includes(specific||('data-photo-proof="'+slug+'"')),p+' missing observation');
-   assert.doesNotMatch(s,/data-obs=|data-paper-lab=|data-hw-object=|data-textile-workbench=|data-bis-model/,p+' displays a retired diagram');
-   if(!specific){
-    assert.match(s,/photo-proof\.[a-f0-9]+\.mjs/);
-    assert.equal(count(s,/data-pp-image/g),2,p+' needs two photos side by side');
-    for(const check of observations[slug].tests)assert.ok(s.includes(esc(check.evidence[isEN?1:0])),p+' missing authored comparison');
-   }
+   if(specific)assert.ok(s.includes(specific),p+' missing specialist observation');
+   else assert.ok(s.includes('data-atlas-spread')&&s.includes('id="try-it"'));
+   assert.doesNotMatch(s,/data-obs=|data-paper-lab=|data-hw-object=|data-textile-workbench=|data-bis-model|data-bi-scale|data-photo-proof=/,p+' displays a retired interactive diagram');
    if(slug==='fluorescent-minerals'){
     for(const action of ['locate','choice','x','y','scope'])assert.ok(s.includes('data-fluor-'+action));
     for(const photo of ['fluor-macro-fluorite.webp','fluor-macro-fluorite-base.webp','fluor-macro-willemite.webp','fluor-macro-calcite.webp'])assert.ok(s.includes('/assets/'+photo));
    }
    if(slug==='bismuth-crystals'){
-    assert.equal(count(s,/data-bi-jump="/g),5);
-    for(const action of ['photo','canvas','position','thickness','yaw','pitch','neighbours'])assert.ok(s.includes('data-bi-'+action));
-    for(const number of ['0.307 nm','0.353 nm'])assert.ok(s.includes(number));
-    assert.ok(s.includes('CC BY-SA 4.0'));
+    assert.equal(count(s,/data-crystal-pick="/g),3);
+    assert.ok(s.includes('id="atomic"')&&s.includes('/assets/bi-scale-specimen.webp')&&s.includes('CC BY-SA 4.0'));
+    for(const name of ['bi-atlas-atomic-oblique','bi-atlas-atomic-layers','bi-atlas-atomic-close'])assert.ok(s.includes('/assets/'+name+'.webp'));
    }
    if(slug==='letterpress'){assert.equal(count(s,/data-lp-pick="/g),3);assert.ok(s.includes('/assets/lp-type.webp')&&s.includes('/assets/lp-paper.webp'));}
    if(slug==='kintsugi'){assert.ok(s.includes('data-path=')&&s.includes('/assets/kintsugi-large.webp'));}
    if(fs.existsSync(path.join(root,'assets',slug+'-observation.webp')))assert.ok(s.includes('/assets/'+slug+'-observation.webp'));
   }
+  assert.ok(s.includes('data-atlas-opening="'+slug+'"'));
+  const edition=chooseAtlas(slug,k=>fs.existsSync(path.join(root,'assets',k+'.webp')));
+  assert.ok(edition.plates.length>=2&&new Set(edition.plates.map(x=>x.asset)).size===edition.plates.length,slug);
+  for(const v of edition.plates)assert.ok(s.includes('/assets/'+v.asset+'.webp'),slug+' photo missing '+v.asset);
   const intro=intros[slug][isEN?1:0];
   assert.ok(intro.length>28 && s.includes('<p class="exhibit-definition">'+esc(intro)+'</p>'),p+' lacks its definition');
   assert.doesNotMatch(s,/class="facts"|分の目安|min initial session|class="primary detail-cta"/);
@@ -140,6 +140,7 @@ for(const lang of ['','en/']){
   for(const [slug, [g]] of Object.entries(catalog))if(g===group)assert.ok(archive.includes('href="/'+lang+'hobbies/'+slug+'/"'));
  }
 }
+assert.deepEqual(Object.keys(atlasPlates).sort(),Object.keys(catalog).sort(),'All exhibits need art direction');
 assert.deepEqual(Object.keys(columnTopics).sort(),Object.keys(catalog).sort(),'All exhibit topics must have columns');
 for(const [subject,meta] of Object.entries(columnTopics)){
  assert.equal(Object.keys(meta.articles).length,3,subject+' needs three distinct guides');
