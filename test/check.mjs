@@ -116,6 +116,11 @@ for(const lang of ['','en/']){
  }
 }
 const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');assert.equal(count(xml,/<loc>/g),preview?0:maps.size);
+if(!preview){
+ const txt=fs.readFileSync(path.join(root,'sitemap.txt'),'utf8').trim().split('\n');
+ assert.equal(txt.length,maps.size);
+ assert.deepEqual(new Set(txt),new Set(canonical.values()));
+}else assert.ok(!fs.existsSync(path.join(root,'sitemap.txt')));
 if(!preview)for(const can of canonical.values())assert.ok(xml.includes('<loc>'+can+'</loc>'));
 for(const name of ['hero',...Object.keys(catalog)])for(const size of ['small','large'])assert.ok(fs.statSync(path.join(root,'assets',name+'-'+size+'.webp')).size<275000);
 

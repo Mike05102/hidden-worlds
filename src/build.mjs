@@ -155,6 +155,7 @@ for(const [p,html] of pages){const d=path.join(dist,p);fs.mkdirSync(d,{recursive
 fs.writeFileSync(path.join(dist,'404.html'),shell('ja','',t('ja','ページが見つかりません | HIDDEN WORLDS','Not found'),'', '<section class="section utility"><h1>展示が見つかりません</h1><p><a href="/">図鑑トップへ / Back to the collection</a></p></section>',{noindex:true}));
 const xml=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',...[...pages.keys()].map(p=>'<url><loc>'+E(origin+p)+'</loc></url>'),'</urlset>'].join('\n');
 fs.writeFileSync(path.join(dist,'sitemap.xml'),preview?'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>':xml);
+if(!preview)fs.writeFileSync(path.join(dist,'sitemap.txt'),[...pages.keys()].map(p=>origin+p).join('\n')+'\n');
 fs.writeFileSync(path.join(dist,'robots.txt'),preview?'User-agent: *\nDisallow: /\n':'User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\n');
 fs.writeFileSync(path.join(dist,'_headers'),'/assets/*\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n'+(preview?'  X-Robots-Tag: noindex, nofollow\n':''));
 console.log(pages.size+' '+(preview?'private preview':'indexable')+' routes written');
