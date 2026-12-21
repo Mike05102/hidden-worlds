@@ -144,6 +144,11 @@ for(const l of langs){
  for(const k of Object.keys(guideData))pages.set(guideUrl(l,k),collectionGuide(l,k));
 }
 fs.rmSync(dist,{force:true,recursive:true});fs.mkdirSync(dist,{recursive:true});fs.cpSync(path.join(root,'assets'),path.join(dist,'assets'),{recursive:true});
+if(!preview){
+ // Keep Google's owner verification file public after verification.
+ const f='google220f539104775fea.html';
+ fs.copyFileSync(path.join(root,'src',f),path.join(dist,f));
+}
 for(const [name,version] of [['style.css',cssName],['site.js',jsName],['rc-rock.mjs',rcName],['study-view.mjs',tryName],['study-ink.mjs',inkName]])fs.copyFileSync(path.join(dist,'assets',name),path.join(dist,'assets',version));
 for(const [p,html] of pages){const d=path.join(dist,p);fs.mkdirSync(d,{recursive:true});fs.writeFileSync(path.join(d,'index.html'),html);}
 fs.writeFileSync(path.join(dist,'404.html'),shell('ja','',t('ja','ページが見つかりません | HIDDEN WORLDS','Not found'),'', '<section class="section utility"><h1>展示が見つかりません</h1><p><a href="/">図鑑トップへ / Back to the collection</a></p></section>',{noindex:true}));
