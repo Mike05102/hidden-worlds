@@ -3,7 +3,22 @@ const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt
 const P=(file,width,height,author,license,licenseUrl,sourceUrl,alt)=>({file:file+'.webp',width,height,author,license,licenseUrl,sourceUrl,alt});
 const W=(file,width,height,author,ver,filename,alt)=>P(file,width,height,author,'CC BY-SA '+ver,'https://creativecommons.org/licenses/by-sa/'+ver+'/','https://commons.wikimedia.org/wiki/File:'+filename,alt);
 const scene=(id,label,title,copy,photo)=>({id,label,title,copy,photo});
+const focalPhoto=(file,alt)=>({...W(file,1200,1200,'Muhammad Mahdi Karim','3.0','Focus_stacking_Tachinid_fly.jpg',alt),cropped:true});
 export const photoJourneys={
+ 'insect-macro-photography':{
+  tone:'night',title:['一枚の写真で、どこまでピントが合う？','How much can one close-up keep in focus?'],
+  deck:['葉の上では小さな影だった虫に、虹色の翅と一本ずつの毛が見えてきます。同じ一匹を撮った実写で、ピントの位置だけを変えて確かめてください。','An insect that looked like a fleck on a leaf has iridescent wings and individual bristles. Compare real photographs of the same fly with the focus in different places.'],
+  scenes:[
+   {...scene('move-the-focus',['ピントを選ぶ','Choose the focus'],['目を撮るか、翅を撮るか。','Eyes or wings?'],['「目と顔」「翅と背中」を交互に選び、どちらか一方がぼける様子を見てください。「6枚を合成」では、それぞれ違う位置にピントを合わせた写真を重ねています。虫は同じ一匹。拡大率の違いではありません。','Switch between “Eyes and face” and “Wings and back” and watch one area go soft as the other sharpens. The third image combines six distinct focus positions. It is the same fly, not a change in magnification.'],focalPhoto('insect-focus-eyes',['顔にピントが合い、奥側の翅と背中がぼけたヤドリバエ','Tachinid fly with the face sharp and the far wing and back soft'])),compare:[
+    [['目と顔','Eyes and face'],['赤褐色の目と、顔の縦模様がくっきり。','The reddish-brown eyes and streaks on the face are sharp.'],null],
+    [['翅と背中','Wings and back'],['奥側の翅の筋と、背中の長い毛に注目。','Look at the veins in the far wing and the long bristles on the back.'],focalPhoto('insect-focus-wings',['目はぼけ、奥側の翅と背中の毛が鮮明な同じヤドリバエ','The same fly with soft eyes and sharp wing veins and bristles'])],
+    [['6枚を合成','Six frames combined'],['目、翅、背中を一枚の中でたどれます。','Follow the eyes, wings and back in one photograph.'],focalPhoto('insect-focus-stack',['顔から翅まで見えるよう6枚の撮影を合成した同じヤドリバエ','Six exposures combined so that the face, wings and back of the same fly are clear'])]
+   ]},
+   scene('macro-detail',['別の実写で探す','Look for it in another photograph'],['ピントが合った一点から、写真を読む','One sharp spot can lead the whole photograph'],['別の昆虫の写真です。まず何に目が止まるか決めてから、写真を開いて細部を見てください。外で撮るなら、全部をくっきり写すより、目や翅のうち一つを選ぶだけでも表情が変わります。','This is a different insect. Notice what catches your eye first, then open the photograph and look closer. Outdoors, picking one detail such as an eye or a wing can make a stronger picture than trying to sharpen the entire insect.'],1),
+   scene('on-a-leaf',['葉の上で待つ','Wait beside a leaf'],['派手な模様は、葉の上で初めて分かる','A leaf makes the markings stand out'],['ハナアブを真上から撮った一枚。翅が透けて、背中の黒い線が目立ちます。花のそばで飛び回る虫を追うより、一度止まった葉を静かに見ている方が、こうした角度を見つけやすくなります。','The wings of this hoverfly are almost transparent from above, leaving the black stripes on its back in clear view. Instead of chasing an insect around flowers, watch a leaf where it has already landed.'],W('insect-hover-on-leaf',1202,1720,'Shyamli kashyap','4.0','Hoverfly_On_The_Green_Leaf_01.jpg',['葉の上のハナアブを真上から見た姿。背中に黒い縦筋がある','Hoverfly from above on a leaf, with long black stripes on its back'])),
+   scene('studio-rail',['撮影台を見る','Behind the camera'],['昆虫を動かさず、ピントを少しずつずらす','Shift the focus without moving the subject'],['この写真は別の撮影者のセットです。カメラを固定し、レールで撮影距離を少しずつ変えられます。初めてなら虫を捕まえなくても、動かない葉の先と付け根を別々に撮ると、狭いピントの範囲を体感できます。','This setup belongs to a different photographer. The rail holds the camera steady as the shooting distance changes in small steps. You can get a feel for shallow focus without handling an insect: shoot the tip of a still leaf, then its base.'],P('insect-macro-rail',1660,1106,'Martin Cooper','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/','https://commons.wikimedia.org/wiki/File:Stacking_Rig_for_Macro_photography_of_insects.jpg',['左右に照明を置き、レールにカメラを取り付けた昆虫の接写台','Macro setup with a camera mounted on a rail and lights on either side']))
+  ]
+ },
  'kaleidoscope-collecting':{
   tone:'night',title:['万華鏡をのぞいて、同じ欠片を追う。','Look inside and follow one piece of glass.'],
   deck:['きれいな模様が次々に現れるだけではありません。緑の一片が、鏡の中でいくつにも増えるところを、実写で止めながら見てください。','Don’t just watch the patterns change. Pause this real footage at three moments and follow how one green fragment repeats in the mirrors.'],
@@ -70,24 +85,27 @@ export const photoJourneys={
   ]
  }
 };
+const photosFor=(r,d)=>[r.photos[0],...d.scenes.flatMap(s=>[typeof s.photo==='number'?r.photos[s.photo]:s.photo,...(s.compare||[]).slice(1).map(x=>x[2])])];
 export function journeyPhotos(r){
  const d=photoJourneys[r.slug];
- return d?[r.photos[0],...d.scenes.map(s=>typeof s.photo==='number'?r.photos[s.photo]:s.photo)]:r.photos;
+ return d?photosFor(r,d):r.photos;
 }
 export function journeyContent(l,r){
  const d=photoJourneys[r.slug];if(!d)return null;
  const j=p=>E(p[l==='ja'?0:1]), t=(a,b)=>l==='ja'?a:b;
  const all=d.scenes.map(s=>({...s,photo:typeof s.photo==='number'?r.photos[s.photo]:s.photo}));
- if(all.some(s=>!s.photo?.file||!existsSync(new URL('../assets/'+s.photo.file,import.meta.url))))throw Error('Missing photo journey image '+r.slug);
+ if(photosFor(r,d).some(p=>!p?.file||!existsSync(new URL('../assets/'+p.file,import.meta.url))))throw Error('Missing photo journey image '+r.slug);
  const labels=all.map(s=>'<a href="#'+s.id+'">'+j(s.label)+' ↓</a>').join('');
  const frames=all.map((s,i)=>{
   const p=s.photo;
   const portrait=p.height>p.width;
-  const still='<a class="variant-photo journey-image" href="/assets/'+p.file+'"><img src="/assets/'+p.file+'" width="'+p.width+'" height="'+p.height+'" loading="lazy" decoding="async" alt="'+j(p.alt)+'"></a>';
+  const photograph=(p)=>'<a class="variant-photo journey-image" href="/assets/'+p.file+'"><img src="/assets/'+p.file+'" width="'+p.width+'" height="'+p.height+'" loading="lazy" decoding="async" alt="'+j(p.alt)+'"></a>';
+  const still=photograph(p);
   if(s.video&&!existsSync(new URL('../assets/'+s.video,import.meta.url)))throw Error('Missing motion source '+s.video);
   const jumps=s.jump?'<div class="journey-video-steps" data-journey-video-steps hidden role="group" aria-label="'+t('映像を止めて模様を見る','Pause on different patterns')+'">'+s.jump.map(([sec,label])=>'<button type="button" data-video-cue="'+sec+'" aria-pressed="false">'+j(label)+'</button>').join('')+'</div>':'';
-  const media=s.video?'<div class="journey-image journey-motion"><video aria-label="'+j(p.alt)+'" aria-describedby="'+s.id+'-description" width="'+p.width+'" height="'+p.height+'" poster="/assets/'+p.file+'" controls playsinline preload="none"><source src="/assets/'+s.video+'" type="video/mp4"></video>'+jumps+'<a class="text-link motion-still" href="/assets/'+p.file+'">'+t('静止画で見る','Open the still frame')+' ↗</a></div>':still;
+  const comparison=s.compare?'<div class="journey-image focus-display"><fieldset class="focus-selector"><legend>'+t('同じ一匹のピントを切り替える','Change focus on the same fly')+'</legend>'+s.compare.map(([label],i)=>'<input type="radio" name="'+s.id+'" id="'+s.id+'-'+i+'"'+(i===0?' checked':'')+'><label for="'+s.id+'-'+i+'">'+j(label)+'</label>').join('')+'<div class="focus-frames">'+s.compare.map(([label,note,item],i)=>'<figure data-focus-frame="'+i+'">'+photograph(item||p)+'<figcaption><strong>'+j(label)+'</strong> · '+j(note)+'</figcaption></figure>').join('')+'</div></fieldset><p class="focus-credit"><a href="'+E(p.sourceUrl)+'">'+E(p.author)+'</a> · <a href="'+E(p.licenseUrl)+'">'+E(p.license)+'</a> · '+t('比較用に3コマを切り出し・WebP変換','Three frames cropped and encoded as WebP')+'</p></div>':'';
+  const media=s.video?'<div class="journey-image journey-motion"><video aria-label="'+j(p.alt)+'" aria-describedby="'+s.id+'-description" width="'+p.width+'" height="'+p.height+'" poster="/assets/'+p.file+'" controls playsinline preload="none"><source src="/assets/'+s.video+'" type="video/mp4"></video>'+jumps+'<a class="text-link motion-still" href="/assets/'+p.file+'">'+t('静止画で見る','Open the still frame')+' ↗</a></div>':(comparison||still);
   return '<article class="journey-frame'+(portrait?' journey-portrait':'')+'" id="'+s.id+'">'+media+'<div class="journey-copy"><span class="eyebrow">0'+(i+1)+' / '+j(s.label)+'</span><h3>'+j(s.title)+'</h3><p id="'+s.id+'-description">'+j(s.copy)+'</p>'+(s.reveal?'<details class="journey-reveal"><summary>'+j(s.reveal[0])+'</summary><p>'+j(s.reveal[1])+'</p></details>':'')+(p.illustration?'<small>'+t('参考イメージ（生成画像）','Illustrative image (AI-generated)')+'</small>':'')+'</div></article>';
  }).join('');
- return {label:r.slug==='kaleidoscope-collecting'?t('万華鏡をのぞく','Look inside the kaleidoscope'):all.some(s=>s.video)?t('走る風景を見に行く','See the railway in motion'):t('写真で見に行く','Explore the photo story'),photos:[r.photos[0],...all.map(s=>s.photo)],render:'<section id="try-it" data-atlas-spread data-photo-journey="'+r.slug+'" class="section photo-journey journey-'+d.tone+'" aria-labelledby="journey-title"><header class="journey-heading"><span class="eyebrow">IN FOCUS</span><h2 id="journey-title">'+j(d.title)+'</h2><p>'+j(d.deck)+'</p><nav aria-label="'+t('写真展示の見どころ','Highlights in the photo story')+'">'+labels+'</nav></header>'+frames+'</section>'};
+ return {label:r.slug==='kaleidoscope-collecting'?t('万華鏡をのぞく','Look inside the kaleidoscope'):all.some(s=>s.video)?t('走る風景を見に行く','See the railway in motion'):t('写真で見に行く','Explore the photo story'),photos:photosFor(r,d),render:'<section id="try-it" data-atlas-spread data-photo-journey="'+r.slug+'" class="section photo-journey journey-'+d.tone+'" aria-labelledby="journey-title"><header class="journey-heading"><span class="eyebrow">IN FOCUS</span><h2 id="journey-title">'+j(d.title)+'</h2><p>'+j(d.deck)+'</p><nav aria-label="'+t('写真展示の見どころ','Highlights in the photo story')+'">'+labels+'</nav></header>'+frames+'</section>'};
 }

@@ -21,6 +21,10 @@ for(const [s,d] of Object.entries(photoJourneys)){
    assert.ok(html.includes('src="/assets/kaleido-view.mp4"')&&html.includes('Clément Bucco-Lechat'));
    assert.ok(statSync(new URL('../dist/assets/kaleido-view.mp4',import.meta.url)).size<800000);
   }
+  if(s==='insect-macro-photography'){
+   assert.equal((html.match(/data-focus-frame=/g)||[]).length,3);
+   assert.ok(html.includes('class="focus-credit"')&&html.includes('Muhammad Mahdi Karim'));
+  }
   if(s==='shibori')assert.equal((html.match(/<details class="journey-reveal">/g)||[]).length,3);
   if(s==='model-railways'){
    assert.match(html,/<video[^>]*poster="\/assets\/rail-freight.webp" controls playsinline preload="none">/);
