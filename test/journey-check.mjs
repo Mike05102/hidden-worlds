@@ -16,7 +16,12 @@ for(const [s,d] of Object.entries(photoJourneys)){
   for(const scene of d.scenes){assert.ok(html.includes('href="#'+scene.id+'"'));assert.ok(html.includes('id="'+scene.id+'"'));}
   const schema=JSON.parse(html.match(/application\/ld\+json">([^<]+)<\/script>/)[1]);
   assert.equal(schema['@graph'][0].image.length,photo.length);
+  if(s==='model-railways'){
+   assert.match(html,/<video[^>]*poster="\/assets\/rail-freight.webp" controls playsinline preload="none">/);
+   assert.ok(html.includes('src="/assets/rail-freight.mp4"')&&html.includes('class="text-link motion-still" href="/assets/rail-freight.webp"')&&html.includes('Chris Light'));
+   assert.ok(statSync(new URL('../dist/assets/rail-freight.mp4',import.meta.url)).size<600000);
+  }
   if(s==='indoor-rc-drift')assert.ok(html.includes(prefix?'Illustrative image (AI-generated)':'参考イメージ（生成画像）'));
  }
 }
-console.log('PASS: three distinct bilingual photo journeys, real-image credits, labeled illustrative photo, chapter navigation and all photographs in Article metadata.');
+console.log('PASS: bilingual visual journeys and on-demand video, real-image credits, labeled illustrative photo, chapter navigation and all photographs in Article metadata.');
