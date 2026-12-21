@@ -1,2 +1,30 @@
-# hidden-worlds
-Discover the world's hidden hobbies.
+# HIDDEN WORLDS｜世界の知られざる趣味図鑑
+
+30の趣味を日本語・英語で読む、写真集のような静的図鑑。5展示室、日英の個別記事60本、はじめ方・編集方針を含む計66ページ。会員登録・データベース・有料API・ランタイム課金なし。
+
+## ビルドと公開（Cloudflare Pages）
+
+- Node.js 20以上。外部ライブラリのインストール不要。ビルド `npm run build`、検証 `npm test`。
+- GitHubで `hidden-worlds` リポジトリの既定ブランチを使用。Cloudflare PagesのGit接続でこの新規リポジトリだけを選択し、Framework preset: None、Build command: `npm run build`、Build output directory: `dist`。既存プロジェクトの設定は変更しない。
+- プロジェクトの実際のHTTPSオリジンを、Production変数 `SITE_URL` に設定する（既定値は希望名 `https://hidden-worlds.pages.dev` で、取得済みという意味ではない）。Preview環境に `PREVIEW=1` を設定すると検索対象外になる。
+- 開通確認: ホーム、`/en/`、日英の `hobbies/moss-terrarium/`、`robots.txt`、`sitemap.xml` を開く。canonicalが実際の本番オリジンと一致すること、言語切替・画像・楽天リンクを確認。
+- Google Search Consoleは実際のHTTPS URLプレフィックスを登録。HTMLタグ方式なら値のみを `GOOGLE_SITE_VERIFICATION` 変数に設定し、再公開して所有権確認。その後 `sitemap.xml` を送信し、まず主力3テーマをURL検査。検索掲載・順位は別途測定する。
+- オーナー用プレビュービルド `npm run preview` は noindex と空のサイトマップ。公開には `npm run build` で作り直す。プレビュー用ホスティング設定を本番用リポジトリに持ち込まない。
+
+## 収益化の開通
+
+公開URLを [楽天アフィリエイトのサイト情報](https://affiliate.rakuten.co.jp/user/sites/) に追加し、[公式のリンク作成](https://affiliate.rakuten.co.jp/guides/link/) で「苔テラリウム」「青写真」「墨流し」用のテキストリンクを発行する。楽天側の計測IDはテーマ別に設定する。通常の楽天検索には成果報酬がない。
+
+`src/affiliate.json` の例（値を実際に発行したURLに置き換える。パスワードやAPIキーは書かない）:
+
+```json
+{"siteVerified":"https://実際の本番オリジン","links":{"moss-terrarium":{"0":"楽天公式のリンクURL"}}}
+```
+
+公開オリジンが一致した場合のみ、対象のPR表示と `rel=sponsored` を有効化する。計測: Search Consoleで非ブランド検索の表示回数とサイト訪問、楽天のテーマ別レポートで計測済みクリックと確定注文。まず3テーマで合計100クリックを観察する。これは達成目標で、流入・収益の予測ではない。楽天のページから商品画像は転載しない。
+
+## 編集と画像
+
+- `src/collections.mjs` と `src/editorial.jsonl` が個別記事のデータ。 `src/pilot.mjs` は主力3テーマのキット・単品の比較。新しいスラッグとカテゴリを追加したら、固定30件のローンチ検証条件を新しい件数に合わせて更新する。
+- 全展示画像はこのプロジェクト用のオリジナルAI生成イメージで、実物の商品画像ではない。商品仕様と画像から推定した特徴を混同しない。
+- 画像は解像度別WebPとして `assets/` に収録。 `src/prepare-art.sh` は元の画像シートからWebPを作ったときに使った再現用コマンドで、通常ビルドには不要。
