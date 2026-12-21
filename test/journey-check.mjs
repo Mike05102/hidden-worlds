@@ -21,6 +21,10 @@ for(const [s,d] of Object.entries(photoJourneys)){
    assert.ok(html.includes('src="/assets/kaleido-view.mp4"')&&html.includes('Clément Bucco-Lechat'));
    assert.ok(statSync(new URL('../dist/assets/kaleido-view.mp4',import.meta.url)).size<800000);
   }
+  if(s==='paper-making'){
+   assert.equal((html.match(/data-focus-frame=/g)||[]).length,2);
+   assert.ok(html.includes('class="focus-credit"')&&html.includes('Charles Kazilek'));
+  }
   if(s==='insect-macro-photography'){
    assert.equal((html.match(/data-focus-frame=/g)||[]).length,3);
    assert.ok(html.includes('class="focus-credit"')&&html.includes('Muhammad Mahdi Karim'));
