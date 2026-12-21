@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs'; import path from 'node:path';
 import {catalog,custom,featured} from '../src/collections.mjs';
-import {outcomes} from '../src/exhibit-outcomes.mjs';
+import {intros} from '../src/exhibit-intros.mjs';
+import {createHash} from 'node:crypto';
 import {benefits} from '../src/exhibit-benefits.mjs';
 const allRows=new Map([...custom,...fs.readFileSync('src/editorial.jsonl','utf8').trim().split('\n').map(JSON.parse)].map(row=>[row[0],row]));
 const root=path.resolve('dist'), maps=new Map(), preview=fs.readFileSync(path.join(root,'robots.txt'),'utf8').includes('Disallow: /');
@@ -14,7 +15,7 @@ function walk(dir){
 }
 walk(root);
 assert.equal(maps.size,66);
-assert.equal(Object.keys(outcomes).length,Object.keys(catalog).length);
+assert.equal(Object.keys(intros).length,Object.keys(catalog).length);
 assert.equal(Object.keys(benefits).length,Object.keys(catalog).length);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 const canonical=new Map(), titles=new Set, alt=(s,l)=>s.match(new RegExp('hreflang="'+l+'" href="([^"]+)"'))?.[1];
@@ -37,8 +38,9 @@ for(const [p,s] of maps){
  if(p.includes('/hobbies/')){
   const slug=p.split('/').at(-2), gallery=featured.includes(slug), selected=allRows.get(slug)[4];
   assert.doesNotMatch(s,/data-study|data-scene|DIAGRAM \/ THREE STAGES|AI生成の展示イメージ|<figcaption>/);
-  const payoff=outcomes[slug][isEN?1:0];
-  assert.ok(payoff.length>28 && s.indexOf(esc(payoff))>s.indexOf('<h1>') && s.indexOf(esc(payoff))<s.indexOf('id="story"'),p+' is missing its opening benefit');
+  const intro=intros[slug][isEN?1:0];
+  assert.ok(intro.length>28 && s.includes('<p class="exhibit-definition">'+esc(intro)+'</p>'),p+' lacks its definition');
+  assert.doesNotMatch(s,/class="facts"|分の目安|min initial session|class="primary detail-cta"/);
   const opening=s.match(/<div class="story-opening">([^]*?)<\/div>/)[1];
   assert.equal(count(opening,/<p>/g),slug==='moss-terrarium'?3:gallery?2:1);
   assert.match(s,/class="variants count-[23]"/);
@@ -62,7 +64,7 @@ for(const [p,s] of maps){
   const sponsored=gear.includes('rel="sponsored ');
   assert.equal(gear.includes('class="paid-links-note"'),sponsored&&isEN);
   assert.doesNotMatch(s,/紹介リンクについて|この欄の楽天市場リンクは成果報酬型です|広告｜楽天アフィリエイト|link-disclosure/);
-  const benefitBlock=s.match(/aria-labelledby="life-benefits-title">([^]*?)<\/ul>/)?.[1];
+  const benefitBlock=s.match(/aria-labelledby="life-benefits-title">([^]*?)<div class="look-closer">/)?.[1];
   assert.ok(benefitBlock,p+' missing benefits');
   assert.equal(count(benefitBlock,/<h4>/g),3);
   for(const b of benefits[slug]){
@@ -82,4 +84,12 @@ for(const lang of ['','en/']){
 const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');assert.equal(count(xml,/<loc>/g),preview?0:66);
 if(!preview)for(const can of canonical.values())assert.ok(xml.includes('<loc>'+can+'</loc>'));
 for(const name of ['hero',...Object.keys(catalog)])for(const size of ['small','large'])assert.ok(fs.statSync(path.join(root,'assets',name+'-'+size+'.webp')).size<275000);
+
+for(const file of ['style.css','site.js']){
+ const ext=path.extname(file), bytes=fs.readFileSync(path.join('assets',file));
+ const fingerprint=createHash('sha256').update(bytes).digest('hex').slice(0,12), compiled=file.slice(0,-ext.length)+'.'+fingerprint+ext;
+ assert.deepEqual(fs.readFileSync(path.join(root,'assets',compiled)),bytes);
+ for(const [p,html] of maps)assert.ok(html.includes('/assets/'+compiled),p+' does not load the current style/script');
+}
+
 console.log('PASS: 66 HTML routes, 30 entries × 2 languages; anchors and local assets; reciprocal hreflang, unique SEO metadata, robots/sitemap, 62 WebP size checks, shopping disclosure/link separation, one home catalog per language, 60 close-looking notes, toolkit migration, story openings, unlabelled galleries, variant fallbacks, no diagrams, and localized ad disclosures.');
