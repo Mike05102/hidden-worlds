@@ -29,5 +29,35 @@ kintsugi:['一本の継ぎ目が、器の景色を変える','A single seam chan
 stereoscopy:['背景より、手前のほうが大きくずれる','Foreground objects shift more than distant ones','左右の写真を一枚ずつ見て、手前の物と背景の位置関係を指で示してみます。二枚では手前のずれが大きく、ビューアで見るとその差が奥行きに変わります。','Look at the two images separately and trace a foreground object against the background. It shifts farther between frames; in a viewer that difference turns into depth.'],
 'dip-pen-lettering':['一本の線の中で、幅が変わる','A single stroke opens and closes','同じ文字を一列書いて、太い線から細い線へ戻る場所を見ます。そこが滑らかだと字が流れて見えます。太い線を増やすより、切り替わりをそろえるほうが印象は変わります。','Write a row of the same letter and look at the point where thick turns back to thin. Matching those transitions changes the rhythm more than making every downstroke heavier.'],
 'pinhole-camera':['窓は上なのに、像では下にある','The window is up; its image is down','暗い箱に映る景色で、窓枠と道の上下を確かめます。穴を通って光が交差しているためです。スクリーンの位置を少し変えると、像の大きさと明るさの関係も見えてきます。','Find the window and road on the screen and check which is higher. Rays cross at the hole. Move the screen slightly to watch how the image’s size and brightness change together.'],
-'tangram-design':['頭だと思った三角が、じつは帆にもなる','A triangle that reads as a head can become a sail','七片を組む途中で、一片だけずらして輪郭が何に見えるかを比べます。隙間の形まで考えると、同じ七片でまったく別の物に見せられます。','Move just one piece while building a figure and ask what the new outline suggests. The shape of an empty gap can turn the same seven pieces into something entirely different.']
+'tangram-design':['頭だと思った三角が、じつは帆にもなる','A triangle that reads as a head can become a sail','七片を組む途中で、一片だけずらして輪郭が何に見えるかを比べます。隙間の形まで考えると、同じ七片でまったく別の物に見せられます。','Move just one piece while building a figure and ask what the new outline suggests. The shape of an empty gap can turn the same seven pieces into something entirely different.'],
+   "book-nook": [
+    "奥を全部見せないと通路が長く見える",
+    "Let the back remain partly hidden",
+    "床を仮置きしたら、正面と斜めから見ます。奥の壁全体が一度に見えない角度だと、通路がその先に続くように見えます。",
+    "Before final assembly, look straight on and at a slight angle. When you can’t see the whole back wall at once, the passage can seem to continue."
+  ],
+  "rc-crawling": [
+    "勢いをつける前に、四輪の場所を見る",
+    "Watch wheel placement before reaching for speed",
+    "止まったときは車体だけでなく、どのタイヤが接地しているかを観察。二度目に別の向きから試す理由が見つかります。",
+    "When it stops, notice which tires are still in contact. That gives you a reason to try a different approach rather than simply adding speed."
+  ],
+  "fluorescent-minerals": [
+    "石全体より、変わる筋を探す",
+    "Follow a band rather than the whole rock",
+    "展示の通常光で目印を一つ覚えてから、蛍光モードへ。変化が表面全部に出るのか、一部にとどまるのかを見ます。",
+    "Pick a landmark in normal light before the display changes modes. See whether the color appears across the whole surface or only in places."
+  ],
+  "motorcycle-gymkhana": [
+    "タイムの前に、同じ曲がり方を比べる",
+    "Compare one turn before looking at the clock",
+    "見学位置から、二人が一つのパイロンを曲がるときの進路を見比べます。結果表では見えない違いです。",
+    "From the designated spectator area, compare the two paths riders take around one cone. That difference won’t appear on a results sheet."
+  ],
+  "bismuth-crystals": [
+    "色より先に、段の向きを見る",
+    "Look at the steps before the color",
+    "まず正面の段を一つ覚え、台を半回転。色が目立つ場所と階段の奥行きが見える場所が同じか確かめます。",
+    "Pick one step, then rotate the stand. Check whether the brightest colors and strongest sense of depth show up from the same angle."
+  ]
 };

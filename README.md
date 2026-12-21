@@ -1,6 +1,6 @@
 # HIDDEN WORLDS｜世界の知られざる趣味図鑑
 
-30の趣味を日本語・英語で読む、写真集のような静的図鑑。5展示室、日英の個別記事60本、はじめ方・編集方針を含む計66ページ。会員登録・データベース・有料API・ランタイム課金なし。
+35の趣味を日本語・英語で読む、写真集のような静的図鑑。6展示室、日英の個別記事70本、はじめ方・編集方針を含む計76ページ。会員登録・データベース・有料API・ランタイム課金なし。
 
 ## ビルドと公開（Cloudflare Pages）
 
@@ -25,6 +25,6 @@
 
 ## 編集と画像
 
-- `src/collections.mjs` と `src/editorial.jsonl` が個別記事のデータ。 `src/pilot.mjs` は主力3テーマのキット・単品の比較。日英の読み物は `src/exhibit-stories.mjs`、観察のポイントは `src/exhibit-notes.mjs`、主力テーマの画像の代替テキストは `src/exhibit-visuals.mjs`。追加画像は `assets/<slug>-room.webp`、`assets/<slug>-making.webp`、種類別の写真は編集データ順に `assets/<slug>-variant-1.webp`、`-2.webp` などと保存すると自動で掲載される。新しいスラッグとカテゴリを追加したら、固定30件のローンチ検証条件を新しい件数に合わせて更新する。
+- `src/collections.mjs` と `src/editorial.jsonl` が個別記事のデータ。 `src/pilot.mjs` は主力3テーマのキット・単品の比較。日英の読み物は `src/exhibit-stories.mjs`、観察のポイントは `src/exhibit-notes.mjs`、主力テーマの画像の代替テキストは `src/exhibit-visuals.mjs`。追加画像は `assets/<slug>-room.webp`、`assets/<slug>-making.webp`、種類別の写真は編集データ順に `assets/<slug>-variant-1.webp`、`-2.webp` などと保存すると自動で掲載される。新しいスラッグとカテゴリを追加したら、生成・公開試験で日英の追加記事と一覧を照合する。
 - 全展示画像はこのプロジェクト用のオリジナルAI生成イメージで、実物の商品画像ではない。商品仕様と画像から推定した特徴を混同しない。
 - 画像は解像度別WebPとして `assets/` に収録。 `src/prepare-art.sh` は元の画像シートからWebPを作ったときに使った再現用コマンドで、通常ビルドには不要。

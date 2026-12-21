@@ -3,14 +3,47 @@ export const groups={
  paper:["紙と光の実験室","Paper & light","光、水、刃。白紙から始まる実験。","Light, water and a blade. Experiments on a blank sheet.","#476184","✳"],
  textile:["糸と布の工房","Thread & cloth","一針、一目。模様が現れるまで。","One stitch at a time, until a pattern appears.","#915b59","✣"],
  object:["小さな造形室","The object room","素材に手を入れ、ひとつのものを形にする。","Turn ordinary materials into singular objects.","#9a7042","◈"],
- optical:["道具と観察","Objects of observation","古い道具や小さな仕掛けで、見方が変わる。","Old instruments and small tricks change what you see.","#70668a","✺"]
+ optical:["道具と観察","Objects of observation","古い道具や小さな仕掛けで、見方が変わる。","Old instruments and small tricks change what you see.","#70668a","✺"],
+  "motion": [
+    "走るもの、操る楽しさ",
+    "Motion & control",
+    "速さだけでは攻略できない、動く趣味。",
+    "Moving hobbies that reward more than speed.",
+    "#485764",
+    "◉"
+  ]
 };
 export const catalog={
  "moss-terrarium":["nature",1,60],"kokedama":["nature",2,60],"leaf-printing":["nature",1,30],"pressed-flower":["nature",1,45],"botanical-drawing":["nature",1,45],"miniature-landscape":["nature",2,90],
  "cyanotype":["paper",1,45],"suminagashi":["paper",1,45],"marbling":["paper",2,60],"bookbinding":["paper",2,60],"paper-cutting":["paper",2,45],"quilling":["paper",1,45],"origami-tessellation":["paper",2,60],
  "sashiko":["textile",1,45],"visible-mending":["textile",1,30],"nalbinding":["textile",2,60],"loom-weaving":["textile",1,60],"kumihimo":["textile",1,45],"temari":["textile",3,90],"dorset-button":["textile",2,60],
  "stamp-carving":["object",2,45],"letterpress":["object",3,90],"kintsugi":["object",3,90],"paper-clay-miniatures":["object",1,60],"wire-sculpture":["object",2,45],"intaglio-drypoint":["object",3,90],
- "stereoscopy":["optical",1,30],"dip-pen-lettering":["optical",1,30],"pinhole-camera":["optical",2,60],"tangram-design":["optical",1,30]
+ "stereoscopy":["optical",1,30],"dip-pen-lettering":["optical",1,30],"pinhole-camera":["optical",2,60],"tangram-design":["optical",1,30],
+  "book-nook": [
+    "object",
+    2,
+    90
+  ],
+  "rc-crawling": [
+    "motion",
+    1,
+    30
+  ],
+  "fluorescent-minerals": [
+    "optical",
+    1,
+    30
+  ],
+  "motorcycle-gymkhana": [
+    "motion",
+    3,
+    60
+  ],
+  "bismuth-crystals": [
+    "optical",
+    1,
+    20
+  ]
 };
 export const featured=["moss-terrarium","cyanotype","suminagashi"];
 export const custom=[

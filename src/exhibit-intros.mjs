@@ -29,5 +29,25 @@ export const intros={
  stereoscopy:['少し位置をずらして撮った二枚の写真を、左右の目で別々に見る。平らな紙の中で、手前の木と奥の建物に距離が生まれます。','See two photographs taken from slightly different positions, one with each eye. On a flat sheet, the tree comes forward and the building recedes.'],
  'dip-pen-lettering':['ペン先をインクに浸し、筆圧や角度で文字の線を変える。太く残った線のすぐそばに、すっと消えそうな細い線が現れます。','Dip a nib in ink and change the stroke with pressure or angle. Right beside a heavy stroke, a hairline can seem about to disappear.'],
  'pinhole-camera':['箱に開けた小さな穴から光を通し、内側に外の景色を映す。レンズがないのに、木や窓が逆さまになって現れます。','Let light through one tiny hole in a box and cast the outside view onto a surface inside. With no lens at all, trees and windows appear upside down.'],
- 'tangram-design':['七つの平たいピースを並べ、動物や帆船の影絵をつくる。使う形は同じなのに、並べ方を変えるだけでまったく違うものが立ち現れます。','Arrange seven flat pieces into silhouettes of animals or sailing boats. The pieces never change; a new arrangement brings something entirely different to life.']
+ 'tangram-design':['七つの平たいピースを並べ、動物や帆船の影絵をつくる。使う形は同じなのに、並べ方を変えるだけでまったく違うものが立ち現れます。','Arrange seven flat pieces into silhouettes of animals or sailing boats. The pieces never change; a new arrangement brings something entirely different to life.'],
+   "book-nook": [
+    "本と本のすき間をのぞくと、奥の路地や灯りのついた店に視線が吸い込まれる。",
+    "Look between two books and your eye follows a narrow alley into a warmly lit shop."
+  ],
+  "rc-crawling": [
+    "速さではなく、四輪をどこに置くか。手のひらほどの車でも、石一つが攻略する難所になります。",
+    "The fun is where you put each wheel, not how fast you go. A single stone can challenge a small truck."
+  ],
+  "fluorescent-minerals": [
+    "照明を切り替えた瞬間、さっきまで灰色に見えた石の一部分だけが色を帯びる。",
+    "Change the lighting and parts of a formerly gray-looking rock can suddenly show color."
+  ],
+  "motorcycle-gymkhana": [
+    "パイロン一つで、同じバイクの曲がり方が変わる。閉鎖コースなら、同じ場所を何度も使って見比べられます。",
+    "One cone can change how the same motorcycle turns. A closed course lets you repeat and compare a line in the same space."
+  ],
+  "bismuth-crystals": [
+    "金属の標本に、虹色の階段が入っている。見る角度で、奥に続く街のように見えます。",
+    "A metal specimen holds a staircase of colors. Turn it and the steps can look like a city seen from above."
+  ]
 };

@@ -14,7 +14,7 @@ function walk(dir){
  }
 }
 walk(root);
-assert.equal(maps.size,66);
+assert.equal(maps.size,Object.keys(catalog).length*2+6);
 assert.equal(Object.keys(intros).length,Object.keys(catalog).length);
 assert.equal(Object.keys(benefits).length,Object.keys(catalog).length);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
@@ -43,18 +43,21 @@ for(const [p,s] of maps){
   assert.doesNotMatch(s,/class="facts"|分の目安|min initial session|class="primary detail-cta"/);
   const opening=s.match(/<div class="story-opening">([^]*?)<\/div>/)[1];
   assert.equal(count(opening,/<p>/g),slug==='moss-terrarium'?3:gallery?2:1);
-  assert.match(s,/class="variants count-[23]"/);
+  const expansion=['bismuth-crystals','fluorescent-minerals','book-nook','motorcycle-gymkhana','rc-crawling'].includes(slug);
+  const shown=selected.map((item,i)=>[item,i]).filter(([,i])=>!expansion||fs.existsSync(path.join(root,'assets',slug+'-variant-'+(i+1)+'.webp')));
+  if(shown.length)assert.ok(s.includes('class="variants count-'+shown.length+'"'));
+  else assert.doesNotMatch(s,/id="styles"|href="#styles"/);
   assert.match(s,/class="look-closer"/);
   assert.match(s,/class="context-note"/);
   assert.doesNotMatch(s,/id="first"|href="#first"|03 \/ FIRST PROJECT/);
   assert.equal(count(s,/<ol class="steps">/g),1);
   assert.match(s,/id="gear"[^]*<details class="quick-start">/);
   assert.ok(s.includes('search.rakuten.co.jp')||s.includes('rel="sponsored '));
-  const variants=s.match(/<ul class="variants count-[23]">([^]*?)<\/ul>/)[1];
-  assert.equal(count(variants,/<li(?: |>)/g),selected.length);
-  for(const [i, item] of selected.entries()){
+  const variants=s.match(/<ul class="variants count-[123]">([^]*?)<\/ul>/)?.[1]??'';
+  assert.equal(count(variants,/<li(?: |>)/g),shown.length);
+  for(const [item, i] of shown){
    const filename=slug+'-variant-'+(i+1)+'.webp';
-   assert.ok(variants.includes(item[isEN?1:0]));
+   assert.ok(variants.includes(esc(item[isEN?1:0])));
    if(fs.existsSync(path.join(root,'assets',filename))){
     assert.match(variants,new RegExp(filename+'" alt="[^"]{8,}"'));
     assert.ok(fs.statSync(path.join(root,'assets',filename)).size < 350000);
@@ -78,10 +81,10 @@ for(const [p,s] of maps){
  }
 }
 for(const lang of ['','en/']){
- const html=maps.get('/'+lang);assert.doesNotMatch(html,/CURATOR’S PICKS|class="section feature"/);assert.equal(count(html,/<article class="card"/g),30);assert.equal(count(html.split('id="grid"')[1].split('</section>')[0],/data-card/g),30);
+ const html=maps.get('/'+lang);assert.doesNotMatch(html,/CURATOR’S PICKS|class="section feature"/);assert.equal(count(html,/<article class="card"/g),Object.keys(catalog).length);assert.equal(count(html.split('id="grid"')[1].split('</section>')[0],/data-card/g),Object.keys(catalog).length);
  for(const slug of Object.keys(catalog))assert.ok(html.includes('href="/'+lang+'hobbies/'+slug+'/"'));
 }
-const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');assert.equal(count(xml,/<loc>/g),preview?0:66);
+const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');assert.equal(count(xml,/<loc>/g),preview?0:maps.size);
 if(!preview)for(const can of canonical.values())assert.ok(xml.includes('<loc>'+can+'</loc>'));
 for(const name of ['hero',...Object.keys(catalog)])for(const size of ['small','large'])assert.ok(fs.statSync(path.join(root,'assets',name+'-'+size+'.webp')).size<275000);
 
@@ -92,4 +95,4 @@ for(const file of ['style.css','site.js']){
  for(const [p,html] of maps)assert.ok(html.includes('/assets/'+compiled),p+' does not load the current style/script');
 }
 
-console.log('PASS: 66 HTML routes, 30 entries × 2 languages; anchors and local assets; reciprocal hreflang, unique SEO metadata, robots/sitemap, 62 WebP size checks, shopping disclosure/link separation, one home catalog per language, 60 close-looking notes, toolkit migration, story openings, unlabelled galleries, variant fallbacks, no diagrams, and localized ad disclosures.');
+console.log('PASS: '+maps.size+' HTML routes, '+Object.keys(catalog).length+' entries × 2 languages; anchors and local assets; reciprocal hreflang, unique SEO metadata, robots/sitemap, cover WebP size checks, shopping disclosure/link separation, one home catalog per language, bilingual close-looking notes, toolkit migration, story openings, unlabelled galleries, variant fallbacks, no diagrams, and localized ad disclosures.');

@@ -39,5 +39,35 @@ export const openings = {
  stereoscopy:[['ふつうの部屋の写真で、友人に見せたくなる小さな驚きをつくれます。机に物を一つ置き、スマホを横へずらして二枚撮る。対応するビューアに入れたら、まず相手に渡して「手前の物、浮いて見える？」と聞いてみる。遠出をせずに撮影を遊びにできます。','Turn an ordinary room photo into a small surprise worth sharing. Put one object on a table, take a photo and shift the phone sideways for a second shot. Use a compatible viewer and let a friend look first: “Does the object in front seem to float?” gives you a photography project without going anywhere.']],
  'dip-pen-lettering':[['短いお礼でも、字を手で書いたことが伝わるカードになります。つけペンでまず相手の名前だけを、練習紙にゆっくり書く。太さの切り替わりが気に入った一枚を参考にして、それをカードに写す。文章を飾らなくても、名前に手をかけられます。','Even a brief thank-you can show you wrote it by hand. Start by slowly writing just the recipient’s name on practice paper with a dip pen. Pick a version with strokes you like and use it as a model for the card. You can give the name your attention without dressing up the message.']],
  'pinhole-camera':[['いつもの窓の景色を、家族と一緒に見直す小さな実験にできます。最初は撮影せず、投影用の工作キットを一つ組み立て、明るい建物の逆さの像を探す。見つけたら子どもや友人にも代わってもらい、どの窓が映っているか当て合えます。','Turn the view you always see out the window into a little experiment to share. Start by assembling one projection kit instead of trying to take a photo, and look for the inverted image of a bright building. Take turns and see if you can identify which window appears on the screen.']],
- 'tangram-design':[['家に来た人と、説明のいらない短い遊びを一つ用意できます。七片で鳥を作り、外側の輪郭だけ紙に写して相手に渡す。解けたら役割を交代する。自分の問題を別の人がどこから考え始めるかまで面白いので、答えを知っている人も一緒に遊べます。','Have a short game ready for a visitor without a long explanation. Make a bird from the seven pieces, trace only its outline, and hand it over. Swap roles once they’ve tried it. Seeing where another person starts keeps it interesting even when you know the answer.']]
+ 'tangram-design':[['家に来た人と、説明のいらない短い遊びを一つ用意できます。七片で鳥を作り、外側の輪郭だけ紙に写して相手に渡す。解けたら役割を交代する。自分の問題を別の人がどこから考え始めるかまで面白いので、答えを知っている人も一緒に遊べます。','Have a short game ready for a visitor without a long explanation. Make a bird from the seven pieces, trace only its outline, and hand it over. Swap roles once they’ve tried it. Seeing where another person starts keeps it interesting even when you know the answer.']],
+   "book-nook": [
+    [
+      "何もなかった二冊の間に、小さな店の奥まで続く通路を作る。完成品を棚の奥へ一センチずらすだけで、どこから仕掛けに気づくかが変わります。本を貸すとき、「その横、のぞいてみて」と言える一角になります。",
+      "Put a narrow shop passage in a formerly blank gap between books. Sliding it back a centimeter changes when the illusion becomes visible. The next time you lend a book, you can tell your visitor to look in the gap beside it."
+    ]
+  ],
+  "rc-crawling": [
+    [
+      "岩に前輪がかかったまま車が止まる。友人とタイヤの位置を見直して、今度は少し横から入ると四輪が向こう側へ。難所は石一個で作れるので、目の前で相談して試し直せるところが面白い。",
+      "The truck stops with one tire on the rock. You and a friend look at the wheels, try a slightly different approach, and all four come down on the far side. One rock is enough for a challenge you can discuss and try again right where you are."
+    ]
+  ],
+  "fluorescent-minerals": [
+    [
+      "展示室で普通の石を一つ覚えておく。照明が変わったら、全体ではなく光った筋だけを探す。隣の人と「こっちの白い部分だった？」と見比べる時間は、標本の名前を読むだけでは得られない楽しさです。",
+      "Pick one ordinary-looking stone in the exhibit. When the lighting changes, look for just the bands that glow. Comparing those bands with the person beside you gives you something the specimen label alone can’t."
+    ]
+  ],
+  "motorcycle-gymkhana": [
+    [
+      "バイクを買い足さなくても、いつもの一台の別の面が見られます。まず見学に行って、一つのパイロンを回る人を二人見比べる。自分が実走する前から、速そうに見えることと、無駄なく曲がることの違いが見どころになります。",
+      "You don’t need a new motorcycle to see another side of the one you know. First watch two riders negotiate the same cone. Before you ride at all, there’s already something worth watching in the difference between looking fast and taking a tidy turn."
+    ]
+  ],
+  "bismuth-crystals": [
+    [
+      "机に置いた標本を少し回すと、紫だった階段の縁が青く見える。展示用の一個を台に載せて、背景を白から黒に替えるだけでも、どの線が最初に目に入るかが変わります。人工育成品ならそれも札に書いて、小さな博物館の棚のように並べられます。",
+      "Turn a specimen on the desk and a purple edge looks blue. Put one finished piece on a stand and switch its backdrop from white to black: the line you notice first changes. If it was grown artificially, say so on its label and make a tiny museum shelf of your own."
+    ]
+  ]
 };

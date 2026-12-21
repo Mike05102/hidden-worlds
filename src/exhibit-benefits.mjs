@@ -149,5 +149,105 @@ export const benefits = {
  ["同じ形を別の物として見られる","Practice seeing the same shape differently","三角形の向きを一つ変えると鳥の頭が舟の帆になる。輪郭の読み方を変える練習ができます。どの角を残すと鳥と分かるか考えるうちに、解くだけでは意識しなかった輪郭が見えてきます。","Turn one triangle and a bird’s head can become a sail. You’re practicing reading the same outline in another way. Deciding which corner makes the figure unmistakably a bird reveals a detail you might ignore while solving someone else’s puzzle."],
  ["道具を増やさず新しい遊びを作れる","Make a new game without more supplies","七片で作った形の外周を紙に写せば、同じセットで次の問題を遊べます。問題を一枚ずつ残しておくと、次に来た人を前とは違う形で迎えられます。","Trace the outside of a figure and the same seven pieces become a new puzzle. Save the outlines one by one and there’s a fresh puzzle for the next visitor."],
  ["解く人と作る人を交代して楽しめる","Take turns making and solving","作った人は答えを知っていても、相手がどこから考えたかを見られます。解けたら出題する側を交代できます。相手が三角形を違う場所に置いたら、答えを教える前に、何に見えたのか聞いてみるのも面白いところです。","The designer already knows the answer but gets to see where the other person starts. Switch roles for the next round. If the other person puts the triangle somewhere unexpected, ask what they saw in the outline before giving away the answer."]
- ]
+ ],
+   "book-nook": [
+    [
+      "本棚に自分で仕込んだ景色ができる",
+      "Give your shelf a hidden scene",
+      "予備の隙間が、小さな路地を見せる場所に変わります。大きな家具は増えません。",
+      "A spare gap becomes an alley view without adding a new piece of furniture."
+    ],
+    [
+      "奥行きの見せ方を覚えられる",
+      "Learn to stage a sense of depth",
+      "床板や壁を数ミリ動かし、奥が見えすぎない位置を探ると、狭い場所でも空間の作り方を試せます。",
+      "Shift the floor or wall a little and find the angle that doesn’t reveal the whole back. It’s practice staging space in a narrow area."
+    ],
+    [
+      "来客に気づいてもらう仕掛けになる",
+      "Give a guest a small discovery",
+      "本を選んでいる友人に「隣を見て」と言うだけで、正面から見えた世界の話ができます。",
+      "“Look beside it” is all a friend needs when browsing the shelf; the scene they find can do the rest."
+    ]
+  ],
+  "rc-crawling": [
+    [
+      "小さな障害物で進路を考える練習になる",
+      "Practice reading a route from small obstacles",
+      "同じ石に斜めと正面から入ると、止まった位置が変わります。車を替えずに進路だけを変えて試せます。",
+      "Try the same rock head-on and diagonally and see where you get stuck. You can change the line without changing the truck."
+    ],
+    [
+      "短い時間でも一区間を攻略できる",
+      "Find a challenge you can finish in one session",
+      "壁一面のコースがなくても、低い障害物一つを越えるところまでで遊べます。",
+      "You don’t need a full-size course; one low obstacle can be an entire session."
+    ],
+    [
+      "操縦する人と見る人が協力できる",
+      "Give the driver and a spotter different roles",
+      "「左の後輪が浮いてる」と離れた位置から伝えて、次の進み方を考えると、二人とも手応えを持てます。",
+      "One person can safely say which wheel lifted and the driver can choose a new line. Both have something to do."
+    ]
+  ],
+  "fluorescent-minerals": [
+    [
+      "普通の石にもう一つ見方ができる",
+      "Add another way to look at a rock",
+      "展示の通常光と蛍光を見比べると、同じ石の中で違う色を出すところを探せます。",
+      "An exhibit lets you compare ordinary light and fluorescence and find different areas within the same rock."
+    ],
+    [
+      "色を観察して記録できる",
+      "Practice making a color observation",
+      "光った筋の位置と色を一つずつ控えると、展示を見た記憶が「なんとなく光った」以上になります。",
+      "Note one position and one color and leave with something more specific than “the rock glowed.”"
+    ],
+    [
+      "同じ展示で別々の発見を持ち帰れる",
+      "Find different details at one exhibit",
+      "友人と「最初にどこが光って見えた？」と聞き合うと、同じ照明でも目に留まった場所を比べられます。",
+      "Ask a friend which part caught their eye first and compare what you each noticed under the same lighting."
+    ]
+  ],
+  "motorcycle-gymkhana": [
+    [
+      "上達の対象を速さ以外に持てる",
+      "Look beyond speed for progress",
+      "同じ曲がり角を観察して、走行線やブレーキの扱いを何から学ぶか講師に相談できます。",
+      "Observe the same turn and ask an instructor what aspect of the line or control is worth learning first."
+    ],
+    [
+      "いつもの一台を別の目で見られる",
+      "See a familiar motorcycle in a new setting",
+      "公道とは別の閉鎖コースの見学や実走で、車両を買い替えなくても違う楽しみ方を知れます。",
+      "Watch or take part on a closed course and learn a different way to enjoy a motorcycle without replacing it."
+    ],
+    [
+      "現地で共通の題材が見つかる",
+      "Find common ground at an event",
+      "走った人に「このパイロンはどこが難しいですか」と聞ける。完成した記録だけでは分からない話を聞けます。",
+      "Ask a rider what makes one cone tricky and hear something you wouldn’t know from the finish time."
+    ]
+  ],
+  "bismuth-crystals": [
+    [
+      "角度で変わる展示を作れる",
+      "Build a display that changes as you move",
+      "台座に一つ置くだけで、通り過ぎる角度によって色や段の奥行きが違って見えます。",
+      "One piece on a stand changes color and depth as you walk past."
+    ],
+    [
+      "標本の来歴を選ぶ目が養える",
+      "Learn to choose for provenance",
+      "色だけで決めず、自然標本か人工育成か、寸法と説明がそろっているかを確認できます。",
+      "Choose based on the documented origin and measurements as well as color."
+    ],
+    [
+      "石の違いを見せ合える",
+      "Compare one specimen together",
+      "友人に台を回してもらえば、最初に階段を見る人と色を見る人で、同じ標本の見どころが違うと分かります。",
+      "Ask a friend to turn it and see whether they notice the steps or the color first."
+    ]
+  ]
 };
