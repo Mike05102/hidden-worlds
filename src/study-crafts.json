@@ -1,0 +1,1123 @@
+{
+  "kokedama": {
+    "title": [
+      "緑をどの高さに置く？",
+      "Where should the green go?"
+    ],
+    "intro": [
+      "鉢がないからできる飾り方。部屋の一角を思い浮かべ、まず一つ選びます。",
+      "Picture a corner of your room and choose one way to display a plant without a pot."
+    ],
+    "mode": "choose",
+    "scenes": [
+      {
+        "label": [
+          "置く",
+          "On a dish"
+        ],
+        "heading": [
+          "足元に目が行く",
+          "Draw the eye to the base"
+        ],
+        "note": [
+          "低い皿なら球の輪郭が見えます。目線を下げ、茎が苔から出るところを想像してください。",
+          "A low saucer exposes the ball’s outline. Picture lowering your eyes to where the stem comes out of the moss."
+        ]
+      },
+      {
+        "label": [
+          "吊るす",
+          "Suspended"
+        ],
+        "heading": [
+          "葉の裏が見える",
+          "See the undersides"
+        ],
+        "note": [
+          "少し下から見ると葉の重なりがよく分かります。吊るすなら荷重に合う器具と水滴の受け方から検討を。",
+          "Looking from below reveals layers of leaves. Consider a rated hanger and a way to catch drips before suspending one."
+        ]
+      },
+      {
+        "label": [
+          "背景を替える",
+          "Change the background"
+        ],
+        "heading": [
+          "同じ緑でも輪郭が違う",
+          "The same green reads differently"
+        ],
+        "note": [
+          "白い壁と濃色の壁ではどちらが葉先を見分けやすいか、置きたい棚で比べます。",
+          "Compare light and dark backgrounds on your chosen shelf to see which makes the leaf tips easier to distinguish."
+        ]
+      }
+    ],
+    "gear": [
+      "最初は小苗と安定した受け皿。苗に合った明るさを優先します。",
+      "Start with a small plant and a stable saucer. Give the plant the light it needs."
+    ]
+  },
+  "leaf-printing": {
+    "title": [
+      "葉脈が写る条件を見つける",
+      "Find what brings out a leaf’s veins"
+    ],
+    "intro": [
+      "落ち葉一枚を使う想定で、何を変えるか選びます。他の条件はなるべく同じに。",
+      "Keep the same fallen leaf and decide which one thing to change in a rubbing."
+    ],
+    "mode": "compare",
+    "scenes": [
+      {
+        "label": [
+          "葉の表",
+          "Leaf front"
+        ],
+        "heading": [
+          "輪郭を先に探す",
+          "Look for the outline first"
+        ],
+        "note": [
+          "比較用の一枚。葉の表を上にし、どこまで細い線が現れるか見ます。",
+          "Turn the front up for a baseline and see how many of the finer lines show."
+        ]
+      },
+      {
+        "label": [
+          "葉の裏",
+          "Leaf back"
+        ],
+        "heading": [
+          "出っ張りが線になる",
+          "Raised veins become lines"
+        ],
+        "note": [
+          "裏返すだけ。鉛筆の圧は変えず、太い筋から枝分かれがどこまで続くか比べます。",
+          "Flip the leaf without pressing harder and see how far the veins branch."
+        ]
+      },
+      {
+        "label": [
+          "鉛筆を寝かせる",
+          "Pencil on its side"
+        ],
+        "heading": [
+          "広くこすると線がつながる",
+          "A broad stroke joins up the lines"
+        ],
+        "note": [
+          "同じ面で、芯の先と側面を比較。塗りつぶさず、見える線が増える圧を見つけます。",
+          "Try the tip and side of the pencil on the same face; look for a pressure that reveals lines without filling in the sheet."
+        ]
+      }
+    ],
+    "gear": [
+      "薄紙と柔らかめの色鉛筆で十分。採集可能な場所の落ち葉を使います。",
+      "Thin paper and a soft colored pencil are enough. Use a fallen leaf where collecting is allowed."
+    ]
+  },
+  "pressed-flower": {
+    "title": [
+      "一輪を日付入りの記録に",
+      "Save one bloom as a dated record"
+    ],
+    "intro": [
+      "花の形を残せるかは、選ぶ・乾かす・残すの三段階で決まります。",
+      "Follow a flower through choosing, drying, and mounting it."
+    ],
+    "mode": "sequence",
+    "scenes": [
+      {
+        "label": [
+          "選ぶ",
+          "Choose"
+        ],
+        "heading": [
+          "残したい輪郭を決める",
+          "Choose the outline to preserve"
+        ],
+        "note": [
+          "花束の薄い花を横から見て、花芯が厚すぎない一輪を選びます。",
+          "Look at a thin bloom from the side and choose one without a bulky center."
+        ]
+      },
+      {
+        "label": [
+          "乾かす",
+          "Dry"
+        ],
+        "heading": [
+          "押し跡を見逃さない",
+          "Watch for uneven pressure"
+        ],
+        "note": [
+          "吸水紙で挟んで均等に押します。湿った紙は替え、乾く前に貼りつけません。",
+          "Press evenly between blotters. Replace damp paper and don’t mount the bloom before it dries."
+        ]
+      },
+      {
+        "label": [
+          "残す",
+          "Mount"
+        ],
+        "heading": [
+          "思い出に手がかりを足す",
+          "Give the memory a clue"
+        ],
+        "note": [
+          "色が変わっても形が残ったところを探し、花束を受け取った日を台紙に添えます。",
+          "Look for the outline that survived any color change and add the date of the bouquet."
+        ]
+      }
+    ],
+    "gear": [
+      "花一輪なら押し花用の吸水紙と台紙。枚数を増やすなら専用プレス。",
+      "Blotting paper and card are enough for one bloom. A press helps when you make several."
+    ]
+  },
+  "botanical-drawing": {
+    "title": [
+      "同じ葉から何を描き残す？",
+      "What would you record from one leaf?"
+    ],
+    "intro": [
+      "鉛筆一本で、葉の全体・縁・茎のどれを観察できるか選びます。",
+      "Choose what a single pencil can record: the whole leaf, its edge, or its stem."
+    ],
+    "mode": "choose",
+    "scenes": [
+      {
+        "label": [
+          "全体",
+          "Whole shape"
+        ],
+        "heading": [
+          "大きさの手がかりを入れる",
+          "Give the shape a scale"
+        ],
+        "note": [
+          "輪郭を一周描いて、縦横どちらに広がるかを一言メモ。定規を添えれば翌日にも比べられます。",
+          "Trace the outline and note where it is widest. A ruler gives you a scale to compare tomorrow."
+        ]
+      },
+      {
+        "label": [
+          "縁",
+          "Leaf edge"
+        ],
+        "heading": [
+          "なめらかに見えた縁を拡大",
+          "Enlarge an ordinary-looking edge"
+        ],
+        "note": [
+          "先端と根元の間から短い区間だけを拡大。ギザギザがあるなら形と間隔を見ます。",
+          "Enlarge one short stretch of edge and look for the shape and spacing of any teeth."
+        ]
+      },
+      {
+        "label": [
+          "葉柄",
+          "Leaf stem"
+        ],
+        "heading": [
+          "どこで葉が始まるか",
+          "Find where the blade begins"
+        ],
+        "note": [
+          "葉の付け根だけを横から見て、葉柄と葉身の境目を描きます。真上から見た図と違いが出ます。",
+          "Draw the join between stalk and blade from the side. Compare what you can see with the overhead view."
+        ]
+      }
+    ],
+    "gear": [
+      "最初は台所のハーブ、鉛筆、紙。色を残したくなってから水彩用紙へ。",
+      "Start with a kitchen herb, pencil and paper. Add watercolor paper when color is what you want to record."
+    ]
+  },
+  "miniature-landscape": {
+    "title": [
+      "箱の奥まで道を通す",
+      "Make a path look deeper than the box"
+    ],
+    "intro": [
+      "横幅は同じ。視点、道幅、粒のうち何を変えると遠く見えるか比べます。",
+      "The base stays the same size; compare what changes when you shift viewpoint, width, or texture."
+    ],
+    "mode": "compare",
+    "scenes": [
+      {
+        "label": [
+          "目線を下げる",
+          "Lower the viewpoint"
+        ],
+        "heading": [
+          "机の上から景色の中へ",
+          "From the table into the scene"
+        ],
+        "note": [
+          "真上と箱の縁の高さを比べます。低い位置では手前の物が奥を隠し、距離を想像させます。",
+          "Compare overhead with box-edge height. Low down, foreground objects hide the back and suggest distance."
+        ]
+      },
+      {
+        "label": [
+          "奥で道を細く",
+          "Taper the path"
+        ],
+        "heading": [
+          "道が遠くへ続く",
+          "The path appears to continue"
+        ],
+        "note": [
+          "奥を細く、手前を太くした仮置きと、同じ幅の道を比べます。視線の行き先が変わります。",
+          "Compare a tapering path with one of even width and notice where your eye goes."
+        ]
+      },
+      {
+        "label": [
+          "手前だけ粗く",
+          "Coarse foreground"
+        ],
+        "heading": [
+          "粒の差で距離が出る",
+          "Texture suggests distance"
+        ],
+        "note": [
+          "手前にだけ大きな粒を置いて、奥の細かい粒との差を確認。色を増やさずに遠近をつくれます。",
+          "Put larger grains at the front and finer ones behind; texture can create depth without another color."
+        ]
+      }
+    ],
+    "gear": [
+      "名刺大の台紙、コルク、粒素材で仮置き。好みの視点が決まってから接着。",
+      "Dry-fit cork and grit on a card-sized base. Glue only after you find your favorite view."
+    ]
+  },
+  "cyanotype": {
+    "title": [
+      "葉の白い影を、どこまでくっきり？",
+      "How crisp should the leaf shadow be?"
+    ],
+    "intro": [
+      "同じシートと露光条件で、葉と紙の距離・光を通す部分を比べる実験です。",
+      "Keep paper and exposure the same while comparing contact and translucency."
+    ],
+    "mode": "compare",
+    "scenes": [
+      {
+        "label": [
+          "ぴったり置く",
+          "Flat contact"
+        ],
+        "heading": [
+          "輪郭をくっきり残す",
+          "Keep a crisp edge"
+        ],
+        "note": [
+          "平らに置いた葉では、紙に触れた輪郭がくっきり。細い切れ込みに注目します。",
+          "A flat leaf leaves a crisp edge. Look at the small notches around it."
+        ]
+      },
+      {
+        "label": [
+          "先端を浮かせる",
+          "Lift the tip"
+        ],
+        "heading": [
+          "影の縁がやわらぐ",
+          "Soften the edge of a shadow"
+        ],
+        "note": [
+          "根元は紙に触れたまま、先端だけ浮かせる。洗ってから、縁がぼけた区間を探します。",
+          "Leave the base touching and lift just the tip. After rinsing, look for the part with a softer edge."
+        ]
+      },
+      {
+        "label": [
+          "薄い葉を重ねる",
+          "Overlap thin leaves"
+        ],
+        "heading": [
+          "透明感を見比べる",
+          "Compare translucency"
+        ],
+        "note": [
+          "薄い葉二枚の単独部分と重なりを比べます。どれだけ光が通るかで青の濃さが変わります。",
+          "Compare the single and overlapping areas of two thin leaves. Tone reflects how much light reached the paper."
+        ]
+      }
+    ],
+    "gear": [
+      "感光済みの紙を使い、説明書の露光と水洗いを守ります。試し刷り用に小さな紙を数枚。",
+      "Use pre-coated paper and follow its exposure and rinse instructions. Have a few small sheets for tests."
+    ]
+  },
+  "suminagashi": {
+    "title": [
+      "水の模様を、好きな瞬間に取る",
+      "Catch a moving pattern when you like it"
+    ],
+    "intro": [
+      "輪をつくり、流れを見て、選んで写す。三つの場面では、それぞれ違うところに目を向けます。",
+      "Make rings, watch them drift, then choose the instant to lift; look for something different at each stage."
+    ],
+    "mode": "sequence",
+    "scenes": [
+      {
+        "label": [
+          "輪の中心",
+          "Ring center"
+        ],
+        "heading": [
+          "最初の位置を覚える",
+          "Mark the starting point"
+        ],
+        "note": [
+          "専用の墨液を静かな水に落とし、輪がどこを中心に広がるかを見ます。",
+          "Watch where the first ring expands from in still water."
+        ]
+      },
+      {
+        "label": [
+          "輪の間隔",
+          "Ring spacing"
+        ],
+        "heading": [
+          "流れた側が分かる",
+          "Spot where the flow went"
+        ],
+        "note": [
+          "白い帯の間隔が開く側を探します。濃い墨だけを見るより、水の動きが追いやすくなります。",
+          "Find where the pale gaps spread. They can show movement more clearly than the dark ink alone."
+        ]
+      },
+      {
+        "label": [
+          "紙に写す",
+          "On the sheet"
+        ],
+        "heading": [
+          "水の形を持ち帰る",
+          "Keep the shape of the water"
+        ],
+        "note": [
+          "気に入った配置で紙をそっと置き、説明書どおり端から上げます。選んだ瞬間が一枚として残ります。",
+          "Set the sheet down at the arrangement you like and lift as directed. The chosen instant stays on the sheet."
+        ]
+      }
+    ],
+    "gear": [
+      "墨流し用の色液、分散液、吸水紙。色を増やすより、同じ道具で一枚ずつ比べます。",
+      "Use suminagashi ink, dispersant and absorbent paper. Compare one sheet at a time before adding colors."
+    ]
+  },
+  "marbling": {
+    "title": [
+      "櫛を通す向きで、紙が変わる",
+      "See what a comb does to a palette"
+    ],
+    "intro": [
+      "色は同じ二色。液面をそのままにするか、櫛をどう通すかで柄を比べます。",
+      "Keep the same two colors and compare an untouched surface with different comb passes."
+    ],
+    "mode": "compare",
+    "scenes": [
+      {
+        "label": [
+          "そのまま",
+          "No comb"
+        ],
+        "heading": [
+          "色が集まった石目",
+          "Clusters of color like stone"
+        ],
+        "note": [
+          "絵具を落としてそのまま写す基準。色の輪郭がどれほど丸く残るか見ます。",
+          "Transfer the drops untouched as a baseline and look for rounded edges."
+        ]
+      },
+      {
+        "label": [
+          "一方向",
+          "One pass"
+        ],
+        "heading": [
+          "点が一方向の流れになる",
+          "Dots gain direction"
+        ],
+        "note": [
+          "一方向にだけ引くと、同じ点が列に見えます。見返しなら本を開く向きと比べます。",
+          "One pass gives the dots a direction. If it’s for endpapers, compare that grain with the opening direction."
+        ]
+      },
+      {
+        "label": [
+          "反対にも引く",
+          "Reverse pass"
+        ],
+        "heading": [
+          "線が波打つ",
+          "Straight lines become a wave"
+        ],
+        "note": [
+          "同じ方向を繰り返さず戻すと、曲がりが増えます。小さな見本で複雑さの好みを選べます。",
+          "Try a reverse pass and compare the bends. A small sample helps you choose how busy you want the pattern to be."
+        ]
+      }
+    ],
+    "gear": [
+      "増粘液・絵具・紙が合うキットを一つ。櫛は同じ幅で比べると違いが見やすいです。",
+      "Use one kit with compatible bath, paints and paper. Keep comb spacing the same when comparing."
+    ]
+  },
+  "bookbinding": {
+    "title": [
+      "使い道から本の開き方を決める",
+      "Choose how your book should open"
+    ],
+    "intro": [
+      "先に、何を書くか・何を貼るか。開いた状態を想像して綴じ方を選びます。",
+      "Pick what you’ll write or mount first, then decide how the book should open."
+    ],
+    "mode": "choose",
+    "scenes": [
+      {
+        "label": [
+          "見開きで書く",
+          "Write across a spread"
+        ],
+        "heading": [
+          "折り目を開ける中綴じ",
+          "A pamphlet opens at the fold"
+        ],
+        "note": [
+          "少ない紙を一束で綴じる。中心の折り目を開けるので、小さい見開きが書きやすくなります。",
+          "Sew one thin folded gathering. The opening at its fold works well for a small spread."
+        ]
+      },
+      {
+        "label": [
+          "表紙と背を見せる",
+          "Display the spine"
+        ],
+        "heading": [
+          "和綴じの糸が見える",
+          "Let stab stitches show"
+        ],
+        "note": [
+          "端の穴を通る糸を見せられます。紙の奥まで開きにくいので、文字は綴じ端から離します。",
+          "Stab binding exposes the stitches, but the inner edge is harder to open; leave more writing margin there."
+        ]
+      },
+      {
+        "label": [
+          "長い景色を貼る",
+          "Mount a long image"
+        ],
+        "heading": [
+          "蛇腹を伸ばして並べる",
+          "Unfold an accordion"
+        ],
+        "note": [
+          "長い絵や連続する切符には蛇腹。伸ばしたときに区切りと絵の見え方を確認します。",
+          "Keep an image or series of tickets in order on accordion folds; check where the seams cross the view."
+        ]
+      }
+    ],
+    "gear": [
+      "まずは紙と糸。目打ちを使うなら受け台で紙を支え、手を下に置きません。",
+      "Start with paper and thread. If using an awl, support the paper with a cradle, not your hand."
+    ]
+  },
+  "paper-cutting": {
+    "title": [
+      "切った形は、後ろの色でどう変わる？",
+      "How does the backing change a paper cut?"
+    ],
+    "intro": [
+      "切るのは一回。紙を折って左右対称の葉を切り、後ろだけを替えて見ます。",
+      "Cut one folded, symmetrical leaf, then change only what sits behind it."
+    ],
+    "mode": "compare",
+    "scenes": [
+      {
+        "label": [
+          "淡い台紙",
+          "Pale backing"
+        ],
+        "heading": [
+          "線が影絵に見える",
+          "The outline reads as a silhouette"
+        ],
+        "note": [
+          "濃い色紙なら細い茎まで見えます。葉先と茎のつながりに注目。",
+          "Dark paper shows even a thin stem against pale card. Follow where it meets the tip."
+        ]
+      },
+      {
+        "label": [
+          "濃い台紙",
+          "Dark backing"
+        ],
+        "heading": [
+          "抜いた場所が深く見える",
+          "The cutouts look deeper"
+        ],
+        "note": [
+          "同じ紙でも抜き穴が奥に引っ込んだように見えます。輪郭と穴のどちらが先に見えるか比べます。",
+          "The openings can seem to recede. Notice whether you see the outline or the holes first."
+        ]
+      },
+      {
+        "label": [
+          "窓の光",
+          "Window light"
+        ],
+        "heading": [
+          "空白に明るさを入れる",
+          "Let light fill the gaps"
+        ],
+        "note": [
+          "逆光では色より抜けた形が目に入ります。窓辺に飾るならここで形を確認します。",
+          "Against the light, gaps can matter more than color. Check here for a window display."
+        ]
+      }
+    ],
+    "gear": [
+      "初回は薄い色紙とはさみ。細部を彫る道具は後回し。",
+      "Begin with thin paper and scissors. Leave knives for later."
+    ]
+  },
+  "quilling": {
+    "title": [
+      "同じ紙を三つの形に",
+      "Make three shapes from one strip width"
+    ],
+    "intro": [
+      "紙幅と長さは同じ。巻きのゆるさと、つまむ場所だけを替えます。",
+      "Keep strip width and length the same; vary the tension and where you pinch."
+    ],
+    "mode": "compare",
+    "scenes": [
+      {
+        "label": [
+          "きつい丸",
+          "Tight coil"
+        ],
+        "heading": [
+          "小さく立つ芯",
+          "Make a compact center"
+        ],
+        "note": [
+          "締めたまま端を留めると花芯のような小さな丸。大きな花びらと組み合わせます。",
+          "Glue the end while it’s tight for a small center you can pair with a bigger petal."
+        ]
+      },
+      {
+        "label": [
+          "ゆるい丸",
+          "Loose coil"
+        ],
+        "heading": [
+          "渦の間に影が入る",
+          "Let shadows into the spiral"
+        ],
+        "note": [
+          "道具から外して少し広げ、端を留める。渦と渦の隙間が見えるようになります。",
+          "Release it slightly before gluing. There is room for shadows between turns."
+        ]
+      },
+      {
+        "label": [
+          "片側をつまむ",
+          "Pinch one end"
+        ],
+        "heading": [
+          "丸が向きを持つ",
+          "Give the coil direction"
+        ],
+        "note": [
+          "同じゆるい丸の端をつまむだけで、花びらの先ができます。先端を外に向けて並べます。",
+          "Pinch one part of the same loose coil to give it a tip. Arrange the tips outward."
+        ]
+      }
+    ],
+    "gear": [
+      "3mmの紙、スロット付きツール、少量の接着剤。円定規は同じ大きさにそろえるとき。",
+      "Use 3 mm strips, a slotted tool and a little glue. Add a sizing board if you want matching diameters."
+    ]
+  },
+  "origami-tessellation": {
+    "title": [
+      "折り目は、どこで模様になる？",
+      "When does a crease become a pattern?"
+    ],
+    "intro": [
+      "白い紙一枚で準備・起こす・透かす。完成図より手前の変化を見る体験です。",
+      "Precrease, raise the form, then hold it to light. Look at what changes before the finished pattern."
+    ],
+    "mode": "sequence",
+    "scenes": [
+      {
+        "label": [
+          "格子",
+          "Grid"
+        ],
+        "heading": [
+          "道しるべを紙に作る",
+          "Create your guide lines"
+        ],
+        "note": [
+          "縦横の折り目を均等に入れ、まだ平らな段階で間隔を確認。狭い一列は隣へ影響します。",
+          "Make even creases and check the spacing while the sheet is still flat. One narrow interval can affect its neighbors."
+        ]
+      },
+      {
+        "label": [
+          "ひねり",
+          "Twist"
+        ],
+        "heading": [
+          "一箇所だけ高さが出る",
+          "Raise one spot"
+        ],
+        "note": [
+          "中央でひねりを一つ。全部を折る前に、どこが山でどこが谷になったかを探します。",
+          "Make one twist in the center. Find the resulting ridge and valley before repeating it."
+        ]
+      },
+      {
+        "label": [
+          "透かす",
+          "Backlight"
+        ],
+        "heading": [
+          "重なりがもう一つの柄になる",
+          "Layers make a second pattern"
+        ],
+        "note": [
+          "窓にかざし、横から照らしたときの影とは違う暗い部分を見ます。",
+          "Hold it to a window and look for darker layers that didn’t stand out in side light."
+        ]
+      }
+    ],
+    "gear": [
+      "折り筋が見える薄めの紙一枚。フォールダーは筋を揃えたいときに。",
+      "Use one sheet thin enough to show creases. A folder is useful for consistent lines."
+    ]
+  },
+  "sashiko": {
+    "title": [
+      "一針ずつの違いを、離れて見る",
+      "Step back to see how stitches change a pattern"
+    ],
+    "intro": [
+      "同じ布と糸を想定し、針目の形・間隔・色のどこを変えるか比べます。",
+      "Keep the cloth and thread type constant; compare stitch length, spacing or color."
+    ],
+    "mode": "compare",
+    "scenes": [
+      {
+        "label": [
+          "針目を長く",
+          "Longer dashes"
+        ],
+        "heading": [
+          "遠目でも線が見える",
+          "A line reads from across the room"
+        ],
+        "note": [
+          "長い針目は、一列離れて見てもつながって見えやすい。近くでは糸が浮きすぎないか確認。",
+          "Longer dashes can read as a line from farther away. Check they don’t lift too far off the cloth."
+        ]
+      },
+      {
+        "label": [
+          "すき間をそろえる",
+          "Even gaps"
+        ],
+        "heading": [
+          "離れると点線が模様になる",
+          "Even gaps become a pattern"
+        ],
+        "note": [
+          "針目の長さを変えず、すき間を揃えます。交差点で白い線が混ざらず、点線が見分けやすくなります。",
+          "Keep stitch length and even out the gaps. Distinct lines stay easier to read at intersections."
+        ]
+      },
+      {
+        "label": [
+          "糸の色を替える",
+          "Change color"
+        ],
+        "heading": [
+          "布に近い色なら近くで見える",
+          "A tonal thread is a near-view detail"
+        ],
+        "note": [
+          "白と地色に近い色で短い列を比べます。目立たせたいのか、触れて気づく柄にしたいのか選べます。",
+          "Compare white and a closer tonal thread. Decide whether it’s a visible motif or a detail to discover up close."
+        ]
+      }
+    ],
+    "gear": [
+      "印つけ済みの布、刺し子針、糸一色で十分。変える条件を一つだけに。",
+      "A preprinted cloth, needle and one thread color are enough to start. Vary just one thing."
+    ]
+  },
+  "visible-mending": {
+    "title": [
+      "穴の周り、見せる？なじませる？",
+      "Should the repair stand out or blend in?"
+    ],
+    "intro": [
+      "直したい服を思い浮かべ、伸び方とどこまで見せたいかで選びます。",
+      "Think of a garment you want to keep and choose for its fabric and how visible the repair should be."
+    ],
+    "mode": "choose",
+    "scenes": [
+      {
+        "label": [
+          "裏から当てる",
+          "Patch from behind"
+        ],
+        "heading": [
+          "元の布を主役に",
+          "Let the original cloth lead"
+        ],
+        "note": [
+          "伸びないデニムなら裏側に色をのぞかせる。正面では穴の形だけが見える補修になります。",
+          "For non-stretch denim, a backing shows only through the hole and leaves the rest of the fabric prominent."
+        ]
+      },
+      {
+        "label": [
+          "表に当てる",
+          "Patch on top"
+        ],
+        "heading": [
+          "別の色を面で見せる",
+          "Add a visible patch of color"
+        ],
+        "note": [
+          "一回り大きい色の布を表に。実用の補強と、ひじや膝に色を加えることが一つになります。",
+          "Set a larger colored patch on top and let the reinforced knee or elbow become a block of color."
+        ]
+      },
+      {
+        "label": [
+          "糸を織り足す",
+          "Darn with thread"
+        ],
+        "heading": [
+          "抜けた布目を糸でつなぐ",
+          "Rebuild part of the weave"
+        ],
+        "note": [
+          "小さな穴の目を糸でまたぎ、縦横を入れる。大きな当て布を置かず、線の集まりで埋めます。",
+          "Cross a small hole with threads in both directions, filling it with a small weave rather than a broad patch."
+        ]
+      }
+    ],
+    "gear": [
+      "布地に合った針と糸。最初は伸びない端切れで試し、穴の先の丈夫な布まで補修します。",
+      "Use needle and thread suited to the fabric. Try non-stretch scrap and sew into sound fabric beyond the hole."
+    ]
+  },
+  "nalbinding": {
+    "title": [
+      "一目の糸がどこを通るか追う",
+      "Trace where one stitch actually goes"
+    ],
+    "intro": [
+      "図や講師の手元を使い、親指に作った輪の一目を三つの視点で追います。",
+      "Use an illustrated guide or instructor to follow one thumb loop through three moments."
+    ],
+    "mode": "sequence",
+    "scenes": [
+      {
+        "label": [
+          "輪を作る",
+          "Make a loop"
+        ],
+        "heading": [
+          "穴をつぶさず形を残す",
+          "Keep the opening visible"
+        ],
+        "note": [
+          "最初は親指にかけた輪を締めすぎない。次に針を通す場所が見える状態で止めます。",
+          "Keep the loop on your thumb loose enough to see where the needle can pass next."
+        ]
+      },
+      {
+        "label": [
+          "端を引き抜く",
+          "Pull the free end through"
+        ],
+        "heading": [
+          "短い糸全体が動く",
+          "The full short length moves"
+        ],
+        "note": [
+          "針だけでなく糸の端まで輪を通ることに注目。途中で糸を引き返す編み方との違いが見えます。",
+          "Notice that the free end, not just the needle, passes through. Compare that motion with familiar knitting."
+        ]
+      },
+      {
+        "label": [
+          "裏からたどる",
+          "Trace the back"
+        ],
+        "heading": [
+          "糸の厚みが見えてくる",
+          "See where the thickness comes from"
+        ],
+        "note": [
+          "二、三目で裏返し、輪が重なる場所を指で追います。詰まった部分の厚みが分かります。",
+          "Turn two or three stitches over and trace the overlap. Feel where it builds thickness."
+        ]
+      }
+    ],
+    "gear": [
+      "先の丸い太針、太めの毛糸、図付きのオスロステッチ入門。",
+      "Use a blunt large-eye needle, thick wool, and an illustrated Oslo-stitch guide."
+    ]
+  },
+  "loom-weaving": {
+    "title": [
+      "引く強さで布の端はどうなる？",
+      "What happens at the edge when you pull?"
+    ],
+    "intro": [
+      "段ボール織機で三段。同じ毛糸でも、横糸の余裕が違うと布の形が変わります。",
+      "Try three rows on a cardboard loom and compare how slack changes the edge."
+    ],
+    "mode": "compare",
+    "scenes": [
+      {
+        "label": [
+          "強く引く",
+          "Pull tightly"
+        ],
+        "heading": [
+          "端が内側へ寄る",
+          "The edge draws inward"
+        ],
+        "note": [
+          "横糸を強く引くと経糸が寄ります。幅が狭くなる場所を見ます。",
+          "Pull tight and the warp shifts inward. Look for where the width narrows."
+        ]
+      },
+      {
+        "label": [
+          "少し弧を作る",
+          "Leave a small arc"
+        ],
+        "heading": [
+          "端の角が保たれる",
+          "The corner holds its shape"
+        ],
+        "note": [
+          "横糸を軽く弧にしてから押さえる。経糸の上下を回る余裕が残ります。",
+          "Lay the weft in a slight arc before beating it down, leaving length to travel across the warp."
+        ]
+      },
+      {
+        "label": [
+          "余らせすぎる",
+          "Leave too much slack"
+        ],
+        "heading": [
+          "端に輪が目立つ",
+          "Loops stand out at the edge"
+        ],
+        "note": [
+          "大きく余らせた段では端に輪が残ります。ちょうどよい段と触って比べます。",
+          "A very loose row leaves visible loops at the edge. Compare it with the balanced one by touch."
+        ]
+      }
+    ],
+    "gear": [
+      "段ボール、経糸に使う綿糸、余り毛糸で比較。繰り返し作るなら枠織機。",
+      "Compare with cardboard, cotton warp and scrap yarn. Consider a frame loom for repeat projects."
+    ]
+  },
+  "kumihimo": {
+    "title": [
+      "同じ二色、どんな柄に出る？",
+      "Same two colors, different braid"
+    ],
+    "intro": [
+      "円盤の8本組を想定し、二色の糸を初めにどう並べるか比べます。使う図案と組む手順は同じ。",
+      "Imagine one eight-strand disk pattern. Keep the braiding sequence and colors constant and change only the start."
+    ],
+    "mode": "compare",
+    "scenes": [
+      {
+        "label": [
+          "色をかためる",
+          "Group the colors"
+        ],
+        "heading": [
+          "色のまとまりを探す",
+          "Look for larger fields of color"
+        ],
+        "note": [
+          "同色が隣り合う並び。出来た紐で色が連続して見える区間を探します。",
+          "Place matching strands next to each other and look for where one color runs continuously."
+        ]
+      },
+      {
+        "label": [
+          "交互に置く",
+          "Alternate colors"
+        ],
+        "heading": [
+          "色が切り替わる間隔を見る",
+          "Follow the spacing of color changes"
+        ],
+        "note": [
+          "二色を交互に掛けます。組んだ部分を回し、切り替わり方が周囲でどう違うか確認します。",
+          "Alternate at the start, then turn the finished sample to trace where colors switch around its surface."
+        ]
+      },
+      {
+        "label": [
+          "出来た紐を返す",
+          "Turn the finished braid"
+        ],
+        "heading": [
+          "目立つ面を選べる",
+          "Choose which side to show"
+        ],
+        "note": [
+          "好きな試し紐を半回転。持ち手に付けたときどの色が先に見えるかを選べます。",
+          "Turn the sample halfway and decide which color you want to face outward when you put it on a bag."
+        ]
+      }
+    ],
+    "gear": [
+      "8本図案付きの丸ディスク、同じ太さの糸二色。初めは短い見本で。",
+      "Use a round disk, an eight-strand guide and two colors of equal-width cord. Start with short samples."
+    ]
+  },
+  "temari": {
+    "title": [
+      "模様を球の裏までつなぐ",
+      "Make a pattern carry around a sphere"
+    ],
+    "intro": [
+      "赤道を測る、一面を縫う、球を返す。平面では見えない柄のつながりを探します。",
+      "Mark the equator, stitch one part, then turn the ball to see connections you can’t see flat."
+    ],
+    "mode": "sequence",
+    "scenes": [
+      {
+        "label": [
+          "赤道を分ける",
+          "Mark the equator"
+        ],
+        "heading": [
+          "円周の節目を決める",
+          "Set landmarks around the ball"
+        ],
+        "note": [
+          "紙帯で外周を測り、同じ間隔で四色ではなく四つの印。色数より位置に注目します。",
+          "Use a paper strip to mark four evenly spaced points. Focus on positions rather than extra colors."
+        ]
+      },
+      {
+        "label": [
+          "一面を見て縫う",
+          "Stitch a visible side"
+        ],
+        "heading": [
+          "正面で線がそろう",
+          "Line up the visible stitches"
+        ],
+        "note": [
+          "入門図案で帯を少し縫い、正面で間隔を確認。まだ裏の見え方は判断しません。",
+          "Follow a beginner band pattern and check the spacing on the face you’re holding. Don’t judge the back yet."
+        ]
+      },
+      {
+        "label": [
+          "球を半回転",
+          "Rotate halfway"
+        ],
+        "heading": [
+          "裏側で帯が出会う",
+          "Find where bands meet"
+        ],
+        "note": [
+          "同じ糸を追って球を返すと、別の印に線が来る位置が見えます。仕上げたらまち針を抜きます。",
+          "Follow the same thread around the ball to see where it meets another marker. Remove all pins when finished."
+        ]
+      }
+    ],
+    "gear": [
+      "土台まり、二色のかがり糸、入門図案。紙帯で円周を分けるところから。",
+      "Use a prepared ball, two threads, and a beginner pattern. Start by marking with a paper strip."
+    ]
+  },
+  "dorset-button": {
+    "title": [
+      "小さな輪を、糸の車輪にする",
+      "Turn a small ring into a thread wheel"
+    ],
+    "intro": [
+      "外枠・中心・織り目を順に見れば、どこで車輪が片寄るか分かります。",
+      "Check the rim, then the hub, then the fabric to see what can throw the wheel off center."
+    ],
+    "mode": "sequence",
+    "scenes": [
+      {
+        "label": [
+          "外枠を包む",
+          "Cover the ring"
+        ],
+        "heading": [
+          "同じ幅の輪ができる",
+          "Make an even rim"
+        ],
+        "note": [
+          "木や金属の輪を糸で包み、隙間より盛り上がった箇所を先に確認します。",
+          "Wrap the ring and check for bunched threads as well as bare gaps."
+        ]
+      },
+      {
+        "label": [
+          "スポークを張る",
+          "Set the spokes"
+        ],
+        "heading": [
+          "真ん中に力が集まる",
+          "Center the tension"
+        ],
+        "note": [
+          "スポークを仮置きし、中心が片側へ寄っていないか正面から見る。固定する前なら直しやすいです。",
+          "Lay the spokes and check from the front that the hub hasn’t drifted before tying it in place."
+        ]
+      },
+      {
+        "label": [
+          "外へ織る",
+          "Weave out"
+        ],
+        "heading": [
+          "ひと巻きのずれが見える",
+          "Spot a change in one round"
+        ],
+        "note": [
+          "中心から順番にすくって一周したら、輪に近い側の間隔を確認。引く強さを次の周で変えられます。",
+          "Work the first round outward and compare the spacing. Adjust your pull on the next pass."
+        ]
+      }
+    ],
+    "gear": [
+      "20mmほどのクラフトリング、刺繍糸、丸い針。初回は車輪模様一つ。",
+      "Use a roughly 20 mm craft ring, embroidery thread and a blunt needle. Try one cartwheel."
+    ]
+  }
+}

@@ -1,12 +1,12 @@
 # HIDDEN WORLDS｜世界の知られざる趣味図鑑
 
-35の趣味を日本語・英語で読む、写真集のような静的図鑑。6展示室、日英の個別記事70本、はじめ方・編集方針を含む計76ページ。会員登録・データベース・有料API・ランタイム課金なし。
+35の趣味を日本語・英語で読む、写真集のような静的図鑑。6展示室、日英の個別記事70本、はじめ方・編集方針・分野別ガイド12ページを含む計88ページ。会員登録・データベース・有料API・ランタイム課金なし。
 
 ## ビルドと公開（Cloudflare Pages）
 
 - Node.js 20以上。外部ライブラリのインストール不要。ビルド `npm run build`、検証 `npm test`。
 - GitHubで `hidden-worlds` リポジトリの既定ブランチを使用。Cloudflare PagesのGit接続でこの新規リポジトリだけを選択し、Framework preset: None、Build command: `npm run build`、Build output directory: `dist`。既存プロジェクトの設定は変更しない。
-- プロジェクトの実際のHTTPSオリジンを、Production変数 `SITE_URL` に設定する（既定値は希望名 `https://hidden-worlds.pages.dev` で、取得済みという意味ではない）。Preview環境に `PREVIEW=1` を設定すると検索対象外になる。
+- プロジェクトの実際のHTTPSオリジンを、Production変数 `SITE_URL` に設定する（既定値および本番試験の期待値は `https://hidden-worlds-91b.pages.dev`）。Preview環境に `PREVIEW=1` を設定すると検索対象外になる。
 - 開通確認: ホーム、`/en/`、日英の `hobbies/moss-terrarium/`、`robots.txt`、`sitemap.xml` を開く。canonicalが実際の本番オリジンと一致すること、言語切替・画像・楽天リンクを確認。
 - Google Search Consoleは実際のHTTPS URLプレフィックスを登録。HTMLタグ方式なら値のみを `GOOGLE_SITE_VERIFICATION` 変数に設定し、再公開して所有権確認。その後 `sitemap.xml` を送信し、まず主力3テーマをURL検査。検索掲載・順位は別途測定する。
 - オーナー用プレビュービルド `npm run preview` は noindex と空のサイトマップ。公開には `npm run build` で作り直す。プレビュー用ホスティング設定を本番用リポジトリに持ち込まない。
@@ -31,3 +31,7 @@
 
 ## RCクローリングの3D展示
 `assets/rc-rock.mjs` はRCクローリングの日英記事だけで、展示が画面に近づいてから読み込まれる。ローカル同梱の [Three.js r170](https://github.com/mrdoob/three.js/tree/r170)（MIT、ライセンス本文は `assets/vendor/three-r170.LICENSE.txt`）を使用。外部CDNや有料サービスは不要。WebGLが使えないときは展示写真と読み物を表示。走り方を伝えるための作例で、実車の物理計算や製品の性能試験ではない。
+
+## 題材ごとの体験と検索の入口
+
+既存の苔とRCを含む全35テーマに日本語・英語の体験を用意。各記事は読み物の内容をHTMLに保持し、操作用コードは体験が画面近くに来たときだけ読み込む。墨流しの体験はブラウザ内で描画。分野別ガイドはホーム・関連展示から通常のHTMLリンクでたどれる。Googleでの登録・掲載順位は Search Console で別途確認する。

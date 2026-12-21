@@ -74,3 +74,14 @@ for(const rc of document.querySelectorAll('[data-rc-study]')){
   observer.observe(rc);
  }
 }
+
+for(const study of document.querySelectorAll('[data-try-study]')){
+ const load=()=>import(study.dataset.trySrc).then(m=>m.mount(study)).catch(()=>{});
+ if(typeof IntersectionObserver==='undefined')load();
+ else{
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(e=>e.isIntersecting)){observer.disconnect();load();}
+  },{rootMargin:'240px'});
+  observer.observe(study);
+ }
+}

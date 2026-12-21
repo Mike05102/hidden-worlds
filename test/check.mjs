@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs'; import path from 'node:path';
-import {catalog,custom,featured} from '../src/collections.mjs';
+import {catalog,custom,featured,groups} from '../src/collections.mjs';
+import {queryNotes,guideData} from '../src/search-guides.mjs';
 import {intros} from '../src/exhibit-intros.mjs';
 import {createHash} from 'node:crypto';
 import {benefits} from '../src/exhibit-benefits.mjs';
@@ -14,7 +15,7 @@ function walk(dir){
  }
 }
 walk(root);
-assert.equal(maps.size,Object.keys(catalog).length*2+6);
+assert.equal(maps.size,Object.keys(catalog).length*2+6+Object.keys(guideData).length*2);
 assert.equal(Object.keys(intros).length,Object.keys(catalog).length);
 assert.equal(Object.keys(benefits).length,Object.keys(catalog).length);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
@@ -26,8 +27,8 @@ for(const [p,s] of maps){
  const title=s.match(/<title>([^<]+)<\/title>/)?.[1];assert.ok(title);assert.ok(!titles.has(title),p+' duplicate title');titles.add(title);
  assert.match(s,/<meta name="description" content=".{28,}"/);
  assert.match(s,preview?/content="noindex,nofollow"/:/content="index,follow,max-image-preview:large"/);
- const can=s.match(/rel="canonical" href="([^"]+)"/)?.[1];assert.equal(new URL(can).pathname,p);canonical.set(p,can);
- assert.equal(alt(s,lg),can);assert.equal(new URL(alt(s,isEN?'ja':'en')).pathname,counterpart);
+ const can=s.match(/rel="canonical" href="([^"]+)"/)?.[1];assert.equal(new URL(can).pathname,p);if(!preview)assert.equal(new URL(can).origin,'https://hidden-worlds-91b.pages.dev');canonical.set(p,can);
+ assert.equal(alt(s,lg),can);assert.equal(new URL(alt(s,isEN?'ja':'en')).pathname,counterpart);if(!preview)for(const lang of ['en','ja','x-default'])assert.equal(new URL(alt(s,lang)).origin,'https://hidden-worlds-91b.pages.dev');
  assert.equal(new URL(alt(s,'x-default')).pathname,isEN?counterpart:p);assert.ok(maps.get(counterpart).includes('href="'+can+'"'));
  assert.ok(JSON.parse(s.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)?.[1]));
  for(const [,href] of s.matchAll(/(?:href|src)="(\/[^"#]*)"/g))assert.ok(href.endsWith('/')?maps.has(href):fs.existsSync(path.join(root,href)),p+' missing '+href);
@@ -52,6 +53,16 @@ for(const [p,s] of maps){
   }
   const slug=p.split('/').at(-2), gallery=featured.includes(slug), selected=allRows.get(slug)[4];
   assert.doesNotMatch(s,/data-study|data-scene|DIAGRAM \/ THREE STAGES|AI生成の展示イメージ|<figcaption>/);
+  const group=catalog[slug][0];
+  assert.ok(s.includes('href="'+(isEN?'/en':'')+'/collections/'+group+'/"'));
+  if(!['moss-terrarium','rc-crawling'].includes(slug)){
+   assert.equal(count(s,/data-try-study/g),1);
+   const n=count(s,/data-try-choice=/g);
+   assert.ok(n>=2&&n<=4);
+   assert.equal(count(s,/data-try-panel=/g),n);
+   assert.match(s,/id="try-it"/);
+   if(slug==='suminagashi')for(const action of ['add','air','lift','reset'])assert.ok(s.includes('data-ink-'+action));
+  } else assert.doesNotMatch(s,/data-try-study/);
   const intro=intros[slug][isEN?1:0];
   assert.ok(intro.length>28 && s.includes('<p class="exhibit-definition">'+esc(intro)+'</p>'),p+' lacks its definition');
   assert.doesNotMatch(s,/class="facts"|分の目安|min initial session|class="primary detail-cta"/);
@@ -65,7 +76,8 @@ for(const [p,s] of maps){
   assert.match(s,/class="context-note"/);
   assert.doesNotMatch(s,/id="first"|href="#first"|03 \/ FIRST PROJECT/);
   assert.equal(count(s,/<ol class="steps">/g),1);
-  assert.match(s,/id="gear"[^]*<details class="quick-start">/);
+  if(queryNotes[slug])assert.match(s,/id="gear"[^]*class="how-to"/);
+  else assert.match(s,/id="gear"[^]*<details class="quick-start">/);
   assert.ok(s.includes('search.rakuten.co.jp')||s.includes('rel="sponsored '));
   const variants=s.match(/<ul class="variants count-[123]">([^]*?)<\/ul>/)?.[1]??'';
   assert.equal(count(variants,/<li(?: |>)/g),shown.length);
@@ -97,6 +109,11 @@ for(const [p,s] of maps){
 for(const lang of ['','en/']){
  const html=maps.get('/'+lang);assert.doesNotMatch(html,/CURATOR’S PICKS|class="section feature"/);assert.equal(count(html,/<article class="card"/g),Object.keys(catalog).length);assert.equal(count(html.split('id="grid"')[1].split('</section>')[0],/data-card/g),Object.keys(catalog).length);
  for(const slug of Object.keys(catalog))assert.ok(html.includes('href="/'+lang+'hobbies/'+slug+'/"'));
+ for(const group of Object.keys(groups)){
+  const route='/'+lang+'collections/'+group+'/';assert.ok(html.includes('href="'+route+'"'));
+  const archive=maps.get(route);assert.match(archive,/"@type":"CollectionPage"/);
+  for(const [slug, [g]] of Object.entries(catalog))if(g===group)assert.ok(archive.includes('href="/'+lang+'hobbies/'+slug+'/"'));
+ }
 }
 const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');assert.equal(count(xml,/<loc>/g),preview?0:maps.size);
 if(!preview)for(const can of canonical.values())assert.ok(xml.includes('<loc>'+can+'</loc>'));
