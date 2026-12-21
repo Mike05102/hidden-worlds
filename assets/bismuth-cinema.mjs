@@ -1,4 +1,4 @@
-for(const root of document.querySelectorAll('[data-crystal-cinema]')){
+for(const root of document.querySelectorAll('[data-crystal-set]')){
  const buttons=[...root.querySelectorAll('[data-crystal-pick]')],views=[...root.querySelectorAll('[data-crystal-angle]')],panel=root.querySelector('[data-crystal-options]');
  if(buttons.length<2||buttons.length!==views.length||!panel)continue;
  function choose(n){

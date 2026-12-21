@@ -3,7 +3,7 @@ import {textilePlates} from './atlas/textile.mjs';
 import {opticsPlates} from './atlas/optics.mjs';
 import {paperPlates} from './atlas/paper.mjs';
 const bi={intro:['金属の階段、その縁にだけ虹が走る。','A rainbow catches on the edge of a metal staircase.'],deck:['机にひとつ置き、少し角度を変えるだけで、違う稜線が光る。写真ではその光を、さらに奥では原子の層を追えます。','Put one specimen on a desk and tilt it a little. Another rim catches the light. Follow the colour in the photographs, then go deeper to the atomic layers.'],plates:[
- {asset:'bismuth-chamber-atlas',title:['虹色の階段を見下ろす','Look down into the rainbow staircase'],alt:['虹色の金属光沢を持つ四角い段状のビスマス結晶の作例','Editorial view of a stepped metallic bismuth crystal with iridescent square rims']},
+ {asset:'bi-rainbow-specimen',title:['虹色の階段を見下ろす','Look down into the rainbow staircase'],alt:['紫と青緑と金の段が重なる実物のビスマス結晶','A real bismuth crystal with purple, teal and gold terraces']},
  {asset:'bismuth-crystals-shelf-extra',title:['机上に、小さな地形をひとつ','A miniature terrain to live with'],alt:['棚の台座に一つ置いた虹色の結晶','An iridescent crystal on a pedestal in a cabinet']}
 ]};
 export const atlasPlates={...objectPlates,...textilePlates,...opticsPlates,...paperPlates,'bismuth-crystals':bi};
@@ -17,7 +17,6 @@ const extraLead={
  'nalbinding':['nalbinding-observation',['一本の針と、短い毛糸','One needle and a short length of yarn'],['手の中の毛糸の輪に、一本の丸い針を通す手元','Hands passing a single blunt needle through a wool loop']],
  'pinhole-camera':['pinhole-camera-observation',['箱から出てきた、一枚の像','One image made in a box'],['黒い箱型のピンホールカメラと、椅子が写った白黒の作品','A black box pinhole camera beside a monochrome print of a chair']],
 
- 'bismuth-crystals':['bismuth-chamber-atlas',null,null],
  'kintsugi':['kintsugi-glaze-atlas',['金の線が、黒い釉薬の肌を渡る','Gold crosses the texture of the black glaze'],['黒い茶碗の細かな凹凸を渡る、金色の継ぎ目の接写','A close-up of a gold seam crossing the textured glaze of a dark bowl']],
  'letterpress':['letterpress-press-atlas',['紙が届く、活字の高さ','The raised face meets the paper'],['手動の活版印刷機の奥に並ぶ金属活字と紙','Metal type and paper in a hand-operated printmaking workshop']],
  'loom-weaving':['loom-weaving-thread-atlas',['糸を通した分だけ、布になる','Every pass becomes part of the cloth'],['木の織り機に張った糸の間を横糸が通る手元の作例','Editorial view of weft passing through warp on a wooden loom']],
@@ -28,7 +27,7 @@ export function chooseAtlas(slug,has){
  let plates=row.plates.filter(p=>has(p.asset));
  if(['stamp-carving','intaglio-drypoint'].includes(slug)&&plates.length>1)plates=[plates[1],plates[0],...plates.slice(2)];
 
- if(slug==='bismuth-crystals'&&!has('bismuth-chamber-atlas'))plates=[{asset:'bi-scale-specimen',title:['実物の階段状の標本','A photographed hopper crystal'],alt:['四角い段が虹色に光るビスマス標本写真','A real photograph of rainbow reflections on a stepped bismuth specimen']},...plates];
+ if(slug==='bismuth-crystals'&&!has('bi-rainbow-specimen'))plates=[{asset:'bi-scale-specimen',title:['実物の階段状の標本','A photographed hopper crystal'],alt:['四角い段が虹色に光るビスマス標本写真','A real photograph of rainbow reflections on a stepped bismuth specimen']},...plates];
  const e=extraLead[slug];if(e?.[1]&&has(e[0]))plates=[{asset:e[0],title:e[1],alt:e[2]},...plates.filter(p=>p.asset!==e[0])].slice(0,3);
  if(plates.length<2)return null;
  return {...row,plates};

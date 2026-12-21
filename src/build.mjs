@@ -194,7 +194,7 @@ function detail(l,s){
  const compare=compareNotes(l,s);
  const variants=variations(l,s,r);
  const anchor=room?'moss-room':trial?'rc-trial':s==='bismuth-crystals'?'try-it':'try-it';
- const label=room?t(l,'部屋に置いてみる','Try it in a room'):trial?t(l,'岩越えを試す','Try a rock crawl'):s==='bismuth-crystals'?t(l,'標本から原子の層へ','From specimen to atomic layers'):s==='fluorescent-minerals'?t(l,'同じ標本に光を当てる','Illuminate the same specimen'):special?t(l,'展示を体験する','Explore the close-up'):t(l,'作例をもっと見る','See more examples');
+ const label=room?t(l,'部屋に置いてみる','Try it in a room'):trial?t(l,'岩越えを試す','Try a rock crawl'):s==='bismuth-crystals'?t(l,'虹色の結晶を拡大','See the rainbow up close'):s==='fluorescent-minerals'?t(l,'同じ標本に光を当てる','Illuminate the same specimen'):special?t(l,'展示を体験する','Explore the close-up'):t(l,'作例をもっと見る','See more examples');
  const action='<div class="atlas-jumps"><a href="#'+anchor+'">'+label+' ↓</a>'+(columnTopics[s]?'<a href="#'+columnTopics[s].anchor+'">'+t(l,'コラムを読む','Read field notes')+' ↓</a>':'')+'</div>';
  const mast=atlasOpening(l,{row,name,definition:j(intros[s],l),ordinal,family:groups[g][1].toUpperCase(),group:g,origin:url(l),trail:[guideUrl(l,g),tag(s,l)],action,subject:s});
  const crumb=[{'@type':'ListItem',position:1,name:t(l,'趣味図鑑','Collection'),item:origin+url(l)},{'@type':'ListItem',position:2,name:j(guideData[g].title,l),item:origin+guideUrl(l,g)},{'@type':'ListItem',position:3,name,item:origin+url(l,p)}];

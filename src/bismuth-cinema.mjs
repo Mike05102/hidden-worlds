@@ -1,4 +1,10 @@
-const src='https://commons.wikimedia.org/wiki/File:Bismuth_Crystals.JPG';
+const rainbow='https://commons.wikimedia.org/wiki/File:Rainbow_Bismuth_(198159087).jpeg';
+const rim='https://commons.wikimedia.org/wiki/File:Bismuth_crystal_macro1.jpg';
+const MACROS=[
+ ['bi-rainbow-facets',1320,880,['虹色の段','Rainbow terraces'],['紫、青緑、金が隣り合う。光の筋が、段の奥まで続いていく。','Violet, teal and gold meet as bands of light run into the terraces.'],['実物のビスマス結晶を拡大した写真。紫・青緑・金色の四角い段が重なる','A crop of a real bismuth crystal showing violet, teal and gold square terraces']],
+ ['bi-rainbow-specimen',2048,1356,['標本全体','Whole specimen'],['同じ標本を引いて見ると、小さな四角が集まって山の稜線をつくっている。','Pull back from the same specimen and the small squares form a mountain ridge.'],['黒地に置かれた虹色のビスマス標本全体','The entire iridescent bismuth specimen against a black background']],
+ ['bi-rainbow-rim',1920,1280,['一段の縁','A single rim'],['別の標本の接写。金属の縁に桃色と金の反射が流れる。','An extreme close-up of a different specimen, with pink and gold reflected along the metal rim.'],['別の実物標本で、金と桃色が光る段の縁を捉えたマクロ写真','Macro photograph of gold and pink light on the step of a different specimen']]
+];
 const paper='https://arxiv.org/abs/1503.04050';
 const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const SHOTS=[
@@ -6,19 +12,27 @@ const SHOTS=[
  ['bi-atlas-atomic-layers',['層の横から','Across the layers'],['横から眺めると、原子が集まる層と層の隙間が見える。','The side view reveals the closely spaced sheets and the gaps between them.'],['同じビスマス格子を横から見せた3Dレンダリング','A side view of the same bismuth lattice']],
  ['bi-atlas-atomic-close',['原子の近くへ','Closer to the atoms'],['近い原子間は約0.307 nm、その次は約0.353 nm。','Nearest neighbours are about 0.307 nm apart; the next are about 0.353 nm apart.'],['ビスマス格子の近接原子を拡大した3Dレンダリング','A close 3D rendering of neighbouring bismuth atoms']]
 ];
-const shot=(file,alt,hint,sub,active)=>'<figure class="crystal-angle" data-crystal-angle="'+hint+'"'+(active?'':' hidden')+'><a class="variant-photo" href="/assets/'+file+'.webp"><img src="/assets/'+file+'.webp" alt="'+alt+'" width="1800" height="1200" loading="lazy" decoding="async"></a><figcaption class="atlas-plate-title">'+sub+'</figcaption></figure>';
+const shot=(file,w,h,alt,hint,sub,active)=>'<figure class="crystal-angle" data-crystal-angle="'+hint+'"'+(active?'':' hidden')+'><a class="variant-photo" href="/assets/'+file+'.webp"><img src="/assets/'+file+'.webp" alt="'+alt+'" width="'+w+'" height="'+h+'" loading="lazy" decoding="async"></a><figcaption class="atlas-plate-title">'+sub+'</figcaption></figure>';
 export function bismuthCinema(lang,has){
  const jp=lang==='ja',t=(a,b)=>jp?a:b,j=p=>E(p[jp?0:1]);
- const photos=SHOTS.filter(([f])=>has(f));
- if(!photos.length)throw Error('Bismuth atlas requires a data-grounded 3D render');
- const macro=has('bismuth-light-atlas')?'bismuth-light-atlas':'bi-scale-edge';
+ if(!MACROS.every(([f])=>has(f))||!SHOTS.every(([f])=>has(f)))throw Error('Bismuth exhibit is missing a specimen photograph or lattice render');
+ const buttons=items=>'<div class="crystal-choices" data-crystal-options hidden>'+items.map((name,i)=>`<button type="button" data-crystal-pick="${i}" aria-pressed="${i===0}">${j(name)}</button>`).join('')+'</div>';
  return `<section class="section crystal-cinema" id="try-it" data-crystal-cinema>
-  <div class="crystal-copy"><span class="eyebrow">01 / THE SURFACE</span><h2>${t('虹色は、階段の表面にある。','The rainbow lives on the surface.')}</h2><p>${t('縁を一段ずつ追うと、銀色の面が青緑や金に切り替わる場所があります。薄い酸化膜の表と裏から返る光が重なるためです。虹色の奥に、色の違う原子が詰まっているわけではありません。','Follow a rim until a silver face turns teal or gold. Light reflecting from the two sides of a thin oxide layer interferes. The underlying atoms are not different colours.')}</p></div>
-  <figure class="crystal-film-photo"><a class="variant-photo" href="/assets/${macro}.webp"><img src="/assets/${macro}.webp" alt="${t('虹色の膜が際立つ、ビスマス結晶の金属表面の接写','A close view of the iridescent metallic surface of a bismuth crystal')}" width="1536" height="1024" loading="lazy" decoding="async"></a></figure>
-  <details class="crystal-original"><summary>${t('実物の標本写真を見る','See the actual specimen photograph')}</summary><div class="crystal-real-plates"><a class="variant-photo" href="/assets/bi-scale-specimen.webp"><img src="/assets/bi-scale-specimen.webp" alt="${t('実物のビスマス標本の全体写真','A photograph of the whole bismuth specimen')}" loading="lazy"></a><a class="variant-photo" href="/assets/bi-scale-edge.webp"><img src="/assets/bi-scale-edge.webp" alt="${t('同じ標本の段の稜線を切り出した写真','Crop of a stepped rim from the same photograph')}" loading="lazy"></a></div><small><a href="${src}">Bismuth Crystals</a> · Maxim Bilovitskiy · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · ${t('圧縮・接写の切り抜き','Compressed and cropped')}</small></details>
-  <div class="crystal-copy crystal-atoms-intro" id="atomic"><span class="eyebrow">02 / INTO THE LATTICE</span><h2>${t('100万倍の世界。色は消え、層が現れる。','A millionfold journey: colour gives way to layers.')}</h2><p>${t('金属ビスマスは独立した分子の集合ではなく、ビスマス原子が層をなして並ぶ結晶です。まず斜めから。それから横へ回ると、層の違いが見えてきます。','Solid metallic bismuth is a lattice of atoms, not a collection of separate molecules. Start with the oblique view, then look across the same lattice to see its layers.')}</p></div>
-  <div class="crystal-renders" data-crystal-views>${photos.map(([f,a,b,c],i)=>shot(f,j(c),i,j(b),i===0)).join('')}</div>
-  <div class="crystal-choices" data-crystal-options hidden>${photos.map(([f,a],i)=>`<button type="button" data-crystal-pick="${i}" aria-pressed="${i===0}">${j(a)}</button>`).join('')}</div>
-  <p class="crystal-source">${t('結晶データから作った3D画像。球の大きさと照明は見やすさのために調整。倍率は観察段階の目安で、顕微鏡写真ではありません。','3D images rendered from crystallographic data. Sphere sizes and lighting aid readability. Magnification is a guide to scale; these are not microscope photographs.')} <a href="${paper}">${t('結晶データの出典','Crystal data')}</a></p>
+  <div class="crystal-copy" id="atomic"><span class="eyebrow">01 / UNDER THE LOUPE</span><h2>${t('虹色の階段を、のぞき込む。','Look into the rainbow staircase.')}</h2></div>
+  <div class="crystal-macro" data-crystal-set>
+   <div class="crystal-renders">${MACROS.map(([f,w,h,a,b,c],i)=>shot(f,w,h,j(c),i,j(b),i===0)).join('')}</div>
+   ${buttons(MACROS.map(x=>x[3]))}
+  </div>
+  <p class="crystal-note">${t('四角い段を目で追うと、紫だった面が金や青緑に変わる。虹色の正体は、金属を覆う薄い酸化膜の表と裏で反射した光の干渉です。','Follow the square steps and watch violet faces give way to gold and teal. The rainbow comes from light interfering after reflecting off both sides of a thin oxide coating.')}</p>
+  <p class="crystal-source"><a href="${rainbow}">Chad Ajamian</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · ${t('WebP変換・一部トリミング','WebP conversion and crop')}<br><a href="${rim}">Daniel George, Eucled Design</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · ${t('縮小・WebP変換','Resized and converted to WebP')}</p>
+  <details class="crystal-original crystal-lattice" id="lattice">
+   <summary>${t('さらに奥へ：原子の並びを見る（3D）','Go deeper: see the atomic lattice (3D)')}</summary>
+   <div class="crystal-copy"><p>${t('虹色は表面の現象です。その奥では、ビスマス原子が層をなして並んでいます。','The rainbow is a surface effect. Below it, bismuth atoms form layers.')}</p></div>
+   <div data-crystal-set>
+    <div class="crystal-renders">${SHOTS.map(([f,a,b,c],i)=>shot(f,1800,1200,j(c),i,j(b),i===0)).join('')}</div>
+    ${buttons(SHOTS.map(x=>x[1]))}
+   </div>
+   <p class="crystal-source">${t('結晶データから作った構造モデル。球の大きさと照明は見やすさのために調整しています。顕微鏡写真ではありません。','A structural model rendered from crystallographic data. Sphere sizes and lighting aid readability. This is not a microscope image.')} <a href="${paper}">${t('結晶データの出典','Crystal data')}</a></p>
+  </details>
  </section>`;
 }
