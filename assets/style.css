@@ -57,22 +57,22 @@
 .moss-room-choices button[aria-pressed=true]{background:#e4e7cf;color:#192b20;border-color:#e4e7cf;font-weight:750}
 .moss-room-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(185px,25%);gap:clamp(16px,2.7vw,28px);align-items:start}
 .moss-room-media{min-width:0}.moss-frame{--split:45%;position:relative;margin:0;overflow:hidden;background:#2c3932;aspect-ratio:3/2;isolation:isolate}
-.moss-frame img{width:100%;height:100%;object-fit:cover;display:block}.moss-frame img[data-room-before],.moss-frame-tags,.moss-seam{display:none}
-.moss-frame.is-ready img[data-room-before]{display:block}.moss-frame.is-ready img[data-room-after]{position:absolute;inset:0;clip-path:inset(0 0 0 var(--split))}
+.moss-frame img{width:100%;height:100%;object-fit:cover;display:block}.moss-frame img[data-room-before]{position:absolute;inset:0;visibility:hidden}.moss-frame-tags,.moss-seam{display:none}
+.moss-frame.is-ready img[data-room-before]{position:relative;visibility:visible}.moss-frame.is-ready img[data-room-after]{position:absolute;inset:0;clip-path:inset(0 0 0 var(--split))}
 .moss-frame.is-ready .moss-frame-tags{display:flex;justify-content:space-between;position:absolute;inset:8px 8px auto;pointer-events:none;gap:6px}
 .moss-frame-tags span{background:#16261ce8;color:#fffce9;padding:2px 7px;font-size:11px;font-weight:650}
 .moss-frame.is-ready .moss-seam{position:absolute;display:block;left:var(--split);top:0;bottom:0;width:2px;transform:translateX(-1px);background:#f2e9cb;box-shadow:0 0 8px #263329;pointer-events:none}
 .moss-frame.is-ready .moss-seam::before{position:absolute;content:'↔';display:grid;place-items:center;color:#1b2a20;background:#f8f1db;width:34px;height:34px;border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%);font-weight:800;font-size:17px}
 .moss-frame[data-room-edge] .moss-seam{display:none}
 .moss-range{display:grid;grid-template-columns:auto minmax(55px,1fr) auto;align-items:center;gap:10px;margin:7px 0 0}
-.moss-range button{min-height:36px;font-size:12px;padding:3px 5px;border:0;text-decoration:underline;text-underline-offset:3px}.moss-range input{width:100%;min-width:0;accent-color:#d6dfa6;cursor:ew-resize;height:42px;margin:0}
+.moss-range button{min-height:44px;font-size:12px;padding:3px 5px;border:0;text-decoration:underline;text-underline-offset:3px}.moss-range input{width:100%;min-width:0;accent-color:#d6dfa6;cursor:ew-resize;height:42px;margin:0}
 .moss-room button:focus-visible,.moss-room input:focus-visible,.moss-room summary:focus-visible,.moss-room a:focus-visible{outline:2px solid #fef2af;outline-offset:2px}
 .moss-room-notes{padding-top:13px}.moss-room-notes h3{font-size:clamp(16px,2vw,22px);margin:0 0 5px;line-height:1.4}.moss-room-notes p{margin:0;color:#e1e6d4;line-height:1.62;font-size:14px}
 .moss-room-plan{border-top:1px solid #728077;margin:14px 0 0;padding:10px 0 0}.moss-room-plan summary{color:#eff1d7;font-weight:750;cursor:pointer;font-size:14px}
 .moss-room-plan p{margin:8px 0}.moss-room-plan a,.moss-room-notes small a{color:#e7ebcd;text-underline-offset:3px}.moss-room-plan a{font-size:13px}.moss-room-notes small{display:block;color:#c9d0bf;margin-top:10px;font-size:11px;line-height:1.5}
 @media(max-width:690px){.moss-room{padding-top:12px}.moss-room-shell{padding:13px}.moss-room-body{grid-template-columns:minmax(0,1fr);gap:3px}.moss-room-notes{padding-top:0}.moss-room-choices{margin:11px 0 8px;gap:5px}.moss-room-choices button{min-height:42px;padding-inline:7px;font-size:12px}.moss-room-head p{font-size:13px}.moss-room-head h2{margin-top:5px}.detail-moss-link{margin-top:6px}}
 .moss-frame.is-ready{touch-action:pan-y;cursor:ew-resize;user-select:none}
-.moss-frame img{-webkit-user-drag:none}
+.moss-frame img{pointer-events:none;-webkit-user-drag:none;-webkit-touch-callout:none}
 
 /* A single illustrated variation keeps its photo-sized column. */
 .variants.count-1{grid-template-columns:minmax(0,1fr);max-width:32rem}

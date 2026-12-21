@@ -36,6 +36,10 @@ for(const [p,s] of maps){
  for(const [,id] of s.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(id),p+' missing anchor '+id);
  assert.ok(!s.includes('art-missing'),p+' missing art');
  if(p.includes('/hobbies/')){
+  if(p.endsWith('/moss-terrarium/')){
+   for(const state of ['before','after'])assert.match(s,new RegExp('<img data-room-'+state+'[^>]+loading="eager"[^>]+draggable="false"'));
+   for(const end of [0,100])assert.ok(s.includes('data-room-end="'+end+'"'));
+  }
   const slug=p.split('/').at(-2), gallery=featured.includes(slug), selected=allRows.get(slug)[4];
   assert.doesNotMatch(s,/data-study|data-scene|DIAGRAM \/ THREE STAGES|AI生成の展示イメージ|<figcaption>/);
   const intro=intros[slug][isEN?1:0];
