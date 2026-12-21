@@ -61,7 +61,7 @@ export const bookNookColumns={
  heading:['買う前に、本を一冊抜いてみる。','Before buying, take a book off the shelf.'],
  link:['ブックヌックが入る棚の測り方','Measure a shelf for a book nook'],
  lead:['ブックヌックの置き場所は「入るか」「取り出せるか」「奥まで見えるか」の三つで決まります。棚板に収まっても、扉が閉まらなかったり、普段の目線からは入口しか見えなかったりします。','A book nook needs to fit, slide out and show enough of the scene from where you usually look. It can sit on the shelf and still prevent the door from closing or hide the miniature beyond its entrance.'],
- photo:'book-nook-variant-2',alt:['本棚に収めた小さな古書店風の作例','An editorial example of a miniature bookshop between books'],
+ photo:'book-nook-shelf-atlas',alt:['読書椅子のそばの棚で、本の間に灯るミニチュアの路地','A lit miniature alley between books on a shelf beside a reading chair'],
  sections:[
   prompt('幅・高さ・奥行きは、棚の内側を測る','Measure inside, not across the outside','たとえば棚の奥行きが22 cm、候補の完成奥行きが20 cmなら、差は2 cm。背面に出る電池箱や配線の出っ張りが2 cm以上なら、そのままでは収まりません。ガラス扉のある棚は、扉を閉めたときに使える奥行きで比べます。','Suppose the usable shelf depth is 22 cm and the finished piece is 20 cm deep. The remaining 2 cm disappears if a rear battery box or cable needs that space. With a glass door, measure the clear depth with the door closed.'),
   prompt('紙の四角を置いて、取り出す動きを試す','Make a paper footprint and test the way out','候補の幅・奥行きに合わせて紙を切り、本の間へ。前面を背表紙と揃えたあと、指を掛ける余裕があるかを確認します。棚の前に引き出せるだけか、いったん上に持ち上げる必要があるかでも、要る余白は違います。','Cut a piece of paper to the width and depth of the candidate and slide it between your books. Align the front with the spines and see whether you have room to grip it. A straight pull and a lift-and-pull need different amounts of clearance.'),

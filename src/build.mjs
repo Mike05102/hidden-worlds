@@ -1,3 +1,4 @@
+import {decisionTools,decisionSection} from './decision-tools.mjs';
 import {compareNotes,observations} from './photo-proof.mjs';
 import {atlasOpening,atlasSpread,chooseAtlas} from './exhibit-atlas.mjs';
 import {bismuthCinema} from './bismuth-cinema.mjs';
@@ -26,6 +27,7 @@ const labFiles={
 
  fluorescence:['fluor-exhibit.css','fluor-exhibit.js'],
  bismuth:['bismuth-cinema.mjs'],
+ decision:['decision-tools.mjs'],
  kintsugi:['kintsugi-proof.css','kintsugi-proof.js'],
  letterpress:['letterpress-proof.css','letterpress-proof.mjs']
 };
@@ -104,11 +106,12 @@ function collectionColumns(l,group){
 function editorialColumn(l,subject,k){
  const meta=columnTopics[subject];
  const d=meta.articles[k], key=columnPath(subject,k), exhibit=itemUrl(l,subject), name=j(items.get(subject)[1],l), title=j(d.title,l), headline=j(d.heading,l), desc=j(d.lead,l), canonical=origin+url(l,key);
+ const tool=decisionTools[subject], hasDecision=tool?.key===k;
  const sources=d.sources.map(([label,href])=>'<li><a href="'+E(href)+'">'+E(label)+'</a></li>').join('');
- const body='<article class="section utility narrow field-column"><nav class="crumb" aria-label="'+t(l,'パンくず','Breadcrumb')+'"><a href="'+url(l)+'">'+t(l,'趣味図鑑','Collection')+'</a> / <a href="'+exhibit+'">'+E(name)+'</a></nav><span class="eyebrow">FIELD NOTES / '+meta.label+'</span><h1>'+E(title)+'</h1><p class="intro">'+E(desc)+'</p><figure class="field-column-art"><img src="/assets/'+d.photo+'.webp" alt="'+E(j(d.alt,l))+'" fetchpriority="high" decoding="async"></figure><div class="field-column-copy">'+(headline===title?'':'<p class="field-column-line">'+E(headline)+'</p>')+d.sections.map(([h,p])=>'<section><h2>'+E(j(h,l))+'</h2><p>'+E(j(p,l))+'</p></section>').join('')+'<p class="field-column-cta"><a href="'+exhibit+d.cta[2]+'" class="text-link">'+E(j(d.cta,l))+' ↗</a></p>'+columnLinks(l,subject,k)+'<details class="field-column-sources"><summary>'+t(l,'参考資料','Sources')+'</summary><ul>'+sources+'</ul></details></div></article>';
+ const body='<article class="section utility narrow field-column"><nav class="crumb" aria-label="'+t(l,'パンくず','Breadcrumb')+'"><a href="'+url(l)+'">'+t(l,'趣味図鑑','Collection')+'</a> / <a href="'+exhibit+'">'+E(name)+'</a></nav><span class="eyebrow">FIELD NOTES / '+meta.label+'</span><h1>'+E(title)+'</h1><p class="intro">'+E(desc)+'</p><figure class="field-column-art"><img src="/assets/'+d.photo+'.webp" alt="'+E(j(d.alt,l))+'" fetchpriority="high" decoding="async"></figure>'+ (hasDecision?decisionSection(l,subject,exhibit):'') +'<div class="field-column-copy">'+(headline===title?'':'<p class="field-column-line">'+E(headline)+'</p>')+d.sections.map(([h,p])=>'<section><h2>'+E(j(h,l))+'</h2><p>'+E(j(p,l))+'</p></section>').join('')+'<p class="field-column-cta"><a href="'+exhibit+d.cta[2]+'" class="text-link">'+E(j(d.cta,l))+' ↗</a></p>'+columnLinks(l,subject,k)+'<details class="field-column-sources"><summary>'+t(l,'参考資料','Sources')+'</summary><ul>'+sources+'</ul></details></div></article>';
  const crumbs=[[t(l,'趣味図鑑','Collection'),origin+url(l)],[name,origin+exhibit],[title,canonical]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}));
  const schema={'@context':'https://schema.org','@graph':[{'@type':'Article',headline:title,description:desc,image:origin+'/assets/'+d.photo+'.webp',inLanguage:l,mainEntityOfPage:canonical,author:{'@type':'Organization',name:'HIDDEN WORLDS'},publisher:{'@type':'Organization',name:'HIDDEN WORLDS'}},{'@type':'BreadcrumbList',itemListElement:crumbs}]};
- return shell(l,key,title+' | HIDDEN WORLDS',desc,body,{image:subject,schema});
+ return shell(l,key,title+' | HIDDEN WORLDS',desc,body,{image:subject,schema,lab:hasDecision&&subject==='book-nook'?'decision':null});
 }
 function collectionGuide(l,k){
  const data=guideData[k], title=j(data.title,l), desc=j(data.desc,l), slugs=all.filter(s=>catalog[s][0]===k);
@@ -195,7 +198,8 @@ function detail(l,s){
  const variants=variations(l,s,r);
  const anchor=room?'moss-room':trial?'rc-trial':s==='bismuth-crystals'?'try-it':'try-it';
  const label=room?t(l,'部屋に置いてみる','Try it in a room'):trial?t(l,'岩越えを試す','Try a rock crawl'):s==='bismuth-crystals'?t(l,'虹色の結晶を拡大','See the rainbow up close'):s==='fluorescent-minerals'?t(l,'同じ標本に光を当てる','Illuminate the same specimen'):special?t(l,'展示を体験する','Explore the close-up'):t(l,'作例をもっと見る','See more examples');
- const action='<div class="atlas-jumps"><a href="#'+anchor+'">'+label+' ↓</a>'+(columnTopics[s]?'<a href="#'+columnTopics[s].anchor+'">'+t(l,'コラムを読む','Read field notes')+' ↓</a>':'')+'</div>';
+ const decision=decisionTools[s];
+ const action='<div class="atlas-jumps"><a href="#'+anchor+'">'+label+' ↓</a>'+(decision?'<a href="'+url(l,columnPath(s,decision.key))+'#decision">'+E(j(decision.link,l))+' ↗</a>':'')+(columnTopics[s]?'<a href="#'+columnTopics[s].anchor+'">'+t(l,'コラムを読む','Read field notes')+' ↓</a>':'')+'</div>';
  const mast=atlasOpening(l,{row,name,definition:j(intros[s],l),ordinal,family:groups[g][1].toUpperCase(),group:g,origin:url(l),trail:[guideUrl(l,g),tag(s,l)],action,subject:s});
  const crumb=[{'@type':'ListItem',position:1,name:t(l,'趣味図鑑','Collection'),item:origin+url(l)},{'@type':'ListItem',position:2,name:j(guideData[g].title,l),item:origin+guideUrl(l,g)},{'@type':'ListItem',position:3,name,item:origin+url(l,p)}];
  const schema={'@context':'https://schema.org','@graph':[{'@type':'Article',headline:ttl,description:desc,image:origin+'/assets/'+(artExt(s,'large')?s:'hero')+'-large.webp',inLanguage:l,mainEntityOfPage:origin+url(l,p),author:{'@type':'Organization',name:'HIDDEN WORLDS'},publisher:{'@type':'Organization',name:'HIDDEN WORLDS'}},{'@type':'BreadcrumbList',itemListElement:crumb}]};
