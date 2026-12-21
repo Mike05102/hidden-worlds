@@ -25,6 +25,6 @@
 
 ## 編集と画像
 
-- `src/collections.mjs` と `src/editorial.jsonl` が個別記事のデータ。 `src/pilot.mjs` は主力3テーマのキット・単品の比較。新しいスラッグとカテゴリを追加したら、固定30件のローンチ検証条件を新しい件数に合わせて更新する。
+- `src/collections.mjs` と `src/editorial.jsonl` が個別記事のデータ。 `src/pilot.mjs` は主力3テーマのキット・単品の比較。「ここに注目」の日英テキストは `src/exhibit-notes.mjs`、主力テーマの図解と画像キャプションは `src/exhibit-visuals.mjs`。追加画像は `assets/<slug>-room.webp` と `assets/<slug>-making.webp` に保存すると自動で掲載される。新しいスラッグとカテゴリを追加したら、固定30件のローンチ検証条件を新しい件数に合わせて更新する。
 - 全展示画像はこのプロジェクト用のオリジナルAI生成イメージで、実物の商品画像ではない。商品仕様と画像から推定した特徴を混同しない。
 - 画像は解像度別WebPとして `assets/` に収録。 `src/prepare-art.sh` は元の画像シートからWebPを作ったときに使った再現用コマンドで、通常ビルドには不要。

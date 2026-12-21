@@ -9,3 +9,35 @@
 @media(max-width:365px){.top nav a:not(.language){display:none}.museum-strip span{padding:0 6px}.card-copy{padding:7px}.catalog-meta{flex-direction:column;align-items:flex-start;gap:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 @media(max-width:650px){html[lang=ja] .hero h1{font-size:clamp(25px,7.65vw,50px)}html[lang=ja] .hero h1 br{display:block}}
+
+/* Exhibit v2: one directory, a close-looking note, and optional specimen studies. */
+.index{padding-top:clamp(37px,5vw,63px);border-top:0}
+.look-closer{padding:clamp(18px,3vw,29px);margin:8px 0 17px;border-left:3px solid #8b9f7f;background:#ebece0}
+.look-closer h3,.study h3{font-size:clamp(20px,3vw,31px);margin:6px 0 10px}
+.look-closer p,.context-note p,.study figcaption p{color:var(--muted)}
+.context-note{margin-top:24px}
+.context-note .eyebrow{margin-bottom:6px}
+.detail-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 19px}
+.detail-gallery figure:only-child{grid-column:1/-1}
+.detail-gallery figure{background:var(--white);border:1px solid var(--line);overflow:hidden}
+.detail-gallery img{width:100%;height:auto;aspect-ratio:1.52;object-fit:cover}
+.detail-gallery figcaption{display:grid;gap:3px;padding:9px 13px 12px}
+.detail-gallery small{font-size:10px;letter-spacing:.06em;color:var(--muted)}
+.detail-gallery strong{font-size:13px;line-height:1.6}
+.study{padding:clamp(15px,2.8vw,22px);margin:18px 0 0;border:1px solid var(--line);background:var(--white)}
+.study-controls{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0}
+.study-controls button{border:1px solid #9da78f;background:transparent;color:var(--ink);padding:5px 11px;min-height:44px;font-size:13px}
+.study-controls button[aria-pressed=true]{background:var(--forest);border-color:var(--forest);color:var(--white)}
+.study-controls button span{font-size:10px;font-weight:750;margin-right:3px}
+.study-scenes{display:grid;gap:10px}
+.study-art{overflow:hidden;background:radial-gradient(ellipse at center,#284137,#17271e);border:1px solid #355245}
+.study-art svg{display:block;width:100%;height:auto;max-height:218px;transform-origin:center;animation:study-in .42s ease-out both}
+.study-scenes figcaption{padding:8px 2px 0}
+.study-scenes figcaption p{font-size:14px}
+.quick-start{margin-top:17px;border:1px solid #c3c3ac;padding:0 10px;background:var(--white)}
+.quick-start summary{color:#2a412d;font-weight:720;min-height:45px;padding:9px 5px;cursor:pointer}
+.quick-start summary:focus-visible{outline:3px solid #9b4f19;outline-offset:4px}
+.quick-start ol{margin-top:6px;margin-bottom:12px;font-size:14px}
+@keyframes study-in{from{opacity:.48;transform:scale(.98)}to{opacity:1;transform:scale(1)}}
+@media(max-width:650px){.detail-gallery{gap:7px}.detail-gallery img{aspect-ratio:1.17}.detail-gallery figcaption{padding:8px}.detail-gallery small{font-size:8px}.detail-gallery strong{font-size:11px}.study-controls button{font-size:11px;padding:4px 7px}}
+@media(prefers-reduced-motion:reduce){.study-art svg{animation:none!important}}

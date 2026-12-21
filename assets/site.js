@@ -7,3 +7,17 @@ const run=()=>{let count=0;const words=norm(input.value).trim().split(/\s+/).fil
 for(const b of buttons)b.addEventListener('click',()=>{active=b.dataset.filter;for(const x of buttons)x.setAttribute('aria-pressed',String(x===b));run();});
 easy.addEventListener('click',()=>{simpler=!simpler;easy.setAttribute('aria-pressed',String(simpler));run();});
 input.addEventListener('input',run);controls.hidden=false;run();})();
+
+// Initial HTML shows every stage. Enhance to one stage at a time only when JS is available.
+for(const exhibit of document.querySelectorAll('[data-study]')){
+ const controls=exhibit.querySelector('[data-study-controls]');
+ const buttons=[...controls.querySelectorAll('[data-scene-button]')];
+ const scenes=[...exhibit.querySelectorAll('[data-scene]')];
+ const select=index=>{
+  scenes.forEach((scene,i)=>{scene.hidden=i!==index;});
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+ };
+ buttons.forEach((button,i)=>button.addEventListener('click',()=>select(i)));
+ select(0);
+ controls.hidden=false;
+}

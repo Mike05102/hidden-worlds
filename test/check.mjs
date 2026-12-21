@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs'; import path from 'node:path';
-import {catalog} from '../src/collections.mjs';
+import {catalog,featured} from '../src/collections.mjs';
 const root=path.resolve('dist'), maps=new Map(), preview=fs.readFileSync(path.join(root,'robots.txt'),'utf8').includes('Disallow: /');
 const count=(str,re)=>[...str.matchAll(re)].length;
 function walk(dir){
@@ -27,13 +27,26 @@ for(const [p,s] of maps){
  const ids=[...s.matchAll(/ id="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length);
  for(const [,id] of s.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(id),p+' missing anchor '+id);
  assert.ok(!s.includes('art-missing'),p+' missing art');
- if(p.includes('/hobbies/')){assert.equal(count(s,/<ol class="steps">/g),1);assert.match(s,/id="gear"/);assert.ok(s.includes('search.rakuten.co.jp')||s.includes('rel="sponsored '));}
+ if(p.includes('/hobbies/')){
+  const slug=p.split('/').at(-2), interactive=featured.includes(slug);
+  assert.match(s,/class="look-closer"/);
+  assert.match(s,/class="context-note"/);
+  assert.doesNotMatch(s,/id="first"|href="#first"|03 \/ FIRST PROJECT/);
+  assert.equal(count(s,/<ol class="steps">/g),1);
+  assert.match(s,/id="gear"[^]*<details class="quick-start">/);
+  assert.ok(s.includes('search.rakuten.co.jp')||s.includes('rel="sponsored '));
+  assert.equal(count(s,/<button type="button" data-scene-button=/g),interactive?3:0);
+  if(interactive){
+   for(let i=0;i<3;i++)assert.match(s,new RegExp('aria-controls="study-'+i+'"[^]*?id="study-'+i+'"'));
+   for(const k of ['room','making'])if(fs.existsSync(path.join(root,'assets',slug+'-'+k+'.webp')))assert.ok(s.includes('/assets/'+slug+'-'+k+'.webp'),p+' gallery missing '+k);
+  }
+ }
 }
 for(const lang of ['','en/']){
- const html=maps.get('/'+lang);assert.equal(count(html.split('id="grid"')[1].split('</section>')[0],/data-card/g),30);
+ const html=maps.get('/'+lang);assert.doesNotMatch(html,/CURATOR’S PICKS|class="section feature"/);assert.equal(count(html,/<article class="card"/g),30);assert.equal(count(html.split('id="grid"')[1].split('</section>')[0],/data-card/g),30);
  for(const slug of Object.keys(catalog))assert.ok(html.includes('href="/'+lang+'hobbies/'+slug+'/"'));
 }
 const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');assert.equal(count(xml,/<loc>/g),preview?0:66);
 if(!preview)for(const can of canonical.values())assert.ok(xml.includes('<loc>'+can+'</loc>'));
 for(const name of ['hero',...Object.keys(catalog)])for(const size of ['small','large'])assert.ok(fs.statSync(path.join(root,'assets',name+'-'+size+'.webp')).size<275000);
-console.log('PASS: 66 HTML routes, 30 entries × 2 languages; anchors and local assets; reciprocal hreflang, unique SEO metadata, robots/sitemap, 62 WebP size checks, shopping disclosure/link separation.');
+console.log('PASS: 66 HTML routes, 30 entries × 2 languages; anchors and local assets; reciprocal hreflang, unique SEO metadata, robots/sitemap, 62 WebP size checks, shopping disclosure/link separation, one home catalog per language, 60 close-looking notes, toolkit migration, and six interactive exhibits.');
