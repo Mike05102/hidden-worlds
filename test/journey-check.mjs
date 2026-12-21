@@ -16,6 +16,7 @@ for(const [s,d] of Object.entries(photoJourneys)){
   for(const scene of d.scenes){assert.ok(html.includes('href="#'+scene.id+'"'));assert.ok(html.includes('id="'+scene.id+'"'));}
   const schema=JSON.parse(html.match(/application\/ld\+json">([^<]+)<\/script>/)[1]);
   assert.equal(schema['@graph'][0].image.length,photo.length);
+  if(s==='shibori')assert.equal((html.match(/<details class="journey-reveal">/g)||[]).length,3);
   if(s==='model-railways'){
    assert.match(html,/<video[^>]*poster="\/assets\/rail-freight.webp" controls playsinline preload="none">/);
    assert.ok(html.includes('src="/assets/rail-freight.mp4"')&&html.includes('class="text-link motion-still" href="/assets/rail-freight.webp"')&&html.includes('Chris Light'));
