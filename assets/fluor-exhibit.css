@@ -1,0 +1,45 @@
+.fx-exhibit{--fx-ink:#eceae4;--fx-muted:#c6c9c5;--fx-frame:#4c514f;margin:2.5rem 0;color:var(--fx-ink);background:#101313;border:1px solid var(--fx-frame);border-radius:1rem;padding:clamp(1rem,3vw,2.2rem);box-shadow:0 1rem 2.7rem #0609084a;color-scheme:dark;overflow-wrap:anywhere}
+.fx-exhibit *{box-sizing:border-box}
+.fx-exhibit h2,.fx-exhibit h3,.fx-exhibit p{color:inherit}
+.fx-exhibit h2{font-size:clamp(1.55rem,4vw,2.6rem);line-height:1.2;margin:.45rem 0}
+.fx-exhibit p{margin:.4rem 0}
+.fx-exhibit .fx-kicker{color:#c9d7b0;letter-spacing:.13em;font-size:.72rem;font-weight:800}
+.fx-exhibit .fx-muted,.fx-exhibit small{color:var(--fx-muted)}
+.fx-controls{display:none}
+.fx-exhibit.is-ready .fx-controls{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.9rem 0}
+.fx-exhibit button{font:inherit;color:#eceae4;background:#1c2322;border:1px solid #63706a;border-radius:.5rem;padding:.5rem .7rem;min-height:44px;text-align:left;cursor:pointer}
+.fx-exhibit button[aria-pressed=true]{background:#36473f;color:#fff;border-color:#bfd4c8}
+.fx-exhibit button.is-discovered::after{content:" ✓";color:#d7eea6}
+.fx-exhibit button:focus-visible,.fx-exhibit input:focus-visible,.fx-exhibit .fx-stage:focus-visible{outline:2px solid #e4f5ae;outline-offset:4px}
+.fx-stage{position:relative;border:1px solid #4c514f;border-radius:.8rem;background:#101715;overflow:hidden}
+.fx-scenes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}
+.fx-exhibit.is-ready .fx-scenes{display:block}
+.fx-exhibit.is-ready .fx-stage{touch-action:none;cursor:crosshair;user-select:none}
+.fx-exhibit figure{margin:0}
+.fx-exhibit [hidden]{display:none!important}
+.fx-frame{position:relative;aspect-ratio:3/2;isolation:isolate;overflow:hidden}
+.fx-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fx-night{display:none}
+.fx-exhibit.is-ready .fx-base[data-sim]{filter:grayscale(1) brightness(.66) contrast(1.05);opacity:.92}
+.fx-exhibit.is-ready .fx-night{display:block;clip-path:circle(clamp(47px,14%,118px) at var(--fx,28%) var(--fy,70%));pointer-events:none}
+.fx-exhibit.is-ready .is-full .fx-night{clip-path:none}
+.fx-target{display:none;pointer-events:none}
+.fx-exhibit.is-ready .fx-target{display:block;position:absolute;left:var(--spot-x);top:var(--spot-y);width:1.15rem;height:1.15rem;transform:translate(-50%,-50%);border:2px solid #eef8de;border-radius:50%;opacity:.72;box-shadow:0 0 0 2px #0a0e0c}
+.fx-exhibit.is-ready .is-near-focus .fx-target{opacity:1;border-color:#e6ff9d;box-shadow:0 0 0 3px #0a0e0c,0 0 1rem #c7e89fa0}
+.fx-ring{display:none;position:absolute;pointer-events:none;left:var(--fx,28%);top:var(--fy,70%);width:clamp(94px,24.1%,236px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;box-shadow:inset 0 0 0 1px #e6ff9d9a,0 0 1.4rem #e6ff9d26;z-index:2}
+.fx-exhibit.is-ready .fx-ring{display:block}
+.fx-exhibit.is-ready .is-full .fx-ring{display:none}
+.fx-footer{display:grid;grid-template-columns:minmax(0,1fr) minmax(7rem,11rem);gap:1rem;align-items:start;margin-top:1rem}
+.fx-zoom-card{display:none}
+.fx-exhibit.is-ready .fx-zoom-card:not([hidden]){display:block}
+.fx-scope{width:100%;height:100%;object-fit:cover;transform:scale(2.6);transform-origin:var(--zx,50%) var(--zy,50%);display:block}
+.fx-zoom{aspect-ratio:1.4;overflow:hidden;border:1px solid var(--fx-frame);border-radius:.5rem}
+.fx-axis{display:flex;flex-wrap:wrap;gap:.5rem}
+.fx-axis label{display:grid;gap:.15rem;flex:1 1 8rem;min-width:0;font-size:.82rem}
+.fx-count{margin-left:auto;font-variant-numeric:tabular-nums}
+.fx-exhibit.is-complete .fx-count{color:#d5f6a4}
+.fx-exhibit .fx-tell{font-size:.93rem;color:#d9e9be}
+.fx-exhibit:not(.is-ready) .fx-footer{display:none}
+.fx-exhibit .fx-fallback ul{padding-left:1.2rem}
+@media(max-width:440px){.fx-footer{grid-template-columns:minmax(0,1fr) minmax(5rem,7rem);gap:.7rem}.fx-exhibit .fx-controls{margin:.85rem 0}.fx-exhibit button{font-size:.86rem}}
+@media(prefers-reduced-motion:reduce){.fx-exhibit *, .fx-exhibit *::before,.fx-exhibit *::after{animation:none!important;transition:none!important}}

@@ -1,3 +1,6 @@
+import {observation} from '../src/observation-lab.mjs';
+import {paperSlugs,drawPaper} from '../assets/paper-lab.mjs';
+import {objectStudySlugs} from '../src/object-studies.mjs';
 import {essayPath} from '../src/opening-essay.mjs';
 import {columnTopics} from '../src/field-columns.mjs';
 import assert from 'node:assert/strict';
@@ -57,14 +60,21 @@ for(const [p,s] of maps){
   assert.doesNotMatch(s,/data-study|data-scene|DIAGRAM \/ THREE STAGES|AI生成の展示イメージ|<figcaption>/);
   const group=catalog[slug][0];
   assert.ok(s.includes('href="'+(isEN?'/en':'')+'/collections/'+group+'/"'));
-  if(!['moss-terrarium','rc-crawling'].includes(slug)){
+  if(slug==='suminagashi'){
    assert.equal(count(s,/data-try-study/g),1);
-   const n=count(s,/data-try-choice=/g);
-   assert.ok(n>=2&&n<=4);
-   assert.equal(count(s,/data-try-panel=/g),n);
-   assert.match(s,/id="try-it"/);
-   if(slug==='suminagashi')for(const action of ['add','air','lift','reset'])assert.ok(s.includes('data-ink-'+action));
-  } else assert.doesNotMatch(s,/data-try-study/);
+   for(const action of ['add','air','lift','reset'])assert.ok(s.includes('data-ink-'+action));
+  }else{
+   assert.doesNotMatch(s,/data-try-study/,p+' still has the old generic experience');
+   const marker=slug==='moss-terrarium'?'data-room-after':slug==='rc-crawling'?'data-rc-study':slug==='fluorescent-minerals'?'data-fluor-exhibit':slug==='bismuth-crystals'?'data-bis-model':observation[slug]?'data-obs="'+slug+'"':paperSlugs.includes(slug)?'data-paper-lab':objectStudySlugs.includes(slug)?'data-hw-object="'+slug+'"':'data-textile-workbench="'+slug+'"';
+   assert.ok(s.includes(marker),p+' missing '+marker);
+   if(observation[slug])assert.match(s,/observation-lab\.[a-f0-9]+\.mjs/);
+   if(slug==='fluorescent-minerals'){
+    for(const action of ['locate','choice','x','y','scope'])assert.ok(s.includes('data-fluor-'+action));
+    for(const photo of ['fluor-macro-fluorite.webp','fluor-macro-fluorite-base.webp','fluor-macro-willemite.webp','fluor-macro-calcite.webp'])assert.ok(s.includes('/assets/'+photo));
+   }
+   if(slug==='bismuth-crystals')for(const action of ['field','handle','zoom','angle','tilt'])assert.ok(s.includes('data-bis-'+action));
+   if(fs.existsSync(path.join(root,'assets',slug+'-observation.webp')))assert.ok(s.includes('/assets/'+slug+'-observation.webp'));
+  }
   const intro=intros[slug][isEN?1:0];
   assert.ok(intro.length>28 && s.includes('<p class="exhibit-definition">'+esc(intro)+'</p>'),p+' lacks its definition');
   assert.doesNotMatch(s,/class="facts"|分の目安|min initial session|class="primary detail-cta"/);
@@ -149,6 +159,7 @@ for(const lang of ['', '/en']){
  assert.ok(essay.includes('class="essay-ending"')&&essay.includes('href="'+lang+'/#new-world"'));
  for(const id of ['attention','conversation','work'])assert.ok(essay.includes('id="'+id+'"'));
 }
+for(const slug of paperSlugs)assert.notEqual(drawPaper(slug,13,0),drawPaper(slug,87,0),slug+' paper state did not change');
 const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');assert.equal(count(xml,/<loc>/g),preview?0:maps.size);
 if(!preview){
  const txt=fs.readFileSync(path.join(root,'sitemap.txt'),'utf8').trim().split('\n');
