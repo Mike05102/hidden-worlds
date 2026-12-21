@@ -1,3 +1,5 @@
+import {newBySlug,newExhibits,nextExhibits} from './expansion.mjs';
+import {newExhibitLayout} from './expansion-layout.mjs';
 import {decisionTools,decisionSection} from './decision-tools.mjs';
 import {compareNotes,observations} from './photo-proof.mjs';
 import {atlasOpening,atlasSpread,chooseAtlas} from './exhibit-atlas.mjs';
@@ -44,13 +46,13 @@ const items=new Map([...custom,...additional].map(row=>[row[0],row]));
 const all=Object.keys(catalog);
 const studies=Object.assign({}, ...['study-crafts.json','study-objects.json'].map(file=>JSON.parse(fs.readFileSync(path.join(root,'src',file),'utf8'))));
 const pairOk=v=>Array.isArray(v)&&v.length===2&&v.every(x=>typeof x==='string'&&x.trim().length>0);
-for(const slug of all.filter(x=>!['bismuth-crystals','kintsugi','letterpress'].includes(x))){
+for(const slug of all.filter(x=>!newBySlug[x]&&!['bismuth-crystals','kintsugi','letterpress'].includes(x))){
  const o=observations[slug];if(!o||![o.title,o.result].every(pairOk)||o.tests.length<2||!o.tests.every(x=>[x.name,x.evidence].every(pairOk)))throw Error('Missing checked observation notes: '+slug);
 }
 const discovery=['moss-terrarium','rc-crawling','fluorescent-minerals','book-nook','motorcycle-gymkhana','bismuth-crystals'];
 const expansionSlugs=new Set(discovery.slice(1));
 const homeOrder=[...new Set([...discovery.filter(s=>all.includes(s)),...all])];
-if(items.size!==all.length||all.some(s=>!items.has(s)||notes[s]?.length!==4||!openings[s]?.length))throw Error('Editorial rows must cover every catalog slug exactly once');
+if(items.size!==all.length||all.some(s=>!items.has(s)||(!newBySlug[s]&&(notes[s]?.length!==4||!openings[s]?.length))))throw Error('Editorial rows must cover every catalog slug exactly once');
 if(gsc&&!/^[a-zA-Z0-9_-]+$/.test(gsc))throw Error('Invalid Google verification token');
 const affiliateConfigured=!preview&&affiliate.siteVerified===origin&&Object.values(affiliate.links).some(v=>Object.keys(v).length);
 const pages=new Map(), langs=['ja','en']; const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -58,11 +60,12 @@ const j=(a,l)=>a?.[l==='ja'?0:1]??''; const t=(l,a,b)=>l==='ja'?a:b;
 const url=(l,p='')=>(l==='en'?'/en/':'/')+p;
 const artExt=(slug,size)=>fs.existsSync(path.join(root,'assets',slug+'-'+size+'.webp'));
 const picture=(slug,l,cls='',eager=false)=>{
- const alt=slug==='hero'?t(l,'ガラスの瓶の中の苔と小さなシダを接写した展示イメージ','A close-up editorial image of moss and small ferns inside a glass jar'):j(items.get(slug)?.[1],l)+t(l,'の展示イメージ',' editorial illustration');
+ const fresh=newBySlug[slug];
+ const alt=fresh?j(fresh.photos[0].alt,l):slug==='hero'?t(l,'ガラスの瓶の中の苔と小さなシダを接写した展示イメージ','A close-up editorial image of moss and small ferns inside a glass jar'):j(items.get(slug)?.[1],l)+t(l,'の展示イメージ',' editorial illustration');
  const source=artExt(slug,'large')?slug:slug==='hero'?'moss-terrarium':slug;
  if(!artExt(source,'large'))return '<div class="art-missing" aria-hidden="true"><span>'+E(groups[catalog[slug]?.[0]||'nature'][5])+'</span></div>';
- const hero=source==='hero'; const widths=hero?[640,1280]:discovery.includes(source)&&source!=='moss-terrarium'?[360,960]:[360,720];
- return '<img class="'+cls+'" src="/assets/'+source+'-large.webp" srcset="/assets/'+source+'-small.webp '+widths[0]+'w, /assets/'+source+'-large.webp '+widths[1]+'w" sizes="'+(hero?'(max-width: 750px) 100vw, 80vw':cls==='detail-image'?'(max-width: 750px) 100vw, 50vw':'(max-width: 650px) 94vw, (max-width: 960px) 48vw, 32vw')+'" alt="'+E(alt)+'" width="'+widths[1]+'" height="'+Math.round(widths[1]*2/3)+'" '+(eager?'fetchpriority="high"':'loading="lazy" decoding="async"')+'>';
+ const hero=source==='hero'; const widths=fresh?[fresh.photos[0].thumbWidth||480,fresh.photos[0].width]:hero?[640,1280]:discovery.includes(source)&&source!=='moss-terrarium'?[360,960]:[360,720];
+ return '<img class="'+cls+'" src="/assets/'+source+'-large.webp" srcset="/assets/'+source+'-small.webp '+widths[0]+'w, /assets/'+source+'-large.webp '+widths[1]+'w" sizes="'+(hero?'(max-width: 750px) 100vw, 80vw':cls==='detail-image'?'(max-width: 750px) 100vw, 50vw':'(max-width: 650px) 94vw, (max-width: 960px) 48vw, 32vw')+'" alt="'+E(alt)+'" width="'+widths[1]+'" height="'+(fresh?fresh.photos[0].height:Math.round(widths[1]*2/3))+'" '+(eager?'fetchpriority="high"':'loading="lazy" decoding="async"')+'>';
 };
 const aliases={"moss-terrarium":"こけ 苔 モス テラリウム moss jar","kokedama":"こけ 苔 コケ玉 moss ball","cyanotype":"サイアノタイプ 青写真 せいしゃしん 日光写真 cyanotype sun print blueprint","suminagashi":"すみながし 墨ながし 墨流し ink marbling","sashiko":"さしこ 刺しこ 刺子","kintsugi":"きんつぎ 金つぎ 金継","temari":"てまり 手毬","letterpress":"かっぱん 活版","nalbinding":"ノールビンディング ノールバインディング ナルビンディング nalbinding","loom-weaving":"ており 手織り","book-nook":"ブックヌック 本棚ジオラマ book nook","rc-crawling":"RC ラジコン ロッククローラー crawler","fluorescent-minerals":"蛍光鉱物 蛍光石 ultraviolet fluorescent mineral","motorcycle-gymkhana":"二輪 ジムカーナ バイク motorcycle gymkhana","bismuth-crystals":"ビスマス 虹色 階段結晶 bismuth hopper crystal"};
 const groupColor=s=>groups[catalog[s][0]][4];
@@ -80,7 +83,7 @@ function shell(l,p,title,desc,body,{image='hero',noindex=false,schema=null,lab=n
 }
 function card(l,s,i){
  const row=items.get(s), [g,level]=catalog[s]; const title=E(j(row[1],l));
- return '<article class="card" style="--room:'+groupColor(s)+'" data-card data-category="'+g+'" data-level="'+level+'" data-search="'+E(row[1].join(' ')+' '+row[2].join(' ')+' '+row[4].flat().join(' ')+' '+groups[g].slice(0,2).join(' ')+' '+(aliases[s]||''))+'"><a href="'+itemUrl(l,s)+'" class="card-link"><div class="card-media">'+picture(s,l)+'<span class="accession">N° '+String(i+1).padStart(2,'0')+'</span></div><div class="card-copy"><div class="catalog-meta"><span>'+tag(s,l)+'</span></div><h3>'+title+'</h3><p>'+E(j(row[2],l))+'</p><span class="read">'+t(l,'展示を見る','View exhibit')+' <span aria-hidden="true">↗</span></span></div></a></article>';
+ return '<article class="card" style="--room:'+groupColor(s)+'" data-card'+(newBySlug[s]?' data-fresh':'')+' data-category="'+g+'" data-level="'+level+'" data-search="'+E(row[1].join(' ')+' '+row[2].join(' ')+' '+row[4].flat().join(' ')+' '+groups[g].slice(0,2).join(' ')+' '+(aliases[s]||''))+'"><a href="'+itemUrl(l,s)+'" class="card-link"><div class="card-media">'+picture(s,l)+'<span class="accession">N° '+String(i+1).padStart(2,'0')+'</span></div><div class="card-copy"><div class="catalog-meta"><span>'+tag(s,l)+'</span></div><h3>'+title+'</h3><p>'+E(j(row[2],l))+'</p><span class="read">'+t(l,'展示を見る','View exhibit')+' <span aria-hidden="true">↗</span></span></div></a></article>';
 }
 function guideLinks(l){
  return '<nav class="guide-links" aria-label="'+t(l,'分野別の趣味ガイド','Hobby guides by subject')+'">'+Object.keys(guideData).map(k=>'<a href="'+guideUrl(l,k)+'">'+E(j(guideData[k].title,l))+'</a>').join('')+'</nav>';
@@ -136,7 +139,7 @@ function essayPage(l){
  return shell(l,essayPath,title+' | HIDDEN WORLDS',desc,body,{image:'book-nook',schema});
 }
 function home(l){
- const tags=Object.entries(groups).map(([k,a])=>'<button type="button" class="chip" data-filter="'+k+'" aria-pressed="false"><span aria-hidden="true">'+a[5]+'</span> '+E(j(a,l))+'</button>').join('');
+ const tags=(newExhibits.length?'<button type="button" class="chip" data-filter="new" aria-pressed="false">'+t(l,'新着 '+newExhibits.length,'New · '+newExhibits.length)+'</button>':'')+Object.entries(groups).map(([k,a])=>'<button type="button" class="chip" data-filter="'+k+'" aria-pressed="false"><span aria-hidden="true">'+a[5]+'</span> '+E(j(a,l))+'</button>').join('');
  return shell(l,'',homeTitle(l),descr(l),'<section class="hero"><div class="hero-media">'+picture('hero',l,'hero-photo',true)+'</div><div class="hero-content"><div class="hero-kicker"><span></span> FIELD GUIDE FOR THE CURIOUS <span>01</span></div><h1>'+t(l,'まだ知らない趣味が、<br>待っている。','There are worlds<br>you haven’t tried.')+'</h1><p>'+t(l,'自分でつくったものを飾る。誰かに見せる。<br>いつもの暮らしに、小さな楽しみをひとつ。','Make something to live with. Make something to share.<br>Find a small pleasure that fits your everyday life.')+'</p><a class="primary" href="#index">'+t(l,all.length+'の展示を巡る','Explore '+all.length+' exhibits')+' <span aria-hidden="true">↗</span></a></div><div class="hero-caption"><span>FIG. 01</span>'+t(l,'ガラスの中の苔の風景','A world under glass')+'</div></section><div class="museum-strip"><span><strong>'+all.length+'</strong> '+t(l,'の展示','EXHIBITS')+'</span><span><strong>'+String(Object.keys(groups).length).padStart(2,'0')+'</strong> '+t(l,'の展示室','COLLECTIONS')+'</span><span><strong>JA / EN</strong> '+t(l,'日英で読める','BILINGUAL')+'</span></div>'+homeEssay(l)+'<section class="section index" id="index" aria-labelledby="directory"><div class="section-heading"><span class="eyebrow">01 / THE COLLECTION</span><h2 id="directory">'+t(l,all.length+'の趣味を巡る','The collection of '+all.length)+'</h2><p>'+t(l,'岩場を四駆で登る。暗闇で石が光る。棚の隙間に街をつくる。知らなかった世界から、ひとつ選んでみてください。','Crawl a tiny truck up a rock, see a mineral glow, or build a street between two books. Pick a world you haven’t tried.')+'</p></div>'+guideLinks(l)+'<div class="filter-box" data-controls hidden><label for="find" class="sr">'+t(l,'趣味を検索','Search hobbies')+'</label><div class="find-box"><span aria-hidden="true">⌕</span><input id="find" type="search" placeholder="'+t(l,'苔、刺し子、青写真…','Moss, weaving, cyanotype…')+'"></div><div class="filters"><button type="button" class="chip" data-filter="all" aria-pressed="true">'+t(l,'すべて','All')+'</button>'+tags+'<button type="button" class="chip easy" id="easy" aria-pressed="false">'+t(l,'気軽に始める','Easy first projects')+'</button></div><p id="results" aria-live="polite"></p></div><div class="grid" id="grid">'+homeOrder.map(s=>card(l,s,all.indexOf(s))).join('')+'</div><p id="empty" hidden>'+t(l,'該当する展示がありません。別の言葉で検索してみてください。','No matches. Try a different search or clear your filters.')+'</p></section><section class="section closing"><span class="eyebrow">THE FIRST PROJECT</span><h2>'+t(l,'最初の作品は、ひとつでいい。','One small project is enough.')+'</h2><p>'+t(l,'買うものを増やす前に、どんな作業が楽しいかを知る。','Find out which part feels good before you buy more gear.')+'</p><a href="'+url(l,'start/')+'" class="text-link">'+t(l,'3つの入り口を比較する','Compare three easy starts')+' ↗</a></section>');
 }
 function productList(l,s,row){
@@ -173,8 +176,19 @@ function variations(l,s,r){
  return '<section id="styles"><span class="eyebrow">02 / THE VARIATIONS</span><h2>'+t(l,'どんな種類がある？','Ways to explore it')+'</h2><ul class="variants count-'+variants.length+'">'+variants.map(v=>'<li'+(v.image?'':' class="variant-text"')+'>'+v.image+'<span>'+E(v.name)+'</span></li>').join('')+'</ul></section>';
 }
 function detail(l,s){
- const r=items.get(s), [g]=catalog[s], name=j(r[1],l), desc=j(r[2],l), ttl=(searchTitles[s]||seo[s]?j(searchTitles[s]||seo[s],l):name+t(l,'の魅力と始め方',': A Beginner’s Guide'))+' | HIDDEN WORLDS';
+ const r=items.get(s), [g]=catalog[s], name=j(r[1],l), desc=newBySlug[s]?j(r[2],l)+' '+j(newBySlug[s].watch,l):j(r[2],l), ttl=(searchTitles[s]||seo[s]?j(searchTitles[s]||seo[s],l):name+t(l,'の魅力と始め方',': A Beginner’s Guide'))+' | HIDDEN WORLDS';
  const p='hobbies/'+s+'/', ordinal=String(all.indexOf(s)+1).padStart(2,'0');
+ const fresh=newBySlug[s];
+ if(fresh){
+  const group=groups[g],guide=guideUrl(l,g),home=url(l),canonical=origin+url(l,p);
+  const near=nextExhibits(s,all.filter(x=>catalog[x][0]===g),x=>items.has(x));
+  const links=near.map(x=>'<li><a href="'+itemUrl(l,x)+'">'+E(j(items.get(x)[1],l))+'</a></li>').join('');
+  for(const p of fresh.photos)if(!fs.existsSync(path.join(root,'assets',p.file)))throw Error('Missing new exhibit photo '+p.file);
+  if(!artExt(s,'large')||!artExt(s,'small'))throw Error('Missing new card artwork '+s);
+  const body=newExhibitLayout(l,fresh,{ordinal,group,guide,home,item:itemUrl(l,s),labGear:productList(l,s,r),allRelated:'<section class="section extension-related"><span class="eyebrow">KEEP EXPLORING</span><h2>'+t(l,'この展示室から、もうひとつ','Another world in this collection')+'</h2><ul>'+links+'</ul></section>'});
+  const schema={'@context':'https://schema.org','@graph':[{'@type':'Article',headline:ttl,description:desc,image:fresh.photos.map(x=>origin+'/assets/'+x.file),inLanguage:l,mainEntityOfPage:canonical,author:{'@type':'Organization',name:'HIDDEN WORLDS'}},{'@type':'BreadcrumbList',itemListElement:[[t(l,'趣味図鑑','Collection'),home],[j(group,l),guide],[name,itemUrl(l,s)]].map(([name,href],i)=>({'@type':'ListItem',position:i+1,name,item:origin+href}))}]};
+  return shell(l,p,ttl,desc,body,{image:s,schema});
+ }
  const related=all.filter(x=>x!==s&&catalog[x][0]===g).slice(0,3);
  const row=chooseAtlas(s,k=>fs.existsSync(path.join(root,'assets',k+'.webp')));if(!row)throw Error('Missing photo-led sequence: '+s);
  const room=s==='moss-terrarium'?mossRoomSection(l,(id,state)=>fs.existsSync(path.join(root,'assets','moss-room-'+id+'-'+state+'.webp'))):'';

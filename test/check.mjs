@@ -1,3 +1,4 @@
+import {newBySlug,newExhibits} from '../src/expansion.mjs';
 import {observations} from '../src/photo-proof.mjs';
 import {atlasPlates,chooseAtlas} from '../src/exhibit-atlas.mjs';
 import {essayPath} from '../src/opening-essay.mjs';
@@ -20,8 +21,8 @@ function walk(dir){
 }
 walk(root);
 assert.equal(maps.size,Object.keys(catalog).length*2+8+Object.keys(guideData).length*2+Object.values(columnTopics).reduce((n,x)=>n+Object.keys(x.articles).length*2,0));
-assert.equal(Object.keys(intros).length,Object.keys(catalog).length);
-assert.equal(Object.keys(benefits).length,Object.keys(catalog).length);
+assert.equal(Object.keys(intros).length+newExhibits.length,Object.keys(catalog).length);
+assert.equal(Object.keys(benefits).length+newExhibits.length,Object.keys(catalog).length);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 const canonical=new Map(), titles=new Set, alt=(s,l)=>s.match(new RegExp('hreflang="'+l+'" href="([^"]+)"'))?.[1];
 for(const [p,s] of maps){
@@ -56,6 +57,14 @@ for(const [p,s] of maps){
    for(const end of [0,100])assert.ok(s.includes('data-room-end="'+end+'"'));
   }
   const slug=p.split('/').at(-2), gallery=featured.includes(slug), selected=allRows.get(slug)[4];
+  if(newBySlug[slug]){
+   const e=newBySlug[slug];
+   assert.ok(s.includes('data-atlas-opening="'+slug+'"'));
+   assert.ok(s.includes('id="try-it"')&&s.includes('id="gear"')&&s.includes('extension-credits'));
+   for(const a of e.photos){assert.ok(s.includes('/assets/'+a.file));assert.ok(s.includes(a.license));assert.ok(fs.statSync(path.join(root,'assets',a.file)).size<525000);}
+   assert.ok(s.includes('href="'+(isEN?'/en':'')+'/collections/'+e.group+'/"'));
+   assert.equal(count(s,/<ol class="steps">/g),1); continue;
+  }
   assert.doesNotMatch(s,/data-study|data-scene|DIAGRAM \/ THREE STAGES|AI生成の展示イメージ|<figcaption>/);
   const group=catalog[slug][0];
   assert.ok(s.includes('href="'+(isEN?'/en':'')+'/collections/'+group+'/"'));
@@ -143,8 +152,8 @@ for(const lang of ['','en/']){
   for(const [slug, [g]] of Object.entries(catalog))if(g===group)assert.ok(archive.includes('href="/'+lang+'hobbies/'+slug+'/"'));
  }
 }
-assert.deepEqual(Object.keys(atlasPlates).sort(),Object.keys(catalog).sort(),'All exhibits need art direction');
-assert.deepEqual(Object.keys(columnTopics).sort(),Object.keys(catalog).sort(),'All exhibit topics must have columns');
+assert.deepEqual(Object.keys(atlasPlates).sort(),Object.keys(catalog).filter(x=>!newBySlug[x]).sort(),'All original exhibits need art direction');
+assert.deepEqual(Object.keys(columnTopics).sort(),Object.keys(catalog).filter(x=>!newBySlug[x]).sort(),'All original exhibit topics must have columns');
 for(const [subject,meta] of Object.entries(columnTopics)){
  assert.equal(Object.keys(meta.articles).length,3,subject+' needs three distinct guides');
  for(const [key,d] of Object.entries(meta.articles)){
@@ -183,7 +192,7 @@ if(!preview){
  assert.deepEqual(new Set(txt),new Set(canonical.values()));
 }else assert.ok(!fs.existsSync(path.join(root,'sitemap.txt')));
 if(!preview)for(const can of canonical.values())assert.ok(xml.includes('<loc>'+can+'</loc>'));
-for(const name of ['hero',...Object.keys(catalog)])for(const size of ['small','large'])assert.ok(fs.statSync(path.join(root,'assets',name+'-'+size+'.webp')).size<275000);
+for(const name of ['hero',...Object.keys(catalog)])for(const size of ['small','large'])assert.ok(fs.statSync(path.join(root,'assets',name+'-'+size+'.webp')).size<(newBySlug[name]?(size==='small'?76000:525000):275000));
 
 for(const file of ['style.css','site.js']){
  const ext=path.extname(file), bytes=fs.readFileSync(path.join('assets',file));

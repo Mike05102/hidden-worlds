@@ -32,11 +32,11 @@ export function chooseAtlas(slug,has){
  if(plates.length<2)return null;
  return {...row,plates};
 }
-export function atlasOpening(lang,{row, name, definition, ordinal, family, group, origin, trail, action, subject}){
+export function atlasOpening(lang,{row, name, definition, ordinal, family, group, origin, trail, action, subject, portrait=false}){
  const hero=row.plates[0];
  const text='<div class="atlas-lead-text"><p class="atlas-series">HIDDEN WORLDS <span aria-hidden="true">/</span> '+E(family)+'</p><h1>'+E(name)+'</h1><p class="atlas-invitation">'+J(lang,row.intro)+'</p></div>';
  const shot='<div class="atlas-lead-shot">'+link(hero,lang,'(max-width: 680px) 100vw, 70vw',true)+'<span class="atlas-shot-index" aria-hidden="true">'+E(ordinal)+'</span></div>';
- return '<section class="section exhibit-opening exhibit-'+E(group)+'" data-atlas-opening="'+E(subject)+'"><nav class="crumb atlas-trail" aria-label="'+l(lang,'パンくず','Breadcrumb')+'"><a href="'+origin+'#index">'+l(lang,'趣味図鑑','Collection')+'</a><span aria-hidden="true"> / </span><a href="'+trail[0]+'">'+E(trail[1])+'</a></nav><div class="atlas-lead">'+shot+text+'</div><div class="atlas-before"><div><p class="atlas-deck">'+J(lang,row.deck)+'</p><p class="exhibit-definition">'+E(definition)+'</p></div>'+action+'</div></section>';
+ return '<section class="section exhibit-opening exhibit-'+E(group)+(portrait?' exhibit-portrait':'')+'" data-atlas-opening="'+E(subject)+'"><nav class="crumb atlas-trail" aria-label="'+l(lang,'パンくず','Breadcrumb')+'"><a href="'+origin+'#index">'+l(lang,'趣味図鑑','Collection')+'</a><span aria-hidden="true"> / </span><a href="'+trail[0]+'">'+E(trail[1])+'</a></nav><div class="atlas-lead">'+shot+text+'</div><div class="atlas-before"><div><p class="atlas-deck">'+J(lang,row.deck)+'</p>'+(definition?'<p class="exhibit-definition">'+E(definition)+'</p>':'')+'</div>'+action+'</div></section>';
 }
 export function atlasSpread(lang,row,{anchor=false,compact=false}={}){
  const photos=row.plates.slice(1);

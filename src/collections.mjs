@@ -1,3 +1,4 @@
+import {newExhibits,checkExpansion} from './expansion.mjs';
 export const groups={
  nature:["自然を手のひらに","Nature in miniature","苔や葉を、眺めるだけでは終わらせない。","Bring the forest down to tabletop size.","#546747","◉"],
  paper:["紙と光の実験室","Paper & light","光、水、刃。白紙から始まる実験。","Light, water and a blade. Experiments on a blank sheet.","#476184","✳"],
@@ -63,3 +64,6 @@ export const custom=[
 ["pinhole-camera",["ピンホールカメラ","Pinhole Cameras"],["レンズなし。小さな穴一つで、机の上に外の景色が映る。","No lens: a single tiny hole brings the view outside into a box."],["暗い箱の穴を通った光が逆さの像を作るカメラ・オブスクラの原理を使います。撮影用キットではその像を感光材に記録できます。","A pinhole uses the camera-obscura principle: light passing into a dark box forms an inverted image. A photographic kit can record it."],[["投影を観察する箱","Projection box"],["撮影するピンホール","Photographic pinhole"]],[["遮光した箱の片面に小さな穴を設け、反対側に半透明紙を置く。","Make a small hole on one side of a light-tight box and put translucent material opposite."],["箱を明るい建物の方へ向け、像の上下を確認する。","Point at a bright building and check which way up the image appears."],["次は市販キットを使い、露出時間を一回ずつ記録する。","For photographs, try a kit and record each exposure time."]],[["ピンホールカメラ 工作キット","Pinhole camera kit"],["トレーシングペーパー 工作","Tracing paper for models"]],["太陽へ向けて穴をのぞかない。","Never look at the Sun through the hole."]],
 ["tangram-design",["タングラム造形","Tangram Design"],["正方形の七つの断片が、鳥にも帆船にもなる。","Seven pieces of a square become a bird, a sailboat, or something nobody has named."],["中国に由来するシルエットパズルです。解くだけでなく、他の人が解ける輪郭を設計するのも遊び方です。","This silhouette puzzle originated in China. Creating a shape that others can reconstruct is a different challenge from solving one."],[["シルエット問題","Silhouette puzzle"],["オリジナル輪郭の作図","Original silhouette design"]],[["七枚のセットを用意し、説明書の正方形を一度組む。","Make the square once with all seven pieces."],["重ねずに鳥の形を作り、外周を紙に写す。","Make a bird without overlaps and trace its outline."],["別の人に輪郭を渡し、難しすぎる箇所だけ手がかりを残す。","Give the outline to someone else and leave one clue for the hardest spot."]],[["木製 タングラム 7ピース","Wooden seven-piece tangram"],["工作 方眼紙","Grid paper"]]]
 ];
+
+checkExpansion(groups,Object.keys(catalog));
+for(const r of newExhibits){catalog[r.slug]=[r.group,r.difficulty,0];custom.push([r.slug,r.name,r.intro,r.story,r.variants,r.steps,r.gear,r.safety||null]);}

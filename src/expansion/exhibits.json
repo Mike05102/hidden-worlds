@@ -1,0 +1,5562 @@
+[
+ {
+  "slug": "alpine-plant-growing",
+  "group": "nature",
+  "name": [
+   "高山植物の小鉢栽培",
+   "Alpine Plant Growing"
+  ],
+  "intro": [
+   "風が通る小さな鉢で、ごく低い花の一輪を待つ。",
+   "Wait for a low bloom in a small, airy pot."
+  ],
+  "story": [
+   "低い草姿は、上からより鉢と同じ高さでよく分かります。高山植物すべてを同じ条件で育てられるわけではないので、最初は地域の夏に合う栽培苗を店に相談します。",
+   "Low growth is easier to appreciate at pot height. Alpine plants do not all want the same conditions; ask a nursery for one cultivated species suited to your local summer."
+  ],
+  "variants": [
+   [
+    "一種を育てる",
+    "Single-species pot"
+   ],
+   [
+    "石のある小鉢",
+    "Rocky trough composition"
+   ]
+  ],
+  "steps": [
+   [
+    "栽培苗の名前と地域での夏越しを店で確認する。",
+    "Ask about a labeled nursery plant and local summer care."
+   ],
+   [
+    "鉢に水をやり表面の水の動きを観察。",
+    "Water the pot and watch how it drains."
+   ],
+   [
+    "花や葉を同じ高さから週に一枚撮る。",
+    "Take one weekly photo at the height of the leaves."
+   ]
+  ],
+  "gear": [
+   [
+    "高山植物 栽培苗 鉢 用土",
+    "Named nursery alpine and suitable potting medium"
+   ]
+  ],
+  "watch": [
+   "花が葉の上に立つか、葉のすき間に隠れるかを鉢の高さから見比べる。",
+   "At pot height, check whether a bloom rises above the leaves or stays tucked between them."
+  ],
+  "difficulty": 3,
+  "photos": [
+   {
+    "file": "alpine-plant-growing-large.webp",
+    "alt": [
+     "シーニゲ・プラッテ高山植物園の植栽と岩の景観",
+     "Rocky plantings at the Schynige Platte Alpine Garden"
+    ],
+    "author": "Chris j wood",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=36029969",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Schynige_Platte_Alpine_Garden_04.jpg",
+    "width": 1600,
+    "height": 1047,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "alpine-plant-growing-close.webp",
+    "alt": [
+     "高山植物園で育つプッシーパウズの花の作例",
+     "Flowers of a pussypaws plant growing in an alpine garden"
+    ],
+    "author": "Jane S. Richardson (talk · contribs)",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=15852196",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Pussypaws_Cistanthe_umbellata_alpine_garden.jpg",
+    "width": 1560,
+    "height": 1040,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "birdwatching",
+  "group": "nature",
+  "name": [
+   "バードウォッチング",
+   "Birdwatching"
+  ],
+  "intro": [
+   "いつもの公園でも、杭の先と水辺を見比べるだけで別の景色になる。",
+   "The same park changes when you watch a fence post and the water’s edge."
+  ],
+  "story": [
+   "知っている名前より、どこに止まって何をしたかを先に見ると、初めてでも記録が残ります。双眼鏡を使う前に肉眼で位置をつかみます。",
+   "You can make a useful note before knowing a bird’s name: where it perched and what it did. Locate it with your eyes before raising binoculars."
+  ],
+  "variants": [
+   [
+    "公園観察",
+    "Park watching"
+   ],
+   [
+    "水辺観察",
+    "Waterside watching"
+   ]
+  ],
+  "steps": [
+   [
+    "立ち入り可能な道から、見通しのよい場所を選ぶ。",
+    "Pick a clear view from a permitted path."
+   ],
+   [
+    "肉眼で場所を覚えてから双眼鏡を向ける。",
+    "Fix the location before raising binoculars."
+   ],
+   [
+    "同じ鳥の移動や採餌を短くメモ。",
+    "Note movements and feeding briefly."
+   ]
+  ],
+  "gear": [
+   [
+    "バードウォッチング 双眼鏡 見口",
+    "Binoculars for birdwatching"
+   ]
+  ],
+  "watch": [
+   "一分だけ同じ鳥を追い、止まる高さが変わるかを見る。巣には近づかない。",
+   "Watch one bird for a minute to see whether it changes perch height. Keep away from nests."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "birdwatching-large.webp",
+    "alt": [
+     "インドで野鳥を観察する人の記録写真",
+     "Birdwatching in India"
+    ],
+    "author": "PJeganathan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=38297319",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Birdwatching_India_07.JPG",
+    "width": 1600,
+    "height": 1060,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "birdwatching-close.webp",
+    "alt": [
+     "野鳥を記録するため双眼鏡と撮影機材を使う観察者",
+     "A birdwatcher using binoculars with a camera to document birds"
+    ],
+    "author": "PJeganathan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=179205954",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Birdwatcher_digibinning_to_take_bird_photos_JEG1105.jpg",
+    "width": 1600,
+    "height": 1060,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "bonsai",
+  "group": "nature",
+  "name": [
+   "盆栽",
+   "Bonsai"
+  ],
+  "intro": [
+   "鉢の上に、一本の老木を眺める時間をつくる。",
+   "Give yourself a place to look at one tree in a pot."
+  ],
+  "story": [
+   "小さな木をただ買うのとは違い、根元から最初の枝へ続く線を見つけると、同じ鉢でも正面を選ぶ理由ができます。最初の週は剪定せず、朝の一枚を残すだけでも十分です。",
+   "Find a line from the roots to the first branch and you have a reason to choose a front for the pot. Spend the first week watching rather than pruning; a photo each morning is enough."
+  ],
+  "variants": [
+   [
+    "常緑樹",
+    "Pine and other evergreens"
+   ],
+   [
+    "落葉樹",
+    "Seasonal deciduous trees"
+   ]
+  ],
+  "steps": [
+   [
+    "置ける場所の日照を確かめ、樹種の分かる入門鉢を選ぶ。",
+    "Assess your light and choose a labeled starter tree."
+   ],
+   [
+    "写真を正面と横から撮り、幹の線を見比べる。",
+    "Photograph the front and side and compare the trunk lines."
+   ],
+   [
+    "水やりは樹種の案内に従い、剪定は教室で相談する。",
+    "Follow species-specific care and consult an instructor before pruning."
+   ]
+  ],
+  "gear": [
+   [
+    "盆栽 苗 樹種 管理説明付き",
+    "Starter bonsai with care instructions"
+   ]
+  ],
+  "watch": [
+   "鉢を回して、幹の根元と最初の枝が両方読める角度を探す。",
+   "Turn the pot and find a view that shows both the base and first branch."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "bonsai-large.webp",
+    "alt": [
+     "掛け軸と添え植物を組み合わせた、ニレの盆栽展示",
+     "An elm bonsai displayed with an accent plant and a hanging scroll"
+    ],
+    "author": "Sage Ross",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=7326851",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Bonsai_display_with_Seiju_elm%2C_miniature_hosta_and_hanging_scroll%2C_12_July_2009.jpg",
+    "width": 1600,
+    "height": 1280,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "bonsai-close.webp",
+    "alt": [
+     "鉢仕立てのヒノキの盆栽",
+     "A hinoki cypress displayed as a potted bonsai"
+    ],
+    "author": "Jeffrey O. Gustafson",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=2680262",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chamaecyparis_Obtusa_bonsai.JPG",
+    "width": 1600,
+    "height": 2133,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "cloud-spotting",
+  "group": "nature",
+  "name": [
+   "雲見・雲の観察",
+   "Cloud Spotting"
+  ],
+  "intro": [
+   "窓の外の空を、五分ごとに形の変わる一枚の絵として見る。",
+   "Watch the sky outside your window change like a picture redrawn every few minutes."
+  ],
+  "story": [
+   "雲の名前を急ぐより、同じ屋根の上で大きな塊がどう動くかを見ます。二枚だけ撮ると、流れと形の変化を分けて観察できます。",
+   "Instead of rushing to name a cloud, use the same roofline to see how a mass moves. Two photos help separate motion from a changing outline."
+  ],
+  "variants": [
+   [
+    "積雲の輪郭",
+    "Cumulus outlines"
+   ],
+   [
+    "高い筋状の雲",
+    "High streaks"
+   ]
+  ],
+  "steps": [
+   [
+    "窓や安全な場所から固定の目印を選ぶ。",
+    "Choose a fixed landmark from a window or safe location."
+   ],
+   [
+    "太陽を見ず、同じ構図で数分空けて二枚撮る。",
+    "Avoid looking at the sun; photograph twice from the same view a few minutes apart."
+   ],
+   [
+    "輪郭と屋根からの位置を記す。",
+    "Note the outline and position relative to the roof."
+   ]
+  ],
+  "gear": [
+   [
+    "雲観察 図鑑 フィールドノート",
+    "Cloud guide and field notebook"
+   ]
+  ],
+  "watch": [
+   "かたまり全体が流れたのか、端だけ形が変わったのかを屋根を基準に読む。",
+   "Use the roofline to tell a moving cloud from one whose edge flattened."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "cloud-spotting-large.webp",
+    "alt": [
+     "黄色い草原の上に積雲が浮かぶ空",
+     "Cumulus clouds above a yellow prairie"
+    ],
+    "author": "Wing-Chi Poon, colors adjusted by Kjetil r",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=3204043",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Cumulus_Clouds_over_Yellow_Prairie2.jpg",
+    "width": 1600,
+    "height": 1062,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "cloud-spotting-close.webp",
+    "alt": [
+     "高い位置から見た積雲と地面にできた影",
+     "Cumulus clouds and the shadows they cast on the land below"
+    ],
+    "author": "Rollcloud",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=112630364",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Cumulus_cloud_shadows_1.jpg",
+    "width": 1600,
+    "height": 1161,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "ikebana",
+  "group": "nature",
+  "name": [
+   "いけばな",
+   "Ikebana"
+  ],
+  "intro": [
+   "花束を一輪ずつ見直すと、飾りの余白まで好きになれる。",
+   "Pull a bouquet apart and discover how much you like the space around one stem."
+  ],
+  "story": [
+   "一枝を長く、一本を短くすると、花を足さない場所にも視線が流れます。まずは家の花器一つで、花屋の購入花を二、三本だけ使います。",
+   "A longer branch and a shorter one can draw attention into empty space. Start with an existing vase and two or three florist stems."
+  ],
+  "variants": [
+   [
+    "花器に投げ入れる",
+    "Vase arrangements"
+   ],
+   [
+    "浅い器の構成",
+    "Shallow-vessel compositions"
+   ]
+  ],
+  "steps": [
+   [
+    "枝が安定する手持ちの花器を選ぶ。",
+    "Choose a vase that supports your stems securely."
+   ],
+   [
+    "長い一枝と短い花を挿し、正面と横で見比べる。",
+    "Place a long stem and short flower, then compare front and side."
+   ],
+   [
+    "一輪外し、目線がどこへ動くか確かめる。",
+    "Remove one bloom and see where your attention goes."
+   ]
+  ],
+  "gear": [
+   [
+    "生け花 花器 安定 花ばさみ",
+    "Stable vase and floral scissors"
+   ]
+  ],
+  "watch": [
+   "花を一輪外したとき、残った線が分かりやすくなる場所を探す。",
+   "Remove one stem and find where the line of the remaining stems gets clearer."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "ikebana-large.webp",
+    "alt": [
+     "花器と枝葉を使った中村芳子のいけばな展示例",
+     "A displayed ikebana arrangement by Yoshiko Nakamura"
+    ],
+    "author": "Joe Mabel",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=3942091",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ikebana_-_Yoshiko_Nakamura_01B.jpg",
+    "width": 1600,
+    "height": 2056,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "ikebana-close.webp",
+    "alt": [
+     "目黒雅叙園のいけばな展で器に生けた作品",
+     "A vessel arrangement displayed at the Meguro Gajoen ikebana exhibition"
+    ],
+    "author": "Gryffindor",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=92937883",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Ikebana_exhibition_at_Meguro_Gajoen_2018_01.jpg",
+    "width": 1600,
+    "height": 1142,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "insect-macro-photography",
+  "group": "nature",
+  "name": [
+   "昆虫マクロ撮影",
+   "Insect Macro Photography"
+  ],
+  "intro": [
+   "葉の上の小さな影を、触角や翅が読める一枚に変える。",
+   "Turn a speck on a leaf into a picture that shows its antennae or wings."
+  ],
+  "story": [
+   "遠目では色だけだった昆虫も、目に焦点が合うと近くにいる感じが出ます。虫には触れず、カメラの高さから変えてみます。",
+   "An insect that looked like a dot of color gains presence when its eye is sharp. Start by changing camera height rather than touching the insect."
+  ],
+  "variants": [
+   [
+    "葉の高さで接写",
+    "Leaf-level macro"
+   ],
+   [
+    "翅や触角の細部",
+    "Wing and antenna details"
+   ]
+  ],
+  "steps": [
+   [
+    "公共の道から見える虫を、追い込まず待つ。",
+    "Watch an insect from a permitted path without cornering it."
+   ],
+   [
+    "寄らずにズームし、目付近にピントを合わせる。",
+    "Use zoom rather than crowding and focus near the eye."
+   ],
+   [
+    "背景が変わる高さからもう一枚撮る。",
+    "Take a second frame from a different height to change the background."
+   ]
+  ],
+  "gear": [
+   [
+    "スマホ マクロレンズ または 接写対応",
+    "Macro-capable camera or phone attachment"
+   ]
+  ],
+  "watch": [
+   "目に合ったピントと翅に合ったピントで、視線の行き先がどう違うか。",
+   "Compare whether your eye goes first to a sharp eye or a sharp wing."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "insect-macro-photography-large.webp",
+    "alt": [
+     "赤いトンボを大きく写したマクロ写真",
+     "Macro photograph of a red dragonfly"
+    ],
+    "author": "MarionSP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RED_DRAGONFLY.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/RED_DRAGONFLY.jpg",
+    "width": 1600,
+    "height": 1164,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "insect-macro-photography-close.webp",
+    "alt": [
+     "トンボに近い視点から撮った昆虫の接写",
+     "A dragonfly photographed from close range"
+    ],
+    "author": "Zakaria 1971",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macro_of_dragonfly.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Macro_of_dragonfly.jpg",
+    "width": 1494,
+    "height": 1965,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "kusamono",
+  "group": "nature",
+  "name": [
+   "草もの盆栽・クサモノ",
+   "Kusamono and accent plantings"
+  ],
+  "intro": [
+   "小さな鉢に、今の季節だけの草の姿を残す。",
+   "Keep one small pot of the season you are in."
+  ],
+  "story": [
+   "一本立つ草と横へ広がる葉を並べると、花がなくても小さな起伏が見えます。盆栽の添え草として楽しむ場合も、草ものだけを主役に置く場合もあります。",
+   "One upright stem beside a spreading leaf can make a landscape without flowers. These plantings can accompany bonsai or stand on their own."
+  ],
+  "variants": [
+   [
+    "草主体",
+    "Grass-led arrangements"
+   ],
+   [
+    "季節の花",
+    "Seasonal flowering compositions"
+   ]
+  ],
+  "steps": [
+   [
+    "同じ環境と水分を好む苗を園芸店で相談する。",
+    "Ask a nursery for plants with compatible light and moisture needs."
+   ],
+   [
+    "浅鉢に仮置きし、正面から茎の高低を比べる。",
+    "Dry-fit in a shallow pot and compare heights from the front."
+   ],
+   [
+    "植えた直後と翌週に同じ位置で撮る。",
+    "Photograph after planting and again from the same position next week."
+   ]
+  ],
+  "gear": [
+   [
+    "山野草 寄せ植え 浅鉢",
+    "Small shallow container for compatible plants"
+   ]
+  ],
+  "watch": [
+   "花ではなく、細い茎と低い葉のあいだに残った空間を見る。",
+   "Look past flowers to the open space between a tall stem and lower foliage."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "kusamono-large.webp",
+    "alt": [
+     "青い浅鉢にシダとイチゴを植えた草ものの正面",
+     "Front view of a fern and strawberry accent planting in a shallow blue pot"
+    ],
+    "author": "Sage Ross",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusamono_with_fern_and_strawberry,_side_view,_4_July_2009.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Kusamono_with_fern_and_strawberry%2C_side_view%2C_4_July_2009.jpg",
+    "width": 1600,
+    "height": 1279,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "kusamono-close.webp",
+    "alt": [
+     "小さな鉢から黄色い花が立ち上がる草もの",
+     "A yellow flower rises above a tiny kusamono pot"
+    ],
+    "author": "Inner Bushman",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusamono9.png",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kusamono9.png",
+    "width": 1600,
+    "height": 2133,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "landscape-nature-journaling",
+  "group": "nature",
+  "name": [
+   "風景ネイチャージャーナル",
+   "Landscape Nature Journaling"
+  ],
+  "intro": [
+   "同じベンチから見た景色を、一ページずつ季節の記録にする。",
+   "Make the view from one bench a page-by-page record of the seasons."
+  ],
+  "story": [
+   "正確な絵より、光が当たった場所と、その日に気づいた違いを残すノートです。写真と違い、何を見たかを日付の隣に書き込めます。",
+   "Record where the light fell and what looked different that day rather than aiming for a perfect drawing. Unlike a photo alone, the page gives each observation words and a date."
+  ],
+  "variants": [
+   [
+    "短時間の現地ノート",
+    "Short field pages"
+   ],
+   [
+    "同じ場所の定点記録",
+    "Repeat visits to one spot"
+   ]
+  ],
+  "steps": [
+   [
+    "見晴らしのよい公開場所で日付を書く。",
+    "Choose a public viewpoint and note the date."
+   ],
+   [
+    "空・手前・奥の三つを短い線で描く。",
+    "Sketch sky, foreground and distance with a few lines."
+   ],
+   [
+    "変化を一文残し、次も同じ場所から見る。",
+    "Write one change you see and return to the same viewpoint."
+   ]
+  ],
+  "gear": [
+   [
+    "フィールドノート スケッチ 鉛筆",
+    "Field sketchbook and pencil"
+   ]
+  ],
+  "watch": [
+   "同じ場所に戻り、前回の一文と今の影の長さを比べる。",
+   "Return and compare your previous line of notes with the shadows now."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "landscape-nature-journaling-large.webp",
+    "alt": [
+     "風景を描いたイタリアのスケッチブックのページ",
+     "An open sketchbook of Italian landscapes"
+    ],
+    "author": "Jervis McEntee",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sketchbook_of_Italian_Landscape_Subjects_MET_DP353142.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Sketchbook_of_Italian_Landscape_Subjects_MET_DP353142.jpg",
+    "width": 1600,
+    "height": 919,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "landscape-nature-journaling-close.webp",
+    "alt": [
+     "手前に木をおき、奥に景色をのぞかせたスケッチブックの絵",
+     "A sketchbook study with trees in the foreground and a landscape beyond"
+    ],
+    "author": "Francis William Edmonds",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_with_Foreground_Trees_(from_Sketchbook)_MET_246952.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Landscape_with_Foreground_Trees_%28from_Sketchbook%29_MET_246952.jpg",
+    "width": 1600,
+    "height": 1308,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "mushroom-photography",
+  "group": "nature",
+  "name": [
+   "キノコの写真観察",
+   "Mushroom Photography"
+  ],
+  "intro": [
+   "森の足元に傘が並ぶだけで、小さな林をもう一つ見つけたように見える。",
+   "A cluster of caps on the forest floor can look like a second tiny woodland."
+  ],
+  "story": [
+   "傘の上からと地面近くでは、輪郭も影も別物です。ここでは種類や食用を判断せず、触れずに撮る観察を楽しみます。",
+   "Cap shapes and shadows look different from above and near ground level. This is photography without touching, identifying, or tasting the fungi."
+  ],
+  "variants": [
+   [
+    "林床の引き写真",
+    "Forest-floor context"
+   ],
+   [
+    "傘と光の接写",
+    "Cap and light close-ups"
+   ]
+  ],
+  "steps": [
+   [
+    "許可された道から見えるものを探す。",
+    "Look for subjects visible from a permitted path."
+   ],
+   [
+    "地面を荒らさず、カメラだけ低くする。",
+    "Lower the camera without disturbing the ground."
+   ],
+   [
+    "傘の横と周囲の落ち葉を別々に入れて撮る。",
+    "Make one close frame and one that keeps the leaf litter in view."
+   ]
+  ],
+  "gear": [
+   [
+    "スマホ ミニ三脚 接写",
+    "Small phone tripod for close-ups"
+   ]
+  ],
+  "watch": [
+   "真上にはなかった傘の陰を、横から一箇所探す。",
+   "From the side, find one shadow under a cap that wasn’t visible from above."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "mushroom-photography-large.webp",
+    "alt": [
+     "森の地面に生えた複数のキノコを写した写真",
+     "Several mushrooms photographed on the forest floor"
+    ],
+    "author": "Olexandr Ostrovyi",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mushrooms_in_a_forest.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Mushrooms_in_a_forest.jpg",
+    "width": 1600,
+    "height": 2133,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "mushroom-photography-close.webp",
+    "alt": [
+     "落ち葉の間のキノコを横から見て傘のひだを写した写真",
+     "A side view of a mushroom showing its gills among fallen leaves"
+    ],
+    "author": "Mar Mkrtchyan",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_mushroom_with_visible_gills.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Wild_mushroom_with_visible_gills.jpg",
+    "width": 1600,
+    "height": 1127,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "orchid-display",
+  "group": "nature",
+  "name": [
+   "洋ランの飾り方",
+   "Orchid Display"
+  ],
+  "intro": [
+   "花の数より、花が空間を横切る線に目を向けてみる。",
+   "Look at the line flowers draw through the room, not just how many there are."
+  ],
+  "story": [
+   "一鉢を壁から少し離し、正面と横から見ると、花同士の隙間が変わります。展示の花を真似て曲げるより、今の花茎を活かす向きを探します。",
+   "Move one pot away from the wall and compare it front-on and sideways. The gaps between blooms change. Use the stem’s existing curve rather than trying to bend it into a show display."
+  ],
+  "variants": [
+   [
+    "鉢一つの展示",
+    "Single-pot display"
+   ],
+   [
+    "色をそろえた展示",
+    "Grouped colors"
+   ]
+  ],
+  "steps": [
+   [
+    "光の条件と育て方が明記された株を選ぶ。",
+    "Choose one plant with named care and light requirements."
+   ],
+   [
+    "花茎には触れず、鉢の向きだけ三通り比べる。",
+    "Rotate the pot to three positions without bending the stem."
+   ],
+   [
+    "花の重なりが少ないところで棚との余白を見る。",
+    "Choose where fewer blooms overlap and check clearance around them."
+   ]
+  ],
+  "gear": [
+   [
+    "胡蝶蘭 鉢植え 管理説明付き",
+    "Potted orchid with care instructions"
+   ]
+  ],
+  "watch": [
+   "後ろの花が一輪見えるまで鉢を回してみる。",
+   "Turn the pot until one formerly hidden bloom comes into view."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "orchid-display-large.webp",
+    "alt": [
+     "ニューヨーク植物園の温室にランが幾層にも並ぶ展示",
+     "Layers of orchids displayed beneath the glass roof at the New York Botanical Garden"
+    ],
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orchid_Show_at_NYBG_(70070).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Orchid_Show_at_NYBG_%2870070%29.jpg",
+    "width": 1600,
+    "height": 1200,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "orchid-display-close.webp",
+    "alt": [
+     "複数色の洋ランで仮面を形づくった展示",
+     "Orchid blooms in several colors arranged in the shape of a mask"
+    ],
+    "author": "ShakataGaNai",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_Pacific_Orchid_Expo_10.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/2010_Pacific_Orchid_Expo_10.jpg",
+    "width": 1600,
+    "height": 1063,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "rock-gardening",
+  "group": "nature",
+  "name": [
+   "ロックガーデン",
+   "Rock Gardening"
+  ],
+  "intro": [
+   "岩の向きだけで、庭に尾根と谷のような景色ができる。",
+   "Turn a few rocks and a yard begins to suggest a ridge and valley."
+  ],
+  "story": [
+   "土を覆うために石を置くのでなく、同じ向きの面を重ねると、硬いものと柔らかな草の違いが見どころになります。最初は一角だけ試せます。",
+   "Instead of scattering rocks across bare soil, align their visible faces and let the contrast between stone and foliage carry the scene. One corner is enough to try."
+  ],
+  "variants": [
+   [
+    "岩の斜面",
+    "Rock slope"
+   ],
+   [
+    "小石の帯",
+    "Gravel ribbons"
+   ]
+  ],
+  "steps": [
+   [
+    "水のたまりにくい場所の光と排水を観察する。",
+    "Check light and drainage in one small area."
+   ],
+   [
+    "安全に持てる石だけ仮置きし、離れて線を見る。",
+    "Dry-fit only manageable stones and step back to compare their lines."
+   ],
+   [
+    "場所に合う苗を選び、必要な湿り気を園芸店で確かめる。",
+    "Choose suitable plants and confirm moisture needs at a nursery."
+   ]
+  ],
+  "gear": [
+   [
+    "ロックガーデン 小型 ガーデンロック",
+    "Small rock garden stones"
+   ]
+  ],
+  "watch": [
+   "同じ石で、面の向きをそろえた場合とばらばらな場合を比べる。",
+   "Compare aligned rock faces with the same stones turned at random."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "rock-gardening-large.webp",
+    "alt": [
+     "キュー植物園のロックガーデンにある大きな葉の植栽と岩",
+     "Large rhubarb leaves beside rocks in Kew’s Rock Garden"
+    ],
+    "author": "AndyScott",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kew_Gardens%2C_Rheum_palmatum_in_the_rock_garden.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Kew_Gardens%2C_Rheum_palmatum_in_the_rock_garden.jpg",
+    "width": 1600,
+    "height": 1200,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "rock-gardening-close.webp",
+    "alt": [
+     "キュー植物園のロックガーデンの景観",
+     "A wider view of the Rock Garden at Kew"
+    ],
+    "author": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_%282007%29_50.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kew_Gardens_%282007%29_50.jpg",
+    "width": 1051,
+    "height": 718,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "succulent-arranging",
+  "group": "nature",
+  "name": [
+   "多肉植物の寄せ植え",
+   "Succulent Arranging"
+  ],
+  "intro": [
+   "葉の形だけで、飾る場所に彫刻のような陰影を足す。",
+   "Arrange leaf shapes that make a shelf look sculpted."
+  ],
+  "story": [
+   "同じ緑でも、ロゼットと縦に伸びる茎では影が違います。置きたい場所に必要な光が足りるかを先に確かめ、鉢を一つだけ作ります。",
+   "A rosette and an upright stem cast different shadows even in similar greens. Check that your chosen spot gives compatible plants enough light, then compose one pot."
+  ],
+  "variants": [
+   [
+    "ロゼット主体",
+    "Rosette-led pot"
+   ],
+   [
+    "高さを変えた寄せ植え",
+    "Mixed-height arrangement"
+   ]
+  ],
+  "steps": [
+   [
+    "同じ光・水分条件を好む栽培株を二つ選ぶ。",
+    "Choose two nursery plants with compatible light and water needs."
+   ],
+   [
+    "排水穴のある鉢の上で、苗を抜く前に配置を比べる。",
+    "Compare layouts before removing plants from their nursery pots."
+   ],
+   [
+    "説明に従って植え、光の具合を見ながら置く。",
+    "Pot according to the plants’ needs and monitor light."
+   ]
+  ],
+  "gear": [
+   [
+    "多肉植物 寄せ植え 排水鉢",
+    "Compatible succulents and a drainage pot"
+   ]
+  ],
+  "watch": [
+   "同じ鉢を一回転させ、葉が一番重なって見える向きと離れて見える向きを探す。",
+   "Turn the pot and find where leaves overlap most and where they separate."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "succulent-arranging-large.webp",
+    "alt": [
+     "一つの鉢に形の異なる多肉植物を組み合わせた作例",
+     "Different succulent shapes combined in one arrangement"
+    ],
+    "author": "brewbooks from near Seattle, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=19921997",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Flickr_-_brewbooks_-_Succulent_Arrangment.jpg",
+    "width": 1600,
+    "height": 1290,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "succulent-arranging-close.webp",
+    "alt": [
+     "庭園市場で色や形の違う多肉植物の鉢が並ぶ",
+     "Pots of succulents in different colors and shapes at a garden market"
+    ],
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/195047524",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Colorful_succulent_pots_on_display_at_a_local_garden_market_in_spring.jpg",
+    "width": 1600,
+    "height": 1068,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "tide-pooling",
+  "group": "nature",
+  "name": [
+   "潮だまり観察",
+   "Tide Pool Watching"
+  ],
+  "intro": [
+   "波が引いたあと、岩のくぼみに残る水に目を凝らす。",
+   "Look into the water left in a hollow after the waves recede."
+  ],
+  "story": [
+   "足元を一分見ると、水面に映った雲と底で動くものを区別できます。初めてはガイド付きの場所か、安全な岸から見るだけで十分です。",
+   "Spend a minute looking and you can distinguish reflected sky from movement on the bottom. Start on a guided outing or watch from a safe shore."
+  ],
+  "variants": [
+   [
+    "岸から見下ろす",
+    "Shoreline observation"
+   ],
+   [
+    "ガイド付き観察",
+    "Guided visits"
+   ]
+  ],
+  "steps": [
+   [
+    "潮位・波・退路を事前確認し、案内のある場所を選ぶ。",
+    "Check tides, surf and exit routes, and choose a site with local guidance."
+   ],
+   [
+    "濡れ岩や波に近づかず、岸の安全な場所から見る。",
+    "Keep away from wet rocks and surf, staying on a safe shore."
+   ],
+   [
+    "触ったり採ったりせず、同じ位置を一分観察する。",
+    "Observe one spot for a minute without touching or collecting."
+   ]
+  ],
+  "gear": [
+   [
+    "海岸観察 双眼鏡 防水メモ",
+    "Binoculars and a water-resistant notebook"
+   ]
+  ],
+  "watch": [
+   "水面の反射と、水の底で位置が変わるものを分けて見る。",
+   "Distinguish reflections on the surface from something moving across the bottom."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "tide-pooling-large.webp",
+    "alt": [
+     "リアルト海岸の岩場に水が残る潮だまりの景観",
+     "A tide pool among the rocks of Rialto Beach"
+    ],
+    "author": "National Marine Sanctuaries",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:OCNMS_-_Rialto_Beach_(27979360215).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/OCNMS_-_Rialto_Beach_%2827979360215%29.jpg",
+    "width": 1600,
+    "height": 1057,
+    "adaptation": "Resized and converted to WebP",
+    "thumbWidth": 480
+   },
+   {
+    "file": "tide-pooling-close.webp",
+    "alt": [
+     "浅い水の中で触手を広げたイソギンチャクの接写",
+     "A close view of a sea anemone extending its tentacles in shallow water"
+    ],
+    "author": "Chris Light",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sea_anemone_8787.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Sea_anemone_8787.jpg",
+    "width": 1600,
+    "height": 1067,
+    "adaptation": "Resized and converted to WebP"
+   }
+  ]
+ },
+ {
+  "slug": "asemic-writing",
+  "group": "paper",
+  "name": [
+   "読めない文字の絵",
+   "Asemic Writing"
+  ],
+  "intro": [
+   "読めないのに、どこか文章に見える。",
+   "Unreadable marks that still feel like writing."
+  ],
+  "story": [
+   "行の長さ、繰り返し出る記号、文字のような余白。字を一つも読めなくても、目はそれらを頼りに紙の上を進みます。違うのは、解くための答えが用意されていないことです。",
+   "Line length, recurring signs, and gaps like word spaces make the eye travel even when there is nothing it can read. The difference is that there is no hidden message the viewer must solve."
+  ],
+  "variants": [
+   [
+    "架空の記号",
+    "Invented signs"
+   ],
+   [
+    "筆跡のリズム",
+    "Gesture and rhythm"
+   ],
+   [
+    "断片を並べる",
+    "Fragment compositions"
+   ]
+  ],
+  "steps": [
+   [
+    "見慣れた文字をまねず、短い印を三つ作る。",
+    "Make three short marks without copying familiar letters."
+   ],
+   [
+    "同じ印を離した行と詰めた行に書き、どちらが速く読めそうに見えるか比べる。",
+    "Write a spaced row and a dense row using the same marks. Compare which seems to move faster."
+   ]
+  ],
+  "gear": [
+   [
+    "筆ペン 極細 黒",
+    "Fine black brush pen"
+   ],
+   [
+    "無地 ノート A5",
+    "Blank A5 notebook"
+   ]
+  ],
+  "watch": [
+   "ひとつだけ繰り返し出る記号が、行をどこへ導くか見てみる。",
+   "Follow one recurring mark and see where it leads your eye."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "asemic-writing-large.webp",
+    "alt": [
+     "黒い地の上に金色の円と文字に似た線を並べた作品",
+     "Gold circles and script-like marks on a black ground"
+    ],
+    "author": "Tatiana Roumelioti",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Wheels_of_Transformation_.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/The_Wheels_of_Transformation_.jpg",
+    "width": 1280,
+    "height": 1136,
+    "thumbWidth": 480
+   },
+   {
+    "file": "asemic-writing-close.webp",
+    "alt": [
+     "筆記のような黒い記号で何ページも埋めた、モニカ・アレクサンドロヴィチの作品集",
+     "Monika Aleksandrowicz’s artist’s book open to pages filled with black script-like marks"
+    ],
+    "author": "Monika Aleksandrowicz (artwork); ArteBuena (photo credit)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monika_Aleksandrowicz,_Ksi%C4%85%C5%BCka_artystyczna_PAMI%C4%98TNIK_PANDEMICZNY_3.01_ASEMIC_WRITING.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Monika_Aleksandrowicz%2C_Ksi%C4%85%C5%BCka_artystyczna_PAMI%C4%98TNIK_PANDEMICZNY_3.01_ASEMIC_WRITING.jpg",
+    "width": 1600,
+    "height": 1200
+   }
+  ]
+ },
+ {
+  "slug": "calligraphy-brush",
+  "group": "paper",
+  "name": [
+   "筆の書道",
+   "Brush Calligraphy"
+  ],
+  "intro": [
+   "筆を上げる瞬間に、線の勢いが決まる。",
+   "A line keeps the energy of the moment the brush lifts."
+  ],
+  "story": [
+   "均一な一本線に見えても、最初の墨だまり、真ん中の太さ、最後の抜けは違います。同じ文字を何枚か並べると、形よりも筆を止めた場所の違いが読めるようになります。",
+   "Even a simple line contains a first pool, a thicker middle, and an ending. Set several versions of one character side by side and you start to see where the brush paused."
+  ],
+  "variants": [
+   [
+    "一画の練習",
+    "Single-stroke study"
+   ],
+   [
+    "楷書の字形",
+    "Regular-script forms"
+   ],
+   [
+    "紙面の余白",
+    "Spacing and margins"
+   ]
+  ],
+  "steps": [
+   [
+    "敷物と練習紙を置き、同じ長さの横画を三本書いて、最後の筆の上げ方だけ変える。",
+    "Cover the table and draw three horizontal strokes, varying only how you lift the brush at the end."
+   ],
+   [
+    "乾いたら黒さの違いより、穂先の跡と線の終わりを見比べる。",
+    "When they are dry, compare the tip marks and endings rather than just the color."
+   ]
+  ],
+  "gear": [
+   [
+    "書道 筆 墨液 半紙 セット",
+    "Brush, ink, and practice paper"
+   ],
+   [
+    "書道 下敷き 半紙",
+    "Calligraphy felt mat"
+   ]
+  ],
+  "watch": [
+   "線のはじめの墨だまりと、終わりの細い抜けを見分ける。",
+   "Find a dark pool at the start and a fine taper at the end."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "calligraphy-brush-large.webp",
+    "alt": [
+     "黒い墨で書いた大きな文字の横で筆を動かす手",
+     "A hand moving a brush beside large characters in black ink"
+    ],
+    "author": "Douglas Perkins",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_calligraphy_in_action_01.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Japanese_calligraphy_in_action_01.jpg",
+    "width": 1400,
+    "height": 1050,
+    "thumbWidth": 480
+   },
+   {
+    "file": "calligraphy-brush-close.webp",
+    "alt": [
+     "白い紙に太い墨の線を入れる筆先の接写",
+     "A close view of a brush forming a bold black stroke on white paper"
+    ],
+    "author": "Douglas Perkins",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_calligraphy_in_action_02.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Japanese_calligraphy_in_action_02.jpg",
+    "width": 1160,
+    "height": 870
+   }
+  ]
+ },
+ {
+  "slug": "collage-art",
+  "group": "paper",
+  "name": [
+   "紙のコラージュ",
+   "Paper Collage"
+  ],
+  "intro": [
+   "切れ端を置き直すたび、別の絵になる。",
+   "Every time a scrap moves, the picture changes."
+  ],
+  "story": [
+   "古い包み紙の色と、落ち着いた無地の紙は単独で見ると地味でも、重ねると境目に意外な強さが出ます。糊を付けるのは最後。作っている間は紙を動かし続けられます。",
+   "An old wrapper and a quiet plain sheet may look ordinary alone. Put them together and their border becomes surprisingly forceful. Glue comes last, so the pieces can keep moving while you compose."
+  ],
+  "variants": [
+   [
+    "色面のコラージュ",
+    "Color-block collage"
+   ],
+   [
+    "ちぎり絵",
+    "Torn-paper collage"
+   ],
+   [
+    "写真と紙片",
+    "Photomontage with paper"
+   ]
+  ],
+  "steps": [
+   [
+    "濃淡の違う紙を三色だけ用意し、大きい形と小さい形を一つずつ切る。",
+    "Choose three tones and cut one large shape and one small shape."
+   ],
+   [
+    "背景を変えて二案撮影し、余白が見える方を選んでから貼る。",
+    "Photograph two layouts with different backgrounds and glue the one whose negative space works better."
+   ]
+  ],
+  "gear": [
+   [
+    "色紙 コラージュ アソート",
+    "Assorted collage papers"
+   ],
+   [
+    "紙用 スティックのり",
+    "Paper glue stick"
+   ]
+  ],
+  "watch": [
+   "切った硬い縁と、ちぎった毛羽のある縁の両方を探す。",
+   "Look for both a crisp cut edge and a fibrous torn edge."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "collage-art-large.webp",
+    "alt": [
+     "紙に切り抜いたさまざまな人物や暮らしの絵を重ねた歴史的なコラージュ",
+     "A historical collage made from overlapping printed scenes of people and everyday life"
+    ],
+    "author": "Illman Brothers",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collage_of_printed_elements_centered_on_Women,_Children,_Family_and_Rural_Life_MET_DP886499.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Collage_of_printed_elements_centered_on_Women%2C_Children%2C_Family_and_Rural_Life_MET_DP886499.jpg",
+    "width": 1280,
+    "height": 1008,
+    "thumbWidth": 480
+   },
+   {
+    "file": "collage-art-close.webp",
+    "alt": [
+     "淡い色の紙片が、はさみと一緒に机に広がっている",
+     "Light-colored paper strips scattered beside scissors on a worktable"
+    ],
+    "author": "Luovuksissa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Making_a_paper_collage.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Making_a_paper_collage.jpg",
+    "width": 1160,
+    "height": 1160
+   }
+  ]
+ },
+ {
+  "slug": "flipbook-animation",
+  "group": "paper",
+  "name": [
+   "パラパラ漫画",
+   "Flipbook Animation"
+  ],
+  "intro": [
+   "ページをめくる指が、絵の時間をつくる。",
+   "Your thumb sets the timing of the drawing."
+  ],
+  "story": [
+   "少しずつ離れた場所に点を描くだけで、めくると点が飛びます。動きが速くなる場所はページごとの距離を増やすだけ。紙の枚数で考える小さな映画です。",
+   "Draw a dot at slightly different positions and it travels when the pages flip. Spacing the positions farther apart makes it appear faster. It is a tiny film measured in sheets of paper."
+  ],
+  "variants": [
+   [
+    "点や丸のテスト",
+    "Dot and circle tests"
+   ],
+   [
+    "連続写真の冊子",
+    "Photographic flipbook"
+   ],
+   [
+    "動きが戻るループ",
+    "Looping sequences"
+   ]
+  ],
+  "steps": [
+   [
+    "同じ厚さの小紙を十二枚そろえ、左端をそろえて仮止めする。",
+    "Align a dozen scraps of the same stock and clip them on one edge."
+   ],
+   [
+    "右端近くに動く丸を一つずつ描き、めくって止まって見えるところだけ描き直す。",
+    "Draw a moving dot near the free edge, then flip through and revise only the places where the motion stalls."
+   ]
+  ],
+  "gear": [
+   [
+    "無地 メモブロック 小型",
+    "Small blank memo pad"
+   ],
+   [
+    "ダブルクリップ 小型",
+    "Small binder clips"
+   ]
+  ],
+  "watch": [
+   "同じ動作の隣り合う絵を比べ、何がどれくらい動いたかを見つける。",
+   "Compare nearby frames and see what moved and by how much."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "flipbook-animation-large.webp",
+    "alt": [
+     "小冊子を指で持って開くと、下に動作の一コマの画像が見える",
+     "A hand bends open a small book, revealing one photographic frame below"
+    ],
+    "author": "Josila",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Libro_animado_o_flipbook.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Libro_animado_o_flipbook.jpg",
+    "width": 1280,
+    "height": 960,
+    "thumbWidth": 480
+   },
+   {
+    "file": "flipbook-animation-close.webp",
+    "alt": [
+     "博物館に展示された木製ケースと古い写真の束によるパラパラ式の映像玩具",
+     "A wooden case and a stack of period photographs in a museum flipbook display"
+    ],
+    "author": "SunOfErat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Filmmuseum_Berlin_-_Max_Skladanowsky_Flip_Book.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Filmmuseum_Berlin_-_Max_Skladanowsky_Flip_Book.jpg",
+    "width": 1160,
+    "height": 1547
+   }
+  ]
+ },
+ {
+  "slug": "paper-making",
+  "group": "paper",
+  "name": [
+   "手すき紙",
+   "Hand Papermaking"
+  ],
+  "intro": [
+   "紙が、水の中から一枚に戻る。",
+   "One sheet comes back out of the water."
+  ],
+  "story": [
+   "水気を切る前の繊維はトレーの中で動き続けます。網を引き上げた瞬間に輪郭が決まり、乾くと薄いところほど透けます。",
+   "Fibers keep moving in the tray until the water drains. Lifting the screen gives the sheet its outline; once it dries, the thin patches let more light through."
+  ],
+  "variants": [
+   [
+    "古紙の再生紙",
+    "Recycled-pulp sheets"
+   ],
+   [
+    "繊維を見せる紙",
+    "Visible-fiber sheets"
+   ],
+   [
+    "色をすき込む紙",
+    "Colored-pulp sheets"
+   ]
+  ],
+  "steps": [
+   [
+    "工作用の紙パルプを説明書どおりにほぐし、浅い容器に水と一緒に入れる。",
+    "Prepare a craft paper pulp according to its instructions and suspend it in a shallow tub."
+   ],
+   [
+    "小さなすき網を水平に持ち上げ、布へ移して水を取り、平らに乾かす。",
+    "Lift a small screen level, transfer the sheet to cloth, remove excess water, and dry it flat."
+   ]
+  ],
+  "gear": [
+   [
+    "紙すき セット はがき",
+    "Postcard-sized papermaking frame kit"
+   ],
+   [
+    "工作用 紙パルプ",
+    "Paper pulp for crafts"
+   ]
+  ],
+  "watch": [
+   "網を出た後も形を保つ濡れた繊維と、乾いた紙の端の違いを見る。",
+   "Compare the edge held by wet fibers with the edge of the finished dry sheet."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "paper-making-large.webp",
+    "alt": [
+     "両手で木枠を支え、紙の繊維が広がる網を持ち上げる様子",
+     "Two hands lift a wooden screen covered with wet fibers"
+    ],
+    "author": "UFshio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Echizen_washi_image.01.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Echizen_washi_image.01.jpg",
+    "width": 1280,
+    "height": 960,
+    "thumbWidth": 480
+   },
+   {
+    "file": "paper-making-close.webp",
+    "alt": [
+     "手すき紙が乾燥用のひもから吊るされている",
+     "Sheets of handmade paper hanging from a line to dry"
+    ],
+    "author": "SomeoneDreaming",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drying_handmade_paper.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Drying_handmade_paper.jpg",
+    "width": 1160,
+    "height": 870
+   }
+  ]
+ },
+ {
+  "slug": "paper-model-making",
+  "group": "paper",
+  "name": [
+   "ペーパーモデル工作",
+   "Paper Model Making"
+  ],
+  "intro": [
+   "机に街角が建つ。建材は紙だけ。",
+   "A street corner rises on the desk, made from paper."
+  ],
+  "story": [
+   "印刷した面は立てるだけで窓やひさしに見えてきます。どの辺を隠すか、紙の白い断面をどこに残すかで、同じ図柄でも模型らしさが変わります。",
+   "Printed surfaces become windows and eaves once they stand upright. Where you hide a joint and where you leave the cut edge visible changes how convincingly a small building holds together."
+  ],
+  "variants": [
+   [
+    "建物模型",
+    "Architectural models"
+   ],
+   [
+    "乗り物",
+    "Vehicles"
+   ],
+   [
+    "幾何学立体",
+    "Geometric objects"
+   ]
+  ],
+  "steps": [
+   [
+    "展開図のある小さな直方体を一枚印刷し、切る前に折り線を軽く筋押しする。",
+    "Choose a small cuboid net and score the fold lines lightly before cutting."
+   ],
+   [
+    "糊を付ける前に仮組みし、最後に閉じる面から手が入るか確認する。",
+    "Dry-fit it and check that you can still reach the final tab before adding glue."
+   ]
+  ],
+  "gear": [
+   [
+    "ペーパークラフト 厚紙 A4",
+    "A4 cardstock for paper models"
+   ],
+   [
+    "紙工作 水性 接着剤 細口",
+    "Fine-tip water-based paper glue"
+   ]
+  ],
+  "watch": [
+   "屋根に落ちる影と、紙の厚みが見える継ぎ目を探す。",
+   "Find the shadow under the roof and the seam where the paper shows its thickness."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "paper-model-making-large.webp",
+    "alt": [
+     "紙で組み立てられた青い車と手前に並ぶ小さな車",
+     "A blue car assembled from paper with smaller cars in front"
+    ],
+    "author": "Aleksandr Varaksa",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papercraft4_3D.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Papercraft4_3D.jpg",
+    "width": 1280,
+    "height": 502,
+    "thumbWidth": 480
+   },
+   {
+    "file": "paper-model-making-close.webp",
+    "alt": [
+     "青い地に置いた細長い立体の白い紙模型",
+     "A long three-dimensional white paper model on a blue ground"
+    ],
+    "author": "Adeedris",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paper_Craft_2.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Paper_Craft_2.jpg",
+    "width": 1160,
+    "height": 870
+   }
+  ]
+ },
+ {
+  "slug": "pastel-drawing",
+  "group": "paper",
+  "name": [
+   "ソフトパステル画",
+   "Soft Pastel Drawing"
+  ],
+  "intro": [
+   "粉の粒で、光をつくる。",
+   "A field of powder can hold the light."
+  ],
+  "story": [
+   "紙の凹凸に粉が残り、隙間には下地がのぞきます。少し離れると色が混ざって見えますが、近づけば別々の粒のまま。そこに油絵具とは違う明るさがあります。",
+   "Powder catches on the tooth of the paper while the ground shows through its gaps. Step back and the marks mingle; go close and the particles remain distinct."
+  ],
+  "variants": [
+   [
+    "色紙に描く",
+    "Colored ground"
+   ],
+   [
+    "側面で面を置く",
+    "Broad side strokes"
+   ],
+   [
+    "線を重ねる",
+    "Layered hatching"
+   ]
+  ],
+  "steps": [
+   [
+    "色紙に短い一色の線を描き、同じ色をパステルの側面でも軽く載せる。粉を吹き飛ばさない。",
+    "Make one short line on colored paper and a light stroke with the side of the same pastel. Do not blow the dust off."
+   ],
+   [
+    "明るい一色を重ね、紙の色が最もよく見えるところを残す。",
+    "Layer one lighter color and stop before covering every trace of the ground."
+   ]
+  ],
+  "gear": [
+   [
+    "ソフトパステル 少色 セット",
+    "Small soft pastel set"
+   ],
+   [
+    "パステル用 色紙 画用紙",
+    "Toothed colored pastel paper"
+   ]
+  ],
+  "watch": [
+   "塗り斑と下地の粒が離れて見える距離を探す。",
+   "Look close enough to separate pigment from the ground beneath it."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "pastel-drawing-large.webp",
+    "alt": [
+     "暗がりの中に青と白の線で浮かび上がる虎のパステル画",
+     "A pastel drawing of a tiger emerging in blue and white strokes"
+    ],
+    "author": "Domonique Walden",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pastel_Tiger_Drawing_by_Domonique_Walden.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Pastel_Tiger_Drawing_by_Domonique_Walden.jpg",
+    "width": 1545,
+    "height": 2318,
+    "thumbWidth": 453
+   },
+   {
+    "file": "pastel-drawing-close.webp",
+    "alt": [
+     "明るい緑や青、橙のソフトパステルを木の上に立てた様子",
+     "Bright green, blue, and orange soft pastels standing on a wooden surface"
+    ],
+    "author": "Sasipriya Subramani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soft_pastels.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Soft_pastels.jpg",
+    "width": 1160,
+    "height": 1547
+   }
+  ]
+ },
+ {
+  "slug": "pop-up-paper",
+  "group": "paper",
+  "name": [
+   "ポップアップ紙工作",
+   "Pop-up Paper Engineering"
+  ],
+  "intro": [
+   "本を開く手が、紙の舞台を立ち上げる。",
+   "The hand that opens the page raises a tiny stage."
+  ],
+  "story": [
+   "閉じているときは平らな紙なのに、開く角度で壁が起き、前と奥に距離ができます。完成した正面より、半開きの裏に隠れた折り方が面白い。",
+   "A flat page gains depth as you open it. Try looking behind the form when it is half open. The fold that makes the illusion work is often more surprising than the finished front."
+  ],
+  "variants": [
+   [
+    "平行折り",
+    "Parallel fold"
+   ],
+   [
+    "V字折り",
+    "V-fold"
+   ],
+   [
+    "引き手",
+    "Pull tab"
+   ]
+  ],
+  "steps": [
+   [
+    "カードを一枚折り、中央に小さな平行切り込みを二本入れて帯を内側へ折る。",
+    "Fold a card, make two short parallel cuts at the crease, and push the tab inward."
+   ],
+   [
+    "台に軽い紙片を置いて、閉じたときにはみ出さないか確かめる。",
+    "Place a light cutout on the platform and check that it fits when the card closes."
+   ]
+  ],
+  "gear": [
+   [
+    "色画用紙 厚口",
+    "Medium-weight colored cardstock"
+   ],
+   [
+    "紙工作 折り筋 ヘラ",
+    "Paper creasing tool"
+   ]
+  ],
+  "watch": [
+   "半開きにすると、何が支えで何が飾りか見分けやすい。",
+   "At half open, look for which piece actually supports the shape."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "pop-up-paper-large.webp",
+    "alt": [
+     "折り開いた紙の面が重なった、色鮮やかな大聖堂のポップアップ作品",
+     "An intricate, brightly colored pop-up cathedral with layers of opened paper"
+    ],
+    "author": "Popbooks",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Flying_Cathedral_-_inside.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/The_Flying_Cathedral_-_inside.jpg",
+    "width": 1280,
+    "height": 1218,
+    "thumbWidth": 480
+   },
+   {
+    "file": "pop-up-paper-close.webp",
+    "alt": [
+     "古い遠近法の書物から持ち上がる紙の仕掛け",
+     "Paper architecture rising out of a historical book on perspective"
+    ],
+    "author": "Thomas Malton the Elder",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Close-up_of_pop-up_from_Thomas_Malton_the_Elder%27s_book_Treatise_on_Perspective.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Close-up_of_pop-up_from_Thomas_Malton_the_Elder%27s_book_Treatise_on_Perspective.jpg",
+    "width": 1075,
+    "height": 1608
+   }
+  ]
+ },
+ {
+  "slug": "relief-linocut",
+  "group": "paper",
+  "name": [
+   "リノカット版画",
+   "Linocut Relief Printing"
+  ],
+  "intro": [
+   "彫っていない場所が、紙の上で黒になる。",
+   "What you do not carve becomes black on paper."
+  ],
+  "story": [
+   "版で白く見える傷は、刷ってみると白い線になります。黒くしたい面を残して周りを削るので、鉛筆で描くときと逆の判断が連続します。",
+   "A cut in the block becomes an unprinted line. You leave the parts you want to print and remove their surroundings, making the opposite decisions to drawing with a pencil."
+  ],
+  "variants": [
+   [
+    "一色刷り",
+    "Single-color prints"
+   ],
+   [
+    "色版を重ねる",
+    "Multiple blocks"
+   ],
+   [
+    "同じ版から連作",
+    "Print editions"
+   ]
+  ],
+  "steps": [
+   [
+    "葉のように輪郭の単純な図を柔らかめの版材に移し、固定する。文字は最初の図案に入れない。",
+    "Transfer a simple shape such as a leaf onto a softer block and secure it. Leave lettering out of the first design."
+   ],
+   [
+    "手の向きから離れる方向に彫り、ローラーで薄くインクを載せて試し刷りする。",
+    "Carve away from your hands, roll on a thin layer of ink, and pull one proof."
+   ]
+  ],
+  "gear": [
+   [
+    "リノカット 版画 入門 セット",
+    "Linocut starter set"
+   ],
+   [
+    "版画 水性インク ローラー",
+    "Water-based relief ink and roller"
+   ]
+  ],
+  "watch": [
+   "版の凹んだ溝と、刷り上がりに残る紙の白さが対応する。",
+   "Match a recessed cut in the block to the unprinted paper in a proof."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "relief-linocut-large.webp",
+    "alt": [
+     "動物の輪郭とまわりに走る彫り跡が見えるリノカットの版",
+     "A linocut block showing an animal silhouette and the cuts around it"
+    ],
+    "author": "Niceandcivilized",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zero_Found_Linocut_Printing_Block.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Zero_Found_Linocut_Printing_Block.jpg",
+    "width": 1280,
+    "height": 956,
+    "thumbWidth": 480
+   },
+   {
+    "file": "relief-linocut-close.webp",
+    "alt": [
+     "紙と版を台に置いて刷る手元",
+     "Hands working with paper and a block during relief printing"
+    ],
+    "author": "Zephyris",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Printing_Using_a_Linocut_Design.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Printing_Using_a_Linocut_Design.jpg",
+    "width": 1160,
+    "height": 772
+   }
+  ]
+ },
+ {
+  "slug": "urban-sketching",
+  "group": "paper",
+  "name": [
+   "街角スケッチ",
+   "Urban Sketching"
+  ],
+  "intro": [
+   "いつもの通りに、知らなかった線がある。",
+   "A familiar street has lines you never noticed."
+  ],
+  "story": [
+   "立ち止まって描くと、道の先を見るだけだった視線が店先のひさしや手前の自転車へ移ります。正確に写すことより、その場の何を紙に残すかを選ぶ遊びです。",
+   "When you stop to draw, the awning and the bicycle out front take your attention away from the end of the street. The pleasure is choosing what to keep, not recording everything accurately."
+  ],
+  "variants": [
+   [
+    "鉛筆で街角",
+    "Pencil street sketch"
+   ],
+   [
+    "ペンと淡彩",
+    "Ink and light wash"
+   ],
+   [
+    "室内や車窓から描く",
+    "Indoor or window views"
+   ]
+  ],
+  "steps": [
+   [
+    "人の通行を妨げない場所に座り、ひさしや窓を一つ選ぶ。",
+    " Sit somewhere out of the way and pick one feature, such as an awning or a window."
+   ],
+   [
+    "大きい形を三つだけ描き、最後にいちばん暗い影を入れる。",
+    "Draw only three large shapes, then put in the darkest shadow last."
+   ]
+  ],
+  "gear": [
+   [
+    "携帯 スケッチブック A5",
+    "Pocket sketchbook"
+   ],
+   [
+    "耐水 ミリペン 黒",
+    "Waterproof ink fineliner"
+   ]
+  ],
+  "watch": [
+   "画面手前の一つの形が、遠くの建物より大きく描かれる理由に注目。",
+   "Notice why one foreground form may be larger than a distant building."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "urban-sketching-large.webp",
+    "alt": [
+     "屋外で片手に筆を持ち、開いたスケッチブックに描き込む様子",
+     "A sketcher working outdoors with a brush over an open sketchbook"
+    ],
+    "author": "MigLSilva",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urbansketching.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Urbansketching.jpg",
+    "width": 1280,
+    "height": 776,
+    "thumbWidth": 480
+   },
+   {
+    "file": "urban-sketching-close.webp",
+    "alt": [
+     "描き終えたさまざまな街のスケッチを一か所に並べた様子",
+     "A collection of finished urban sketches laid out together"
+    ],
+    "author": "Sashopotiguar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exposich%C3%A3o_Urban_Sketch.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Exposich%C3%A3o_Urban_Sketch.jpg",
+    "width": 1160,
+    "height": 522
+   }
+  ]
+ },
+ {
+  "slug": "watercolor-sketchbook",
+  "group": "paper",
+  "name": [
+   "水彩スケッチ帳",
+   "Watercolor Sketchbooks"
+  ],
+  "intro": [
+   "白を塗らずに、光を残す。",
+   "Leave the light instead of painting it white."
+  ],
+  "story": [
+   "水彩では塗っていない紙がいちばん明るいところになります。空の淡さを先に置き、乾いたあとで木陰の色を重ねると、同じ絵の中に二種類の境目が生まれます。",
+   "The brightest part of a watercolor can be unpainted paper. Lay in the pale sky, then add a shadow after it dries, and the painting can hold both soft and crisp edges."
+  ],
+  "variants": [
+   [
+    "空の一色",
+    "One-color sky study"
+   ],
+   [
+    "旅先の小景",
+    "Travel vignettes"
+   ],
+   [
+    "ペンに水彩を重ねる",
+    "Ink and watercolor wash"
+   ]
+  ],
+  "steps": [
+   [
+    "水彩紙に空と土だけの小さな枠を三つ作る。",
+    "Mark three small rectangles on watercolor paper, each with only sky and ground."
+   ],
+   [
+    "一つだけ紙を湿らせて塗り、乾いた紙に塗った枠との境目を比べる。",
+    "Wet just one rectangle before painting and compare its edges with those painted on dry paper."
+   ]
+  ],
+  "gear": [
+   [
+    "水彩 スケッチブック 細目",
+    "Watercolor sketchbook"
+   ],
+   [
+    "携帯 固形水彩 12色",
+    "Portable watercolor pan set"
+   ]
+  ],
+  "watch": [
+   "にじんだ境目と輪郭のはっきりした筆跡を一枚の中で探す。",
+   "Find one soft wash edge and one crisp brush mark."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "watercolor-sketchbook-large.webp",
+    "alt": [
+     "木々と小舟のあるセントラルパークの水辺を、淡い色で描いた水彩スケッチ",
+     "A pale watercolor sketch of trees and small boats on the water in Central Park"
+    ],
+    "author": "Merrill G. Wheelock",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merrill_G_Wheelock_Central_Park_NY_1864.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Merrill_G_Wheelock_Central_Park_NY_1864.jpg",
+    "width": 1487,
+    "height": 1094,
+    "thumbWidth": 480
+   },
+   {
+    "file": "watercolor-sketchbook-close.webp",
+    "alt": [
+     "赤や緑の固形水彩と、横に置いた赤軸の筆",
+     "Red and green watercolor pans beside a red-handled brush"
+    ],
+    "author": "Ariel Waldman from Muncie",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Set_of_watercolor_paints_-_Ariel_Waldman.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Set_of_watercolor_paints_-_Ariel_Waldman.jpg",
+    "width": 1160,
+    "height": 786
+   }
+  ]
+ },
+ {
+  "slug": "woodblock-printing",
+  "group": "paper",
+  "name": [
+   "木版画",
+   "Woodblock Printing"
+  ],
+  "intro": [
+   "版を一枚ずつ重ねると、線の中に色が収まる。",
+   "As blocks accumulate, color settles into the outline."
+  ],
+  "story": [
+   "紙を版から剥がすまで、線がどれだけ伝わったかは見えません。版と紙の位置をそろえたときだけ、別に刷った色が輪郭の隣に戻ってきます。",
+   "You cannot see how the line transferred until you lift the paper. Only when the paper and block line up does color from a separate printing pass return to the right side of the outline."
+  ],
+  "variants": [
+   [
+    "一色の木版",
+    "Single-color woodblock"
+   ],
+   [
+    "多色の重ね刷り",
+    "Multicolor registration"
+   ],
+   [
+    "版木の木目を生かす",
+    "Grain-led printing"
+   ]
+  ],
+  "steps": [
+   [
+    "小さな一色の図から始め、版木の切れ端に線を彫って木目に対する抵抗を確かめる。",
+    "Start with a small one-color design and carve a line on a scrap to feel the grain."
+   ],
+   [
+    "試し紙で位置を決め、刷る力を一度に変えず二枚を比べる。",
+    "Set the paper position on a scrap and compare two proofs without changing several things at once."
+   ]
+  ],
+  "gear": [
+   [
+    "木版画 版木 入門",
+    "Beginner woodblock"
+   ],
+   [
+    "版画 ばれん",
+    "Printing baren"
+   ]
+  ],
+  "watch": [
+   "色の面と黒い輪郭が出会う位置に、刷りの精度が表れる。",
+   "Look at the border where a colored area meets its dark outline."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "woodblock-printing-large.webp",
+    "alt": [
+     "盆に茶器を置いた場面を表す淡い色の日本の木版画",
+     "A pale Japanese woodblock print showing tea utensils on a tray"
+    ],
+    "author": "Kikukawa Eizan",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MET_DP138261.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/MET_DP138261.jpg",
+    "width": 1280,
+    "height": 971,
+    "thumbWidth": 480
+   },
+   {
+    "file": "woodblock-printing-close.webp",
+    "alt": [
+     "編み目と取っ手のある丸いばれん",
+     "A circular woven baren with a loop handle"
+    ],
+    "author": "Tiouraren (Y.-C. Tsai)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baren_Soka_Art_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Baren_Soka_Art_Museum.jpg",
+    "width": 1160,
+    "height": 1161
+   }
+  ]
+ },
+ {
+  "slug": "zine-making",
+  "group": "paper",
+  "name": [
+   "ジンづくり",
+   "Zine Making"
+  ],
+  "intro": [
+   "小さい冊子にすると、好きなことを人に渡せる。",
+   "A small booklet lets you hand someone what you love."
+  ],
+  "story": [
+   "余った写真や短い文章も、表紙と最後のページの間に置くとまとまりが生まれます。一枚の紙から作るなら、印刷する前にページ順を手で確かめられます。",
+   "Loose photos and short notes feel connected when they sit between a cover and a last page. With a one-sheet booklet, you can check the page order by hand before making copies."
+  ],
+  "variants": [
+   [
+    "一枚折りのジン",
+    "One-sheet zine"
+   ],
+   [
+    "中綴じの小冊子",
+    "Folded and stitched zine"
+   ],
+   [
+    "写真ジン",
+    "Photo zine"
+   ]
+  ],
+  "steps": [
+   [
+    "紙を八面に折り、仮の文字とページ番号を入れた見本を作る。",
+    "Fold a sheet into eight panels and number a practice copy."
+   ],
+   [
+    "表紙、見開き、最後のページの内容を先に決め、印刷前に見本をもう一度めくる。",
+    "Decide what belongs on the cover, central spread, and last page. Flip through the mock-up before printing."
+   ]
+  ],
+  "gear": [
+   [
+    "コピー用紙 生成り A4",
+    "Cream A4 photocopy paper"
+   ],
+   [
+    "中綴じ ホッチキス 小冊子",
+    "Booklet stapler"
+   ]
+  ],
+  "watch": [
+   "開いた内側のページと、閉じた冊子の表紙の向きを比べる。",
+   "Compare the orientation of an open spread with the cover of a closed booklet."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "zine-making-large.webp",
+    "alt": [
+     "折りたたんだ小冊子を重ね、ひもでまとめた束",
+     "A bundle of folded zines stacked and tied with twine"
+    ],
+    "author": "Mike Dickison",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:What_is_Wikisource_zine_stack.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/What_is_Wikisource_zine_stack.jpg",
+    "width": 1280,
+    "height": 842,
+    "thumbWidth": 480
+   },
+   {
+    "file": "zine-making-close.webp",
+    "alt": [
+     "二つの手が切れ込みの入った一枚の紙を開いている",
+     "Two hands opening a single sheet with a slit in the center"
+    ],
+    "author": "GM Zines",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mid_fold_of_zines.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Mid_fold_of_zines.jpg",
+    "width": 1160,
+    "height": 522
+   }
+  ]
+ },
+ {
+  "slug": "basket-weaving",
+  "group": "textile",
+  "name": [
+   "かご編み",
+   "Basket Weaving"
+  ],
+  "intro": [
+   "平らな底から立ち上げ、毎日手に取る器を編む。",
+   "Raise the sides from a flat base and make a vessel you will reach for every day."
+  ],
+  "story": [
+   "芯になる材を残しながら別の材を交差させ、底と側面をつなぎます。果物を入れるのか鍵置きにするのかで、深さや縁の丸みも変わります。最初は硬い天然材を無理に曲げず、入門用として売られている材と作例の大きさを合わせると扱いやすくなります。",
+   "Separate the structural stakes from the moving weaver as you join base and sides. A fruit basket and a shallow key tray call for different depths and rims. Start with material sold for the size and technique in your beginner pattern instead of forcing stiff found cane."
+  ],
+  "variants": [
+   [
+    "藤の丸芯でつくる小かご",
+    "Small baskets made with round reed"
+   ],
+   [
+    "平たい帯を交差させる編み方",
+    "Interlaced flat strips"
+   ],
+   [
+    "巻いた芯を縫い留めるコイルかご",
+    "Coiled baskets stitched around a core"
+   ]
+  ],
+  "steps": [
+   [
+    "縦材と横へ通す材を分け、扱い方は商品説明に従う。",
+    "Separate stakes from weavers and follow the material supplier's handling guidance."
+   ],
+   [
+    "低い側面を一周だけ立て、底が反っていないかを見る。",
+    "Raise one low round of sides and check whether the bottom is still flat."
+   ],
+   [
+    "縁は引っ掛かりのないよう納め、乾いた状態で形を確かめる。",
+    "Finish the rim without protruding ends and check the shape once dry."
+   ]
+  ],
+  "gear": [
+   [
+    "かご編み 籐 初心者 キット",
+    "Beginner reed basket kit"
+   ],
+   [
+    "かご編み 平芯 材料",
+    "Flat strips for basket weaving"
+   ]
+  ],
+  "watch": [
+   "底から側面へ曲がる位置を見れば、縦材がどこから立ち上がったか追える。",
+   "At the bend between base and side, follow where the supporting stakes turn upward."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "author": "Fotoroy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basket_weaver_in_red.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Basket_weaver_in_red.jpg",
+    "file": "basket-weaving-large.webp",
+    "alt": [
+     "赤い服の職人と、編み上げて並べた色鮮やかなかご",
+     "A basket weaver in red beside a display of brightly colored finished baskets"
+    ],
+    "width": 1280,
+    "height": 791,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Noport",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wicker_basket_2.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Wicker_basket_2.jpg",
+    "file": "basket-weaving-close.webp",
+    "alt": [
+     "細長い材を交差させてかごの底を編む手元",
+     "Close view of hands crossing long strips at the base of a basket"
+    ],
+    "width": 960,
+    "height": 1440
+   }
+  ]
+ },
+ {
+  "slug": "block-print-textile",
+  "group": "textile",
+  "name": [
+   "木版布プリント",
+   "Woodblock Textile Printing"
+  ],
+  "intro": [
+   "木の版を一度押す。離したところに模様が灯る。",
+   "Press a block into cloth and lift it to reveal one little motif."
+  ],
+  "story": [
+   "同じ版を並べても、押した手の動きで濃淡が少しずつ変わります。紙に刷る版画と違い、布はしなり、使って洗うものもあります。最初は布用の絵具と既製の木版で、無地の小さな布に一列だけ。そろった柄より、布の端へ乗り方が変わる一枚を見比べてください。",
+   "A repeated block can leave a slightly different depth of color with each impression. Unlike paper, cloth flexes; some pieces will also be handled or washed. Start with ready-made blocks and fabric paint on a small plain swatch. One row is enough to compare how a print takes near the edge."
+  ],
+  "variants": [
+   [
+    "単色の小紋を繰り返す",
+    "Repeating a small motif in one color"
+   ],
+   [
+    "縁だけに並べる帯模様",
+    "Borders printed along one edge"
+   ],
+   [
+    "位置を合わせて色を重ねる",
+    "Registered prints in more than one color"
+   ]
+  ],
+  "steps": [
+   [
+    "布用の絵具を選び、洗濯や定着について表示を読む。",
+    "Choose a fabric paint and read its setting and washing instructions."
+   ],
+   [
+    "端切れを机に固定し、印を付けて三度押す。",
+    "Secure a scrap, place light alignment marks and make three impressions."
+   ],
+   [
+    "布を動かす前に印の四隅を見比べ、押しムラを調べる。",
+    "Check the corners of each impression before moving the cloth and notice any patchy transfer."
+   ]
+  ],
+  "gear": [
+   [
+    "木版 布 スタンプ ブロックプリント",
+    "Wood printing blocks for fabric"
+   ],
+   [
+    "布用 スタンプ インク 定着",
+    "Fabric block-print ink with setting instructions"
+   ]
+  ],
+  "watch": [
+   "同じ花が続く列で、花びらの先だけが淡い箇所を探す。版全体が濃くても、そこが転写の違いを教えてくれる。",
+   "In a row of flowers, look for an impression with pale petal tips even when most of the block printed dark."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "author": "Journyes",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Master_artist_carves_a_woodblock_for_textile_printing.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Master_artist_carves_a_woodblock_for_textile_printing.jpg",
+    "file": "block-print-textile-large.webp",
+    "alt": [
+     "細かな模様の木版を手に持って彫る職人",
+     "A craftsperson holding and carving a woodblock with a finely patterned face"
+    ],
+    "width": 1280,
+    "height": 1280,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Silverrays",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wooden_Block_prints_Jaipur.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Wooden_Block_prints_Jaipur.jpg",
+    "file": "block-print-textile-close.webp",
+    "alt": [
+     "店先に集められた、赤や白の色が残るさまざまな形の木版",
+     "Wood printing blocks in many shapes gathered together, some retaining traces of red and white color"
+    ],
+    "width": 1280,
+    "height": 777
+   }
+  ]
+ },
+ {
+  "slug": "bobbin-lace",
+  "group": "textile",
+  "name": [
+   "ボビンレース",
+   "Bobbin Lace"
+  ],
+  "intro": [
+   "木のボビンを渡し合い、糸だけで余白を編む。",
+   "Pass wooden bobbins across one another and weave the empty spaces between threads."
+  ],
+  "story": [
+   "糸を巻いた細長いボビンをクッションの上で動かし、図案の穴にピンを置いて輪郭を保ちます。手元は忙しく見えても、小さな幅なら次の一組を動かすことに集中できます。最初は縁だけの短い帯を作り、逆光で透かして穴の間隔を見てみます。",
+   "Thread is wound on slender bobbins, moved across a pillow and pinned along a pattern. Even when the setup looks busy, a narrow strip lets you focus on one pair at a time. Make a short trim and hold it to the light to see how evenly the openings sit."
+  ],
+  "variants": [
+   [
+    "規則的な格子のトーションレース",
+    "Torchon lace with geometric grounds"
+   ],
+   [
+    "縁取りの細い帯",
+    "Narrow lace edging"
+   ],
+   [
+    "密な模様と透ける地を組み合わせる",
+    "Dense motifs set against open grounds"
+   ]
+  ],
+  "steps": [
+   [
+    "少ない組数の図案と、ピンが安定する台を用意する。",
+    "Choose a pattern with few pairs and a pillow that grips pins."
+   ],
+   [
+    "糸を巻いたボビンを左右で見分け、交差する順を確認する。",
+    "Keep left and right pairs distinguishable and check the order of crossings."
+   ],
+   [
+    "外す前に端を留め、光を透かして間隔を観察する。",
+    "Secure the ends before removing pins and inspect the spacing against the light."
+   ]
+  ],
+  "gear": [
+   [
+    "ボビンレース 初心者 セット クッション",
+    "Beginner bobbin lace set with pillow"
+   ],
+   [
+    "ボビンレース ボビン 木製",
+    "Wooden lace bobbins"
+   ]
+  ],
+  "watch": [
+   "ピンの根元では糸の向きが折れ、太い束の隣に透ける小穴ができる。",
+   "At the base of a pin, look for a change of thread direction and the opening next to a denser bundle."
+  ],
+  "difficulty": 3,
+  "photos": [
+   {
+    "author": "Daderot",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Italian_style_bobbin_lace_pillow,_with_torchon_lace_in_progress_-_Lacis_Museum_of_Lace_and_Textiles_-_Berkeley,_CA_-_DSC04597.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Italian_style_bobbin_lace_pillow%2C_with_torchon_lace_in_progress_-_Lacis_Museum_of_Lace_and_Textiles_-_Berkeley%2C_CA_-_DSC04597.JPG",
+    "file": "bobbin-lace-large.webp",
+    "alt": [
+     "橙色の枕に留めたトーションレースと、その下に吊るした木のボビン",
+     "Torchon lace pinned to an orange pillow with wooden bobbins hanging below"
+    ],
+    "width": 1280,
+    "height": 853,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Hu Nhu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lace_Bobbins.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Lace_Bobbins.jpg",
+    "file": "bobbin-lace-close.webp",
+    "alt": [
+     "丸い青色の枕を囲む、多数の木のレースボビン",
+     "Many wooden lace bobbins arranged around a round blue pillow"
+    ],
+    "width": 1280,
+    "height": 1707
+   }
+  ]
+ },
+ {
+  "slug": "crochet-amigurumi",
+  "group": "textile",
+  "name": [
+   "かぎ針のあみぐるみ",
+   "Crochet Amigurumi"
+  ],
+  "intro": [
+   "一目ずつ広げた丸に、表情を一つ置く。",
+   "Grow a round shape stitch by stitch, then give it a face."
+  ],
+  "story": [
+   "平たい円の外周を増やし、増やすのをやめると布は器の形に。目を減らせば、手に乗る体が閉じていきます。最初は動物の種類より、丸い頭に目を置く位置で表情がどう変わるかを楽しんで。小さな子の手に渡す作品には外れやすい飾りを付けないようにします。",
+   "Increase around a flat circle, then keep the count steady and the work becomes a little bowl. Decreases close it into a body that fits in your hand. Try different eye positions on a round head before attempting a complicated animal; avoid detachable decorations on anything intended for small children."
+  ],
+  "variants": [
+   [
+    "一つの丸でつくる小鳥",
+    "Simple birds made from one rounded form"
+   ],
+   [
+    "頭と胴体をつなぐ動物",
+    "Animals with joined heads and bodies"
+   ],
+   [
+    "色の帯で形を見せる作品",
+    "Rounded shapes with color bands"
+   ]
+  ],
+  "steps": [
+   [
+    "滑りがよく目を数えやすい毛糸と指定の針を使う。",
+    "Use smooth yarn that lets you count stitches and the indicated hook."
+   ],
+   [
+    "段の初めにマーカーを付け、増減した数を毎段確かめる。",
+    "Mark the start of the round and check the stitch count each time."
+   ],
+   [
+    "綿は小分けに入れ、目の位置は縫い付ける前に決める。",
+    "Add stuffing in small amounts and decide the eye placements before stitching them."
+   ]
+  ],
+  "gear": [
+   [
+    "あみぐるみ 初心者 キット かぎ針",
+    "Beginner amigurumi crochet kit"
+   ],
+   [
+    "あみぐるみ 毛糸 目数リング",
+    "Yarn and stitch markers for amigurumi"
+   ]
+  ],
+  "watch": [
+   "頭頂から頬まで目の列をたどる。間隔を変えていないのに丸く曲がるところが立体化の手掛かり。",
+   "Follow a row from the crown to the cheek and see how repeated stitches bend into a three-dimensional form."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "author": "Thesunandtheturtle",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amigurumi-bear.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Amigurumi-bear.jpg",
+    "file": "crochet-amigurumi-large.webp",
+    "alt": [
+     "手の中に収まる、帽子と服を着た赤いかぎ針のあみぐるみ",
+     "A palm-sized red crocheted toy wearing a hat and clothes"
+    ],
+    "width": 1280,
+    "height": 1147,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Lskbrown",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amigurumi_Chick.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Amigurumi_Chick.jpg",
+    "file": "crochet-amigurumi-close.webp",
+    "alt": [
+     "暗い布の上に置かれた、黄色と青緑の小さなかぎ針の作品",
+     "Small yellow and teal crocheted figures on dark cloth"
+    ],
+    "width": 960,
+    "height": 960
+   }
+  ]
+ },
+ {
+  "slug": "cross-stitch",
+  "group": "textile",
+  "name": [
+   "クロスステッチ",
+   "Cross-Stitch"
+  ],
+  "intro": [
+   "布のマスを一つずつ埋め、糸で絵を描く。",
+   "Fill one square at a time and watch a picture grow in thread."
+  ],
+  "story": [
+   "図案の一マスを布の一マスへ。数えるところは規則的なのに、並んだ小さな×は、離れて見ると果実や鳥の輪郭になります。最初は文字一つや小さな葉を、額に入れられる小片に。糸が余っても次の色見本になります。",
+   "Transfer each square of a chart to one square of cloth. The counting is regular, but stand back and the little crosses read as fruit or a bird. Start with a letter or leaf small enough to frame; spare thread can become a color sampler."
+  ],
+  "variants": [
+   [
+    "目の読みやすいアイーダ布",
+    "Easy-to-count Aida cloth"
+   ],
+   [
+    "経糸と緯糸を数える平織り布",
+    "Evenweave worked by counting threads"
+   ],
+   [
+    "色数を絞ったピクセル風図案",
+    "Pixel-like designs in a small palette"
+   ]
+  ],
+  "steps": [
+   [
+    "目の大きな布に3色以内で試す。",
+    "Start on large-count squares with no more than three colors."
+   ],
+   [
+    "右上がりと右下がりのうち、上になる線をそろえる。",
+    "Keep the same diagonal on top of every cross."
+   ],
+   [
+    "時々布の表から数え直し、列をずらしたまま先へ進まない。",
+    "Recount from the front occasionally so a shifted row does not propagate."
+   ]
+  ],
+  "gear": [
+   [
+    "クロスステッチ キット 初心者 アイーダ",
+    "Beginner Aida cross-stitch kit"
+   ],
+   [
+    "クロスステッチ 先丸 針",
+    "Blunt tapestry needles"
+   ]
+  ],
+  "watch": [
+   "同じ色でも、×の上を走る向きがそろうと光の反射が均一に見える。",
+   "Even in one color, the surface catches light more evenly when all upper diagonals run the same way."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "author": "DomenikaBo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cross-stich-in-progress.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cross-stich-in-progress.jpg",
+    "file": "cross-stitch-large.webp",
+    "alt": [
+     "白いクロスステッチ布に刺した橙と青の図案、用意した色糸と針",
+     "Orange and blue cross-stitch motifs on white fabric with thread and needle"
+    ],
+    "width": 1280,
+    "height": 720,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Unidentified maker; Cooper Hewitt, Smithsonian Design Museum",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sampler,_ca._1860_(CH_18697379).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Sampler%2C_ca._1860_%28CH_18697379%29.jpg",
+    "file": "cross-stitch-close.webp",
+    "alt": [
+     "木枠に収めた古いサンプラーに並ぶ赤いクロスステッチの文字",
+     "Rows of red cross-stitched lettering on an old framed sampler"
+    ],
+    "width": 1280,
+    "height": 661
+   }
+  ]
+ },
+ {
+  "slug": "macrame",
+  "group": "textile",
+  "name": [
+   "マクラメ",
+   "Macramé"
+  ],
+  "intro": [
+   "結び目と影だけで、壁や窓辺に模様をつくる。",
+   "Use knots and their shadows to give a wall or window a pattern."
+  ],
+  "story": [
+   "糸を編む代わりに結び、結んだ箇所を積んで形を出します。上から下まで全部を詰めず、空いたところに壁の色や光を入れると、同じ糸でも重さが変わって見えます。まずは棒に短い綿紐を数本掛け、二列だけの飾りを。",
+   "Macramé builds a shape from knots rather than from knitting or weaving. Leave a little space for wall color or light to come through; the same cord can then feel less heavy. Hang a few short cotton cords on a rod and make a two-row sample."
+  ],
+  "variants": [
+   [
+    "平結びを並べた壁飾り",
+    "Wall hangings built from square knots"
+   ],
+   [
+    "芯紐に沿って斜め線をつくる結び",
+    "Diagonal lines following a carrier cord"
+   ],
+   [
+    "小さな鉢の装飾用ホルダー",
+    "Decorative holders for small pots"
+   ]
+  ],
+  "steps": [
+   [
+    "初心者用の綿紐で、同じ長さの二組を試す。",
+    "Use beginner cotton cord and make two sets the same length."
+   ],
+   [
+    "一段ごとに吊るしたまま高さと左右の間隔を比べる。",
+    "With it hanging, compare the height and spacing after each row."
+   ],
+   [
+    "荷重を受ける用途には、素材・結び・吊り具の適合を確認する。",
+    "For anything weight-bearing, confirm that the cord, knots and hanging hardware suit the load."
+   ]
+  ],
+  "gear": [
+   [
+    "マクラメ ロープ 綿 初心者 セット",
+    "Beginner cotton macramé cord set"
+   ],
+   [
+    "マクラメ 壁掛け 棒",
+    "Rod for a macramé wall hanging"
+   ]
+  ],
+  "watch": [
+   "結び目を斜めに追うと、その列だけ芯の紐がまっすぐ通っているのが分かる。",
+   "Follow a diagonal row to see the straight carrier cord that sets the line."
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "author": "Geneva Vanderzeil apairandasparediy.com",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:How_to_make_a_circular_macrame_wall_hanging_(12152342596).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/How_to_make_a_circular_macrame_wall_hanging_%2812152342596%29.jpg",
+    "file": "macrame-large.webp",
+    "alt": [
+     "生成りの紐を放射状に結んだ円形の壁飾りと、下へ垂れる房",
+     "A round natural-colored macramé wall hanging with radial knots and dangling fringe"
+    ],
+    "width": 1280,
+    "height": 1727,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Stilfehler",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macrame_Patterns_04c.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Macrame_Patterns_04c.jpg",
+    "file": "macrame-close.webp",
+    "alt": [
+     "木の面に掛かった淡い色のマクラメ。結び目がひし形に並ぶ",
+     "Pale macramé against wood with knots arranged as a row of diamonds"
+    ],
+    "width": 960,
+    "height": 720
+   }
+  ]
+ },
+ {
+  "slug": "natural-indigo",
+  "group": "textile",
+  "name": [
+   "藍染め",
+   "Natural Indigo Dyeing"
+  ],
+  "intro": [
+   "同じ青でも、一枚の布にいくつもの深さを。",
+   "Find several depths of blue in the same piece of cloth."
+  ],
+  "story": [
+   "乾いた見本で比べると、藍の青は一色ではありません。淡い布は光をよく返し、濃い布では折り目だけ色が立ちます。植物の藍を使う体験をするなら、最初は設備のある工房か取扱説明つきの市販キットで、白い端切れから。自然由来でも液の扱いには注意が要ります。",
+   "Compare dry swatches and indigo stops looking like a single blue. Pale cloth reflects more light; on a dark piece, a fold may be where color first catches the eye. Begin in an equipped workshop or use a commercial kit with instructions and a white scrap. Plant-derived does not mean the liquid is harmless to handle."
+  ],
+  "variants": [
+   [
+    "無地に染める",
+    "Solid dyeing"
+   ],
+   [
+    "異なる濃さを並べた色見本",
+    "A strip of different depths"
+   ],
+   [
+    "先に染めた糸を織る素材",
+    "Pre-dyed yarn for weaving"
+   ]
+  ],
+  "steps": [
+   [
+    "染料の種類を表示で確かめ、貸し手袋など工房の指示に従う。",
+    "Confirm what dye is supplied and follow the workshop's protection guidance."
+   ],
+   [
+    "端切れを使い、時間や回数のルールは工房・製品の説明を変えない。",
+    "Start with scraps and stick to the workshop or kit's procedures."
+   ],
+   [
+    "濡れた色で判断せず、乾いた見本を同じ光で並べる。",
+    "Compare dried samples side by side in the same light."
+   ]
+  ],
+  "gear": [
+   [
+    "天然藍染め 体験 キット 初心者",
+    "Beginner natural indigo dye kit"
+   ],
+   [
+    "藍染め 綿 生地 生成り 小片",
+    "Undyed cotton swatches for dyeing"
+   ]
+  ],
+  "watch": [
+   "深い青と淡い青を同じ光の下で折って並べると、影の黒さだけでなく折り山の色の差が見える。",
+   "Fold dark and pale blue cloth in the same light: their ridges reveal color differences as well as different shadows."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "author": "Yamyamyan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Process_of_Indigo_Cloth_Dyeing.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_Process_of_Indigo_Cloth_Dyeing.jpg",
+    "file": "natural-indigo-large.webp",
+    "alt": [
+     "作業台で濃い藍色に染まった布を扱う手元",
+     "Hands handling deeply indigo-colored cloth at a work surface"
+    ],
+    "width": 1280,
+    "height": 853,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Carla Regina Torres",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tintes_naturales.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tintes_naturales.jpg",
+    "file": "natural-indigo-close.webp",
+    "alt": [
+     "青のほか複数の色を付けた毛糸の見本と色材を置いた作業台",
+     "A work surface with blue and other dyed yarn samples beside coloring materials"
+    ],
+    "width": 1280,
+    "height": 1707
+   }
+  ]
+ },
+ {
+  "slug": "needle-felting",
+  "group": "textile",
+  "name": [
+   "羊毛フェルト",
+   "Needle Felting"
+  ],
+  "intro": [
+   "綿のような羊毛から、手のひらに乗る生き物を。",
+   "Shape fluffy wool into a creature small enough to sit in your palm."
+  ],
+  "story": [
+   "毛糸にする前の羊毛を小さく丸め、専用針で繊維を絡ませていくと、柔らかな塊が立体に変わります。最初の題材には、耳や足のない卵形や丸い小鳥を。顔を作り込む前に、横から見たふくらみと置いたときの安定を確かめると失敗しにくくなります。",
+   "Roll a little loose wool, then interlock the fibers with a felting needle to turn fluff into a solid shape. Choose an egg or round bird without thin appendages for a beginning project. Check the silhouette and balance before adding a face."
+  ],
+  "variants": [
+   [
+    "丸い芯に色を重ねる立体",
+    "Sculptures with color layered over a rounded core"
+   ],
+   [
+    "布に色を置く平面",
+    "Flat wool pictures on a base fabric"
+   ],
+   [
+    "短い差し毛で質感を足す仕上げ",
+    "Surface fibers for texture"
+   ]
+  ],
+  "steps": [
+   [
+    "フェルト用マットに羊毛を置き、指を針の経路から外す。",
+    "Place the wool on a felting pad and keep fingers out of the needle's path."
+   ],
+   [
+    "固まりを回しながら全体を整え、立つ向きも見る。",
+    "Rotate as you shape it and check how it rests."
+   ],
+   [
+    "顔や模様は少量ずつ。針を横にこじらない。",
+    "Add markings a little at a time; do not lever the brittle needle sideways."
+   ]
+  ],
+  "gear": [
+   [
+    "羊毛フェルト 初心者 キット 指サック",
+    "Beginner needle-felting kit with finger guards"
+   ],
+   [
+    "羊毛フェルト 作業マット",
+    "Needle-felting work pad"
+   ]
+  ],
+  "watch": [
+   "耳の根元と輪郭の境目を見る。濃い毛を置いたところでも、毛の層は縫い目のような線をつくらない。",
+   "Look around the base of an ear: even where colors meet, layered fibers do not form a seam like sewn fabric."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "author": "Smonks",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Needle_Felted_German_Shepherd.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Needle_Felted_German_Shepherd.jpg",
+    "file": "needle-felting-large.webp",
+    "alt": [
+     "白い背景に立つ黒と薄茶色の羊毛フェルトの犬",
+     "A black-and-tan needle-felted dog standing against a white background"
+    ],
+    "width": 1280,
+    "height": 960,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Fabienkhan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Needle-felt-making-1080204-close-up.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Needle-felt-making-1080204-close-up.jpg",
+    "file": "needle-felting-close.webp",
+    "alt": [
+     "専用針を持つ手が、小さな白い羊毛の形を整える様子",
+     "Hands using a felting needle to shape a small piece of white wool"
+    ],
+    "width": 1280,
+    "height": 960
+   }
+  ]
+ },
+ {
+  "slug": "quilting",
+  "group": "textile",
+  "name": [
+   "キルティング",
+   "Quilting"
+  ],
+  "intro": [
+   "布と中綿の三層を縫い、光で凹凸が浮かぶ一枚に。",
+   "Stitch through layers of cloth and batting to make a surface that changes with the light."
+  ],
+  "story": [
+   "布の小片をつなぐパッチワークと、表布・中綿・裏布を一緒に縫うキルティングは別の仕事です。色分けを楽しみたいならパッチワークを、縫い線の影を楽しみたいなら無地の小さなキルトを。最初の一枚なら、膝掛けよりコースターの方が全部の工程を経験しやすくなります。",
+   "Piecing a patterned top and quilting through the top, batting and backing are different jobs. Piece a small design if you want to play with color, or use plain cloth if the shadows along the stitches are what you enjoy. A coaster is a shorter way to complete all the stages than a lap quilt."
+  ],
+  "variants": [
+   [
+    "無地で縫い線を見せるホールクロス",
+    "Wholecloth quilting that shows the stitching"
+   ],
+   [
+    "小片をつなぐパッチワークキルト",
+    "Patchwork quilts with pieced tops"
+   ],
+   [
+    "手縫いとミシン縫い",
+    "Hand-quilted and machine-quilted surfaces"
+   ]
+  ],
+  "steps": [
+   [
+    "同じサイズの表布・薄い中綿・裏布を重ねて仮留めする。",
+    "Layer matching pieces of top, lightweight batting and backing; secure them temporarily."
+   ],
+   [
+    "中央から外へ数本縫い、裏に折れがないか確かめる。",
+    "Stitch a few lines from the center outward and inspect the back for folds."
+   ],
+   [
+    "縁を処理し、斜めに光を当ててふくらみを比べる。",
+    "Finish the edges and look at the relief in raking light."
+   ]
+  ],
+  "gear": [
+   [
+    "キルティング コースター 初心者 キット",
+    "Beginner quilted coaster kit"
+   ],
+   [
+    "キルト芯 薄手 小物",
+    "Lightweight batting for small projects"
+   ]
+  ],
+  "watch": [
+   "色の境目を縫った線と、境目を越えて走る縫い線は違う。後者を探すと三層を留める動きが見える。",
+   "A line that joins two colors and a line that travels across them are different; look for stitching that crosses the seams."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "author": "Cbuske46",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abigails-quilt.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Abigails-quilt.jpg",
+    "file": "quilting-large.webp",
+    "alt": [
+     "黄色や青の布で縁取り、中央に文字と動物を配したキルト",
+     "A quilt bordered with yellow and blue squares, with a letter and animal in the center"
+    ],
+    "width": 1200,
+    "height": 900,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Creator:Rebecca Davis",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quilt,_Nine_Patch_pattern_variation_MET_TP636.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Quilt%2C_Nine_Patch_pattern_variation_MET_TP636.jpg",
+    "file": "quilting-close.webp",
+    "alt": [
+     "細かな色布で格子を組んだ歴史的なナインパッチのキルト",
+     "Historic Nine Patch quilt with a grid assembled from small pieces of colored cloth"
+    ],
+    "width": 960,
+    "height": 720
+   }
+  ]
+ },
+ {
+  "slug": "shibori",
+  "group": "textile",
+  "name": [
+   "絞り染め",
+   "Shibori"
+  ],
+  "intro": [
+   "結び目をほどくまで、模様の縁は見えない。",
+   "Until you untie the cloth, the edges of the pattern stay hidden."
+  ],
+  "story": [
+   "布を折る、縫い縮める、粒のようにくくる。染料を入れないための力の掛け方が、そのまま模様になります。藍の深さで競うより、小布を二枚、同じ色に違う折り方で。開いたときに、白い輪や線のどこがにじんだかが見どころです。",
+   "Fold, gather with stitches, or bind little points. The way the fabric is compressed becomes part of the pattern because it changes where dye can reach. Compare two small pieces folded differently in the same color; when you open them, notice which of the white rings or lines has a soft edge."
+  ],
+  "variants": [
+   [
+    "粒をくくる鹿の子絞り",
+    "Small bound points in kanoko shibori"
+   ],
+   [
+    "折り畳んで板で挟む板締め",
+    "Folded, clamped itajime"
+   ],
+   [
+    "縫い縮めて線を出す絞り",
+    "Stitch-resist shibori"
+   ]
+  ],
+  "steps": [
+   [
+    "小さな綿布と市販の安全手順付き染色材料を用意する。",
+    "Use a small cotton swatch and a dye product with safety instructions."
+   ],
+   [
+    "折り目やくくった場所を先に写真で記録する。",
+    "Photograph the folds or ties before dyeing."
+   ],
+   [
+    "染液の処理とすすぎは製品説明に従い、開いた布と記録を見比べる。",
+    "Follow the supplied handling and rinsing instructions; compare the unfolded cloth with your record."
+   ]
+  ],
+  "gear": [
+   [
+    "絞り染め 体験 キット 綿 布",
+    "Shibori kit for cotton"
+   ],
+   [
+    "板締め 絞り 染め 板",
+    "Clamps or boards for itajime"
+   ]
+  ],
+  "watch": [
+   "白い部分のふちを見比べる。輪の片側だけ薄青いなら、そこへ染料が少し回り込んだ形が読める。",
+   "Compare the edges around a white ring. A pale blue fade on only one side can show where some color reached in."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "author": "Katie",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunlight_filters_through_tied-and-indigo-dyed_(shibori)_fabric.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sunlight_filters_through_tied-and-indigo-dyed_%28shibori%29_fabric.jpg",
+    "file": "shibori-large.webp",
+    "alt": [
+     "窓辺に吊った藍の絞り染めの布。白い模様に光が透ける",
+     "Sunlight passing through patterned indigo shibori cloth hanging beside a window"
+    ],
+    "width": 1280,
+    "height": 960,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Alejandra Pedernera (User:AlejandraPeder) y Luisina Gutiérrez (User:Louisine23)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibori-azul-algodon-argentina-01.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Shibori-azul-algodon-argentina-01.jpg",
+    "file": "shibori-close.webp",
+    "alt": [
+     "白地に藍の格子模様が染まった四角い絞り染めの布",
+     "A square shibori swatch with an indigo grid on a white ground"
+    ],
+    "width": 960,
+    "height": 734
+   }
+  ]
+ },
+ {
+  "slug": "tablet-weaving",
+  "group": "textile",
+  "name": [
+   "カード織り",
+   "Tablet Weaving"
+  ],
+  "intro": [
+   "穴の開いたカードを回すだけで、細い帯に模様が走る。",
+   "Turn a stack of perforated cards to send a pattern down a narrow band."
+  ],
+  "story": [
+   "カードの穴に経糸を通し、向きを変えるたびに開く場所へ緯糸を渡します。織機がなくても細い帯を試せますが、糸を張る場所は必要です。最初は色を二つ、カードの枚数も少なく。矢じりの線がどこで曲がるか、手を止めたときのカードの向きと見比べます。",
+   "Threads pass through holes in cards; turning the cards opens a new path for the weft. A large loom is unnecessary for a narrow band, but you still need a stable tensioning setup. Start with two colors and few cards, then relate each turn in the pattern to the orientation of the pack."
+  ],
+  "variants": [
+   [
+    "全カードを同じ方向へ回す織り",
+    "All cards turned together"
+   ],
+   [
+    "一部のカードの回転を変える模様",
+    "Patterning by turning selected cards differently"
+   ],
+   [
+    "小さな帯から始める二色織り",
+    "Two-color beginner bands"
+   ]
+  ],
+  "steps": [
+   [
+    "穴と表裏が見分けられるカードを使い、糸を色で整理する。",
+    "Use cards with marked holes and faces and organize the threads by color."
+   ],
+   [
+    "規定の回転数で短く織り、経糸のねじれを定期的に確認する。",
+    "Weave a short sample using the prescribed turns; keep checking warp twist."
+   ],
+   [
+    "端で締めすぎず、帯の幅を揃える。",
+    "Avoid pulling hard at the edges; check that the band stays even."
+   ]
+  ],
+  "gear": [
+   [
+    "カード織り タブレットウィービング カード",
+    "Tablet weaving cards"
+   ],
+   [
+    "カード織り 綿糸 初心者",
+    "Cotton yarn for tablet weaving"
+   ]
+  ],
+  "watch": [
+   "カードの角と糸の束を追う。四角いカードの向きが変わると、上を通る色も入れ替わる。",
+   "Follow a corner of the card and its threads. A turn changes which colored strands sit uppermost."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "author": "SEN Heritage Looms - Sophia Tsourinaki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TABLET_WEAVING.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/TABLET_WEAVING.jpg",
+    "file": "tablet-weaving-large.webp",
+    "alt": [
+     "濃色の糸を通した四角いカードの束を手で回すカード織り",
+     "Hands turning a stack of pierced square cards threaded with dark yarn"
+    ],
+    "width": 1280,
+    "height": 848,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Monica Ferreira Ask",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veving_p%C3%A5_brikkevev_10.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Veving_p%C3%A5_brikkevev_10.jpg",
+    "file": "tablet-weaving-close.webp",
+    "alt": [
+     "両手で持った細い帯と、張られた経糸",
+     "A narrow woven band held in the hands beside taut warp threads"
+    ],
+    "width": 1280,
+    "height": 853
+   }
+  ]
+ },
+ {
+  "slug": "tapestry-weaving",
+  "group": "textile",
+  "name": [
+   "タペストリー織り",
+   "Tapestry Weaving"
+  ],
+  "intro": [
+   "色糸のかたまりを積み、壁に掛ける小さな風景を。",
+   "Stack blocks of colored yarn into a small landscape for the wall."
+  ],
+  "story": [
+   "タペストリーでは、一つの色を端まで運ばず、必要な範囲だけで折り返せます。空の色を広く、山の輪郭を階段状に。最初は写真そっくりにせず、三色と二つの形で、糸が絵の面をつくる面白さを試してください。",
+   "In tapestry weaving, a color can turn back within its own area instead of traveling from edge to edge. Use a broad sky and a stepped ridge for a mountain. Try three colors and two shapes rather than copying a photograph; let the yarn build the picture."
+  ],
+  "variants": [
+   [
+    "色の面をつくる平たい織り",
+    "Flat areas of colored weft"
+   ],
+   [
+    "色の境目に隙間を残す織り",
+    "Slit tapestry at color boundaries"
+   ],
+   [
+    "縁に房を残した壁飾り",
+    "Small wall pieces finished with fringe"
+   ]
+  ],
+  "steps": [
+   [
+    "卓上枠と張りのある経糸に、三色の緯糸を合わせる。",
+    "Set up a frame and firm warp with three weft colors."
+   ],
+   [
+    "色を替えるところで糸を折り返し、境目が開く幅を見る。",
+    "Turn each yarn at a color boundary and check any opening."
+   ],
+   [
+    "上下を留め、小片を枠から外して平らに置く。",
+    "Secure both ends, remove the sample and lay it flat."
+   ]
+  ],
+  "gear": [
+   [
+    "タペストリー 織り機 卓上 フレーム",
+    "Tabletop tapestry weaving frame"
+   ],
+   [
+    "タペストリー 織り 経糸 緯糸",
+    "Warp and weft for tapestry"
+   ]
+  ],
+  "watch": [
+   "色の境界が斜めに見えても、近づくと短い水平の段が重なっている。",
+   "A diagonal edge can resolve into little horizontal steps when seen up close."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "author": "Rizarios Crafting School students and faculty",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tapestry_(home_decoration).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Tapestry_%28home_decoration%29.jpg",
+    "file": "tapestry-weaving-large.webp",
+    "alt": [
+     "色を分けて織った木や山の小さな壁掛けタペストリー",
+     "A small pictorial wall tapestry with blocks of color forming trees and hills"
+    ],
+    "width": 1280,
+    "height": 1711,
+    "thumbWidth": 480
+   },
+   {
+    "author": "SEN Heritage Looms - Sophia Tsourinaki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TAPESTRY_WEAVE_ON_A_FRAME_LOOM_(2).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/TAPESTRY_WEAVE_ON_A_FRAME_LOOM_%282%29.jpg",
+    "file": "tapestry-weaving-close.webp",
+    "alt": [
+     "木枠の中に張られた、人物を描いたタペストリー織りの作例",
+     "A figurative tapestry sample displayed within a wooden frame"
+    ],
+    "width": 1280,
+    "height": 2276
+   }
+  ]
+ },
+ {
+  "slug": "tatting",
+  "group": "textile",
+  "name": [
+   "タティングレース",
+   "Tatting Lace"
+  ],
+  "intro": [
+   "輪が一つ閉じるたび、レースの花びらが増える。",
+   "Each ring you close adds another petal to the lace."
+  ],
+  "story": [
+   "手のひらほどのシャトルに糸を巻き、小さな結び目を繰り返して輪をつなぎます。編み目だけでなく、輪の外に残す小さな出っ張りのピコが、光を通す飾りにも連結点にも。最初はコースターを目指さず、封筒に添えられる一輪を。",
+   "Wind thread onto a palm-sized shuttle and repeat small knots to join rings. Little projecting loops called picots let light through and can also connect pieces. Rather than aiming for a full coaster, make one flower small enough to tuck into an envelope."
+  ],
+  "variants": [
+   [
+    "シャトルで結ぶ",
+    "Shuttle tatting"
+   ],
+   [
+    "専用の針を使う",
+    "Needle tatting"
+   ],
+   [
+    "リングと鎖をつなぐ連続模様",
+    "Motifs combining rings and chains"
+   ]
+  ],
+  "steps": [
+   [
+    "細すぎない滑りのよい糸で結び目だけ試す。",
+    "Practice knots with smooth thread that is not too fine."
+   ],
+   [
+    "芯の糸が動くか、輪を閉じる前に確かめる。",
+    "Check that the core thread slides before closing a ring."
+   ],
+   [
+    "飾るピコと連結するピコを図案で区別する。",
+    "Distinguish decorative picots from joins in the pattern."
+   ]
+  ],
+  "gear": [
+   [
+    "タティングレース シャトル 初心者",
+    "Beginner tatting shuttle"
+   ],
+   [
+    "タティングレース 糸 練習",
+    "Thread for tatting practice"
+   ]
+  ],
+  "watch": [
+   "レースの輪の縁に並ぶ小さな耳を探し、そのうち隣の輪とつながるものを見つける。",
+   "Find the tiny loops along a ring, then see which ones are used to join their neighbors."
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "author": "Chickxsy",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuperelle-skyttel_med_nupereller.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Nuperelle-skyttel_med_nupereller.JPG",
+    "file": "tatting-large.webp",
+    "alt": [
+     "赤いシャトルと、白い糸の輪が連なる作りかけのレース",
+     "A red tatting shuttle beside a line of white lace rings in progress"
+    ],
+    "width": 1280,
+    "height": 960,
+    "thumbWidth": 480
+   },
+   {
+    "author": "Creator not identified; Digital Public Library of America",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tatted_lace_handkerchief_-_DPLA_-_7b36087b6e19a2cc2fec17a58eb75b14_(page_2).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Tatted_lace_handkerchief_-_DPLA_-_7b36087b6e19a2cc2fec17a58eb75b14_%28page_2%29.jpg",
+    "file": "tatting-close.webp",
+    "alt": [
+     "白い布の角を縁取るタティングレース。糸の輪と小さな突起が繰り返される",
+     "Tatted lace at the corner of a white cloth, with repeating thread rings and picots"
+    ],
+    "width": 960,
+    "height": 722
+   }
+  ]
+ },
+ {
+  "slug": "ceramics-handbuilding",
+  "group": "object",
+  "name": [
+   "手びねり陶芸",
+   "Handbuilt Ceramics"
+  ],
+  "intro": [
+   "土のふちに残る指の圧が、そのまま器の形になる。",
+   "The pressure of a fingertip becomes part of the rim."
+  ],
+  "story": [
+   "土のひもを積むか、板を合わせるかで、器の肩や底の立ち上がりが違います。最初は不揃いを隠すより、指がすっと掛かる輪郭を確かめます。",
+   "A slab can become a wall and a coil a bowl. First look at how the shape fits the hand rather than hiding every irregularity."
+  ],
+  "watch": [
+   "一枚目の波打つ口と、二枚目のコイルの段を比べる。土を重ねた痕跡が見えると、完成品から手の動きを逆にたどれます。",
+   "Compare the irregular rim with the visible coils in the second photo. You can trace what the maker did by following the construction marks."
+  ],
+  "variants": [
+   [
+    "つまんで整える",
+    "Pinch forming"
+   ],
+   [
+    "土のひもを重ねる",
+    "Coil building"
+   ],
+   [
+    "土の板を合わせる",
+    "Slab building"
+   ]
+  ],
+  "steps": [
+   [
+    "工房で小さな形を選び、厚みを触って比べる。",
+    "Choose a small shape at a studio and compare wall thickness."
+   ],
+   [
+    "乾燥、焼成、食器として使えるかは工房に相談する。",
+    "Ask the studio about drying, firing and food use."
+   ]
+  ],
+  "gear": [
+   [
+    "陶芸 手びねり 道具 ヘラ",
+    "Ceramic handbuilding tools"
+   ],
+   [
+    "手びねり 陶芸 入門 本",
+    "Handbuilding beginner book"
+   ]
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "ceramics-handbuilding-large.webp",
+    "alt": [
+     "ふちが波打つ手びねりの壺",
+     "Handbuilt pot with an irregular rim"
+    ],
+    "author": "Courtesy of The Estate of Ewen Henderson / York Museums Trust via Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinched%2C_Coiled_pot_by_Ewen_Henderson_%28YORYM-2004.1.1377%29.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pinched%2C_Coiled_pot_by_Ewen_Henderson_%28YORYM-2004.1.1377%29.JPG",
+    "width": 1600,
+    "height": 2400,
+    "thumbWidth": 453
+   },
+   {
+    "file": "ceramics-handbuilding-close.webp",
+    "alt": [
+     "ひも作りとつまみ成形で作った楽焼の水差し",
+     "Raku pitcher formed using coiling and pinching"
+    ],
+    "author": "Nettie1988",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorful_Handmade_Raku_Pottery_Pitcher.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Colorful_Handmade_Raku_Pottery_Pitcher.jpg",
+    "width": 1600,
+    "height": 1749
+   }
+  ]
+ },
+ {
+  "slug": "fountain-pen-collecting",
+  "group": "object",
+  "name": [
+   "万年筆を集める",
+   "Fountain Pen Collecting"
+  ],
+  "intro": [
+   "字の太さだけではなく、紙を進むときの手応えまで選べる。",
+   "Choose not only line width but the sensation of the nib crossing paper."
+  ],
+  "story": [
+   "同じ一文を書けば、黒く残るところと、紙をすっと進むところに違いが出ます。一番軸の美しいペンではなく、気に入った紙で長い文章を書きたくなる一本から。",
+   "Write one familiar sentence and notice where the ink deepens and where the pen glides. Start with a tool that makes you want to write on your favorite paper."
+  ],
+  "watch": [
+   "ペン先の先端の丸みと、真ん中の割れ目に注目。近くでは、紙に当たる面とインクが通る部分が分かれて見えます。",
+   "Look for the rounded tip and the split running through the nib: the contact surface and the ink path are easier to distinguish up close."
+  ],
+  "variants": [
+   [
+    "細字で日記",
+    "Fine nib for journals"
+   ],
+   [
+    "中字でインクを眺める",
+    "Medium nib for ink character"
+   ],
+   [
+    "軸の素材を集める",
+    "Barrel materials"
+   ]
+  ],
+  "steps": [
+   [
+    "同じ紙と文で、細字と中字を試し書きする。",
+    "Test a fine and a medium nib on the same paper."
+   ],
+   [
+    "インクの補充方式と、メーカーが指定するインクを確認する。",
+    "Check the filling system and use manufacturer-compatible ink."
+   ]
+  ],
+  "gear": [
+   [
+    "万年筆 細字 初心者 カートリッジ",
+    "Beginner fine-nib fountain pen"
+   ],
+   [
+    "万年筆 ノート 裏抜け しにくい",
+    "Fountain-pen-friendly notebook"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "fountain-pen-collecting-large.webp",
+    "alt": [
+     "万年筆で文字を書く手元",
+     "Lettering with a fountain pen"
+    ],
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_%28literacy%29.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Fountain_pen_writing_%28literacy%29.jpg",
+    "width": 1600,
+    "height": 1173,
+    "thumbWidth": 480
+   },
+   {
+    "file": "fountain-pen-collecting-close.webp",
+    "alt": [
+     "二色の万年筆のペン先",
+     "Two-tone fountain-pen nib"
+    ],
+    "author": "ElooKoN",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Gray.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Two-Tone_Fountain_Pen_Nib-Gray.jpg",
+    "width": 1600,
+    "height": 1067
+   }
+  ]
+ },
+ {
+  "slug": "mechanical-keyboards",
+  "group": "object",
+  "difficulty": 1,
+  "name": [
+   "メカニカルキーボード",
+   "Mechanical Keyboards"
+  ],
+  "intro": [
+   "ひと押しで、机の音と指先の手応えが変わる。",
+   "A single keystroke can change the sound of a desk and the feel under your finger."
+  ],
+  "story": [
+   "仕事の机から、気分よく手紙を打つ場所へ。同じ配列でも手応えは変わります。夜に使う一台なら、音も隣にいる人と一緒に選ぶのが面白い。",
+   "Try the feel before picking the colors. A board you enjoy writing letters on late at night may sound quite different from the one that belongs in a shared room."
+  ],
+  "watch": [
+   "二枚目はキーの帽子を外したところ。茶色の小さな軸が、指の動きを一打ずつ受け取ります。",
+   "The second photo looks beneath the keycaps. Each small brown switch stem takes the movement of one finger."
+  ],
+  "variants": [
+   [
+    "リニア",
+    "Linear"
+   ],
+   [
+    "タクタイル",
+    "Tactile"
+   ],
+   [
+    "クリッキー",
+    "Clicky"
+   ]
+  ],
+  "steps": [
+   [
+    "試打できる店かテスターで同じ短文を打つ。",
+    "Type the same short sentence on a tester."
+   ],
+   [
+    "音の違いを聞き、配列と交換部品の互換性を確認。",
+    "Listen to the difference and check compatibility before replacing parts."
+   ]
+  ],
+  "gear": [
+   [
+    "メカニカルキーボード スイッチ テスター",
+    "Keyboard switch tester"
+   ],
+   [
+    "キーキャップ プラー",
+    "Keycap puller"
+   ]
+  ],
+  "photos": [
+   {
+    "alt": [
+     "白と黒のキーを配したキーボード",
+     "Black and white keys on a mechanical keyboard"
+    ],
+    "author": "Anirban Saha",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_Mechanical_Keyboard.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Beautiful_Mechanical_Keyboard.jpg",
+    "file": "mechanical-keyboards-large.webp",
+    "width": 1600,
+    "height": 1200,
+    "thumbWidth": 480
+   },
+   {
+    "alt": [
+     "キーキャップの下に見える茶色の軸",
+     "Brown switch stems beneath the keycaps"
+    ],
+    "author": "ptm m",
+    "license": "Public Domain Mark",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MX_brown_key_switches.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/MX_brown_key_switches.jpg",
+    "file": "mechanical-keyboards-close.webp",
+    "width": 1600,
+    "height": 1200
+   }
+  ]
+ },
+ {
+  "slug": "miniature-dollhouse",
+  "group": "object",
+  "name": [
+   "ドールハウスの小さな部屋",
+   "Dollhouse Rooms"
+  ],
+  "intro": [
+   "人は入れないのに、そこに誰かが暮らしていそうな部屋をつくる。",
+   "Build a room too small to enter that still feels inhabited."
+  ],
+  "story": [
+   "椅子を机から少し引き、開いた本を一冊残すだけで、誰かがさっきまでいた気配が出ます。立派な家を一軒買うより、一部屋を作る方が自分の物語を入れやすい。",
+   "A chair pulled back from the table and an open book suggest someone has just stepped out. A single room leaves more room for your own story than a furnished house."
+  ],
+  "watch": [
+   "寝室の入り口と家具の天板の高さを見比べる。小物が同じ縮尺で続くと、手のひらの部屋が人の住む広さに見えます。",
+   "Compare the height of the doorway with the tops of the bedroom furniture. Consistent scale tricks the eye into reading the tiny room as full size."
+  ],
+  "variants": [
+   [
+    "一部屋のルームボックス",
+    "One-room boxes"
+   ],
+   [
+    "家具の縮尺集め",
+    "Scale furniture collecting"
+   ],
+   [
+    "家一軒の再現",
+    "Whole houses"
+   ]
+  ],
+  "steps": [
+   [
+    "家具の縮尺を一つ決め、入口から見える主役を先に置く。",
+    "Pick one scale and place the object that the eye meets first."
+   ],
+   [
+    "小物一つで生活の気配を足し、入口の高さから覗く。",
+    "Add one object that suggests a person, then look through the doorway."
+   ]
+  ],
+  "gear": [
+   [
+    "ミニチュア ドールハウス 家具 1/12",
+    "1:12 dollhouse furniture"
+   ],
+   [
+    "ルームボックス ミニチュア キット",
+    "Room-box kit"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "miniature-dollhouse-large.webp",
+    "alt": [
+     "手作りドールハウスの寝室",
+     "Handmade dollhouse bedroom"
+    ],
+    "author": "Donnau1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diy_miniature_dollhouse_room_01.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Diy_miniature_dollhouse_room_01.jpg",
+    "width": 1280,
+    "height": 720,
+    "thumbWidth": 480
+   },
+   {
+    "file": "miniature-dollhouse-close.webp",
+    "alt": [
+     "アンティークのドールハウス家具",
+     "Antique dollhouse furniture"
+    ],
+    "author": "Thomas Quine",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antique_dollhouse_furniture_%2840750840271%29.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Antique_dollhouse_furniture_%2840750840271%29.jpg",
+    "width": 1600,
+    "height": 2400
+   }
+  ]
+ },
+ {
+  "slug": "model-railways",
+  "group": "object",
+  "name": [
+   "鉄道模型の風景づくり",
+   "Model Railway Layouts"
+  ],
+  "intro": [
+   "列車が線路を一周するだけで、同じ景色が町として動き出す。",
+   "One loop of track can turn a still scene into a living town."
+  ],
+  "story": [
+   "駅の脇に低い建物を一つ置くと、車両が実際に町へ寄るように見えます。好きな駅を思い浮かべて、車両ではなく風景の最初の一角から選ぶと面白い。",
+   "A low building beside a platform makes a train feel like it calls at a real town. Choose one corner of the station you remember rather than starting with more rolling stock."
+  ],
+  "watch": [
+   "車両と建物の高さ、手前から奥へ視線が曲がる線路の形を見比べてください。",
+   "Compare the heights of train and buildings, and follow how the track pulls your eye into the back of the scene."
+  ],
+  "variants": [
+   [
+    "Nゲージ",
+    "N scale"
+   ],
+   [
+    "HOレイアウト",
+    "HO layout"
+   ],
+   [
+    "静止したジオラマ",
+    "Static diorama"
+   ]
+  ],
+  "steps": [
+   [
+    "設置の幅・奥行きを測って、線路規格を一つに決める。",
+    "Measure the space and pick one track standard."
+   ],
+   [
+    "駅か踏切を一つだけ作り、セットの説明に沿って走らせる。",
+    "Build one station or crossing and follow the kit’s instructions."
+   ]
+  ],
+  "gear": [
+   [
+    "Nゲージ 鉄道模型 スターターセット",
+    "N-scale starter set"
+   ],
+   [
+    "Nゲージ 駅 ジオラマ パーツ",
+    "N-scale station scenery"
+   ]
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "model-railways-large.webp",
+    "alt": [
+     "ニュルンベルクの交通博物館の鉄道模型展示",
+     "Model railway layout at the DB Museum in Nuremberg"
+    ],
+    "author": "Arnoldius",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DB_Museum_model_train_display.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/DB_Museum_model_train_display.jpg",
+    "width": 1600,
+    "height": 1200,
+    "thumbWidth": 480
+   },
+   {
+    "file": "model-railways-close.webp",
+    "alt": [
+     "キャンベラ鉄道博物館の模型",
+     "Working model railway at Canberra Railway Museum"
+    ],
+    "author": "Totallynotarandomalt69",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_train_set_at_Canberra_Railway_Museum_5.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Model_train_set_at_Canberra_Railway_Museum_5.jpg",
+    "width": 1600,
+    "height": 1200
+   }
+  ]
+ },
+ {
+  "slug": "model-sailing-ships",
+  "group": "object",
+  "name": [
+   "木製帆船模型",
+   "Wooden Sailing Ship Models"
+  ],
+  "intro": [
+   "糸を一本足すと、木の船に風の向きが見えてくる。",
+   "One line of rigging makes a wooden ship feel as if the wind has a direction."
+  ],
+  "story": [
+   "船体の輪郭を眺めてから、甲板の上をよく見る。マストの間を走る糸を目で追うと、小さな船がどう動くよう作られたかが気になります。",
+   "A fine hull is only the first impression. Follow the threads between masts and the model invites questions about how the ship moved."
+  ],
+  "watch": [
+   "三本のマストの間に張った糸を目でたどり、船体と甲板の色が変わるところを探します。",
+   "Trace the rigging between three masts and find where the colors of hull and deck meet."
+  ],
+  "variants": [
+   [
+    "簡素な帆船",
+    "Simplified sailboats"
+   ],
+   [
+    "索具を楽しむ帆船",
+    "Fully rigged models"
+   ]
+  ],
+  "steps": [
+   [
+    "置き場所を測り、小さな加工済みキットを選ぶ。",
+    "Measure the space and choose a small kit with precut parts."
+   ],
+   [
+    "甲板に小物を足す前に船体の左右を比べる。",
+    "Compare the hull from both sides before adding deck details."
+   ]
+  ],
+  "gear": [
+   [
+    "木製 帆船模型 初心者 キット 小型",
+    "Beginner wooden sailing-ship kit"
+   ],
+   [
+    "帆船模型 入門 本",
+    "Model ship beginner book"
+   ]
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "model-sailing-ships-large.webp",
+    "alt": [
+     "三本のマストと索具を備えた帆船模型",
+     "Three-masted sailing-ship model with detailed rigging"
+    ],
+    "author": "Auckland Museum Tāmaki Paenga Hira",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model%2C_ship_%2851360882730%29.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Model%2C_ship_%2851360882730%29.jpg",
+    "width": 1600,
+    "height": 1067,
+    "thumbWidth": 480
+   },
+   {
+    "file": "model-sailing-ships-close.webp",
+    "alt": [
+     "バリナ海事博物館の船舶模型",
+     "Display ship model at Ballina Maritime Museum"
+    ],
+    "author": "SpringbokSam",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_Ship%2C_Ballina_Maritime_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Model_Ship%2C_Ballina_Maritime_Museum.jpg",
+    "width": 1600,
+    "height": 900
+   }
+  ]
+ },
+ {
+  "slug": "mosaic-art",
+  "group": "object",
+  "difficulty": 1,
+  "name": [
+   "モザイクアート",
+   "Mosaic Art"
+  ],
+  "intro": [
+   "小さな石の向きを一列変えるだけで、模様の流れができる。",
+   "Turn one row of tiny tiles and a pattern starts to flow."
+  ],
+  "story": [
+   "一歩離れると絵が読め、近づくと石の継ぎ目が目に入る。自分で作る小さな額でも、紙に描いた線に沿わせるより、一枚ずつ角度を振ると輪郭が自然につながることがあります。",
+   "At a distance the image reads clearly; up close the joints take over. On a small study of your own, rotating pieces can produce a more natural contour than trying to follow a drawn line exactly."
+  ],
+  "watch": [
+   "輪郭の手前に並ぶ小片を目で追うと、色を変えずに並びの向きだけで形を伝えているところがあります。",
+   "Follow the pieces immediately inside an outline: orientation sometimes carries the shape without a change of color."
+  ],
+  "variants": [
+   [
+    "幾何模様",
+    "Geometric mosaic"
+   ],
+   [
+    "動植物の絵柄",
+    "Figurative mosaic"
+   ],
+   [
+    "額入り作品",
+    "Framed work"
+   ]
+  ],
+  "steps": [
+   [
+    "二色で小さな図案を描く。",
+    "Draw a small two-color pattern."
+   ],
+   [
+    "切らなくてよい滑らかなタイルで仮置きし、一歩離れて見る。",
+    "Dry-lay smooth, precut tiles and step back to check how the shape reads."
+   ]
+  ],
+  "gear": [
+   [
+    "モザイクタイル 工作 キット 初心者",
+    "Beginner mosaic craft kit"
+   ],
+   [
+    "モザイク 工作 木製 台",
+    "Mosaic craft base"
+   ]
+  ],
+  "photos": [
+   {
+    "alt": [
+     "ラヴェンナの『善き羊飼い』のモザイク",
+     "Good Shepherd mosaic in Ravenna"
+    ],
+    "author": "Gsimonov",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ravenna_%E2%80%94_The_Good_Shepherd_mosaic.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Ravenna_%E2%80%94_The_Good_Shepherd_mosaic.jpg",
+    "file": "mosaic-art-large.webp",
+    "width": 1200,
+    "height": 892,
+    "thumbWidth": 480
+   },
+   {
+    "alt": [
+     "ポンペイの浴場に残る床モザイク",
+     "Floor mosaic at the Forum Baths in Pompeii"
+    ],
+    "author": "Gary Lee Todd, Ph.D.",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pompeii_%289809405485%29.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Pompeii_%289809405485%29.jpg",
+    "file": "mosaic-art-close.webp",
+    "width": 1600,
+    "height": 1083
+   }
+  ]
+ },
+ {
+  "slug": "stained-glass",
+  "group": "object",
+  "difficulty": 1,
+  "name": [
+   "ステンドグラス鑑賞",
+   "Stained Glass Appreciation"
+  ],
+  "intro": [
+   "色ガラスは、光が通った瞬間に壁から浮くように見える。",
+   "Colored glass seems to lift off the wall as light travels through it."
+  ],
+  "story": [
+   "遠目では絵、近くでは色の断片。午前と午後に同じ窓を見て、光が強くなるところと影に沈むところを探します。初めて会う街でも、窓の光で時間が分かるようになります。",
+   "From across the room it reads as a picture; up close colors are divided by dark outlines. Return at another hour and a different patch may draw your eye."
+  ],
+  "watch": [
+   "人物の肩や衣の縁をたどると、色が変わる場所と輪郭を分ける線が重なっているところがあります。",
+   "Follow a shoulder or the edge of a garment: look for places where a color change and a dark dividing line coincide."
+  ],
+  "variants": [
+   [
+    "物語の窓",
+    "Narrative windows"
+   ],
+   [
+    "幾何模様",
+    "Geometric panels"
+   ],
+   [
+    "小さな窓飾り",
+    "Small hanging panels"
+   ]
+  ],
+  "steps": [
+   [
+    "窓全体を少し離れて見て、色を一つ選ぶ。",
+    "Step back from the whole window and choose a single color."
+   ],
+   [
+    "色の繰り返しを探し、作るならガラス加工ではなく色紙の透かし絵から。",
+    "Follow the repeated color. To make a study, start with translucent paper rather than working glass."
+   ]
+  ],
+  "gear": [
+   [
+    "ステンドグラス 図案 本",
+    "Stained-glass pattern book"
+   ],
+   [
+    "トレーシングペーパー 色 工作用",
+    "Colored translucent craft paper"
+   ]
+  ],
+  "photos": [
+   {
+    "alt": [
+     "メトロポリタン美術館所蔵の色ガラスのパネル",
+     "Historic stained-glass panel in the Met collection"
+    ],
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stained_Glass_Panel_MET_cdi41-170-78.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Stained_Glass_Panel_MET_cdi41-170-78.jpg",
+    "file": "stained-glass-large.webp",
+    "width": 1600,
+    "height": 2832,
+    "thumbWidth": 384
+   },
+   {
+    "alt": [
+     "埋葬の場面を描くステンドグラス",
+     "Figures in the Entombment stained-glass panel"
+    ],
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stained_Glass_Panel_with_the_Entombment_MET_sf13-64-2abs1.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Stained_Glass_Panel_with_the_Entombment_MET_sf13-64-2abs1.jpg",
+    "file": "stained-glass-close.webp",
+    "width": 1600,
+    "height": 2387
+   }
+  ]
+ },
+ {
+  "slug": "terracotta-figurines",
+  "group": "object",
+  "difficulty": 1,
+  "name": [
+   "テラコッタ人形の鑑賞",
+   "Terracotta Figurine Appreciation"
+  ],
+  "intro": [
+   "手のひらほどの素焼きの人形に、衣のひだや椅子に腰を預ける重さまで見えてくる。",
+   "A palm-sized clay figure can show the fall of fabric and the weight of a body in a chair."
+  ],
+  "story": [
+   "同じ展示で立像と座像を一つずつ選び、肩と足元を見比べる。美しい顔だけを探していたのが、人形がどの足で立ち、誰を待っているように見えるかまで気になり始めます。",
+   "Choose a standing and a seated figure. Once you compare shoulders and feet, the pleasure shifts from looking at faces to noticing the small decisions that make a pose feel alive."
+  ],
+  "watch": [
+   "立像では、体重のかかる足と衣が落ちる向き。座像では、膝の上で布のひだがどこを向くかを見比べてください。",
+   "On the standing figure, look for the weight-bearing leg; on the seated figure, watch the direction of the folds over the knees."
+  ],
+  "variants": [
+   [
+    "立像",
+    "Standing figures"
+   ],
+   [
+    "座像",
+    "Seated figures"
+   ],
+   [
+    "動物像",
+    "Animal figures"
+   ]
+  ],
+  "steps": [
+   [
+    "博物館の公開コレクションから立像と座像を一点ずつ選ぶ。",
+    "Choose one standing and one seated figure from an open museum collection."
+   ],
+   [
+    "肩や足元を簡単にスケッチし、所蔵ラベルで年代と来歴を確かめる。",
+    "Sketch shoulders and feet and read the label for date and provenance."
+   ]
+  ],
+  "gear": [
+   [
+    "古代ギリシャ テラコッタ 人形 図録",
+    "Terracotta figurine catalogue"
+   ],
+   [
+    "スケッチノート 小型",
+    "Small sketchbook"
+   ]
+  ],
+  "photos": [
+   {
+    "alt": [
+     "タナグラの立つ女性の像",
+     "Standing female figurine from Tanagra"
+    ],
+    "author": "Cleveland Museum of Art",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greece%2C_Tanagra%2C_3rd_Century_BC_-_Figurine_of_a_Lady_-_1930.240_-_Cleveland_Museum_of_Art.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Greece%2C_Tanagra%2C_3rd_Century_BC_-_Figurine_of_a_Lady_-_1930.240_-_Cleveland_Museum_of_Art.jpg",
+    "file": "terracotta-figurines-large.webp",
+    "width": 1600,
+    "height": 2182,
+    "thumbWidth": 480
+   },
+   {
+    "alt": [
+     "座った女性を表す素焼き像",
+     "Terracotta statuette of a seated woman"
+    ],
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terracotta_statuette_of_a_seated_woman_MET_DP122083.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Terracotta_statuette_of_a_seated_woman_MET_DP122083.jpg",
+    "file": "terracotta-figurines-close.webp",
+    "width": 1600,
+    "height": 2083
+   }
+  ]
+ },
+ {
+  "slug": "watch-collecting",
+  "group": "object",
+  "name": [
+   "時計を集める",
+   "Watch Collecting"
+  ],
+  "intro": [
+   "同じ時刻でも、文字盤が変わると目の進み方が変わる。",
+   "The time may be the same while the dial changes the path your eye takes."
+  ],
+  "story": [
+   "数をそろえる前に針の形と数字の間隔を見比べる。読みやすい時計と、つい眺めたくなる時計を別々に選ぶと、自分が欲しい一本が絞れます。",
+   "Compare hand shapes and numeral spacing first. A dial you can read quickly and one you linger over appeal for different reasons."
+  ],
+  "watch": [
+   "懐中時計の表と写真のムーブメントを見比べる。文字盤で時を読むための部品と、内側で時を刻むための部品は、姿がまるで違います。",
+   "Compare the pocket-watch face with the photographed movement: one tells the time; the other keeps it."
+  ],
+  "variants": [
+   [
+    "文字盤で集める",
+    "Dial-led collecting"
+   ],
+   [
+    "見える機構を眺める",
+    "Visible movements"
+   ],
+   [
+    "懐中時計",
+    "Pocket watches"
+   ]
+  ],
+  "steps": [
+   [
+    "写真を二本並べ、指で文字盤を隠して見やすさを比べる。",
+    "Set two photographs side by side and compare how quickly you can read the dials."
+   ],
+   [
+    "写真と説明で来歴・整備記録を確かめ、時計の内部は開けない。",
+    "Check provenance and service records without opening the watch."
+   ]
+  ],
+  "gear": [
+   [
+    "腕時計 収納ケース 2本",
+    "Two-watch storage case"
+   ],
+   [
+    "機械式 時計 入門 図鑑",
+    "Guide to mechanical watches"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "watch-collecting-large.webp",
+    "alt": [
+     "メトロポリタン美術館所蔵の懐中時計",
+     "Pocket watch in the Met collection"
+    ],
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pocket_watch_MET_219745.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Pocket_watch_MET_219745.jpg",
+    "width": 1600,
+    "height": 1915,
+    "thumbWidth": 480
+   },
+   {
+    "file": "watch-collecting-close.webp",
+    "alt": [
+     "オークランド博物館の懐中時計ムーブメント",
+     "A pocket-watch movement from Auckland Museum"
+    ],
+    "author": "Auckland Museum Collections",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watch%2C_Movement_%2848709415567%29.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Watch%2C_Movement_%2848709415567%29.jpg",
+    "width": 1600,
+    "height": 2400
+   }
+  ]
+ },
+ {
+  "slug": "wheel-pottery",
+  "group": "object",
+  "name": [
+   "ろくろ陶芸",
+   "Wheel Pottery"
+  ],
+  "intro": [
+   "回る土に手を添えると、揺れていた輪郭がすっと静まる。",
+   "A spinning lump settles into a still-looking outline under a potter’s hands."
+  ],
+  "story": [
+   "きれいな茶碗を作ることより、横から口のふちを見ていると変化が分かります。買い物で器を選ぶときも、胴の膨らみから作り手の指が想像できるようになります。",
+   "Watch the rim from the side before aiming for a perfect bowl. You may start seeing the hand that shaped a bulge when you choose a bowl in a shop."
+  ],
+  "watch": [
+   "器に触れる手の位置と、成形途中のふちの形を見比べます。",
+   "Compare where the hands meet the vessel and how the rim takes shape."
+  ],
+  "variants": [
+   [
+    "湯呑みのような筒",
+    "Cylindrical cup"
+   ],
+   [
+    "口が開いた鉢",
+    "Open bowl"
+   ],
+   [
+    "低い小皿",
+    "Low dish"
+   ]
+  ],
+  "steps": [
+   [
+    "講師付きの一回体験を選ぶ。",
+    "Choose a supervised beginner session."
+   ],
+   [
+    "横から見学して、小さな器の口の高さに注目する。",
+    "Watch from the side and focus on the rim of a single small vessel."
+   ]
+  ],
+  "gear": [
+   [
+    "陶芸 ろくろ 道具 スポンジ",
+    "Pottery sponge and tools"
+   ],
+   [
+    "陶芸 ろくろ 初心者 本",
+    "Wheel pottery beginner book"
+   ]
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "wheel-pottery-large.webp",
+    "alt": [
+     "ろくろで器を形作る陶工",
+     "Potter shaping a vessel on a wheel"
+    ],
+    "author": "Arup Chandra Das",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_potter_is_making_a_pottery_vassal_on_a_wheel.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/A_potter_is_making_a_pottery_vassal_on_a_wheel.jpg",
+    "width": 1600,
+    "height": 1114,
+    "thumbWidth": 480
+   },
+   {
+    "file": "wheel-pottery-close.webp",
+    "alt": [
+     "インドのろくろで土の器を作る様子",
+     "A clay pot being formed on a wheel in India"
+    ],
+    "author": "Raamleaks",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Making_a_clay_pot.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Making_a_clay_pot.jpg",
+    "width": 1600,
+    "height": 2844
+   }
+  ]
+ },
+ {
+  "slug": "wooden-marquetry",
+  "group": "object",
+  "name": [
+   "木の象嵌・マーケトリー",
+   "Wood Marquetry"
+  ],
+  "intro": [
+   "絵の具を使わず、木目の向きで葉の表と裏を描き分ける。",
+   "Show the light and dark sides of a leaf using grain instead of paint."
+  ],
+  "story": [
+   "離れると絵に見え、近づくと木片の境目が絵の輪郭です。同じ茶色に見えるところでも、木目が逆に走ると光の返り方が変わります。",
+   "The motif reads first; then you notice the seams that draw it. Even veneers with similar colors reflect light differently as the grain changes direction."
+  ],
+  "watch": [
+   "キャビネットの模様の境目をたどり、その内側で木目がどちらに流れるか見ます。",
+   "Follow a motif boundary on the cabinet, then see which way the grain runs inside it."
+  ],
+  "variants": [
+   [
+    "草花の図柄",
+    "Botanical marquetry"
+   ],
+   [
+    "幾何模様",
+    "Geometric marquetry"
+   ],
+   [
+    "家具の表面装飾",
+    "Decorative furniture panels"
+   ]
+  ],
+  "steps": [
+   [
+    "加工済みの薄い木片で、木目の向きが違う二色を並べる。",
+    "Lay out precut veneers with contrasting grain directions."
+   ],
+   [
+    "一つを回転させ、模様がどう見えるか比べてから一枚にまとめる。",
+    "Rotate a piece and compare the effect before finishing one small panel."
+   ]
+  ],
+  "gear": [
+   [
+    "木製 象嵌 キット 初心者",
+    "Beginner marquetry kit"
+   ],
+   [
+    "木材 突板 サンプル",
+    "Wood veneer samples"
+   ]
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "wooden-marquetry-large.webp",
+    "alt": [
+     "木目の違いを貼り合わせたキャビネット",
+     "Marquetry cabinet on a stand"
+    ],
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabinet_on_stand_MET_DP110445.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Cabinet_on_stand_MET_DP110445.jpg",
+    "width": 1600,
+    "height": 1696,
+    "thumbWidth": 480
+   },
+   {
+    "file": "wooden-marquetry-close.webp",
+    "alt": [
+     "キャビネットの木目と意匠を別の構図で見る",
+     "A second view of the cabinet’s veneer pattern"
+    ],
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabinet_on_stand_MET_DP110440.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Cabinet_on_stand_MET_DP110440.jpg",
+    "width": 1600,
+    "height": 1811
+   }
+  ]
+ },
+ {
+  "slug": "woodturning",
+  "group": "object",
+  "name": [
+   "木工旋盤でつくる器",
+   "Woodturned Bowls"
+  ],
+  "intro": [
+   "節を削り落とさず、器を回っていく模様として残せる。",
+   "A knot can become part of the pattern circling a wooden bowl."
+  ],
+  "story": [
+   "同じ丸い器でも、ふちを眺めてから底を返すと木目が別の方向へ流れています。器を二つ手に取り、曲線と木目がぶつかる場所を探すところから始められます。",
+   "On a round bowl, grain moves one way around the rim and another across the base. Find where grain meets the curve on two finished pieces."
+  ],
+  "watch": [
+   "桃の木の器のふちは自然なでこぼこを残しています。器の滑らかな面との境目を見比べます。",
+   "The peachwood bowl preserves an irregular natural edge. Look at how it meets the smoothly turned surface."
+  ],
+  "variants": [
+   [
+    "自然なふちの器",
+    "Natural-edge bowls"
+   ],
+   [
+    "滑らかな丸鉢",
+    "Smooth-rim bowls"
+   ]
+  ],
+  "steps": [
+   [
+    "設備を買う前に指導者のいる実演を見学する。",
+    "Watch a supervised demonstration before buying equipment."
+   ],
+   [
+    "完成品のふちと底を比べ、興味が続けば講師付きの入門を選ぶ。",
+    "Compare completed rims and bases, then choose a supervised introduction if interested."
+   ]
+  ],
+  "gear": [
+   [
+    "木工旋盤 木工ろくろ 入門 本",
+    "Introduction to woodturning"
+   ],
+   [
+    "無垢 木製 ボウル 手作り",
+    "Handmade wooden bowl"
+   ]
+  ],
+  "difficulty": 3,
+  "photos": [
+   {
+    "file": "woodturning-large.webp",
+    "alt": [
+     "桃の木で作った自然なふちの器",
+     "Natural-edge bowl turned from peachwood"
+    ],
+    "author": "Raymond Overman",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peach_NE_Finished.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Peach_NE_Finished.JPG",
+    "width": 1600,
+    "height": 1064,
+    "thumbWidth": 480
+   },
+   {
+    "file": "woodturning-close.webp",
+    "alt": [
+     "木の器づくりの実演",
+     "A demonstration of shaping a wooden bowl"
+    ],
+    "author": "Grwoodturning",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bowl_turning.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Bowl_turning.jpg",
+    "width": 1600,
+    "height": 1143
+   }
+  ]
+ },
+ {
+  "slug": "analog-film-photography",
+  "group": "optical",
+  "name": [
+   "フィルムカメラ散歩",
+   "Analog Film Photography"
+  ],
+  "intro": [
+   "撮った写真を、その場では見ない。",
+   "Take a photograph without seeing it immediately."
+  ],
+  "story": [
+   "一枚撮ったら、液晶画面ではなく街に目を戻す。あとで現像された写真を見て、あの角で何に立ち止まったかを思い出す。撮る時間と初めて見る時間の間に、フィルムの楽しさがあります。",
+   "After the shutter, your eyes go back to the street rather than a screen. When the developed film returns, you remember what made you stop at that particular corner."
+  ],
+  "watch": [
+   "カメラの中でフィルムが通る平らな区画と、取り出されたフィルムのコマの境目を見比べます。",
+   "Compare the flat film gate inside the camera with the frame boundaries on a developed strip."
+  ],
+  "variants": [
+   [
+    "35mmカメラ",
+    "35 mm cameras"
+   ],
+   [
+    "レンズ付きフィルム",
+    "Single-use film cameras"
+   ]
+  ],
+  "steps": [
+   [
+    "初回は扱えるカメラと現像を頼める店を先に確認。",
+    "Check the camera and a processing lab before buying film."
+   ],
+   [
+    "光が違う場所を一つずつ撮り、現像後にどの光を気に入ったか見直す。",
+    "Photograph different light and revisit which scene you liked when the film comes back."
+   ]
+  ],
+  "gear": [
+   [
+    "35mm カラー ネガ フィルム 初心者",
+    "35 mm color negative film"
+   ],
+   [
+    "レンズ付きフィルム カメラ",
+    "Single-use film camera"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "analog-film-photography-large.webp",
+    "alt": [
+     "装填したフィルムとカメラの内部",
+     "Film loaded inside an open camera"
+    ],
+    "author": "VSchagow",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-02-16_Eingelegter_Film_Beltica_Galaxy_Note_8_2019.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/2019-02-16_Eingelegter_Film_Beltica_Galaxy_Note_8_2019.jpg",
+    "width": 1600,
+    "height": 1200,
+    "thumbWidth": 480
+   },
+   {
+    "file": "analog-film-photography-close.webp",
+    "alt": [
+     "35mmフィルムとスライドの資料",
+     "35 mm film and slides"
+    ],
+    "author": "Veronidae",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:135_film_%28dipositives_and_objects%29_2013_002.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/135_film_%28dipositives_and_objects%29_2013_002.JPG",
+    "width": 1600,
+    "height": 1200
+   }
+  ]
+ },
+ {
+  "slug": "coin-collecting",
+  "group": "optical",
+  "name": [
+   "コインを集める",
+   "Coin Collecting"
+  ],
+  "intro": [
+   "硬貨の表と裏を返すと、手のひらに小さな時代が見える。",
+   "Turn a coin over and a small piece of an era appears in your palm."
+  ],
+  "story": [
+   "珍しさを知らなくても、年代順に並べるだけで文字や植物の図柄が変わる。旅先の小銭や家に残っている一枚を入口にすると、コインが国名や年号を調べるきっかけになります。",
+   "Arrange a few coins by date and the lettering and botanical designs begin to change. A coin saved from a trip can lead you back to a country and year."
+  ],
+  "watch": [
+   "並んだコインをざっと見た後、一枚だけ年号や縁の模様を読んでみます。値段より先に違いが見えます。",
+   "After taking in the collection, pick one coin and look for its date and edge design before its price."
+  ],
+  "variants": [
+   [
+    "国別に集める",
+    "Coins by country"
+   ],
+   [
+    "年号や図柄で集める",
+    "Coins by year or motif"
+   ]
+  ],
+  "steps": [
+   [
+    "手持ちを二枚選び表・裏・縁をルーペで見る。",
+    "Pick two coins you already own and inspect faces and edges with a loupe."
+   ],
+   [
+    "磨かず、購入時は出所と状態の説明を読む。",
+    "Do not polish them; read provenance and condition descriptions before buying."
+   ]
+  ],
+  "gear": [
+   [
+    "硬貨 コイン ホルダー 収納",
+    "Coin holders and storage"
+   ],
+   [
+    "コイン 観察 ルーペ",
+    "Coin inspection loupe"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "coin-collecting-large.webp",
+    "alt": [
+     "博物館に並ぶ硬貨のコレクション",
+     "A museum coin collection"
+    ],
+    "author": "Simon Speed",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CoinCollectionBedfordMuseum.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/CoinCollectionBedfordMuseum.JPG",
+    "width": 1600,
+    "height": 1007,
+    "thumbWidth": 480
+   },
+   {
+    "file": "coin-collecting-close.webp",
+    "alt": [
+     "売り場で硬貨を見る人",
+     "A collector examining coins at a stall"
+    ],
+    "author": "Billjones94",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_coin_collector_buying_coins.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/A_coin_collector_buying_coins.jpg",
+    "width": 1600,
+    "height": 2133
+   }
+  ]
+ },
+ {
+  "slug": "fountain-pen-ink-swatches",
+  "group": "optical",
+  "name": [
+   "万年筆インクの色見本",
+   "Fountain Pen Ink Swatches"
+  ],
+  "intro": [
+   "同じインクが、乾いた細線と塗った面とで別の色を見せる。",
+   "The same ink reveals different colors in a dry stroke and a broad swatch."
+  ],
+  "story": [
+   "瓶の色名を集める代わりに、よく使う紙で一行と小さな四角を作ってみる。乾いた後、字の端にたまった色が目に留まると、書く用事がない日でも紙を開きたくなります。",
+   "Instead of collecting color names, make one line and one square on your usual paper. When the darker edges catch your eye after drying, you may reach for the notebook even when you have nothing to write."
+  ],
+  "watch": [
+   "青いインクの拡大で、線のふちが紙の繊維に沿って細く広がるところを探す。次に黒い筆記見本を引いた目で見て、同じインクでも筆記面への出方が変わることを確かめます。",
+   "Look for tiny blue branches spreading along the paper fibers in the close-up, then step back to see how the black ink reads in a writing sample."
+  ],
+  "variants": [
+   [
+    "同じ紙で色を比べる",
+    "Colors on one paper"
+   ],
+   [
+    "同じ色を紙違いで試す",
+    "One ink across papers"
+   ]
+  ],
+  "steps": [
+   [
+    "万年筆用インクを使い、同じ紙に細い線と太い線を少し書く。",
+    "Use fountain-pen ink and write a few fine and broad lines on one paper."
+   ],
+   [
+    "完全に乾いてから見比べ、紙・ペン・色を記録。",
+    "Compare after fully dry and record paper, nib and ink."
+   ]
+  ],
+  "gear": [
+   [
+    "万年筆 インク 少量 サンプル",
+    "Small fountain-pen ink samples"
+   ],
+   [
+    "インク 色見本 帳 万年筆",
+    "Fountain-pen swatch notebook"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "fountain-pen-ink-swatches-large.webp",
+    "alt": [
+     "紙の上に広がる青い万年筆インクの拡大",
+     "Close view of cobalt-blue fountain-pen ink feathering on paper"
+    ],
+    "author": "Northwalker",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fountain_pen_ink_Feathering_example_with_Levenger_Cobalt_Blue_Ink.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Fountain_pen_ink_Feathering_example_with_Levenger_Cobalt_Blue_Ink.jpg",
+    "width": 1600,
+    "height": 707,
+    "thumbWidth": 480
+   },
+   {
+    "file": "fountain-pen-ink-swatches-close.webp",
+    "alt": [
+     "黒インクの筆記見本",
+     "Black ink writing samples"
+    ],
+    "author": "Francis Flinch",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noodler%27s_Black_fountain_pen_ink_writing_samples.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Noodler%27s_Black_fountain_pen_ink_writing_samples.jpg",
+    "width": 1600,
+    "height": 897
+   }
+  ]
+ },
+ {
+  "slug": "kaleidoscope-collecting",
+  "group": "optical",
+  "name": [
+   "万華鏡集め",
+   "Kaleidoscope Collecting"
+  ],
+  "intro": [
+   "筒をほんの少し回すと、同じ破片から別の花が咲く。",
+   "Turn the tube slightly and the same fragments bloom into a different flower."
+  ],
+  "story": [
+   "模様が次々に崩れるのに、中心を囲む繰り返しは残ります。透明な欠片が多いものと色の濃いものを並べると、好きな部分が色なのか、対称性なのか、自分でも分かってきます。",
+   "Patterns collapse into new ones while the symmetry holds. Comparing a clear-fragment tube and a richly colored one can tell you whether color or repetition is what draws you in."
+  ],
+  "watch": [
+   "宝石のような模様の中心を見て、同じ形が何回現れるか数えます。次の筒の写真では、その模様を作るものが手に収まることに注目。",
+   "Count the repeated shapes around the jewel-like center, then see how the optical object itself fits in a hand."
+  ],
+  "variants": [
+   [
+    "乾いた欠片のタイプ",
+    "Dry-cell kaleidoscopes"
+   ],
+   [
+    "液体でゆっくり動くタイプ",
+    "Liquid-filled cells"
+   ]
+  ],
+  "steps": [
+   [
+    "明るい壁に向け、太陽には向けず覗く。",
+    "Look toward a bright wall, never the Sun."
+   ],
+   [
+    "ゆっくり回し、中心が残るのに輪郭だけが変わる場所を探す。",
+    "Turn slowly and watch for places where edges move around a steady center."
+   ]
+  ],
+  "gear": [
+   [
+    "万華鏡 オイルタイプ",
+    "Liquid-filled kaleidoscope"
+   ],
+   [
+    "万華鏡 工作 キット",
+    "Kaleidoscope craft kit"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "kaleidoscope-collecting-large.webp",
+    "alt": [
+     "宝石のような万華鏡模様",
+     "Jewel-like kaleidoscope pattern"
+    ],
+    "author": "H. Pellikka",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaleidoscope.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Kaleidoscope.jpg",
+    "width": 1600,
+    "height": 1200,
+    "thumbWidth": 480
+   },
+   {
+    "file": "kaleidoscope-collecting-close.webp",
+    "alt": [
+     "万華鏡の筒",
+     "A kaleidoscope tube"
+    ],
+    "author": "Rnbc",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaleidoscope_tube.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Kaleidoscope_tube.jpg",
+    "width": 1600,
+    "height": 1200
+   }
+  ]
+ },
+ {
+  "slug": "lunar-observing",
+  "group": "optical",
+  "name": [
+   "月の地形観察",
+   "Lunar Observing"
+  ],
+  "intro": [
+   "月が欠けて見える夜ほど、地形の影が伸びる。",
+   "The Moon’s terrain casts longer shadows along its bright-dark edge."
+  ],
+  "story": [
+   "満月を見上げるだけだった人が、夕方の半月を待つようになる。明るさの境目近くでは、同じクレーターが別の日に見たときと違う深さに見えます。手持ちの双眼鏡があれば、最初は月の縁を見つけるだけで十分です。",
+   "Someone who only noticed the full Moon may begin waiting for the evening quarter. Near the line between day and night, the same crater can look a different depth on another date. Binoculars are enough to begin."
+  ],
+  "watch": [
+   "満月の暗い「海」に目を慣らした後、次のクレーター写真で、斜めの光がふちと底をどう分けているか見ます。",
+   "Start with the dark maria on the full Moon, then see how low-angle light separates the rim and floor in the crater photograph."
+  ],
+  "variants": [
+   [
+    "肉眼で月齢を見る",
+    "Naked-eye phase watching"
+   ],
+   [
+    "双眼鏡で地形を見る",
+    "Binocular terrain viewing"
+   ],
+   [
+    "地図と照合する",
+    "Matching features to a lunar map"
+   ]
+  ],
+  "steps": [
+   [
+    "日暮れ後に月の明るい縁と暗い縁をスケッチする。",
+    "Sketch the bright-dark edge after dusk."
+   ],
+   [
+    "日を変え、影が長く見える場所を比べる。双眼鏡や望遠鏡を太陽に向けない。",
+    "Return on another date and compare shadows. Never point binoculars or a telescope at the Sun."
+   ]
+  ],
+  "gear": [
+   [
+    "月面 地図 観察 初心者",
+    "Beginner lunar map"
+   ],
+   [
+    "双眼鏡 月面 観察 7倍",
+    "7× binoculars for lunar viewing"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "lunar-observing-large.webp",
+    "alt": [
+     "暗い海が見える満月",
+     "Full Moon with darker maria"
+    ],
+    "author": "Gregory H. Revera",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg",
+    "width": 1600,
+    "height": 1521,
+    "thumbWidth": 480
+   },
+   {
+    "file": "lunar-observing-close.webp",
+    "alt": [
+     "斜光を浴びたクレーター",
+     "Crater in low-angle light"
+    ],
+    "author": "James Stuby, based on NASA photograph",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albategnius_crater_AS10-32-4736.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Albategnius_crater_AS10-32-4736.jpg",
+    "width": 1600,
+    "height": 921
+   }
+  ]
+ },
+ {
+  "slug": "sundial-observation",
+  "group": "optical",
+  "name": [
+   "日時計を読んでみる",
+   "Reading Sundials"
+  ],
+  "intro": [
+   "影が、時計の針の代わりになる。",
+   "A shadow stands in for the hands of a clock."
+  ],
+  "story": [
+   "公園の文字盤をただ眺めて帰るのではなく、手元の時計との差をメモする。日が変わると影の位置がずれることには理由があり、同じ広場が小さな天文台のように見えます。",
+   "Note how a park dial differs from your watch instead of just walking past. The difference has a reason, and the plaza starts to feel like a small observatory."
+  ],
+  "watch": [
+   "石の日時計では影を落とす棒を、人が立つ日時計では足元の立ち位置を探します。",
+   "Find the fixed shadow-caster on the stone dial and the standing position on the dial that uses a person."
+  ],
+  "variants": [
+   [
+    "固定した棒の影",
+    "Fixed-gnomon dials"
+   ],
+   [
+    "人が棒になるタイプ",
+    "Human-gnomon dials"
+   ]
+  ],
+  "steps": [
+   [
+    "晴れた日に公園や博物館の日時計を探す。",
+    "Find a park or museum sundial on a sunny day."
+   ],
+   [
+    "表示時刻を手元の時計と比較。太陽を直視せず、目盛りと地面の影だけを見る。",
+    "Compare times without looking at the Sun; observe only the shadow and scale."
+   ]
+  ],
+  "gear": [
+   [
+    "日時計 工作 キット",
+    "Sundial craft kit"
+   ],
+   [
+    "日時計 観察 天文 入門",
+    "Beginner sundial guide"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "sundial-observation-large.webp",
+    "alt": [
+     "北京古観象台の日時計",
+     "Sundial at the Beijing Ancient Observatory"
+    ],
+    "author": "EditQ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gnomon_Sundial%2C_Beijing_Ancient_Observatory.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gnomon_Sundial%2C_Beijing_Ancient_Observatory.jpg",
+    "width": 1600,
+    "height": 1200,
+    "thumbWidth": 480
+   },
+   {
+    "file": "sundial-observation-close.webp",
+    "alt": [
+     "人が影を落とす地面の日時計",
+     "Human-gnomon sundial set into the ground"
+    ],
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitchell_Park_Horticultural_Conservatory_July_2022_06_%28human_gnomon_analemmatic_sundial%29.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Mitchell_Park_Horticultural_Conservatory_July_2022_06_%28human_gnomon_analemmatic_sundial%29.jpg",
+    "width": 1600,
+    "height": 1067
+   }
+  ]
+ },
+ {
+  "slug": "urban-night-photography",
+  "group": "optical",
+  "name": [
+   "街の夜景スナップ",
+   "Urban Night Photography"
+  ],
+  "intro": [
+   "雨の夜、足元にもう一つの街が見える。",
+   "After rain, another city appears at your feet."
+  ],
+  "story": [
+   "いつもの駅前でも、雨上がりは地面に窓や文字が裏返って映る。明るい看板を集めるより、看板と反射が一枚に収まる場所を探すと、遠出をしなくても街に撮りたい理由ができます。",
+   "After rain, signs and windows appear upside down underfoot. Find a frame that contains both a sign and its reflection before seeking a more dramatic destination."
+  ],
+  "watch": [
+   "店先の明るい線が濡れた路面のどこで切れ、どこまで伸びるかを見ます。",
+   "Find where bright storefront lines break and where they stretch across the wet pavement."
+  ],
+  "variants": [
+   [
+    "雨上がりの反射",
+    "Rain reflections"
+   ],
+   [
+    "街灯で輪郭を写す",
+    "Streetlight silhouettes"
+   ]
+  ],
+  "steps": [
+   [
+    "歩道の安全な場所で立ち止まり、反射とその光源が同時に見える構図を選ぶ。",
+    "Stop somewhere safe on the pavement and frame both light source and reflection."
+   ],
+   [
+    "同じ場面を明るさを一段変えて撮り、看板の白飛びを比べる。",
+    "Take the same scene at two brightness settings and compare lost highlight detail."
+   ]
+  ],
+  "gear": [
+   [
+    "スマホ グリップ 撮影 夜景",
+    "Phone grip for photography"
+   ],
+   [
+    "写真 夜景 スナップ 入門",
+    "Night photography field guide"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "urban-night-photography-large.webp",
+    "alt": [
+     "雨の夜の浅草・仲見世",
+     "Rainy Nakamise-dori in Asakusa"
+    ],
+    "author": "Maarten Heerlien",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nakamise-D%C5%8Dri%2C_Asakusa_on_a_rainy_evening_%289409049063%29.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Nakamise-D%C5%8Dri%2C_Asakusa_on_a_rainy_evening_%289409049063%29.jpg",
+    "width": 1600,
+    "height": 1068,
+    "thumbWidth": 480
+   },
+   {
+    "file": "urban-night-photography-close.webp",
+    "alt": [
+     "光が映る東京の夜道",
+     "A Tokyo street at night"
+    ],
+    "author": "Maarten Heerlien",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_street_by_night_%289409508965%29.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Tokyo_street_by_night_%289409508965%29.jpg",
+    "width": 1600,
+    "height": 1068
+   }
+  ]
+ },
+ {
+  "slug": "bicycle-trials",
+  "group": "motion",
+  "name": [
+   "自転車トライアル観戦",
+   "Bicycle Trials Watching"
+  ],
+  "intro": [
+   "速さではなく、止まりかけの一瞬に驚く自転車競技。",
+   "A bicycle sport where the surprising moment comes almost at a standstill."
+  ],
+  "story": [
+   "飛び越える高さより、選手が動き出す直前を見ます。バイクを傾ける時間、視線が次に移る瞬間。観戦だけでも、スピードとは別の種類の迫力が見えてきます。",
+   "Look before the biggest move: the pause, the small change of direction, the eyes moving to the next landing. Even as a spectator you can feel a different kind of intensity from speed."
+  ],
+  "watch": [
+   "手前の障害物と前輪の位置を先に見てから、選手がどちらを向いているかをたどります。",
+   "Start with the obstacle and front wheel, then follow the rider’s gaze."
+  ],
+  "variants": [
+   [
+    "自然地形の大会観戦",
+    "Natural-terrain events"
+   ],
+   [
+    "人工セクションの大会観戦",
+    "Built competition sections"
+   ]
+  ],
+  "steps": [
+   [
+    "まず公開大会を観客エリアから見学する。",
+    "Start at a public event from the designated spectator area."
+   ],
+   [
+    "体験は専用施設の指導付きに限り、公道や階段では試さない。",
+    "Only try it with instruction in a dedicated facility, not on streets or stairs."
+   ]
+  ],
+  "gear": [
+   [
+    "スポーツ観戦 双眼鏡 小型",
+    "Compact binoculars for spectators"
+   ],
+   [
+    "自転車 トライアル 写真 図鑑",
+    "Bicycle trials photo guide"
+   ]
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "bicycle-trials-large.webp",
+    "alt": [
+     "障害物で姿勢を取る選手",
+     "Trials cyclist on an obstacle"
+    ],
+    "author": "Steve Bennett",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MTB_Trials_5_Stevage.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/MTB_Trials_5_Stevage.jpg",
+    "width": 1600,
+    "height": 1745,
+    "thumbWidth": 480
+   },
+   {
+    "file": "bicycle-trials-close.webp",
+    "alt": [
+     "人工台で前輪を上げる選手",
+     "Front wheel raised on a built platform"
+    ],
+    "author": "Nicola",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_UEC_Track_Jun_%26_U23_European_Championships_195.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/2026_UEC_Track_Jun_%26_U23_European_Championships_195.jpg",
+    "width": 1600,
+    "height": 1240
+   }
+  ]
+ },
+ {
+  "slug": "disc-golf",
+  "group": "motion",
+  "name": [
+   "ディスクゴルフ",
+   "Disc Golf"
+  ],
+  "intro": [
+   "森の中を抜けたディスクが、鎖に当たって音を立てる。",
+   "A disc slips between trees and rings the chains at the end of its flight."
+  ],
+  "story": [
+   "遠投しなくても、木を避けて手前に置き、最後の一投を狙う場面で面白さが出ます。ゴルフのように少ない投数を目指しますが、初回は一ホールを気持ちよく歩くだけでも違いが分かります。",
+   "You do not need a long throw to enjoy placing a disc clear of a tree and lining up the last shot. On a first round one easy hole can reveal the game."
+  ],
+  "watch": [
+   "バスケットの上に垂れた鎖と、下の受け皿を確認。鎖で勢いが落ちたディスクを、下のかごで受けます。",
+   "Look at the hanging chains above the basket and the tray beneath. The chains slow a disc so it can drop into the basket."
+  ],
+  "variants": [
+   [
+    "短いコース",
+    "Short courses"
+   ],
+   [
+    "林間コース",
+    "Wooded courses"
+   ]
+  ],
+  "steps": [
+   [
+    "許可された専用コースで、パター一枚から始める。",
+    "Start with one putter at a designated course."
+   ],
+   [
+    "前方に人がいないと確かめ、近くからバスケットを狙う。",
+    "Check that the area ahead is clear and start close to the basket."
+   ]
+  ],
+  "gear": [
+   [
+    "ディスクゴルフ パター 初心者",
+    "Beginner disc-golf putter"
+   ],
+   [
+    "ディスクゴルフ 入門 セット",
+    "Disc-golf starter set"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "disc-golf-large.webp",
+    "alt": [
+     "コースに設置された鎖付きのバスケット",
+     "Chain basket on the disc-golf course"
+    ],
+    "author": "BLMUtah",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Disc_golf_hole_on_the_course_%2853614802638%29.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Disc_golf_hole_on_the_course_%2853614802638%29.jpg",
+    "width": 1600,
+    "height": 1066,
+    "thumbWidth": 480
+   },
+   {
+    "file": "disc-golf-close.webp",
+    "alt": [
+     "選手と鎖が下がるゴール",
+     "Player near a chain target"
+    ],
+    "author": "Steve Ganz",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Disc_golfer_and_basket.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Disc_golfer_and_basket.jpg",
+    "width": 1026,
+    "height": 960
+   }
+  ]
+ },
+ {
+  "slug": "fingerboarding",
+  "group": "motion",
+  "name": [
+   "指スケ・フィンガーボード",
+   "Fingerboarding"
+  ],
+  "intro": [
+   "机の端の小さな段差が、スケートパークに見えてくる。",
+   "A small lip on the desk starts to look like a skatepark."
+  ],
+  "story": [
+   "指二本で小さな板を操る趣味です。机の上に紙箱を一つ置くだけで、どこから近づき、どこに止めるかという遊びが生まれます。最初は大技より、同じ場所にきれいに止める方が手応えがあります。",
+   "Two fingers steer the miniature board. One cardboard box turns an ordinary table into a place to choose a line and a landing. Making the same small stop twice can feel better than a big trick."
+  ],
+  "watch": [
+   "手の中の写真で板と車輪の比率を覚え、次の写真で指が板のどこに乗っているかを見ます。",
+   "Note the board-to-wheel proportions in the hand-held photo, then see where the fingers sit in the action photo."
+  ],
+  "variants": [
+   [
+    "机で転がす",
+    "Flat-table riding"
+   ],
+   [
+    "小さな段差",
+    "Small tabletop obstacles"
+   ]
+  ],
+  "steps": [
+   [
+    "平らで傷つきにくい卓上に、小さな停止位置を決める。",
+    "Choose a flat, protected table and mark a stopping point."
+   ],
+   [
+    "転がして止める練習から始め、空き箱で小さな段差を一つ作る。",
+    "Start by rolling to a stop, then add one cardboard obstacle."
+   ]
+  ],
+  "gear": [
+   [
+    "フィンガーボード 指スケ 完成品 初心者",
+    "Beginner complete fingerboard"
+   ],
+   [
+    "指スケ ミニ ランプ",
+    "Small fingerboard ramp"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "fingerboarding-large.webp",
+    "alt": [
+     "手に持った板と車輪",
+     "Board and wheels held in a hand"
+    ],
+    "author": "Matěj Baťha",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fingerboard.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Fingerboard.jpg",
+    "width": 1600,
+    "height": 1200,
+    "thumbWidth": 480
+   },
+   {
+    "file": "fingerboarding-close.webp",
+    "alt": [
+     "指で操作する板と卓上の段差",
+     "Fingerboard near a tabletop obstacle"
+    ],
+    "author": "י.ש. at Hebrew Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fingerskate2.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Fingerskate2.jpg",
+    "width": 1600,
+    "height": 1200
+   }
+  ]
+ },
+ {
+  "slug": "indoor-rc-drift",
+  "group": "motion",
+  "name": [
+   "RCドリフト",
+   "Indoor RC Drift"
+  ],
+  "intro": [
+   "車体が向く方向と、実際に進む方向がずれてカーブをつなぐ。",
+   "The body faces one way while the little car travels another."
+  ],
+  "story": [
+   "コースの外から目線を下げると、模型の小さなカーブに急に奥行きが出る。タイムを比べるより、一台が滑りながら次のカーブにつながる瞬間を眺めると面白い。",
+   "Lower your viewpoint beside a hobby track and a tiny corner gains depth. Rather than timing a lap, watch a slide flow into the next curve."
+  ],
+  "watch": [
+   "車を低い目線から見ると、車体のそばのコースの縁が壁のように立ち上がります。高い位置から見るだけでは分からない、小さな車の世界の広さを比べます。",
+   "From a low viewpoint, the edge of the course rises beside the car like a wall. Compare how big a model world feels at car height."
+  ],
+  "variants": [
+   [
+    "走行を見学する",
+    "Track observation"
+   ],
+   [
+    "小型セットから始める",
+    "Small ready-to-run models"
+   ]
+  ],
+  "steps": [
+   [
+    "専用コースで貸し出しや初心者向け説明があるか確認する。",
+    "Look for a dedicated track that offers rentals or a beginner introduction."
+   ],
+   [
+    "コースの規則を守り、最初は余裕のある広い区画で。",
+    "Follow track rules and start with space around the car."
+   ]
+  ],
+  "gear": [
+   [
+    "RC ドリフト 完成品 初心者 小型",
+    "Small beginner RC drift set"
+   ],
+   [
+    "RC ドリフト タイヤ コース 対応",
+    "Track-compatible RC drift tires"
+   ]
+  ],
+  "difficulty": 2,
+  "photos": [
+   {
+    "file": "indoor-rc-drift-large.webp",
+    "alt": [
+     "青いRCドリフト車のボディー",
+     "Blue RC drift body"
+    ],
+    "author": "Shark21",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RC_Drift_body_Toyota_Chaser_JZX100_by_Yakuzzza.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/RC_Drift_body_Toyota_Chaser_JZX100_by_Yakuzzza.JPG",
+    "width": 1600,
+    "height": 1200,
+    "thumbWidth": 480
+   },
+   {
+    "file": "indoor-rc-drift-close.webp",
+    "alt": [
+     "ドリフト大会のコースに置かれたRCカー",
+     "A low view of an RC car at a drift competition"
+    ],
+    "author": "Swap2209",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Powerdrift.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Powerdrift.jpg",
+    "width": 940,
+    "height": 788
+   }
+  ]
+ },
+ {
+  "slug": "kite-flying",
+  "group": "motion",
+  "name": [
+   "凧あげ",
+   "Kite Flying"
+  ],
+  "intro": [
+   "手のひらが空をつかんだみたいに、一本の糸が張る。",
+   "One taut line makes it feel as though you can hold the sky."
+  ],
+  "story": [
+   "風は見えませんが、凧が右に振れ、尾が遅れてついていくと、海辺の空気の流れに形があるように見えます。上手な人の真似をする前に、気持ちよく上がる場所と日を見つけるのが楽しみです。",
+   "Wind becomes visible as the kite swings and its tail follows a moment later. Finding the right open spot and the right breeze is part of the pleasure."
+  ],
+  "watch": [
+   "海辺の写真では凧の高低と、空だけの写真では尾の向きを見ます。凧同士の向きが揃う場所が見えてきます。",
+   "Compare the heights over the beach with the tails against the sky. See where several kites point the same way."
+  ],
+  "variants": [
+   [
+    "一本糸の凧",
+    "Single-line kite"
+   ],
+   [
+    "形と尾で見せる凧",
+    "Tail and shape display"
+   ]
+  ],
+  "steps": [
+   [
+    "飛行が許可された広い場所で、市販の一本糸の凧を選ぶ。",
+    "Choose a ready-made single-line kite in a permitted open area."
+   ],
+   [
+    "電線・道路・空港・他の人から離れ、雷や強風の日は飛ばさない。",
+    "Stay away from power lines, roads, airports and people; skip thunderstorms and high winds."
+   ]
+  ],
+  "gear": [
+   [
+    "凧 カイト 一本糸 初心者",
+    "Beginner single-line kite"
+   ],
+   [
+    "凧 収納 ケース",
+    "Kite storage bag"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "kite-flying-large.webp",
+    "alt": [
+     "海辺で風に上がる凧",
+     "Kites above a beach"
+    ],
+    "author": "Maurizio Ceol",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aquiloni_in_spiaggia._jesolo_-_panoramio.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Aquiloni_in_spiaggia._jesolo_-_panoramio.jpg",
+    "width": 1600,
+    "height": 1200,
+    "thumbWidth": 480
+   },
+   {
+    "file": "kite-flying-close.webp",
+    "alt": [
+     "青空の色とりどりの凧",
+     "Colorful kites against blue sky"
+    ],
+    "author": "Aggrucar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aquiloni.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Aquiloni.jpg",
+    "width": 1600,
+    "height": 1200
+   }
+  ]
+ },
+ {
+  "slug": "yo-yo-tricks",
+  "group": "motion",
+  "name": [
+   "競技ヨーヨー",
+   "Yo-yo Tricks"
+  ],
+  "intro": [
+   "投げ下ろしたヨーヨーが、糸の先で回り続ける。",
+   "After the throw, the yo-yo can keep spinning at the end of the string."
+  ],
+  "story": [
+   "最初に面白いのは技の名前ではなく、糸の先で回る時間が一投ごとに違うこと。手に戻ってくるタイプで、戻るまでの待ち時間を少しずつそろえると、投げた手の小さな違いが分かります。",
+   "The first thrill is not a trick name: it is how the spin changes on every throw. With a responsive model, practice returning it repeatedly and start to notice what your hand did differently."
+  ],
+  "watch": [
+   "二枚目では、左右に広がる外周と中央の糸が入る細い部分を見ます。丸い影の奥に、糸を拾うための形があります。",
+   "In the second image compare the flared rims with the narrow string gap. The silhouette is shaped to catch the string."
+  ],
+  "variants": [
+   [
+    "引くと戻るレスポンシブ",
+    "Responsive returns"
+   ],
+   [
+    "糸に乗せるトリック",
+    "String tricks"
+   ]
+  ],
+  "steps": [
+   [
+    "初回は戻り方が明記された市販品を選び、説明書を読む。",
+    "Start with a responsive model and read its instructions."
+   ],
+   [
+    "人や壊れ物から間隔を取り、下に投げて戻すところから。",
+    "Give people and fragile objects space; practice a downward throw and return."
+   ]
+  ],
+  "gear": [
+   [
+    "ヨーヨー 初心者 レスポンシブ",
+    "Beginner responsive yo-yo"
+   ],
+   [
+    "ヨーヨー 替え ストリング",
+    "Replacement yo-yo string"
+   ]
+  ],
+  "difficulty": 1,
+  "photos": [
+   {
+    "file": "yo-yo-tricks-large.webp",
+    "alt": [
+     "赤く光るヨーヨー",
+     "Red yo-yo in raking light"
+    ],
+    "author": "Reed Kennedy",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Backlit_Yoyo_%28519397992%29.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Backlit_Yoyo_%28519397992%29.jpg",
+    "width": 1600,
+    "height": 1200,
+    "thumbWidth": 480
+   },
+   {
+    "file": "yo-yo-tricks-close.webp",
+    "alt": [
+     "バタフライ型のくびれ",
+     "Narrow waist of a butterfly-shaped yo-yo"
+    ],
+    "author": "Sarah Jones",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Butterfly_Shape_Yo-yo_2.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Butterfly_Shape_Yo-yo_2.jpg",
+    "width": 1242,
+    "height": 1600
+   }
+  ]
+ }
+]

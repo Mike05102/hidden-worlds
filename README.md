@@ -57,3 +57,6 @@
 個別展示の冒頭を大きな主写真と見どころで統一しつつ、写真の順番・テーマ・言葉はテーマごとに編集。掲載データは src/atlas に分割。写真は各画像から拡大できる。図形だけの汎用操作は公開面から撤去。
 
 ビスマスの膜は顕微鏡画像として偽装せず、表面の接写で虹色を観察する。原子は室温Bi-Iの公開パラメーターに基づく3方向の1800×1200 CG。Blenderでの再生成は tools/render-bismuth.py を参照。Web公開側は生成済みWebPのみで、Blenderはビルドには不要。
+
+### Exhibit expansion
+The 65 additions live in src/expansion/exhibits.json. Each exhibit ships with two locally served photographs, original-image and reuse links, a separate card thumbnail, a bilingual viewing note and first steps. The build refuses duplicate slugs, repeated source photos or absent rights data; test/check.mjs verifies original routes and expansion-specific image budgets, bilingual links, canonical URLs and discovery links. Per-photo credits identify the source and transformations; share-alike applies to the adapted photos.
