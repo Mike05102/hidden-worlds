@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {basis,cell,periodic,neighbours,filmTint} from '../assets/bismuth-scale.mjs';
+import {observations} from '../src/photo-proof.mjs';
+const p=periodic(1);
+assert.equal(basis.length,6);
+assert.ok(Math.abs(cell.a-4.546)<1e-5);
+const d=neighbours(p[80],p);
+assert.equal(d.length,6);
+assert.ok(d.slice(0,3).every(x=>Math.abs(x/10-.30712)<.0001));
+assert.ok(d.slice(3).every(x=>Math.abs(x/10-.35291)<.0001));
+assert.notDeepEqual(filmTint(80),filmTint(170));
+assert.equal(Object.keys(observations).length,32);
+for(const o of Object.values(observations))assert.equal(o.tests.length,2);
+console.log('PASS: room-temperature Bi-I basis, three close and three next neighbours, film colour response, 64 bilingual checks.');
