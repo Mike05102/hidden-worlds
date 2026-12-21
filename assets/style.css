@@ -76,3 +76,29 @@
 
 /* A single illustrated variation keeps its photo-sized column. */
 .variants.count-1{grid-template-columns:minmax(0,1fr);max-width:32rem}
+
+/* RC field trial: an interactive miniature cabinet, distinct from the photo essay. */
+.rc-study{padding-block:18px 7px;scroll-margin-top:12px}
+.rc-inner{--rc-text:#f4efdf;--rc-muted:#c8c6ad;--rc-accent:#edc784;background:#222720;color:var(--rc-text);padding:clamp(14px,3vw,34px);border-radius:3px}
+.rc-head>span,.rc-home>span{font-size:11px;letter-spacing:.13em;font-weight:750;color:var(--rc-accent)}
+.rc-head h2{font-size:clamp(26px,4.2vw,45px);line-height:1.2;margin:6px 0 7px}
+.rc-head p,.rc-reading p{font-size:14px;line-height:1.7;margin:0;color:var(--rc-muted)}
+.rc-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0 9px}
+.rc-buttons[hidden],.rc-controls[hidden],.rc-stamp[hidden]{display:none}
+.rc-buttons button,.rc-controls button{font:inherit;font-size:14px;font-weight:700;min-height:46px;border:1px solid #888b73;border-radius:2px;background:#2b3027;color:var(--rc-text);cursor:pointer}
+.rc-buttons button[aria-pressed=true]{border-color:var(--rc-accent);background:#eac98d;color:#252117}
+.rc-buttons button span{display:inline-block;font-size:11px;letter-spacing:.04em;border:1px solid currentColor;border-radius:50%;width:20px;line-height:18px;margin-right:8px;opacity:.85}
+.rc-stage{position:relative;aspect-ratio:16/9;max-height:565px;overflow:hidden;background:#262c25;border:1px solid #464d3d;margin-top:10px}
+.rc-stage img,.rc-canvas,.rc-canvas canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rc-stage img{object-fit:cover;object-position:center 62%}.rc-stage img[hidden]{display:none}
+.rc-stamp{position:absolute;top:8px;left:8px;background:#242a22e6;color:#e9d4aa;border:1px solid #c1ad7855;padding:4px 7px;letter-spacing:.1em;font-size:9px;pointer-events:none}
+.rc-controls{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;margin-top:8px}.rc-controls button{min-height:44px;padding-inline:10px}
+.rc-controls label{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:6px;font-size:12px;color:var(--rc-muted)}
+.rc-controls input{min-width:0;width:100%;margin:0;min-height:44px;accent-color:var(--rc-accent)}
+.rc-reading{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.74fr);gap:16px;margin-top:12px}.rc-reading summary{cursor:pointer}
+.rc-compare p+p,.rc-compare details p{margin-top:5px}
+.rc-home{border-left:1px solid #747861;padding-left:16px}.rc-home a{display:inline-block;padding-block:6px;font-size:14px;font-weight:700;color:var(--rc-accent);text-decoration:underline;text-underline-offset:3px}
+.rc-inner>small{display:block;margin-top:8px;font-size:11px;color:#bdbea9}
+.rc-inner :focus-visible{outline:2px solid #fff1be;outline-offset:2px}
+@media(max-width:590px){.rc-reading{grid-template-columns:minmax(0,1fr);gap:11px}.rc-home{border-left:0;border-top:1px solid #656951;padding:9px 0 0}.rc-stage{aspect-ratio:1.37}.rc-controls{gap:8px}.rc-head p,.rc-reading p{font-size:13px}.rc-buttons button{font-size:13px}}
+.rc-canvas[hidden]{display:none}

@@ -63,3 +63,14 @@ for(const room of document.querySelectorAll('[data-moss-room]')){
  };
  for(const b of choices.querySelectorAll('[data-room-choice]'))b.addEventListener('click',()=>pick(b));
 }
+
+for(const rc of document.querySelectorAll('[data-rc-study]')){
+ const load=()=>import(rc.dataset.rcSrc).then(m=>m.mount(rc)).catch(()=>{});
+ if(typeof IntersectionObserver==='undefined')load();
+ else{
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(e=>e.isIntersecting)){observer.disconnect();load();}
+  },{rootMargin:'160px'});
+  observer.observe(rc);
+ }
+}

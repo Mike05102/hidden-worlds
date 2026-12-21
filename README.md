@@ -28,3 +28,6 @@
 - `src/collections.mjs` と `src/editorial.jsonl` が個別記事のデータ。 `src/pilot.mjs` は主力3テーマのキット・単品の比較。日英の読み物は `src/exhibit-stories.mjs`、観察のポイントは `src/exhibit-notes.mjs`、主力テーマの画像の代替テキストは `src/exhibit-visuals.mjs`。追加画像は `assets/<slug>-room.webp`、`assets/<slug>-making.webp`、種類別の写真は編集データ順に `assets/<slug>-variant-1.webp`、`-2.webp` などと保存すると自動で掲載される。新しいスラッグとカテゴリを追加したら、生成・公開試験で日英の追加記事と一覧を照合する。
 - 全展示画像はこのプロジェクト用のオリジナルAI生成イメージで、実物の商品画像ではない。商品仕様と画像から推定した特徴を混同しない。
 - 画像は解像度別WebPとして `assets/` に収録。 `src/prepare-art.sh` は元の画像シートからWebPを作ったときに使った再現用コマンドで、通常ビルドには不要。
+
+## RCクローリングの3D展示
+`assets/rc-rock.mjs` はRCクローリングの日英記事だけで、展示が画面に近づいてから読み込まれる。ローカル同梱の [Three.js r170](https://github.com/mrdoob/three.js/tree/r170)（MIT、ライセンス本文は `assets/vendor/three-r170.LICENSE.txt`）を使用。外部CDNや有料サービスは不要。WebGLが使えないときは展示写真と読み物を表示。走り方を伝えるための作例で、実車の物理計算や製品の性能試験ではない。

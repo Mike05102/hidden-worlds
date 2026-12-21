@@ -36,6 +36,16 @@ for(const [p,s] of maps){
  for(const [,id] of s.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(id),p+' missing anchor '+id);
  assert.ok(!s.includes('art-missing'),p+' missing art');
  if(p.includes('/hobbies/')){
+  if(p.endsWith('/rc-crawling/')){
+   assert.match(s,/id="rc-trial" data-rc-study data-rc-src="(\/assets\/rc-rock\.[a-z0-9]+\.mjs)"/);
+   const bundle=s.match(/data-rc-src="([^"]+)"/)[1];
+   assert.ok(fs.existsSync(path.join(root,bundle)));
+   assert.ok(fs.existsSync(path.join(root,'assets/vendor/three-r170.min.mjs')));
+   assert.ok(fs.existsSync(path.join(root,'assets/vendor/three-r170.LICENSE.txt')));
+   assert.match(s,/data-rc-route="ledge"[^]*data-rc-route="slope"/);
+   assert.match(s,/data-rc-fallback/);
+   assert.match(s,/data-rc-scrub/);
+  }else assert.doesNotMatch(s,/data-rc-study/);
   if(p.endsWith('/moss-terrarium/')){
    for(const state of ['before','after'])assert.match(s,new RegExp('<img data-room-'+state+'[^>]+loading="eager"[^>]+draggable="false"'));
    for(const end of [0,100])assert.ok(s.includes('data-room-end="'+end+'"'));

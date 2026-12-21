@@ -1,3 +1,4 @@
+import {rcSection} from './rc-exhibit.mjs';
 import {mossRoomSection} from './moss-room.mjs';
 import {benefits} from './exhibit-benefits.mjs';
 import {intros} from './exhibit-intros.mjs';
@@ -9,7 +10,7 @@ import {openings} from './exhibit-stories.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url)), dist=path.join(root,'dist');
 const preview=process.env.PREVIEW==='1';
 const bundleName=(file)=>{const ext=path.extname(file), digest=createHash('sha256').update(fs.readFileSync(path.join(root,'assets',file))).digest('hex').slice(0,12);return file.slice(0,-ext.length)+'.'+digest+ext;};
-const cssName=bundleName('style.css'), jsName=bundleName('site.js');
+const cssName=bundleName('style.css'), jsName=bundleName('site.js'), rcName=bundleName('rc-rock.mjs');
 const origin=new URL(process.env.SITE_URL||'https://hidden-worlds.pages.dev').origin;
 const gsc=process.env.GOOGLE_SITE_VERIFICATION||'';
 const affiliate=JSON.parse(fs.readFileSync(path.join(root,'src/affiliate.json'),'utf8'));
@@ -87,11 +88,12 @@ function detail(l,s){
  const p='hobbies/'+s+'/', ordinal=String(all.indexOf(s)+1).padStart(2,'0');
  const related=all.filter(x=>x!==s&&catalog[x][0]===g).slice(0,3);
  const room=s==='moss-terrarium'?mossRoomSection(l,(id,state)=>fs.existsSync(path.join(root,'assets','moss-room-'+id+'-'+state+'.webp'))):'';
+ const trial=s==='rc-crawling'?rcSection(l,rcName):'';
  const variants=variations(l,s,r);
- const roomLink=room?'<a class="detail-moss-link" href="#moss-room">'+t(l,'部屋に置いてみる','Try it in a room')+' <span aria-hidden="true">↓</span></a>':'';
+ const roomLink=room?'<a class="detail-moss-link" href="#moss-room">'+t(l,'部屋に置いてみる','Try it in a room')+' <span aria-hidden="true">↓</span></a>':trial?'<a class="detail-moss-link" href="#rc-trial">'+t(l,'岩越えを試す','Try a rock crawl')+' <span aria-hidden="true">↓</span></a>':'';
  const crumb=[{'@type':'ListItem',position:1,name:t(l,'趣味図鑑','Collection'),item:origin+url(l)},{'@type':'ListItem',position:2,name,item:origin+url(l,p)}];
  const schema={'@context':'https://schema.org','@graph':[{'@type':'Article',headline:ttl,description:desc,image:origin+'/assets/'+(artExt(s,'large')?s:'hero')+'-large.webp',inLanguage:l,mainEntityOfPage:origin+url(l,p),author:{'@type':'Organization',name:'HIDDEN WORLDS'},publisher:{'@type':'Organization',name:'HIDDEN WORLDS'}},{'@type':'BreadcrumbList',itemListElement:crumb}]};
- return shell(l,p,ttl,desc,'<div class="detail-head section"><nav class="crumb" aria-label="'+t(l,'パンくず','Breadcrumb')+'"><a href="'+url(l)+'#index">'+t(l,'趣味図鑑','Collection')+'</a><span aria-hidden="true"> / </span>'+tag(s,l)+'</nav><div class="detail-plate" style="--room:'+groupColor(s)+'"><div class="detail-intro"><span class="eyebrow">EXHIBIT '+ordinal+' / '+E(groups[g][1].toUpperCase())+'</span><h1>'+E(name)+'</h1><p class="exhibit-definition">'+E(j(intros[s],l))+'</p>'+roomLink+'</div><figure>'+picture(s,l,'detail-image',true)+'</figure></div></div>'+room+'<div class="article-wrap section"><article class="article">'+story(l,s,r)+variants+productList(l,s,r)+'</article><aside class="contents"><span class="eyebrow">IN THIS EXHIBIT</span><a href="#story">'+t(l,'魅力と背景','Why it’s interesting')+'</a>'+(variants?'<a href="#styles">'+t(l,'種類','Variations')+'</a>':'')+'<a href="#gear">'+t(l,'道具の選び方','Choosing tools')+'</a></aside></div><section class="section related"><div class="section-heading"><span class="eyebrow">KEEP EXPLORING</span><h2>'+t(l,'同じ展示室から','From the same collection')+'</h2></div><div class="grid">'+related.map(x=>card(l,x,all.indexOf(x))).join('')+'</div></section>',{image:artExt(s,'large')?s:'hero',schema});
+ return shell(l,p,ttl,desc,'<div class="detail-head section"><nav class="crumb" aria-label="'+t(l,'パンくず','Breadcrumb')+'"><a href="'+url(l)+'#index">'+t(l,'趣味図鑑','Collection')+'</a><span aria-hidden="true"> / </span>'+tag(s,l)+'</nav><div class="detail-plate" style="--room:'+groupColor(s)+'"><div class="detail-intro"><span class="eyebrow">EXHIBIT '+ordinal+' / '+E(groups[g][1].toUpperCase())+'</span><h1>'+E(name)+'</h1><p class="exhibit-definition">'+E(j(intros[s],l))+'</p>'+roomLink+'</div><figure>'+picture(s,l,'detail-image',true)+'</figure></div></div>'+room+trial+'<div class="article-wrap section"><article class="article">'+story(l,s,r)+variants+productList(l,s,r)+'</article><aside class="contents"><span class="eyebrow">IN THIS EXHIBIT</span><a href="#story">'+t(l,'魅力と背景','Why it’s interesting')+'</a>'+(variants?'<a href="#styles">'+t(l,'種類','Variations')+'</a>':'')+'<a href="#gear">'+t(l,'道具の選び方','Choosing tools')+'</a></aside></div><section class="section related"><div class="section-heading"><span class="eyebrow">KEEP EXPLORING</span><h2>'+t(l,'同じ展示室から','From the same collection')+'</h2></div><div class="grid">'+related.map(x=>card(l,x,all.indexOf(x))).join('')+'</div></section>',{image:artExt(s,'large')?s:'hero',schema});
 }
 function start(l){
  return shell(l,'start/',t(l,'珍しい趣味の始め方｜最初の3つを比較','Three Unusual Hobbies to Try First')+' | HIDDEN WORLDS',t(l,'苔テラリウム、青写真、墨流しを、材料と最初の作品で比較。','Compare moss terrariums, cyanotype and suminagashi by materials and first projects.'),'<section class="section utility"><span class="eyebrow">BEGINNER’S ROOM</span><h1>'+t(l,'最初は、何をつくる？','What will you make first?')+'</h1><p class="intro">'+t(l,'完成品の好みだけでなく、どんな時間を過ごしたいかで選んでみる。','Choose for the time you want to spend, not just the object you’d like to have.')+'</p><dl class="compare start-compare"><div><dt>'+t(l,'少しずつ景色を組み立てたい','If you want to arrange a tiny landscape')+'</dt><dd>'+t(l,'苔テラリウム。素材を置き直しながら、瓶の中の景色を整えられます。','Start with a moss terrarium. You can move small pieces around until the view feels right.')+'</dd></div><div><dt>'+t(l,'手順が短い実験をしたい','If you want a short experiment')+'</dt><dd>'+t(l,'青写真。感光済みの紙と葉で始められ、二枚で露光の違いを比べられます。','Try cyanotype on pre-coated paper. Print the same leaf twice and compare exposure.')+'</dd></div><div><dt>'+t(l,'偶然できる模様が好き','If you like getting a surprise')+'</dt><dd>'+t(l,'墨流し。道具は少なくても、水面の模様は一回ごとに違います。','Choose suminagashi. Each floating pattern differs even with the same small set of tools.')+'</dd></div></dl><div class="grid">'+featured.map(s=>card(l,s,all.indexOf(s))).join('')+'</div></section>');
@@ -104,7 +106,7 @@ for(const l of langs){
  for(const s of all)pages.set(itemUrl(l,s),detail(l,s));
 }
 fs.rmSync(dist,{force:true,recursive:true});fs.mkdirSync(dist,{recursive:true});fs.cpSync(path.join(root,'assets'),path.join(dist,'assets'),{recursive:true});
-for(const [name,version] of [['style.css',cssName],['site.js',jsName]])fs.copyFileSync(path.join(dist,'assets',name),path.join(dist,'assets',version));
+for(const [name,version] of [['style.css',cssName],['site.js',jsName],['rc-rock.mjs',rcName]])fs.copyFileSync(path.join(dist,'assets',name),path.join(dist,'assets',version));
 for(const [p,html] of pages){const d=path.join(dist,p);fs.mkdirSync(d,{recursive:true});fs.writeFileSync(path.join(d,'index.html'),html);}
 fs.writeFileSync(path.join(dist,'404.html'),shell('ja','',t('ja','ページが見つかりません | HIDDEN WORLDS','Not found'),'', '<section class="section utility"><h1>展示が見つかりません</h1><p><a href="/">図鑑トップへ / Back to the collection</a></p></section>',{noindex:true}));
 const xml=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',...[...pages.keys()].map(p=>'<url><loc>'+E(origin+p)+'</loc></url>'),'</urlset>'].join('\n');

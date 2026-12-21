@@ -1,0 +1,13 @@
+import{rcSetup,rcStudy}from './rc-exhibit-content.mjs';
+const E=x=>x.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export function rcSection(l,bundle){
+ const i=l==='en'?1:0, t=(ja,en)=>E(i?en:ja), pair=a=>E(a[i]);
+ return `<section class="section rc-study" id="rc-trial" data-rc-study data-rc-src="/assets/${bundle}" aria-labelledby="rc-study-title">
+ <div class="rc-inner"><header class="rc-head"><span>FIELD TRIAL / 01</span><h2 id="rc-study-title">${t('この岩、どっちから越える？','Which way over the rocks?')}</h2><p>${t('同じ車、同じ岩場。段差に挑むか、斜面を回るか。選んだ道を、タイヤがどう登るか見てみよう。','Same truck, same rock garden. Take the ledges or go around on the slope. Watch what each tire does.')}</p></header>
+ <div class="rc-buttons" data-rc-buttons hidden><button type="button" data-rc-route="ledge" aria-pressed="false"><span>A</span>${t('段差を越える','Take the ledges')}</button><button type="button" data-rc-route="slope" aria-pressed="false"><span>B</span>${t('斜面を回る','Go around the slope')}</button></div>
+ <div class="rc-stage"><img data-rc-poster src="/assets/rc-crawling-large.webp" width="960" height="640" alt="${t('石と砂利のコースを進む小型のRCクローラー','A miniature RC crawler on a rock-and-gravel course')}" loading="lazy" decoding="async"><div class="rc-canvas" data-rc-canvas role="img" aria-label="${t('岩場にある二つのルートを通るRCクローラーの3D作例','A 3D study of an RC crawler following two lines through a rock garden')}"></div><span class="rc-stamp" data-rc-stamp hidden>1:18 / ROCK GARDEN</span></div>
+ <div class="rc-controls" data-rc-controls hidden><button data-rc-replay type="button">${t('もう一度','Replay')}</button><label><span>${t('走行位置','Run position')}</span><input data-rc-scrub type="range" min="0" max="100" value="0" step="1"></label></div>
+ <div class="rc-reading"><div class="rc-compare"><p class="rc-caption" data-rc-caption hidden>${pair(rcSetup)}</p><p data-rc-result aria-live="polite" hidden></p><details data-rc-fallback><summary>${t('段差と斜面、どう違う？','What changes between the two lines?')}</summary><p>${pair(rcStudy.ledge)}</p><p>${pair(rcStudy.slope)}</p></details></div>
+ <aside class="rc-home"><span>${t('自分のコースをつくる','BUILD YOUR OWN LINE')}</span><p>${t('小型クローラーと、傾きの違う石を二つ。玄関先の小さな段差でも、どこにタイヤを置くかで同じ場所が別のコースになります。','A small crawler and two stones with different slopes are enough. Change where you place a tire and the same spot becomes a new course.')}</p><a href="#gear">${t('最初の一台と道具を見る','See the first truck and gear')} <span aria-hidden="true">↓</span></a></aside></div>
+ <template data-rc-copy="ledge">${pair(rcStudy.ledge)}</template><template data-rc-copy="slope">${pair(rcStudy.slope)}</template><small>${t('展示用の3D作例。実車の走破性能を測るものではありません。','An illustrative 3D study, not a test of vehicle performance.')}</small></div></section>`;
+}
