@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs'; import path from 'node:path';
 import {catalog,custom,featured} from '../src/collections.mjs';
 import {outcomes} from '../src/exhibit-outcomes.mjs';
+import {benefits} from '../src/exhibit-benefits.mjs';
 const allRows=new Map([...custom,...fs.readFileSync('src/editorial.jsonl','utf8').trim().split('\n').map(JSON.parse)].map(row=>[row[0],row]));
 const root=path.resolve('dist'), maps=new Map(), preview=fs.readFileSync(path.join(root,'robots.txt'),'utf8').includes('Disallow: /');
 const count=(str,re)=>[...str.matchAll(re)].length;
@@ -14,6 +15,7 @@ function walk(dir){
 walk(root);
 assert.equal(maps.size,66);
 assert.equal(Object.keys(outcomes).length,Object.keys(catalog).length);
+assert.equal(Object.keys(benefits).length,Object.keys(catalog).length);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 const canonical=new Map(), titles=new Set, alt=(s,l)=>s.match(new RegExp('hreflang="'+l+'" href="([^"]+)"'))?.[1];
 for(const [p,s] of maps){
@@ -58,9 +60,15 @@ for(const [p,s] of maps){
   }
   const gear=s.match(/<section id="gear"[^]*?<\/section>/)[0];
   const sponsored=gear.includes('rel="sponsored ');
-  assert.equal(gear.includes('class="link-disclosure"'),sponsored);
-  assert.doesNotMatch(s,/広告｜楽天アフィリエイト|Advertisement · Rakuten affiliate links/);
-  if(sponsored)assert.match(gear,/<\/ul><details class="link-disclosure"><summary>/);
+  assert.equal(gear.includes('class="paid-links-note"'),sponsored&&isEN);
+  assert.doesNotMatch(s,/紹介リンクについて|この欄の楽天市場リンクは成果報酬型です|広告｜楽天アフィリエイト|link-disclosure/);
+  const benefitBlock=s.match(/aria-labelledby="life-benefits-title">([^]*?)<\/ul>/)?.[1];
+  assert.ok(benefitBlock,p+' missing benefits');
+  assert.equal(count(benefitBlock,/<h4>/g),3);
+  for(const b of benefits[slug]){
+   assert.equal(b.length,4);
+   assert.ok(benefitBlock.includes(esc(b[isEN?1:0]))&&benefitBlock.includes(esc(b[isEN?3:2])),p+' benefit copy mismatch');
+  }
   if(preview)assert.ok(!sponsored);
   if(gallery){
    for(const k of ['room','making'])if(fs.existsSync(path.join(root,'assets',slug+'-'+k+'.webp')))assert.ok(s.includes('/assets/'+slug+'-'+k+'.webp'),p+' gallery missing '+k);

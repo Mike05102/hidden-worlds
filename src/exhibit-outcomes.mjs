@@ -1,6 +1,6 @@
 // Reader-facing payoff, visible before the first scroll. No promises of health or status.
 export const outcomes={
- 'moss-terrarium':['玄関の棚が、思わず人を呼び止める小さな森に。夜の10分は、その景色を自分の手でつくる時間です。','Turn an empty shelf into a little forest guests want to lean in and see. Spend ten quiet minutes at a time making it yours.'],
+ 'moss-terrarium':['棚に小さな森があると、部屋の印象が変わる。苔と石を並べる10分は、ひとつの作業に集中する練習にもなります。','A little forest on the shelf can change the feel of a room. Take ten minutes to arrange the moss and stones and practice keeping your attention on one task.'],
  kokedama:['植木鉢を置く場所がなくても、窓辺に緑は増やせます。苔の球をひとつ吊るすだけで、目が行く場所が変わります。','Bring greenery to a window without giving up shelf space. One hanging moss ball gives the room somewhere new to look.'],
  'leaf-printing':['何気ない散歩の帰り道から、自分だけのカードを一枚。拾った葉の模様に気づくと、いつもの道が少し面白くなります。','Bring home the makings of a one-of-a-kind card from an ordinary walk. Once you start noticing leaf patterns, a familiar route looks different.'],
  'pressed-flower':['花束がしおれても、もらった日のことは一枚に残せます。押し花のしおりは、あとからその人に渡す小さなお礼にも。','Keep a reminder of the day you got the flowers long after the bouquet fades. A pressed-flower bookmark can become a little thank-you in return.'],
