@@ -39,3 +39,12 @@ for(const [s,d] of Object.entries(photoJourneys)){
  }
 }
 console.log('PASS: bilingual visual journeys and on-demand video, real-image credits, labeled illustrative photo, chapter navigation and all photographs in Article metadata.');
+for(const prefix of ['', 'en/']){
+ const html=readFileSync(new URL('../dist/'+prefix+'hobbies/urban-night-photography/index.html',import.meta.url),'utf8');
+ assert.ok(html.includes('href="#shutter-lab"')&&html.includes('data-shutter-output')&&html.includes('data-shutter-compare'));
+ assert.match(html,/<video data-shutter-video data-source="\/assets\/night-shutter-bridge-v1\.mp4" muted playsinline preload="none"/);
+ assert.match(html,/<noscript><p class="shutter-method">/);
+ assert.ok(html.includes('Traffic_on_bridge_at_night.webm')&&html.includes('CC BY 3.0'));
+}
+assert.ok(statSync(new URL('../dist/assets/night-shutter-bridge-v1.mp4',import.meta.url)).size<550000);
+console.log('PASS: bilingual shutter experiment, no video preload, static fallback and attribution.');
