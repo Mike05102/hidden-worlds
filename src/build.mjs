@@ -1,3 +1,4 @@
+import {journeyPhotos} from './photo-journeys.mjs';
 import {newBySlug,newExhibits,nextExhibits} from './expansion.mjs';
 import {newExhibitLayout} from './expansion-layout.mjs';
 import {decisionTools,decisionSection} from './decision-tools.mjs';
@@ -186,7 +187,7 @@ function detail(l,s){
   for(const p of fresh.photos)if(!fs.existsSync(path.join(root,'assets',p.file)))throw Error('Missing new exhibit photo '+p.file);
   if(!artExt(s,'large')||!artExt(s,'small'))throw Error('Missing new card artwork '+s);
   const body=newExhibitLayout(l,fresh,{ordinal,group,guide,home,item:itemUrl(l,s),labGear:productList(l,s,r),allRelated:'<section class="section extension-related"><span class="eyebrow">KEEP EXPLORING</span><h2>'+t(l,'この展示室から、もうひとつ','Another world in this collection')+'</h2><ul>'+links+'</ul></section>'});
-  const schema={'@context':'https://schema.org','@graph':[{'@type':'Article',headline:ttl,description:desc,image:fresh.photos.map(x=>origin+'/assets/'+x.file),inLanguage:l,mainEntityOfPage:canonical,author:{'@type':'Organization',name:'HIDDEN WORLDS'}},{'@type':'BreadcrumbList',itemListElement:[[t(l,'趣味図鑑','Collection'),home],[j(group,l),guide],[name,itemUrl(l,s)]].map(([name,href],i)=>({'@type':'ListItem',position:i+1,name,item:origin+href}))}]};
+  const schema={'@context':'https://schema.org','@graph':[{'@type':'Article',headline:ttl,description:desc,image:journeyPhotos(fresh).map(x=>origin+'/assets/'+x.file),inLanguage:l,mainEntityOfPage:canonical,author:{'@type':'Organization',name:'HIDDEN WORLDS'}},{'@type':'BreadcrumbList',itemListElement:[[t(l,'趣味図鑑','Collection'),home],[j(group,l),guide],[name,itemUrl(l,s)]].map(([name,href],i)=>({'@type':'ListItem',position:i+1,name,item:origin+href}))}]};
   return shell(l,p,ttl,desc,body,{image:s,schema});
  }
  const related=all.filter(x=>x!==s&&catalog[x][0]===g).slice(0,3);
