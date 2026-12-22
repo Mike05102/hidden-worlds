@@ -882,3 +882,54 @@ details summary:focus-visible,a:focus-visible,button:focus-visible,input:focus-v
  .mix-hero--pop3d .pop-world-card span{font-size:.72rem;padding:15px 7px 6px}
  .mix-hero--pop3d .mix-copy{margin:0;padding:20px 7px}
 }
+
+/* One continuous pop world, as a backdrop behind the title; not gallery cards. */
+.mix-hero.mix-hero--immersive{background:#071d2d}
+.mix-hero--immersive .mix-inner{max-width:none;display:block;margin:0;padding:0 0 22px;background:#071d2d}
+.mix-hero--immersive .mix-stage{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;min-height:clamp(480px,55vw,770px);width:100%;color:white}
+.mix-hero--immersive .mix-background{position:absolute;inset:0;z-index:-2;display:block;width:100%;height:100%;overflow:hidden;background:#103a4c}
+.mix-hero--immersive .mix-background img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 54%;max-height:none}
+.mix-hero--immersive .mix-stage::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,17,35,.82),rgba(4,17,35,.42) 35%,transparent 68%),linear-gradient(0deg,rgba(4,17,35,.88),transparent 57%);pointer-events:none}
+.mix-hero--immersive .mix-copy{position:relative;width:min(600px,56%);max-width:none;transform:none;border:0;box-shadow:none;background:none;margin:0;padding:clamp(25px,5vw,72px);text-shadow:0 2px 9px rgba(0,0,0,.55)}
+.mix-hero--immersive .mix-kicker{color:#fff9ed}
+.mix-hero--immersive .mix-kicker>span{background:#f6d84a}
+.mix-hero--immersive .mix-kicker b{color:#ffbc3c}
+.mix-hero--immersive .mix-copy h1{color:white;font-size:clamp(2.8rem,5.6vw,5.1rem);letter-spacing:-.045em;margin:15px 0 14px;font-weight:850}
+.mix-hero--immersive .mix-copy p{color:#f7f8fa;font-weight:650}
+.mix-hero--immersive .mix-explore{background:#ffd94b;color:#13243b;border:0;box-shadow:0 3px 0 #be9822;text-shadow:none;border-radius:7px}
+.mix-hero--immersive .mix-screen{max-width:760px;width:calc(100% - 32px);margin:18px auto 0}
+@media(max-width:780px){
+ .mix-hero--immersive .mix-inner{padding:0 0 16px}
+ .mix-hero--immersive .mix-stage{min-height:clamp(440px,115vw,580px)}
+ .mix-hero--immersive .mix-background img{object-position:64% center}
+ .mix-hero--immersive .mix-stage::after{background:linear-gradient(0deg,rgba(4,17,35,.95) 0%,rgba(4,17,35,.78) 18%,rgba(4,17,35,.25) 40%,transparent 65%)}
+ .mix-hero--immersive .mix-copy{width:100%;padding:20px 18px 24px}
+ .mix-hero--immersive .mix-copy h1{font-size:clamp(2.0rem,7.8vw,3rem);line-height:1.14;margin:8px 0 8px}
+ .mix-hero--immersive .mix-copy p{font-size:.84rem;line-height:1.55}
+ .mix-hero--immersive .mix-copy .mix-actions{margin-top:12px}
+ .mix-hero--immersive .mix-screen{margin:12px auto 0;width:calc(100% - 24px)}
+}
+.mix-hero--immersive .mix-copy{align-self:flex-end;width:min(660px,53%);padding-right:10px}
+.mix-hero--immersive .mix-copy h1{font-size:clamp(2.35rem,4.4vw,4.35rem)}
+@media(max-width:780px){.mix-hero--immersive .mix-stage{min-height:clamp(495px,133vw,620px)}.mix-hero--immersive .mix-copy{width:100%;padding:20px 18px 23px;align-self:flex-end;margin-top:auto}.mix-hero--immersive .mix-copy h1{font-size:clamp(2rem,7.8vw,3rem)}.mix-hero--immersive .mix-background img{object-position:64% 50%}.mix-hero--immersive .mix-stage::after{background:linear-gradient(0deg,rgba(4,17,35,.96) 0%,rgba(4,17,35,.80) 17%,rgba(4,17,35,.31) 36%,transparent 64%)}}
+
+/* An immersive thematic backdrop behind each opening title, without replacing its real exhibit photograph. */
+[data-world-backdrop] .atlas-lead,
+[data-world-backdrop] .potential-mast{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "photo";grid-template-rows:auto auto;overflow:hidden;gap:0;padding:0;border-radius:10px;background:#102c3a;min-height:0}
+[data-world-backdrop] .atlas-lead-text,
+[data-world-backdrop] .potential-mast>div:first-child{grid-area:copy;position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(260px,39vw,500px);padding:clamp(20px,4vw,48px);isolation:isolate;background-image:linear-gradient(0deg,rgba(6,20,34,.92),rgba(6,20,34,.44) 28%,transparent 72%),var(--world-backdrop);background-size:cover;background-position:center 52%;color:#fff;text-shadow:0 2px 8px #071b2a}
+[data-world-backdrop] .atlas-lead-text h1,
+[data-world-backdrop] .potential-mast h1{color:#fff;font-size:clamp(2rem,4.3vw,3.8rem);text-shadow:0 3px 8px #071b2a}
+[data-world-backdrop] .atlas-lead-text .atlas-series,
+[data-world-backdrop] .potential-mast .eyebrow{color:#ffdc64}
+[data-world-backdrop] .atlas-lead-text .atlas-invitation,
+[data-world-backdrop] .potential-mast .exhibit-definition{color:#fff;text-shadow:0 2px 7px #071b2a}
+[data-world-backdrop] .atlas-lead-shot{grid-area:photo;min-height:clamp(210px,33vw,440px);max-height:none;background:#102c3a}
+[data-world-backdrop] .atlas-lead-shot img{height:100%;object-fit:contain;object-position:center}
+[data-world-backdrop] .potential-mast>.potential-plate{grid-area:photo;margin:0;background:#fffdf6;padding:12px;min-width:0}
+[data-world-backdrop] .potential-mast>.potential-plate img{max-height:440px;object-fit:contain;width:100%}
+@media(max-width:780px){
+ [data-world-backdrop] .atlas-lead-text,[data-world-backdrop] .potential-mast>div:first-child{min-height:300px;padding:19px 15px;background-image:linear-gradient(0deg,rgba(6,20,34,.96),rgba(6,20,34,.55) 28%,transparent 70%),var(--world-backdrop-small);background-position:62% center}
+ [data-world-backdrop] .atlas-lead-shot{min-height:220px}
+ [data-world-backdrop] .potential-mast>.potential-plate{padding:7px}
+}

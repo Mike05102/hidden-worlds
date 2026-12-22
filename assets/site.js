@@ -535,3 +535,15 @@ for(const b of document.querySelectorAll('[data-lc-reference-copy]')){
  b.addEventListener('click',async()=>{const u=b.dataset.referenceUrl;try{if(navigator.clipboard){await navigator.clipboard.writeText(u);note.textContent=ja?'紹介リンクをコピーしました。':'Reference link copied.';return;}}catch(e){}
  input.value=u;input.hidden=false;input.select();note.textContent=ja?'表示されたURLをコピーできます。':'Copy the displayed URL.';});
 }
+
+// One background per visit: preserve the immersive composition, no noisy slides or fake links.
+// The first visit uses the approved ocean scene. Later returns show another approved world.
+for(const stage of document.querySelectorAll('[data-pop-background]')){
+ const ids=stage.dataset.popBackground.split(',').filter(x=>/^[a-z][a-z0-9-]*$/.test(x));if(ids.length<2)continue;
+ let index=0;
+ try{const n=Number(sessionStorage.getItem('hw-background-visit')||0);index=Number.isSafeInteger(n)&&n>=0?n%ids.length:0;sessionStorage.setItem('hw-background-visit',String(index+1));}catch(e){}
+ if(!index)continue;
+ const i=stage.querySelector('img'),id=ids[index];if(!i)continue;
+ const pre=new Image();pre.srcset=[960,1600,2200].map(w=>'/assets/pop-backdrop-'+id+'-'+w+'.webp '+w+'w').join(', ');pre.sizes=i.sizes;pre.src='/assets/pop-backdrop-'+id+'-1600.webp';
+ pre.decode().then(()=>{if(!i.isConnected)return;i.srcset=pre.srcset;i.src=pre.src;}).catch(()=>{});
+}
