@@ -171,6 +171,15 @@ document.querySelectorAll('[data-real-motion]').forEach(root=>{
   catch(e){endLoop();result.textContent=en?'The selected loop could not play; try the native controls.':'繰り返し再生を開始できませんでした。通常再生をお試しください。';}
  });
  video.addEventListener('ended',()=>{if(loop){video.currentTime=loop.start;video.play().catch(endLoop);}});
+  const watchPage=root.closest('[data-watch-page]');
+ if(watchPage){
+  const goTo=(t)=>{endLoop();selectedMoment=moments.reduce((closest,m)=>Math.abs(Number(m.dataset.motionStart)-t)<Math.abs(Number(closest.dataset.motionStart)-t)?m:closest,moments[0]);moments.forEach(m=>m.setAttribute('aria-pressed',String(m===selectedMoment)));result.textContent=selectedMoment.dataset.motionDetail;seek(t);};
+  for(const b of watchPage.querySelectorAll('[data-watch-time]'))b.addEventListener('click',()=>{goTo(Number(b.dataset.watchTime));root.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});
+  const q=new URLSearchParams(location.search).get('t'),start=q===null?NaN:Number(q);
+  if(Number.isFinite(start)&&start>=0&&start<Number(slider.max)){
+   const initial=()=>goTo(start);if(video.readyState>=1)initial();else video.addEventListener('loadedmetadata',initial,{once:true});
+  }
+ }
  window.addEventListener('pagehide',event=>{if(!event.persisted&&blobUrl)URL.revokeObjectURL(blobUrl);});
 });
 (()=>{
@@ -416,4 +425,17 @@ for(const root of document.querySelectorAll('[data-future]')){
  });
  render();
 
+}
+
+// A human-readable, crawlable learning index doubles as a quick guide finder.
+for(const root of document.querySelectorAll('[data-learning-index]')){
+ const input=root.querySelector('[data-learning-find]'),result=root.querySelector('[data-learning-result]'),groups=[...root.querySelectorAll('.learning-group')],ja=document.documentElement.lang==='ja';
+ const normalize=s=>s.normalize('NFKC').toLocaleLowerCase();
+ input.addEventListener('input',()=>{
+  const q=normalize(input.value.trim()),terms=q.split(/\s+/).filter(Boolean);let count=0;
+  for(const g of groups){let any=false;for(const item of g.querySelectorAll('[data-learning-item]')){
+    const show=terms.every(term=>normalize(item.textContent).includes(term));item.hidden=!show;any||=show;if(show)count++;
+  }g.hidden=!any;}
+  result.textContent=(ja?count+'の趣味が見つかりました。':count+' hobbies found.');
+ });
 }

@@ -447,3 +447,71 @@
 .future-share button{font:inherit;font-size:14px;min-height:44px;background:transparent;color:#d8e49b;border:1px solid #a7b881;padding:9px 15px;border-radius:3px;cursor:pointer;font-weight:700}
 .future-share span{font-size:13px;color:#dbe7df}
 .future-share input:not([hidden]){width:100%;font:inherit;font-size:13px;min-height:44px;padding:9px;color:#14282d;background:#f6f2e7;border:1px solid #849a96}
+
+/* Real footage library and the human-readable learning index. */
+.film-library-banner{background:#203841;color:#fff3d5;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 30px;padding:12px 20px}
+.film-library-banner a{color:#f5edcc;font-size:14px;font-weight:750;min-height:42px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
+.watch-index,.watch-page,.learning-index{max-width:1120px;margin:0 auto}
+.watch-index h1,.watch-page h1,.learning-index h1{font-size:clamp(28px,4.2vw,49px);line-height:1.35;margin:13px 0 16px}
+.watch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.watch-card{overflow:hidden;background:#f3efe2;border:1px solid #b5b7a1}
+.watch-card>a{display:block;color:inherit;text-decoration:none;height:100%}
+.watch-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#172e36}
+.watch-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.watch-thumb span{position:absolute;bottom:9px;right:9px;background:#13252cde;color:#fff9e3;padding:6px 9px;font-size:13px;font-weight:750}
+.watch-card>a>div:last-child{padding:18px}
+.watch-card h2{font-size:21px;line-height:1.4;margin:9px 0}
+.watch-card p{font-size:14px;line-height:1.75}
+.watch-card b{color:#32513d;text-decoration:underline;text-underline-offset:3px}
+.watch-page{max-width:850px}
+.watch-page .real-motion{margin-top:12px}
+.watch-page .motion-intro h2{font-size:24px;line-height:1.4}
+.watch-chapters{margin:26px 0}
+.watch-chapters ol{padding:0;list-style:none;display:grid;gap:9px}
+.watch-chapters li{display:flex;gap:15px;align-items:flex-start;padding:13px 0;border-bottom:1px solid #d5d5c6}
+.watch-time{font:inherit;font-weight:700;border:1px solid #6c866e;border-radius:4px;background:#e7e9cf;color:#234632;min-width:66px;min-height:44px;cursor:pointer}
+.watch-chapters li p{margin:5px 0;line-height:1.65;font-size:15px}
+.watch-next{background:#243d40;color:#fff3d6;padding:25px;margin:28px 0}
+.watch-next h2{margin:9px 0 14px;line-height:1.4;font-size:clamp(23px,3vw,32px);color:#fff3d6}
+.watch-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.watch-actions a{display:inline-flex;align-items:center;min-height:44px;border:1px solid #c9d8b2;color:#f5f2da;text-decoration:none;padding:8px 14px;font-weight:700;border-radius:3px}
+.watch-actions a:first-child{background:#d6e2a2;color:#213a2c}
+.watch-jump{margin:12px 0}
+.learning-find{display:flex;flex-direction:column;gap:8px;font-weight:700;max-width:580px;margin:24px 0 12px}
+.learning-find input{font:inherit;min-height:46px;padding:10px;border:1px solid #a3a88f;border-radius:4px;background:white}
+.learning-group{margin:28px 0}
+.learning-group>h2{font-size:24px;border-bottom:2px solid #8f9e79;padding-bottom:8px}
+.learning-group>h2 a{color:inherit}
+.learning-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.learning-item{border:1px solid #c6c7b4;background:#f5f1e4;padding:15px;min-width:0}
+.learning-item h3{margin:0 0 8px;font-size:18px}
+.learning-item a{color:#284d35;line-height:1.5;display:inline-block;padding:5px 0}
+.learning-item ul{margin:5px 0 0;padding-left:19px;font-size:14px}
+.learning-item[hidden],.learning-group[hidden]{display:none}
+@media(max-width:800px){.watch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.watch-grid,.learning-items{grid-template-columns:1fr}.film-library-banner{justify-content:flex-start;gap:1px;padding:8px 16px}.watch-page .motion-intro h2{font-size:20px}.watch-next{padding:20px}.watch-time{min-width:60px}}
+.watch-page .real-motion{padding:clamp(10px,2vw,22px)}
+.watch-film-description{font-size:16px;line-height:1.7;margin:15px 0 17px;color:#f0eada}
+.watch-next .eyebrow{color:#d6e2a2}
+.guide-calculator{border:1px solid #8eaa92;border-top:5px solid #466b4e;background:#e7ecdf;padding:clamp(18px,3vw,26px);margin:30px 0;border-radius:4px}
+.guide-calculator h2{margin:10px 0 12px;line-height:1.4}
+.guide-calculator .eyebrow{color:#345641}
+.guide-calc-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.guide-calc-fields label{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:700;color:#203628;min-width:0}
+.guide-calc-fields input,.guide-calc-fields select{font:inherit;color:#1d3326;background:#fff;border:1px solid #8ca08a;border-radius:3px;padding:9px;min-height:44px;min-width:0;width:100%}
+.guide-calc-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.guide-calc-results>div{background:#213e37;color:#fff9df;padding:15px;min-width:0}
+.guide-calc-results span{font-size:12px;color:#e3eac1;display:block}
+.guide-calc-results strong{display:block;font-size:clamp(22px,4vw,33px);line-height:1.3;margin-top:7px;word-break:break-word}
+.guide-calculator [data-calc-message]{font-weight:700;font-size:15px;margin:13px 0}
+.guide-calculator .guide-calc-note{font-size:13px;color:#415746;line-height:1.65}
+@media(max-width:480px){.guide-calc-fields{gap:8px}.guide-calc-results>div{padding:11px}.guide-calc-results strong{font-size:23px}}
+.guide-gear{background:#f2f0e1;border-top:3px solid #73936e;padding:24px;margin:30px 0}
+.guide-gear h2{margin:9px 0 10px;line-height:1.4}
+.guide-gear>p{font-size:15px;line-height:1.75}
+.guide-gear>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:15px}
+.guide-gear article{background:#fffdf4;border:1px solid #c0c9af;padding:15px;min-width:0}
+.guide-gear article h3{font-size:17px;line-height:1.45;margin:0 0 9px}
+.guide-gear article p{font-size:14px;line-height:1.65;margin:0 0 13px}
+.guide-gear article a{display:inline-flex;align-items:center;min-height:44px;padding:8px 13px;background:#284b38;color:#fff6da;text-decoration:none;border-radius:3px;font-size:14px;font-weight:700}
+@media(max-width:540px){.guide-gear{padding:17px}.guide-gear>div{grid-template-columns:1fr}}

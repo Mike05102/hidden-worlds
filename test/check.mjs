@@ -3,10 +3,11 @@ import {newBySlug,newExhibits} from '../src/expansion.mjs';
 import {observations} from '../src/photo-proof.mjs';
 import {atlasPlates,chooseAtlas} from '../src/exhibit-atlas.mjs';
 import {essayPath} from '../src/opening-essay.mjs';
-import {columnTopics} from '../src/field-columns.mjs';
+import {columnTopics,expansionGuideTopics} from '../src/field-columns.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs'; import path from 'node:path';
 import {catalog,custom,featured,groups} from '../src/collections.mjs';
+import {watchFilms} from '../src/watch-library.mjs';
 import {queryNotes,guideData} from '../src/search-guides.mjs';
 import {intros} from '../src/exhibit-intros.mjs';
 import {createHash} from 'node:crypto';
@@ -21,7 +22,7 @@ function walk(dir){
  }
 }
 walk(root);
-assert.equal(maps.size,Object.keys(catalog).length*2+8+Object.keys(guideData).length*2+Object.values(columnTopics).reduce((n,x)=>n+Object.keys(x.articles).length*2,0));
+assert.equal(maps.size,Object.keys(catalog).length*2+8+2*(Object.keys(watchFilms).length+2)+Object.keys(guideData).length*2+Object.values(columnTopics).reduce((n,x)=>n+Object.keys(x.articles).length*2,0));
 assert.equal(Object.keys(intros).length+newExhibits.length+potential.length,Object.keys(catalog).length);
 assert.equal(Object.keys(benefits).length+newExhibits.length+potential.length,Object.keys(catalog).length);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
@@ -162,7 +163,7 @@ for(const lang of ['','en/']){
  }
 }
 assert.deepEqual(Object.keys(atlasPlates).sort(),Object.keys(catalog).filter(x=>!newBySlug[x]&&!potentialBySlug[x]).sort(),'All original exhibits need art direction');
-assert.deepEqual(Object.keys(columnTopics).sort(),Object.keys(catalog).filter(x=>!newBySlug[x]).sort(),'All original exhibit topics must have columns');
+assert.deepEqual(Object.keys(columnTopics).sort(),[...Object.keys(catalog).filter(x=>!newBySlug[x]),...Object.keys(expansionGuideTopics)].sort(),'All original and selected expanded exhibits must have columns');
 for(const [subject,meta] of Object.entries(columnTopics)){
  assert.equal(Object.keys(meta.articles).length,3,subject+' needs three distinct guides');
  for(const [key,d] of Object.entries(meta.articles)){

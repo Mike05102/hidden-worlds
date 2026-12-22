@@ -1,6 +1,8 @@
-# HIDDEN WORLDS｜世界の知られざる趣味図鑑
+# HIDDEN WORLDS｜新しい自分に出会う趣味図鑑
 
-124の趣味を日本語・英語で紹介する静的図鑑。個別展示248ページを含む628 URL。会員登録・データベース・有料API・ランタイム課金なし。
+[本番サイト](https://hidden-worlds-91b.pages.dev/) · [学びの索引](https://hidden-worlds-91b.pages.dev/learn/) · [映像図鑑](https://hidden-worlds-91b.pages.dev/watch/)
+
+132の趣味を日本語・英語で紹介する静的図鑑。個別展示264ページを含む860 URL。会員登録・データベース・有料API・ランタイム課金なし。
 
 [全100テーマの展示監査](docs/exhibits.md) に各体験の内容と改修判定を記載。ビルド後に `python tools/mobile-check.py` で日英の全展示をスマホ相当の表示で検証できる。この追加検証のみ Python の Playwright と Chromium が必要。個別に調べる場合はスラッグを引数に渡す。
 
@@ -86,3 +88,11 @@ WORLD JUMP is an original CG fantasy animation and original score. The real-foot
 
 ### WORLD MIX / WORLD JUMP: people and musical build
 The new 23-second live-action film foregrounds a real athlete, ink-brush artist and terrarium maker, then other hobbies. The 17-second fantasy film now has three animated, commercially licensed VRoid Studio characters, original environments and motion. Both use newly arranged original music with an intro, build, chorus and resolution. The prior two films remain accessible in opening credits. See `tools/world-mix-v2/` for source and licenses.
+
+### 2026-12-22: 132 worlds, search discovery and purchase decisions
+The live catalogue has grown to 132 exhibits. The eight outdoor/active additions use licensed real photographs, on-demand real video and five official gear links per exhibit. WORLD MIX is now a licensed-rock live-action opening with a kimono/calligraphy sequence. The earlier CG is not the replacement animation; the original new animation remains a separate production task.
+
+This SEO release adds 24 subject clusters (72 original editorial guides, Japanese and English, 144 URLs) in `src/field-notes/next-seo-guides.json`. Each uses three distinct, credited photographic views and four substantive sections; each cluster includes a two-choice product shortlist derived from the same reviewed links on its exhibit. The 24 clusters are part of the 65 original expansion entries, leaving 41 of those without field-note clusters. Five practical bilingual calculators help compare binocular optics, telescope magnification, model railway shelf space, film cost and night exposure. The build also adds nine real-video watch pages per language, a watch library, a searchable learning index covering the entire collection, and a separate image/video sitemap containing only page-specific media. The canonical URL total is 860; image sitemap placements are 1,758 and video entries 18 (bilingual pages).
+Run `npm run build && npm test`, `tools/watch-seo-mobile.py` and `tools/guide-calc-mobile.py`. The latter use a local server and `BROWSER_EXECUTABLE` for Chromium. The 30 mobile checks cover actual playback, scene seeks, guide math and both index languages. Search indexing and ranking are independently measured in Search Console; these implementations do not imply a ranking or traffic result.
+
+All 660 gear selections across 132 topics now use official Rakuten-generated links. The 275 previously ordinary links were replaced after checking each actual destination and tracking ID. The shared keyword appears in two appropriately related selections; no links have been guessed. Revenue/traffic are measured separately in the Rakuten report.

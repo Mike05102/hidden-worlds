@@ -20,7 +20,7 @@ export const columnTopics={
 function addColumns(group){
  for(const [slug,articles] of Object.entries(group)){
   if(Object.hasOwn(columnTopics,slug))throw Error('Duplicate field notes for '+slug);
-  columnTopics[slug]={label:slug.toUpperCase().replaceAll('-',' '),anchor:slug+'-reading',short:['関連コラム','Field notes'],articles};
+  columnTopics[slug]={label:slug.toUpperCase().replaceAll('-',' '),anchor:slug==='macrame'?'macrame-field-notes':slug+'-reading',short:['関連コラム','Field notes'],articles};
  }
 }
 addColumns(extraColumns);
@@ -44,4 +44,13 @@ for(const t of potential){
  cta:['展示を見る・道具を選ぶ','See the exhibit and choose tools','#gear']
  }]));
  columnTopics[t.slug]={label:t.slug.toUpperCase().replaceAll('-',' '),anchor:t.slug+'-reading',short:['関連コラム','Field notes'],articles};
+}
+
+// Practical, source-backed clusters for expansion exhibits.
+import {readFileSync} from 'node:fs';
+export const expansionGuideTopics=JSON.parse(readFileSync(new URL('./field-notes/next-seo-guides.json',import.meta.url),'utf8'));
+for(const [slug,guides] of Object.entries(expansionGuideTopics)){
+ const articles=Object.fromEntries(guides.map(g=>[g.slug,{title:g.title,heading:g.title,link:g.title,lead:g.intro,photo:g.photo,alt:g.alt,photoCredit:g.photoCredit,sections:g.sections.map(s=>[s.heading,s.body]),sources:g.sources.map(s=>[s.name,s.url]),cta:['展示を体験する・道具を選ぶ','Explore the exhibit and choose gear','#gear']} ]));
+ if(Object.hasOwn(columnTopics,slug))throw Error('Duplicate expanded guide '+slug);
+ columnTopics[slug]={label:slug.toUpperCase().replaceAll('-',' '),anchor:slug==='macrame'?'macrame-field-notes':slug+'-reading',short:['関連コラム','Field notes'],articles};
 }
