@@ -1,0 +1,22 @@
+{
+  "base_commit": "242af68d67a925fc3a2a287ef0f7aa47ef1123eb",
+  "scope": "learn only",
+  "canonical_routes_preserved": 1106,
+  "official_rakuten_links_preserved": 660,
+  "hobbies": 132,
+  "worlds": 8,
+  "pdf_pages_each": 3,
+  "catalog_digest": "db5aeb1a548b418e2cef3e70f51e44b75ce41793bc554807daad7c3ad9e4b337",
+  "edition": "2026-12-22",
+  "pdf_files": {
+    "hobby-discovery-checklist-ja.pdf": {
+      "sha256": "2032ef5f1d32709f7370861c12a9bbaf60d7d89ec00fadb12d991b36bcde55ff",
+      "bytes": 695610
+    },
+    "hobby-discovery-checklist-en.pdf": {
+      "sha256": "f2befb952a499e0bf52fb1e9d6a82b4b74a8157f76cbfb79bb375d92110d3d9e",
+      "bytes": 260135
+    }
+  },
+  "cash_cost": 0
+}

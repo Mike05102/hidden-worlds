@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {checklistRows,checklistDigest,checklistCSV} from '../src/learn-checklist.mjs';
+const ed=JSON.parse(fs.readFileSync('src/learn-checklist-pdf.json','utf8'));
+const origin='https://hidden-worlds-91b.pages.dev';
+assert.equal(ed.catalogDigest,checklistDigest);
+assert.equal(ed.count,132);
+assert.equal(ed.pages,3);
+assert.equal(checklistRows.length,132);
+assert.equal(new Set(checklistRows.map(x=>x.world)).size,8);
+const sitemap=fs.readFileSync('dist/sitemap.xml','utf8');
+assert.equal((sitemap.match(/<loc>/g)||[]).length,1106);
+assert.doesNotMatch(sitemap,/hobby-discovery-checklist/);
+for(const l of ['ja','en']){
+ const prefix=l==='ja'?'':'en/',p='dist/'+prefix+'learn/index.html',html=fs.readFileSync(p,'utf8');
+ assert.equal((html.match(/data-lc-row="/g)||[]).length,132);
+ assert.equal((html.match(/data-lc-world-group="/g)||[]).length,8);
+ assert.equal((html.match(/data-learning-item/g)||[]).length,132);
+ assert.ok(html.includes('href="'+origin+'/'+prefix+'learn/"'));
+ for(const x of checklistRows)assert.ok(html.includes('href="/'+prefix+'hobbies/'+x.slug+'/"'));
+ const graph=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1])['@graph'];
+ assert.ok(graph.some(x=>x['@type']==='CollectionPage'));
+ const dataset=graph.find(x=>x['@type']==='Dataset');
+ assert.equal(dataset.distribution[0].contentUrl,origin+'/assets/hobby-discovery-checklist-'+l+'.csv');
+ assert.equal(dataset.isAccessibleForFree,true);
+ const f='hobby-discovery-checklist-'+l+'.pdf',b=fs.readFileSync('dist/assets/'+f);
+ assert.equal(b.subarray(0,5).toString(),'%PDF-');
+ assert.equal(createHash('sha256').update(b).digest('hex'),ed.files[f].sha256);
+ const csv=fs.readFileSync('dist/assets/hobby-discovery-checklist-'+l+'.csv','utf8');
+ assert.equal(csv,checklistCSV(l,origin));assert.equal(csv.trimEnd().split('\r\n').length,133);
+}
+console.log('PASS bilingual 132-hobby checklist, live catalogue/edition digest, 8 worlds, PDF integrity, exact CSV, Dataset metadata, canonical and 1106 sitemap URLs preserved.');

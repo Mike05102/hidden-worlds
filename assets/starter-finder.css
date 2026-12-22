@@ -1,0 +1,38 @@
+/* One constraint-based shortlist, complementary to the homepage future/self compass. */
+.starter-finder{margin:clamp(24px,5vw,55px) 0;padding:clamp(15px,3vw,28px);background:#f0eee5;border:1px solid #cacdc0;border-radius:12px;scroll-margin-top:75px}
+.starter-finder h2{font-size:clamp(1.4rem,3.1vw,2.15rem);margin:.35em 0;color:#20392f;line-height:1.3}
+.starter-finder>p{line-height:1.65;margin:.6em 0}
+.starter-filter{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 10px;align-items:end}
+.starter-filter label{display:flex;flex-direction:column;gap:5px;font-weight:700;color:#24453a;font-size:.86rem;min-width:0}
+.starter-filter select{display:block;width:100%;min-height:46px;padding:8px;border:1px solid #7c9987;border-radius:6px;background:white;color:#17382d;font:inherit;font-size:max(16px,.85rem);box-sizing:border-box}
+.starter-filter button{justify-self:start;min-height:44px;padding:9px 13px;border:1px solid #72927b;border-radius:5px;background:#f8f8f1;color:#28483a;font:inherit;font-weight:700;grid-column:1/-1}
+.starter-filter [hidden],.starter-finder [hidden]{display:none!important}
+.starter-method{font-size:.79rem;color:#455d4f;border-left:3px solid #9aa48f;padding-left:12px}
+.starter-count{font-size:.95rem;font-weight:750;color:#254e3c;padding-top:7px}
+.starter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.starter-option{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:start;gap:12px;border:1px solid #d0d0c3;background:#fffcf5;border-radius:8px;padding:11px;min-width:0}
+.starter-photo{aspect-ratio:1;overflow:hidden;border-radius:5px;background:#e4e6dd}
+.starter-photo img{width:100%;height:100%;display:block;object-fit:cover}
+.starter-option-copy{min-width:0}
+.starter-option h3{font-size:1.13rem;line-height:1.3;margin:0 0 .3em}
+.starter-option h3 a{color:#1c3e34;text-decoration:underline;text-underline-offset:3px}
+.starter-attributes{display:flex;flex-wrap:wrap;gap:5px;padding:0;margin:7px 0;list-style:none}
+.starter-attributes li{font-size:.69rem;padding:3px 6px;background:#e8ebdf;border:1px solid #d0d8c7;border-radius:3px;color:#3c5745;line-height:1.4}
+.starter-first,.starter-check{font-size:.84rem;line-height:1.63;margin:.6em 0}
+.starter-first strong{color:#136757;font-size:.72rem;display:block}
+.starter-check{color:#4a534a;font-size:.8rem}
+.starter-gear{display:inline-flex;align-items:center;color:#185844;font-size:.82rem;font-weight:750;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+.starter-empty{padding:16px;background:#fff2d5;border-radius:5px;color:#614716}
+.starter-how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:1rem 0 2rem}
+.starter-how li{padding:14px;background:#f8f6ed;border-top:3px solid #6a9079;border-radius:3px;line-height:1.6;font-size:.9rem}
+.starter-how strong{display:block;margin-bottom:5px;color:#284b38}
+.starter-directory{margin-top:2rem;padding-top:1.2rem;border-top:1px solid #d4d7cb}
+.starter-directory summary{cursor:pointer;min-height:44px;padding:10px 0;color:#264a38;font-weight:750}
+.starter-directory details{border-bottom:1px solid #d9dacf}
+.starter-directory ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px;padding:0 0 15px;list-style:none}
+.starter-directory li a{display:flex;min-height:44px;align-items:center;color:#24483b;font-size:.88rem;text-decoration:underline;text-underline-offset:3px}
+.starter-directory p{line-height:1.7}
+@media(max-width:880px){.starter-grid{grid-template-columns:1fr}.starter-filter{grid-template-columns:repeat(2,minmax(0,1fr))}.starter-option{grid-template-columns:minmax(88px,24%) minmax(0,1fr)}}
+@media(max-width:540px){.starter-finder{padding:13px;border-radius:7px}.starter-option{padding:9px;gap:10px;grid-template-columns:86px minmax(0,1fr)}.starter-filter{gap:8px}.starter-filter select{font-size:16px;min-height:48px;padding:8px 4px}.starter-option h3{font-size:1rem}.starter-attributes li{font-size:.66rem}.starter-how{grid-template-columns:1fr}.starter-directory ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.starter-jump{margin:0 0 8px}.starter-method-details summary{cursor:pointer;min-height:44px;padding:9px 0;color:#28523b;font-weight:750}.starter-method-details .starter-how{margin:7px 0 15px}

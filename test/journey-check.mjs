@@ -74,7 +74,7 @@ for(const lang of ['', 'en/'])for(const [slug,id,script] of [
  ['flipbook-animation','flipbook-lab','flipbook-lab-v1.mjs'],
  ['mosaic-art','mosaic-lab','mosaic-lab-v1.mjs'],
  ['analog-film-photography','negative-lab','negative-lab-v1.mjs'],
- ['coin-collecting','coin-lab','coin-lab-v1.mjs'],
+ ['coin-collecting','coin-lab','coin-lab-v2.mjs'],
  ['mechanical-keyboards','keyboard-lab','keyboard-lab-v1.mjs']]){
  const html=readFileSync(new URL('../dist/'+lang+'hobbies/'+slug+'/index.html',import.meta.url),'utf8');
  assert.ok(html.includes('id="'+id+'"')&&html.includes('/assets/'+script));

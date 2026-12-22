@@ -95,3 +95,77 @@ const sweepAudit=JSON.parse(fs.readFileSync('docs/quality-audit-132.json','utf8'
 assert.deepEqual(sweepAudit.map(x=>x.slug).sort(),Object.keys(catalog).sort());
 assert.ok(sweepAudit.every(x=>x.observed&&x.preferredUpgrade&&typeof x.implementedInPatch==='boolean'));
 console.log('PASS: audit coverage of 132 distinct exhibits, actual implementations separately counted.');
+
+// Media discovery must follow actual HTML attributes, not data-src lookalikes
+// or accessible-name masking. Nested asset paths must remain indexable.
+import {mainMedia,htmlAttrs,assetImage} from '../src/media-sitemap.mjs';
+import {webpSize,enhancePageMedia} from '../src/media-seo.mjs';
+const fixture='<main><div class="related"><img src="/assets/unrelated.webp" alt="Unrelated"></div><img data-base-src="/assets/wrong.webp" src="/assets/actual.webp" alt="Visible"><img aria-hidden="true" src="/assets/coin-atlas/owl-a.webp" alt="Visible button image"><div hidden=""><img src="/assets/hidden.webp" alt="Hidden"></div><img src="/assets/decorative.webp" alt=""><noscript><img alt="Fallback" src="/assets/fallback.webp"></noscript><video data-poster="/assets/wrong-poster.webp" poster="/assets/moon-2026/15.webp"></video></main>';
+assert.deepEqual(mainImages(fixture),['actual.webp','coin-atlas/owl-a.webp','moon-2026/15.webp']);
+assert.equal(assetImage('/assets/../private.webp'),null);
+assert.equal(htmlAttrs('<img data-src="wrong" src="right" aria-hidden="true">').get('src'),'right');
+assert.deepEqual(enhancePageMedia({route:'',body:'<img src="/assets/example.webp">',schema:null,origin,dimensions:()=>[100,200]}),{body:'<img src="/assets/example.webp">',schema:null,meta:'',imageFile:null},'home untouched');
+const sizeCache=new Map(),size=f=>{
+ if(!sizeCache.has(f))sizeCache.set(f,webpSize(fs.readFileSync('dist/assets/'+f)));
+ return sizeCache.get(f);
+};
+const routesToAudit=[];
+for(const lang of ['', 'en/']){
+ for(const s of Object.keys(catalog)){
+  routesToAudit.push(lang+'hobbies/'+s+'/index.html');
+  for(const k of Object.keys(columnTopics[s].articles))routesToAudit.push(lang+'guides/'+s+'/'+k+'/index.html');
+ }
+}
+let articleChecked=0,imageChecked=0;
+for(const route of routesToAudit){
+ const html=read(route),primary=mainMedia(html)[0];assert.ok(primary?.file,route+' needs a primary image');
+ const data=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
+ const a=(data['@graph']||[data]).find(v=>v['@type']==='Article');assert.ok(a,route);
+ const i=Array.isArray(a.image)?a.image[0]:a.image;
+ assert.equal(new URL(i).pathname,'/assets/'+primary.file,route+' Article must start with opening photograph');
+ const og=html.match(/property="og:image" content="([^"]+)"/)?.[1];assert.equal(new URL(og).pathname,'/assets/'+primary.file,route);
+ const d=size(primary.file);assert.ok(d,route);
+ assert.ok(html.includes('property="og:image:width" content="'+d[0]+'"')&&html.includes('property="og:image:height" content="'+d[1]+'"'),route);
+ assert.match(html,/property="og:image:alt" content="[^"]+"/);
+ let first=false;
+ for(const [tag] of html.matchAll(/<img\b(?:\s+(?:"[^"]*"|'[^']*'|[^'">])*)?\s*\/?>/gi)){
+  const at=htmlAttrs(tag),f=assetImage(at.get('src'));if(!f)continue;
+  const d=size(f),w=+at.get('width'),h=+at.get('height');assert.ok(d&&w>0&&h>0,route+' dimensions '+f);
+  // Existing intentional display widths can be retained; the aspect ratio
+  // must reflect the real asset, within integer rounding.
+  assert.ok(Math.abs(w/h-d[0]/d[1])<=.025,route+' aspect mismatch '+f);
+  if(f===primary.file&&!first){
+   first=true;assert.equal(at.get('loading'),'eager',route);assert.equal(at.get('fetchpriority'),'high',route);
+  }
+  if(at.has('srcset'))for(const x of at.get('srcset').split(',')){
+   const [src,w]=x.trim().split(/\s+/),f=assetImage(src);
+   if(f&&/^\d+w$/.test(w))assert.equal(+w.slice(0,-1),size(f)[0],route+' srcset '+f);
+  }
+  imageChecked++;
+ }
+ assert.ok(first,route);
+ articleChecked++;
+}
+const specific={
+ 'coin-collecting':['coin-atlas/owl-a.webp','coin-atlas/owl-b.webp','coin-atlas/rainbow-a.webp','coin-atlas/gold-a.webp','coin-atlas/bronze-a.webp','coin-atlas/india-a.webp','coin-atlas/england-a.webp'],
+ 'lunar-observing':['moon-2026/04.webp','moon-2026/08.webp','moon-2026/15.webp','moon-2026/23.webp'],
+ 'memory-palace':['memory-palace-1761.webp','memory-palace-449664.webp','memory-palace-451836.webp','memory-palace-8339.webp','memory-palace-1386.webp','memory-palace-2102.webp'],
+ 'mushroom-photography':['mushroom-camera-gills.webp','mushroom-camera-red.webp','mushroom-camera-moss.webp','mushroom-camera-frost.webp'],
+ 'fluorescent-minerals':['fluor-macro-fluorite.webp']
+};
+for(const l of ['', 'en/']){
+ for(const [s,files] of Object.entries(specific)){
+  const route=l+'hobbies/'+s+'/',html=read(route+'index.html'),media=mainImages(html);
+  for(const file of files){
+   assert.ok(media.includes(file),'visible image absent '+route+file);
+   if(!preview)assert.ok(read('sitemap-media.xml').includes('/assets/'+file+'</image:loc>'),file);
+  }
+  if(s==='mushroom-photography')assert.ok(!media.some(x=>/^mushroom-camera-.*-thumb\.webp$/.test(x)));
+ }
+ for(const [s,v] of Object.entries(watchFilms)){
+  const html=read(l+'watch/'+s+'/index.html'),schema=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
+  assert.ok(html.includes('property="og:video" content="'+schema.contentUrl+'"')&&html.includes('property="og:video:image" content="'+schema.thumbnailUrl+'"'));
+  assert.ok(html.includes('poster="/assets/'+v.poster+'"'));
+ }
+}
+console.log('PASS: '+articleChecked+' detail Article/OG actual hero matches, '+imageChecked+' image placements with checked intrinsic aspect/size and responsive descriptors; nested media and canonical watch thumbnails verified.');

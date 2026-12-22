@@ -15,7 +15,7 @@ export function mushroomCamera(l){
   </header>
   <div class="mc-lab">
    <div class="mc-scenes" role="group" aria-label="${t('観察する写真','Photograph to explore')}">
-    ${plates.map((p,i)=>`<button type="button" data-mc-scene="${i}" aria-pressed="${i===0}"><img src="/assets/${e(p.file.replace('.webp','-thumb.webp'))}" alt="" width="220" height="145" loading="eager" decoding="async"><span>${e(j(p.name))}</span></button>`).join('')}
+    ${plates.map((p,i)=>`<button type="button" data-mc-scene="${i}" aria-pressed="${i===0}"><img src="/assets/${e(p.file)}" srcset="/assets/${e(p.file.replace('.webp','-thumb.webp'))} 440w, /assets/${e(p.file)} ${p.width}w" sizes="(max-width: 620px) 42vw, (max-width: 1100px) 21vw, 220px" alt="${e(j(p.name))} — ${e(j(p.caption))}" aria-hidden="true" width="${p.width}" height="${p.height}" loading="lazy" decoding="async"><span>${e(j(p.name))}</span></button>`).join('')}
    </div>
    <div class="mc-scene-head"><strong data-mc-name>${e(j(plates[0].name))}</strong><span data-mc-resolution>4000 × 2667 px</span></div>
    <div class="mc-viewfinder">

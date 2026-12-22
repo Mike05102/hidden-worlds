@@ -1,0 +1,29 @@
+import fs from 'node:fs';
+import {checklistRows,checklistDigest} from '../src/learn-checklist.mjs';
+import {worlds} from '../src/world-portals.mjs';
+import {groups} from '../src/collections.mjs';
+const out=process.argv[2]||'/tmp/hw-checklist-pdf';
+fs.mkdirSync(out,{recursive:true});
+const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const origin='https://hidden-worlds-91b.pages.dev',edition='2026-12-22';
+const layouts=[
+ [['body'],['adventure','culture'],['motion','mind']],
+ [['paper'],['textile'],['object']],
+ [['nature'],['optical'],['notes']]
+];
+const titlePairs=[['動き出す世界','Worlds in motion'],['手から生まれる世界','Worlds made by hand'],['観察から広がる世界','Worlds of observation']];
+const artwork={
+ body:'#a2b82f',adventure:'#26a991',culture:'#cf844c',motion:'#d76d62',mind:'#9273d6',paper:'#597ec4',textile:'#a96c78',object:'#bc9351',nature:'#5f9c45',optical:'#4c95b6'
+};
+for(const l of ['ja','en']){
+ const i=l==='ja'?0:1,t=(a,b)=>i===0?a:b,j=a=>E(a[i]);let index=0;
+ const section=k=>{
+  const w=worlds.find(w=>w.key===k),r=checklistRows.filter(x=>w?x.world===k:x.group===k), label=w?w.label:groups[k];
+  return '<section class="list"><h2 style="--accent:'+artwork[k]+'"><span>'+j(label)+'</span><b>'+r.length+'</b></h2><ul>'+r.map(x=>'<li><span class="box" aria-hidden="true"></span><a href="'+origin+(i?'/en':'')+'/hobbies/'+x.slug+'/">'+j(x.name)+'</a></li>').join('')+'</ul></section>';
+ };
+ const notes='<section class="notes"><h2>'+t('次の休日に試す3つ','Three worlds to explore next')+'</h2><p>'+t('気になった趣味の名前と、最初の一歩を書き留めてみよう。','Write a hobby and the first step you would like to take.')+'</p>'+[1,2,3].map(n=>'<div class="write"><b>0'+n+'</b><span></span><small>'+t('最初の一歩','My first step')+'</small><span></span></div>').join('')+'<div class="stamp"><b>HIDDEN WORLDS</b><p>'+t('写真・映像・始め方・道具の選び方は各趣味のリンクから。','Explore photos, films, how to begin and gear via the hobby links.')+'</p><a href="'+origin+(i?'/en':'')+'/learn/">'+t('オンライン版へ','Open the online checklist')+' ↗</a></div></section>';
+ const pages=layouts.map((cols,n)=>'<article class="page"><header><div><small>HIDDEN WORLDS / '+t('発見チェックリスト','DISCOVERY CHECKLIST')+'</small><h1>'+j(titlePairs[n])+'</h1><p>'+t('気になる趣味に印をつける。名前をクリックすれば、その世界へ。','Check a hobby that interests you. Click its name to explore.')+'</p></div><div class="badge"><b>'+checklistRows.length+'</b><span>'+t('趣味 / 8つの世界','HOBBIES / 8 WORLDS')+'</span></div></header><main>'+cols.map(col=>'<div class="column">'+col.map(k=>k==='notes'?notes:section(k)).join('')+'</div>').join('')+'</main><footer><a href="'+origin+(i?'/en':'')+'/learn/">'+t('サイトと最新版チェックリスト','Website & latest checklist')+' · hidden-worlds-91b.pages.dev'+(i?'/en':'')+'/learn/</a><span>'+edition+' · '+String(n+1).padStart(2,'0')+' / 03</span></footer></article>').join('');
+ const css='@page{size:A4 landscape;margin:0}*{box-sizing:border-box}html,body{margin:0;font-family:"Noto Sans CJK JP",sans-serif;color:#183b31;font-size:12px;background:white}.page{width:297mm;height:210mm;overflow:hidden;padding:10mm 12mm 8mm;display:flex;flex-direction:column;page-break-after:always;background:white}.page:last-child{page-break-after:auto}header{border-bottom:2px solid #34594c;display:flex;justify-content:space-between;align-items:center;padding:0 0 5mm;margin-bottom:4mm}header small{letter-spacing:.15em;font-size:10px;color:#537061;font-weight:700}h1{font-family:"Noto Serif CJK JP",serif;font-size:29px;margin:2px 0;line-height:1.2;font-weight:700}header p{margin:2px 0;font-size:11.5px;color:#4b6256}.badge{text-align:center;min-width:125px;border:1px solid #c7d7c9;background:#e8f1d7;border-radius:5px;padding:6px 12px}.badge b{display:block;font-size:32px;line-height:1.05;color:#274a37;letter-spacing:-.04em}.badge span{font-size:9px;letter-spacing:.1em;font-weight:700}main{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm;flex:1;min-height:0;align-items:start}.column{min-width:0}.list{margin-bottom:4mm}h2{font-size:13px;margin:0;padding:6px 8px;border-left:5px solid var(--accent,#5f8870);background:#eff3e9;display:flex;align-items:center;justify-content:space-between;gap:6px;font-weight:700}h2 b{font-size:11px;color:#557362}ul{margin:3px 0 0;padding:0;list-style:none}li{min-height:24px;display:flex;align-items:center;gap:7px;border-bottom:1px dotted #d8e1d8;padding:3px 2px;line-height:1.28}.box{width:12px;height:12px;border:1px solid #59786c;border-radius:2px;display:inline-block;flex:none}li a{font-size:12px;color:#1f4939;text-decoration:none;font-weight:500;overflow-wrap:anywhere}.notes{background:#f4f5ec;border:1px solid #d4dfcf;padding:11px;border-radius:4px;color:#304f3f}.notes h2{background:none;border:0;padding:0;font-size:14px}.notes p{font-size:11px;line-height:1.5}.write{padding:13px 0 6px;display:grid;grid-template-columns:22px 1fr;gap:8px 5px;border-top:1px solid #b8c9bd}.write b{color:#65866e}.write span{display:block;min-height:16px;border-bottom:1px solid #a7bbaf}.write small{grid-column:1/3;font-size:10px;color:#5a7865}.write small+span{grid-column:1/3}.stamp{background:#e2edce;padding:10px;margin-top:10px}.stamp b{font-size:10px;letter-spacing:.12em}.stamp a,footer a{color:#2f674d;text-decoration:none;font-weight:700}.stamp p{margin:3px 0}footer{margin-top:auto;padding-top:4mm;border-top:1px solid #b8c9bd;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:9px;color:#61776d}';
+ fs.writeFileSync(out+'/'+l+'.html','<!doctype html><html lang="'+l+'"><head><meta charset="utf-8"><title>HIDDEN WORLDS — '+t('132の趣味 発見チェックリスト','132-hobby discovery checklist')+'</title><meta name="author" content="HIDDEN WORLDS"><style>'+css+'</style></head><body>'+pages+'</body></html>');
+}
+fs.writeFileSync(out+'/metadata.json',JSON.stringify({edition,count:checklistRows.length,pages:3,catalogDigest:checklistDigest},null,2));

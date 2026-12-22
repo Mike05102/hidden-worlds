@@ -23,3 +23,5 @@
 .sg-moon .moon-locations button[aria-pressed=true]{background:#214838;color:white}
 .sg-moon .moon-tools b{font-size:.86rem;float:none;display:block;margin:.3rem 0}
 .sg-moon [data-spot-note]{font-weight:600;color:#2c4d3b;min-height:3.1em}
+
+.sg-moon .moon-jump-photo{display:grid;grid-template-columns:42px minmax(0,1fr);align-items:center;text-align:left;gap:6px}.sg-moon .moon-jump-photo img{display:block;width:42px;height:42px;border-radius:5px;object-fit:contain;background:#030608}
