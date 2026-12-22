@@ -31,10 +31,10 @@ for(const [lang,prefix] of [['ja',''],['en','en/']]){
  assert.match(h1[0][1],lang==='ja'?/趣味/:/hobbies/);
  const nav=html.match(/<nav class="film-library-banner home-entry"[^>]*>(.*?)<\/nav>/s)[1];
  const links=[...nav.matchAll(/href="([^"]+)"/g)].map(m=>m[1]);
- assert.deepEqual(links,['/'+prefix+'start/','/'+prefix+'watch/','/'+prefix+'learn/']);
- for(const link of links)assert.ok(fs.existsSync(path.join(root,link,'index.html')));
+ assert.deepEqual(links,['/'+prefix+'start/','/'+prefix+'watch/','/'+prefix+'hobbies/marbling/#marble-atelier','/'+prefix+'learn/']);
+ for(const link of links)assert.ok(fs.existsSync(path.join(root,link.split('#')[0],'index.html')));
  const about=read(prefix+'about/index.html');
  assert.equal(about.includes('Cloudflare Web Analytics'),!preview);
  assert.doesNotMatch(about,/アクセス解析や会員登録を使いません|does not use analytics scripts/);
 }
-console.log('PASS: '+count+' shell pages; '+(preview?'no analytics in preview':'exact single production analytics snippet')+'; both languages have descriptive H1, three distinct starter links, and accurate privacy notes.');
+console.log('PASS: '+count+' shell pages; '+(preview?'no analytics in preview':'exact single production analytics snippet')+'; both languages have descriptive H1, four distinct starter links, and accurate privacy notes.');
