@@ -544,6 +544,8 @@ for(const stage of document.querySelectorAll('[data-pop-background]')){
  try{const n=Number(sessionStorage.getItem('hw-background-visit')||0);index=Number.isSafeInteger(n)&&n>=0?n%ids.length:0;sessionStorage.setItem('hw-background-visit',String(index+1));}catch(e){}
  if(!index)continue;
  const i=stage.querySelector('img'),id=ids[index];if(!i)continue;
- const pre=new Image();pre.srcset=[960,1600,2200].map(w=>'/assets/pop-backdrop-'+id+'-'+w+'.webp '+w+'w').join(', ');pre.sizes=i.sizes;pre.src='/assets/pop-backdrop-'+id+'-1600.webp';
- pre.decode().then(()=>{if(!i.isConnected)return;i.srcset=pre.srcset;i.src=pre.src;}).catch(()=>{});
+ const source=stage.querySelector('source[media]'),mobile=source&&matchMedia(source.media).matches;
+ const fullSet=[960,1600,2200].map(w=>'/assets/pop-backdrop-'+id+'-'+w+'.webp '+w+'w').join(', '),fullSrc='/assets/pop-backdrop-'+id+'-1600.webp',mobileSrc='/assets/pop-backdrop-'+id+'-mobile.webp';
+ const pre=new Image();if(mobile){pre.src=mobileSrc;}else{pre.srcset=fullSet;pre.sizes=i.sizes;pre.src=fullSrc;}
+ pre.decode().then(()=>{if(!i.isConnected)return;if(source)source.srcset=mobileSrc;i.srcset=fullSet;i.src=fullSrc;}).catch(()=>{});
 }

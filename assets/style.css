@@ -978,3 +978,7 @@ body.has-fixed-world [data-world-backdrop] .potential-mast h1{text-wrap:balance}
 /* Let the fixed world remain recognizable through the content without sacrificing text contrast. */
 body.has-fixed-world main>.section:not([data-world-backdrop]),body.has-fixed-world main>.future-discovery,body.has-fixed-world main>.world-jump,body.has-fixed-world main>.home-entry,body.has-fixed-world main>.museum-strip,body.has-fixed-world main>.closing,body.has-fixed-world main>.article-wrap,body.has-fixed-world main>.potential-photo-credits,body.has-fixed-world main>.mix-credits{background-color:rgba(255,253,246,.84)}
 @media(max-width:780px){body.has-fixed-world .mix-hero--immersive .mix-stage{min-height:clamp(560px,76svh,670px)}}
+
+@media(max-width:780px) and (orientation:portrait){body.has-fixed-world .fixed-world-backdrop img{object-position:center center}}
+
+.search-entry-paths{padding:clamp(16px,3vw,32px);box-sizing:border-box}.search-entry-paths h2{font-size:clamp(1.2rem,3vw,1.7rem);margin:0 0 .45rem}.search-entry-paths p{margin:.4rem 0 1rem;line-height:1.65}.search-entry-paths .hi-entry{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.search-entry-paths a{display:block;line-height:1.55;min-width:0;text-wrap:balance}@media(max-width:780px){.search-entry-paths .hi-entry{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.search-entry-paths .hi-entry a{padding:10px 8px;font-size:.88rem}}

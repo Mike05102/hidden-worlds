@@ -4,6 +4,10 @@ export const worldBackgrounds = Object.freeze({
   'surfing': 'ocean',
   'skateboarding': 'city',
   'bismuth-crystals': 'crystal',
+  'moss-terrarium': 'moss',
+  'calligraphy-brush': 'calligraphy',
+  'rc-crawling': 'rc',
+  'parkour': 'parkour',
 });
 export function withWorldBackground(route,body) {
   const m=/^hobbies\/([^/]+)\/$/.exec(route);
@@ -23,6 +27,6 @@ export function fixedWorldBackground(route, group) {
     group==='motion'||group==='body'||group==='culture'||group==='mind'?'city':'ocean';
   const id=dedicated||fallback;
   return '<picture class="fixed-world-backdrop" aria-hidden="true" data-world-wallpaper="'+id+'"'+
-    (!route?' data-pop-background="ocean,city,crystal"':'')+
-    '><img src="/assets/pop-backdrop-'+id+'-1600.webp" srcset="/assets/pop-backdrop-'+id+'-960.webp 960w, /assets/pop-backdrop-'+id+'-1600.webp 1600w, /assets/pop-backdrop-'+id+'-2200.webp 2200w" sizes="(max-width:780px) 960px, 100vw" width="1600" height="900" alt="" '+(!route?'fetchpriority="high"':'fetchpriority="low"')+' decoding="async"></picture>';
+    (!route?' data-pop-background="ocean,city,crystal,moss,calligraphy,rc,parkour"':'')+
+    '><source media="(max-width:780px) and (orientation:portrait)" srcset="/assets/pop-backdrop-'+id+'-mobile.webp"><img src="/assets/pop-backdrop-'+id+'-1600.webp" srcset="/assets/pop-backdrop-'+id+'-960.webp 960w, /assets/pop-backdrop-'+id+'-1600.webp 1600w, /assets/pop-backdrop-'+id+'-2200.webp 2200w" sizes="(max-width:780px) 960px, 100vw" width="1600" height="900" alt="" '+(!route?'fetchpriority="high"':'fetchpriority="low"')+' decoding="async"></picture>';
 }
