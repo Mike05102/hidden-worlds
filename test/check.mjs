@@ -22,7 +22,7 @@ function walk(dir){
  }
 }
 walk(root);
-assert.equal(maps.size,Object.keys(catalog).length*2+8+2*(Object.keys(watchFilms).length+2)+Object.keys(guideData).length*2+Object.values(columnTopics).reduce((n,x)=>n+Object.keys(x.articles).length*2,0));
+assert.equal(maps.size,Object.keys(catalog).length*2+10+2*(Object.keys(watchFilms).length+2)+Object.keys(guideData).length*2+Object.values(columnTopics).reduce((n,x)=>n+Object.keys(x.articles).length*2,0));
 assert.equal(Object.keys(intros).length+newExhibits.length+potential.length,Object.keys(catalog).length);
 assert.equal(Object.keys(benefits).length+newExhibits.length+potential.length,Object.keys(catalog).length);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));

@@ -7,7 +7,7 @@
     "build": "node src/build.mjs",
     "preview": "PREVIEW=1 node src/build.mjs",
     "sitemap:sync": "node src/build.mjs --sync-sitemap",
-    "test": "node test/check.mjs && node test/bismuth-check.mjs && node test/decision-check.mjs && node test/journey-check.mjs && node test/studio-check.mjs && node test/discovery-check.mjs && node test/media-seo-check.mjs && node test/acquisition-check.mjs && node test/revenue-intent-check.mjs && node test/sitemap-fallback-check.mjs && node test/beginner-buying-check.mjs && node test/starter-finder-check.mjs && node test/learn-checklist-check.mjs && node test/starter-data-check.mjs && node test/crawl-discovery-check.mjs && node test/performance-loading-check.mjs"
+    "test": "node test/check.mjs && node test/bismuth-check.mjs && node test/decision-check.mjs && node test/journey-check.mjs && node test/studio-check.mjs && node test/discovery-check.mjs && node test/media-seo-check.mjs && node test/acquisition-check.mjs && node test/revenue-intent-check.mjs && node test/sitemap-fallback-check.mjs && node test/beginner-buying-check.mjs && node test/starter-finder-check.mjs && node test/learn-checklist-check.mjs && node test/starter-data-check.mjs && node test/crawl-discovery-check.mjs && node test/performance-loading-check.mjs && node test/home-intent-check.mjs"
   },
   "engines": {
     "node": ">=20"
