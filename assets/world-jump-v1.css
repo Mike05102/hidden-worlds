@@ -99,3 +99,35 @@
  .wj-head p{text-wrap:pretty}
  .wj-head [data-wj-sound]{position:absolute;right:0;top:0}
 }
+
+/* A real panoramic illustration fills the gateway background, not just color. */
+.wj{
+ background:
+ linear-gradient(180deg,#fff9f0ca 0%,#fff9f0eb 28%,#edf6fff2 68%,#fff7f2f7 100%) center/100% 100% no-repeat,
+ url('/assets/pop-crystal.webp') center top/auto 360px no-repeat,
+ #edf6ff;
+ position:relative;
+}
+.wj-inner{position:relative}
+.wj-worlds{gap:12px}
+.wj .wj-world.wj-body .wj-world-copy{border-top-color:#edaa3b}
+.wj .wj-world.wj-create .wj-world-copy{border-top-color:#15ab8f}
+.wj .wj-world.wj-discover .wj-world-copy{border-top-color:#b591e8}
+@media(max-width:650px){
+ .wj{background:linear-gradient(180deg,#fff8f0bd 0%,#f4f7ffdc 25%,#f9f4fff2 72%,#fff4eaf5) center/100% 100% no-repeat,url('/assets/pop-crystal.webp') center top/auto 250px no-repeat,#f5f8ff}
+ .wj .wj-world.wj-body .wj-world-copy{border-left-color:#edaa3b}
+ .wj .wj-world.wj-create .wj-world-copy{border-left-color:#15ab8f}
+ .wj .wj-world.wj-discover .wj-world-copy{border-left-color:#b591e8}
+}
+.wj{
+ background:
+ linear-gradient(180deg,#fff9f047 0%,#f6f9ff99 31%,#edf6fff0 68%,#fff7f2f7 100%) center/100% 100% no-repeat,
+ url('/assets/pop-crystal.webp') center top/auto 405px no-repeat,
+ #edf6ff;
+}
+.wj-head{padding:12px 16px;margin:0 0 15px;background:#fffdf2e8;border-radius:8px}
+@media(max-width:650px){
+ .wj{background:linear-gradient(180deg,#fff9f030 0%,#f4f7ffa1 24%,#f9f4fff2 72%,#fff4eaf5) center/100% 100% no-repeat,url('/assets/pop-crystal.webp') center top/auto 295px no-repeat,#f5f8ff}
+ .wj-head{padding:11px 10px}
+ .wj-head [data-wj-sound]{top:10px;right:10px}
+}
