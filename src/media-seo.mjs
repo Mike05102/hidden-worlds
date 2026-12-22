@@ -1,5 +1,7 @@
 // Use the actual local asset header, not assumed image dimensions. No runtime
 // requests or new renditions. All current public editorial assets are WebP.
+import {readFileSync} from 'node:fs';
+const responsiveHero=JSON.parse(readFileSync(new URL('./responsive-hero.json',import.meta.url),'utf8'));
 import {assetImage,htmlAttrs,mainMedia,xmlEscape} from './media-sitemap.mjs';
 
 export function webpSize(b){
@@ -49,9 +51,31 @@ export function enhancePageMedia({route,body,schema,origin,dimensions}){
   if(first&&file===primary.file&&primary.kind==='image'){
    first=false;
    tag=setAttr(setAttr(tag,'loading','eager'),'fetchpriority','high');
+   // Responsive renditions derive from the exact source photograph. Retain
+   // src, alt, dimensions, metadata and the full-resolution lightbox link.
+   if(/^hobbies\//.test(route)&&!a.has('srcset')&&responsiveHero[file]){
+    const choices=responsiveHero[file].filter(([f,n])=>dimensions(f)?.[0]===n);
+    if(choices.length){
+     const srcset=[...choices,[file,w]].sort((a,b)=>a[1]-b[1]).map(([f,n])=>'/assets/'+f+' '+n+'w').join(', ');
+     tag=setAttr(tag,'srcset',srcset);
+     if(!a.has('sizes'))tag=setAttr(tag,'sizes','(max-width: 750px) 100vw, 70vw');
+    }
+   }
+  }else if(/^hobbies\//.test(route)&&a.get('loading')!=='lazy'&&!a.has('data-room-before')&&!a.has('data-room-after')){
+   // The first photograph alone is eager; below-fold diagrams and preview
+   // media still use their exact full-size source when actually needed.
+   tag=setAttr(tag,'loading','lazy');
   }
   return tag;
  });
+ if(/^hobbies\//.test(route)){
+  // Keep crawlable video source/poster and native controls. Delay only the
+  // off-screen metadata probe; dedicated watch pages keep eager metadata.
+  body=body.replace(/<video\b(?:\s+(?:"[^"]*"|'[^']*'|[^'">])*)?\s*\/?>/gi,tag=>{
+   const a=htmlAttrs(tag);
+   return a.get('preload')==='metadata'&&!a.has('autoplay')?setAttr(setAttr(tag,'preload','none'),'data-video-near','1'):tag;
+  });
+ }
  const full=origin+'/assets/'+primary.file,d=dimensions(primary.file);
  // Existing detailed gallery arrays remain intact. Reorder them so the first
  // image actually represents the article’s opening photograph. A former

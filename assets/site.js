@@ -1,3 +1,18 @@
+// Run costly below-fold media setup shortly before it can be seen; keep
+// fallback image, captions, native video controls and direct links usable.
+function whenMediaNear(element,init){
+ if(typeof IntersectionObserver==='undefined'){init();return;}
+ const observer=new IntersectionObserver(entries=>{
+  if(entries.some(entry=>entry.isIntersecting)){observer.disconnect();init();}
+ },{rootMargin:'450px 0px'});
+ observer.observe(element);
+}
+for(const video of document.querySelectorAll('video[data-video-near]')){
+ whenMediaNear(video,()=>{
+  if(video.readyState===0&&video.preload==='none')video.preload='metadata';
+ });
+}
+
 (()=>{'use strict';const controls=document.querySelector('[data-controls]');if(!controls)return;
 const input=document.getElementById('find'),easy=document.getElementById('easy'),empty=document.getElementById('empty'),results=document.getElementById('results'),finder=document.querySelector('[data-goal-finder]'),feedback=document.querySelector('[data-goal-feedback]');
 const cards=[...document.querySelectorAll('#grid [data-card]')],buttons=[...controls.querySelectorAll('[data-filter]')],goalButtons=[...document.querySelectorAll('[data-goal-finder] [data-goal]')],ja=document.documentElement.lang==='ja';
@@ -210,9 +225,10 @@ document.querySelectorAll('[data-obscura]').forEach(r=>{const turn=r.querySelect
 
 // Four instruments built from source photographs and recorded pixels, not drawn proxies.
 for(const root of document.querySelectorAll('[data-depth-exhibit]')){
+ whenMediaNear(root,()=>{
  const mode=root.dataset.depthExhibit,en=root.lang==='en',t=(a,b)=>en?b:a;
  const canvas=root.querySelector('[data-depth-canvas]'),ctx=canvas?.getContext('2d',{willReadFrequently:mode==='stereo'||mode==='clouds'}),fallback=root.querySelector('[data-depth-fallback]'),controls=root.querySelector('[data-depth-controls]'),result=root.querySelector('[data-depth-result]'),slider=root.querySelector('[data-depth-range]'),score=root.querySelector('[data-depth-score]');
- if((!canvas||!ctx)&&mode!=='watch'||!controls)continue;
+ if((!canvas||!ctx)&&mode!=='watch'||!controls)return;
  const w=canvas?.width||0,h=canvas?.height||0;
  const buttons=[...root.querySelectorAll('[data-depth-action]')];
  const say=(a,b)=>result.textContent=t(a,b);
@@ -312,11 +328,13 @@ for(const root of document.querySelectorAll('[data-depth-exhibit]')){
   controls.hidden=false;draw();
 
  }
+ });
 }
 
 // An actual editable artboard: original public-domain artwork fragments are layered,
 // transformed by the user, and exported as a local PNG (no upload or account).
 for(const root of document.querySelectorAll('[data-depth-exhibit="collage"]')){
+ whenMediaNear(root,()=>{
  const en=root.lang==='en',t=(a,b)=>en?b:a,canvas=root.querySelector('canvas'),ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height,controls=root.querySelector('[data-depth-controls]'),range=root.querySelector('[data-depth-range]'),title=root.querySelector('[data-collage-title]'),message=root.querySelector('[data-depth-result]');
  const ids=['56943','436528','39664','37305'],images=new Map(),items=[];
  let selected=null,drag=null,saveUrl=null;
@@ -351,6 +369,7 @@ for(const root of document.querySelectorAll('[data-depth-exhibit="collage"]')){
  bind('save',()=>{draw(false);canvas.toBlob(blob=>{draw(true);if(!blob){message.textContent=t('画像を保存できませんでした。','The artwork could not be saved.');return;}if(saveUrl)URL.revokeObjectURL(saveUrl);saveUrl=URL.createObjectURL(blob);const a=document.createElement('a');a.href=saveUrl;a.download='hidden-worlds-collage.png';a.click();message.textContent=t('作品のPNGを作成しました。','Your PNG artwork is ready.');},'image/png');});
  Promise.all(ids.map(load)).then(()=>{controls.hidden=false;reset();}).catch(()=>{message.textContent=t('作品素材の読み込みに失敗しました。','The art fragments could not be loaded.');});
  window.addEventListener('pagehide',()=>{if(saveUrl)URL.revokeObjectURL(saveUrl);});
+ });
 }
 
 

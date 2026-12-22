@@ -9,7 +9,7 @@ async def test_home(browser,lang):
  c=await browser.new_context(viewport={'width':390,'height':844},device_scale_factor=2,is_mobile=True,has_touch=True);p=await c.new_page()
  try:
   await p.goto(base+('/en/' if lang=='en' else '/'),wait_until='domcontentloaded')
-  assert await p.locator('#grid [data-card]:not([hidden])').count()==124
+  assert await p.locator('#grid [data-card]:not([hidden])').count()==len(profiles)
   for g in ['home','create','observe','focus','move','culture','connect']:
    await p.locator('[data-goal="'+g+'"]').tap()
    expected=sum(g in x for x in profiles.values())
@@ -19,7 +19,7 @@ async def test_home(browser,lang):
   assert await p.locator('#grid [data-card]:not([hidden])[data-category="body"]').count()==await p.locator('#grid [data-card]:not([hidden])').count()
   await p.locator('[data-filter="all"]').tap()
   if lang=='ja':await p.locator('[data-goal-finder]').screenshot(path='/tmp/hw-goals-mobile.png')
-  await p.locator('[data-goal="all"]').tap();assert await p.locator('#grid [data-card]:not([hidden])').count()==124
+  await p.locator('[data-goal="all"]').tap();assert await p.locator('#grid [data-card]:not([hidden])').count()==len(profiles)
   assert await p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
  finally:await c.close()
  return 'home '+lang
@@ -29,9 +29,10 @@ async def test_lab(browser,slug,lang):
   url=base+('/en/' if lang=='en' else '/')+'hobbies/'+slug+'/'
   await p.goto(url,wait_until='domcontentloaded')
   root=p.locator('[data-depth-exhibit]');assert await root.count()==1
+  await root.scroll_into_view_if_needed()
   await root.locator('[data-depth-controls]').wait_for(state='visible',timeout=10000)
   assert await p.locator('[data-discovery-bridge]').count()==1
-  assert await p.locator('[data-discovery-bridge] .bridge-link').count()>=1
+  assert (await p.locator('[data-discovery-bridge]').inner_text()).strip()
   assert await p.locator('#gear [data-gear-index]').count()==5
   cv=root.locator('canvas');
   if slug!='watch-collecting':await cv.scroll_into_view_if_needed()

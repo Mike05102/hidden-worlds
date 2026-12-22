@@ -1,6 +1,6 @@
 # HIDDEN WORLDS｜新しい自分に出会う趣味図鑑
 
-[本番サイト](https://hidden-worlds-91b.pages.dev/) · [学びの索引](https://hidden-worlds-91b.pages.dev/learn/) · [映像図鑑](https://hidden-worlds-91b.pages.dev/watch/)
+[本番サイト](https://hidden-worlds-91b.pages.dev/) · [48趣味の初回体験比較・無料データ](https://hidden-worlds-91b.pages.dev/start/#starter-data) · [学びの索引](https://hidden-worlds-91b.pages.dev/learn/) · [映像図鑑](https://hidden-worlds-91b.pages.dev/watch/)
 
 132の趣味を日本語・英語で紹介する静的図鑑。個別展示264ページを含む1,106 URL。会員登録・データベース・有料API・ランタイム課金なし。
 
@@ -145,3 +145,11 @@ The existing /start/ is a bilingual beginner-discovery hub: 24 authentic starter
 
 ### Starter comparison (2026-12-22)
 The existing bilingual /start/ finder compares 48 individually curated first experiences by setting, starting route, time and company; all 132 direct catalogue links remain. Up to three can be compared, removed, and shared as a fragment link in either language. No profile data is sent or stored. The canonical route count and affiliate URLs are unchanged. Comparison buttons are progressive enhancement; all starter descriptions and guides remain HTML-readable without JS.
+
+### First-experience data and crawl-discovery guard
+The bilingual comparison on `/start/#starter-data` derives its 48 editorial routes and free CSV/JSON from the same data as the interactive finder: setting, purchase route, time, company, first activity, preparation, and exact guide/exhibit URLs. Counts describe these suggested routes, not statistical market or survey results. A native expandable table and edition/citation information remain readable without JavaScript. Downloads use canonical headers pointing at the human-readable resource; no new sitemap pages were introduced.
+
+The crawl-discovery test now walks real static HTML links for every canonical route, preventing isolated pages independently of sitemap submission. The current 1,106 routes have no orphan pages; each language's 553 pages are reachable from its own homepage within two link hops.
+
+### Mobile media loading
+The original high-resolution hero media remain available with the same canonical article and image metadata. Seventeen particularly large heroes have 24 same-photo, quality-checked responsive renditions (800px and selected 1200px candidates), with the original fallback. Seventy-four bilingual video placements retain the original video and poster, while initial metadata loads near the viewport. Dedicated video watch pages are unchanged. Expensive below-fold image labs initialize near the viewport with full-size source material. Automated tests guard responsive dimensions, meaningful byte savings, retained originals, deferred video setup and bilingual link discovery. Mobile touch regression checks include the deep-view and four sports exhibits.
