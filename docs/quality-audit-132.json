@@ -226,7 +226,8 @@
     "preferredUpgrade": "実動画の観察や映像タイムポイントの安全な比較。実技を勧めず広がる世界を見せる。",
     "earlierPageSpecificPlan": "実ジム壁を縦長の写真にし、指定色をタップしたとき元写真のホールドを拡大。別々の写真を連続ルート扱いせず、落下区域の説明を先に。",
     "renderedMarkers": "data-hwb3=\"bouldering\"",
-    "implementedInPatch": false
+    "implementedInPatch": true,
+    "actualImprovement": "Actual licensed climbing videos with tracked free close-up of hand/foot placement."
   },
   {
     "slug": "ceramics-handbuilding",
@@ -383,7 +384,8 @@
     "preferredUpgrade": "同一対象の実際の連続記録、視点・条件を選んで結果が変化する課題へ。歴史/武術資料では安全観察を中心に。",
     "earlierPageSpecificPlan": "報道写真のリングとストラップ、演技者の手をそれぞれ拡大して「器具だけが自由に振れる」見え方を観察。連続動作は同一選手の真正素材のみ。家庭用設置は扱わない。",
     "renderedMarkers": "data-hwl-mode=\"discover\"",
-    "implementedInPatch": false
+    "implementedInPatch": true,
+    "actualImprovement": "Two licensed real motions with selectable measured video segment and slow replay."
   },
   {
     "slug": "hema-history",
@@ -461,7 +463,8 @@
     "preferredUpgrade": "実動画の観察や映像タイムポイントの安全な比較。実技を勧めず広がる世界を見せる。",
     "earlierPageSpecificPlan": "黄色の練習写真を大きく、手・本体の大判クロップを並べる。真正な競技動画が確保できれば審判の公開採点ルールで一時停止観察。練習写真は採点しない。",
     "renderedMarkers": "data-body1=\"judge\"",
-    "implementedInPatch": false
+    "implementedInPatch": true,
+    "actualImprovement": "32.5-second licensed motion; observed three intervals with actual timing and repetition count."
   },
   {
     "slug": "kite-flying",
@@ -812,7 +815,8 @@
     "preferredUpgrade": "同一対象の実際の連続記録、視点・条件を選んで結果が変化する課題へ。歴史/武術資料では安全観察を中心に。",
     "earlierPageSpecificPlan": "現物の低いライン写真の全景と、ベルトの細部を美しく対比する。許諾素材では同じラインを足元・横から撮り、張りの数値は計測できる場合のみ表示。",
     "renderedMarkers": "data-hwl-mode=\"compare\"",
-    "implementedInPatch": false
+    "implementedInPatch": true,
+    "actualImprovement": "Two licensed real angles, measured high/low tape marker against same frame reference."
   },
   {
     "slug": "stained-glass",

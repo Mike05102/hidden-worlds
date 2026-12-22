@@ -520,3 +520,11 @@
 .discovery-bridge.editorial-benefit{display:block;max-width:none;margin:clamp(18px,3vw,36px) 0;padding:0;border:0;border-radius:0;background:none;color:inherit}.editorial-benefit h2{font-size:clamp(1.4rem,2.8vw,2.15rem);margin:0 0 .45em;line-height:1.35}.editorial-benefit p{margin:0;line-height:1.8}.atlas-before:not(:has(.atlas-guide)){display:block}.atlas-guide{padding-top:.6rem}.extended-close-copy:empty{display:none}.extended-close-copy p{margin:0}.potential-type-grid article .variant-photo{display:block} .extension-article{min-width:0}.article-wrap:has(.extension-article){grid-template-columns:minmax(0,1fr)}
 
 @media(max-width:720px){.potential-type-grid article>.variant-photo{grid-row:span 2;align-self:start}}
+
+/* Three direct starting points reuse the original film/learning strip. */
+.home-entry{gap:0;padding:10px 20px}
+.home-entry a{justify-content:center;text-align:center;gap:9px;padding:0 22px;font-size:.87rem}
+.home-entry a+a{border-left:1px solid #adc3b44a}
+@media(max-width:650px){.home-entry{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:8px 9px}.home-entry a{padding:4px 7px;line-height:1.35;font-size:.74rem;min-height:50px;text-decoration-thickness:1px;text-underline-offset:3px}.home-entry a span{display:none}}
+/* The film name and duration are already shown beside the play control. Keep the portrait unobscured. */
+.mix-corner{display:none}

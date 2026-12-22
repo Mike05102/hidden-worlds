@@ -54,3 +54,7 @@ for(const [slug,guides] of Object.entries(expansionGuideTopics)){
  if(Object.hasOwn(columnTopics,slug))throw Error('Duplicate expanded guide '+slug);
  columnTopics[slug]={label:slug.toUpperCase().replaceAll('-',' '),anchor:slug==='macrame'?'macrame-field-notes':slug+'-reading',short:['関連コラム','Field notes'],articles};
 }
+
+// Enrich established purchase-intent and science guides without creating duplicate URLs.
+import {upgradeRevenueIntent} from './field-notes/revenue-intent.mjs';
+upgradeRevenueIntent(columnTopics);

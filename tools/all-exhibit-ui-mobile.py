@@ -32,6 +32,7 @@ JS=r"""() => {
 }"""
 async def worker(browser,queue,results):
  ctx=await browser.new_context(viewport={'width':390,'height':844},device_scale_factor=1,is_mobile=True,has_touch=True)
+ await ctx.route('https://static.cloudflareinsights.com/**',lambda route: route.abort())
  page=await ctx.new_page()
  while True:
   try:l,s=queue.get_nowait()
@@ -50,7 +51,7 @@ async def main():
   for s in SLUGS:q.put_nowait((l,s))
  async with async_playwright() as p:
   b=await p.chromium.launch(executable_path=BROWSER,headless=True,args=['--no-sandbox','--disable-dev-shm-usage','--mute-audio','--disable-background-timer-throttling'])
-  await asyncio.gather(*(worker(b,q,results) for _ in range(6)));await b.close()
+  await asyncio.gather(*(worker(b,q,results) for _ in range(int(os.getenv('AUDIT_WORKERS','3')))));await b.close()
  results.sort(key=lambda r:(r['slug'],r['locale']))
  out=pathlib.Path(os.getenv('AUDIT_OUT','/tmp/hw-ui-audit-132.json'));out.write_text(json.dumps(results,ensure_ascii=False,indent=2))
  issues=[x for x in results if x['issues']]

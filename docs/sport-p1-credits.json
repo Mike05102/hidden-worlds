@@ -1,0 +1,171 @@
+{
+  "base_commit": "808af56221995224a71f71340c50e78f1023e137",
+  "themes": [
+    "bouldering",
+    "kettlebell-sport",
+    "gymnastics-rings",
+    "slacklining"
+  ],
+  "local_clips": [
+    {
+      "key": "climb",
+      "sourceId": "7591856",
+      "sourceStart": 0,
+      "sourceEnd": 22.92,
+      "author": "Pavel Danilyuk",
+      "source": "https://www.pexels.com/video/man-wall-climbing-7591856/",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "video": "p1-boulder-route.mp4",
+      "duration": 22.92,
+      "width": 1280,
+      "height": 720,
+      "sha256": "2e619a194a2facb8d081636f4deb6bf9719338f67402488c003c6d605e92ff97",
+      "poster": "p1-boulder-route-poster.webp",
+      "posterSha256": "cc9a0cdd3ca842eb5c15157f82cfdc4ceae7269034511bde123906cfdde189d0"
+    },
+    {
+      "key": "climbWide",
+      "sourceId": "7591809",
+      "sourceStart": 0,
+      "sourceEnd": 15.92,
+      "author": "Pavel Danilyuk",
+      "source": "https://www.pexels.com/video/a-man-climbing-a-wall-7591809/",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "video": "p1-boulder-wide.mp4",
+      "duration": 15.92,
+      "width": 1280,
+      "height": 720,
+      "sha256": "9243dfb1d6bfd01bd1c96f760df0c970d4c4d6241734568a934d34f2220ec05d",
+      "poster": "p1-boulder-wide-poster.webp",
+      "posterSha256": "df05a973176b8c569f0e0caaf37f25c4b3b85dd08459ad9f5ead35db1468c2f5"
+    },
+    {
+      "key": "kettle",
+      "sourceId": "1502662",
+      "sourceStart": 0,
+      "sourceEnd": 32.5,
+      "author": "Taco Fleur",
+      "source": "https://www.pexels.com/video/man-lifting-kettle-bell-1502662/",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "video": "p1-kettle-rhythm.mp4",
+      "duration": 32.5,
+      "width": 960,
+      "height": 960,
+      "sha256": "25ce572ca45bd28ce2578c8f6cd4afbdfbb7aec76e962974d8e28eda2f1bbcbe",
+      "poster": "p1-kettle-rhythm-poster.webp",
+      "posterSha256": "55f95804f9f211f2e92a088b3e7bdc165060b2f17f5acfab0c471b3a5a5a9a27"
+    },
+    {
+      "key": "rings",
+      "sourceId": "6572837",
+      "sourceStart": 0,
+      "sourceEnd": 16.52,
+      "author": "Tima Miroshnichenko",
+      "source": "https://www.pexels.com/video/a-man-balancing-at-the-ring-gymnastics-equipment-6572837/",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "video": "p1-rings-routine.mp4",
+      "duration": 16.52,
+      "width": 720,
+      "height": 1280,
+      "sha256": "dfe08e084929e2dd48320df8164702d960cde698a3a9950035363c9185810b39",
+      "poster": "p1-rings-routine-poster.webp",
+      "posterSha256": "ed6fa38c1233d8567d9b4497f5badafd9e5abf68cdc74ed7258233323991505b"
+    },
+    {
+      "key": "ringsClose",
+      "sourceId": "7672120",
+      "sourceStart": 5,
+      "sourceEnd": 23,
+      "author": "cottonbro studio",
+      "source": "https://www.pexels.com/video/a-man-exercising-on-the-pull-up-rings-7672120/",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "video": "p1-rings-close.mp4",
+      "duration": 18.0,
+      "width": 1280,
+      "height": 676,
+      "sha256": "cb00a43244eddb70f9270b37488a4a38d399009a514d37d4fb56c38dad277559",
+      "poster": "p1-rings-close-poster.webp",
+      "posterSha256": "fe1434bf3e36d5da8d59d48f8f5c98c702fa7a38b9954803688ef8691dd89c40"
+    },
+    {
+      "key": "slackWide",
+      "sourceId": "8492954",
+      "sourceStart": 20,
+      "sourceEnd": 43,
+      "author": "ArtHouse Studio",
+      "source": "https://www.pexels.com/video/man-walking-on-a-rope-outdoors-8492954/",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "video": "p1-slackline-view.mp4",
+      "duration": 23.0,
+      "width": 1280,
+      "height": 676,
+      "sha256": "cd266b12479e4a550787d99d8d4c61077c177a83781567c9c334e40bade9fe4e",
+      "poster": "p1-slackline-view-poster.webp",
+      "posterSha256": "43909f10273b79b7dc14606282a64056cc9e4e745e5a1b929d3ab2f2d71e29bf"
+    },
+    {
+      "key": "slackFoot",
+      "sourceId": "8492953",
+      "sourceStart": 0,
+      "sourceEnd": 24.4,
+      "author": "ArtHouse Studio",
+      "source": "https://www.pexels.com/video/person-walking-on-a-rope-8492953/",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "video": "p1-slackline-foot.mp4",
+      "duration": 24.4,
+      "width": 1280,
+      "height": 676,
+      "sha256": "7c3f1a107c2503436f61a6bb2f24406e381804bb057051011f02f3f542cdf5e0",
+      "poster": "p1-slackline-foot-poster.webp",
+      "posterSha256": "08d53fe3acd4cf765ee4ae545d3caaa04dd057748d8babe01e633bf4c32c4191"
+    }
+  ],
+  "packs": [
+    {
+      "file": "media-release-20261222bl.json",
+      "bytes": 9167816,
+      "asset_names": [
+        "p1-boulder-route.mp4",
+        "p1-boulder-route-poster.webp",
+        "p1-boulder-wide.mp4",
+        "p1-boulder-wide-poster.webp"
+      ]
+    },
+    {
+      "file": "media-release-20261222bm.json",
+      "bytes": 8987872,
+      "asset_names": [
+        "p1-kettle-rhythm.mp4",
+        "p1-kettle-rhythm-poster.webp"
+      ]
+    },
+    {
+      "file": "media-release-20261222bn.json",
+      "bytes": 7534518,
+      "asset_names": [
+        "p1-rings-close.mp4",
+        "p1-rings-close-poster.webp",
+        "p1-rings-routine.mp4",
+        "p1-rings-routine-poster.webp"
+      ]
+    },
+    {
+      "file": "media-release-20261222bo.json",
+      "bytes": 10760326,
+      "asset_names": [
+        "p1-slackline-view.mp4",
+        "p1-slackline-view-poster.webp",
+        "p1-slackline-foot.mp4",
+        "p1-slackline-foot-poster.webp"
+      ]
+    }
+  ],
+  "source_note": "All Pexels commercial-use source pages checked; all IDs absent from existing source references. Each poster generated from its own final clip; no reuse across themes."
+}
