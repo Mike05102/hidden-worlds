@@ -5309,12 +5309,12 @@
       {
         "slug": "memory-palace-principle",
         "title": [
-          "記憶の宮殿：場所を手がかりにする",
-          "Memory palace: Using locations as cues"
+          "記憶の宮殿とは？場所法の仕組みと初心者の試し方",
+          "What Is a Memory Palace? How the Method of Loci Works"
         ],
         "intro": [
-          "展示から、次に試せる見方を三つ。",
-          "Three practical ways to look or try."
+          "記憶の宮殿（場所法）は、覚えたいものを見慣れた場所に結びつける方法。玄関から部屋までの順路を使い、六つの項目を思い出す練習を紹介します。",
+          "A memory palace associates things to remember with familiar locations. Learn to practise the method of loci with a six-stop route through a room."
         ],
         "sections": [
           {
@@ -5346,6 +5346,16 @@
               "答えを見ずにたどり、混同した場所だけを変えます。効果には個人差があります。",
               "Walk the route without looking at the answers. Replace confusing stops; results vary."
             ]
+          },
+          {
+            "heading": [
+              "六つの場所で試す",
+              "Try six locations"
+            ],
+            "body": [
+              "例えば買い物の品を六つ選び、玄関、靴箱、鏡、椅子、机、窓に一つずつ割り当てる。何も見ずに順路をたどり、覚えていた数を記録する。次に別のリストで同じ順路を試し、前の品が混ざるなら場所や像を変えてみよう。",
+              "Choose six shopping items and assign one each to a door, shoe rack, mirror, chair, desk and window. Recall the route without looking and record how many you remember. Try a different list; if old items intrude, change the locations or mental images."
+            ]
           }
         ],
         "sources": [
@@ -5366,12 +5376,12 @@
       {
         "slug": "memory-palace-history",
         "title": [
-          "記憶の宮殿：弁論から日常へ",
-          "Memory palace: From rhetoric to everyday life"
+          "記憶術の歴史｜古代ローマの弁論と記憶の宮殿",
+          "History of Memory Techniques: Roman Rhetoric and the Memory Palace"
         ],
         "intro": [
-          "展示から、次に試せる見方を三つ。",
-          "Three practical ways to look or try."
+          "古代の弁論書『ヘレンニウス宛修辞学』は、場所と像を組み合わせる記憶術を説きました。順序のある話を思い出すという目的から、現代の日常への応用を考えます。",
+          "The ancient rhetorical manual Ad Herennium describes memory through locations and images. Explore its purpose in recalling speeches and ways to adapt the idea today."
         ],
         "sections": [
           {
@@ -5403,6 +5413,16 @@
               "友人との会話の話題や、道案内の目印など、小さな課題で試します。",
               "Try it with conversation topics or landmarks in a set of directions."
             ]
+          },
+          {
+            "heading": [
+              "三つの話題を順番に",
+              "Put three talking points in order"
+            ],
+            "body": [
+              "古典の目的に近い練習として、自己紹介の三つの話題を、見慣れた道の三つの地点と結びつけてみる。文章を丸暗記するのではなく、話を展開するきっかけを覚える。",
+              "For a practice close to the classical purpose, associate three points in a self-introduction with three stops on a familiar route. Remember prompts for the speech rather than memorizing every word."
+            ]
           }
         ],
         "sources": [
@@ -5423,12 +5443,12 @@
       {
         "slug": "memory-palace-choosing",
         "title": [
-          "記憶の宮殿：覚える道の選び方",
-          "Memory palace: Choosing a route"
+          "記憶の宮殿の作り方｜覚えやすい場所と順路の選び方",
+          "How to Build a Memory Palace: Choosing Locations and Routes"
         ],
         "intro": [
-          "展示から、次に試せる見方を三つ。",
-          "Three practical ways to look or try."
+          "記憶の宮殿を作るとき、似た場所を並べると項目が混ざりがちです。よく知る部屋の順路、目印の選び方、カードを使った確認方法を紹介します。",
+          "Build a memory palace using a familiar route with distinct landmarks. Learn how to choose stops and check recall using simple cards."
         ],
         "sections": [
           {
@@ -5459,6 +5479,16 @@
             "body": [
               "同じ六物でも、相手の道順がどう違うか聞いてみます。",
               "Ask someone how they would place the same six objects on a different route."
+            ]
+          },
+          {
+            "heading": [
+              "場所の違いを確認する",
+              "Check that locations are distinct"
+            ],
+            "body": [
+              "初回は似た椅子を六脚思い浮かべるより、ドア・鏡・机など形の違う目印を順番に選ぶ。紙の表に場所、裏に覚える項目を書き、後で裏を見ずに答えを確かめる。",
+              "For a first attempt, choose distinct landmarks such as a door, mirror and desk instead of six similar chairs. Write the location on one side of a card and the item on the other, then test your recall."
             ]
           }
         ],
@@ -5634,12 +5664,12 @@
       {
         "slug": "perfumery-principle",
         "title": [
-          "調香：香りの時間を比べる",
-          "Perfumery: Compare scent over time"
+          "香水の香りはなぜ変わる？トップ・ミドル・ラストの楽しみ方",
+          "Why Does Perfume Change? Exploring Top, Middle and Base Impressions"
         ],
         "intro": [
-          "展示から、次に試せる見方を三つ。",
-          "Three practical ways to look or try."
+          "香水の第一印象と時間がたった後の印象を、同じ試香紙で比較。トップ・ミドル・ラストの変化を楽しみながら、香りを言葉で記録する方法を紹介します。",
+          "Compare the first impression of a fragrance with later impressions on the same scent strip. Explore the familiar top, middle and base vocabulary as a way to record change."
         ],
         "sections": [
           {
@@ -5671,6 +5701,16 @@
               "素材や製品ごとに変化は違います。図は時間を考えるための概念模型です。",
               "Development varies by material and product. The exhibit is a conceptual timeline."
             ]
+          },
+          {
+            "heading": [
+              "同じ香りを時間で比較する",
+              "Compare the same scent over time"
+            ],
+            "body": [
+              "市販品を試香紙につけたら時刻を記録し、直後と時間を置いた後に感想を書く。変化の速さは製品によって違うので、決まった時刻に必ず別の香りになるとは考えない。香りの強さと印象は分けて書く。",
+              "Record the time after applying a commercial fragrance to a strip, and write impressions immediately and later. The timing varies by formulation; do not assume a fixed schedule of changes. Describe intensity and character separately."
+            ]
           }
         ],
         "sources": [
@@ -5687,12 +5727,12 @@
       {
         "slug": "perfumery-history",
         "title": [
-          "調香：香水瓶を読む",
-          "Perfumery: Reading perfume bottles"
+          "香水瓶の歴史｜古代ローマのガラス容器と装飾の文化",
+          "History of Perfume Bottles: Roman Glass and Decorative Objects"
         ],
         "intro": [
-          "展示から、次に試せる見方を三つ。",
-          "Three practical ways to look or try."
+          "香水瓶は香りだけでなく、容器の技術や持ち運び、装飾の文化を伝える資料。博物館のガラス瓶や工芸品を、素材・形状・年代から見比べます。",
+          "Perfume vessels reveal technology, portability and decorative taste as well as scent culture. Compare museum objects by material, form and period."
         ],
         "sections": [
           {
@@ -5724,6 +5764,16 @@
               "瓶は中身が同じだったことを示しません。素材・年代・産地を別に見ます。",
               "A bottle does not tell you that its contents matched another. Read material, date and origin separately."
             ]
+          },
+          {
+            "heading": [
+              "収蔵品の形を見比べる",
+              "Compare the shapes of museum objects"
+            ],
+            "body": [
+              "古代ローマのガラス製香油瓶と装飾的な香水瓶を並べ、口の広さ、持ちやすさ、装飾の位置を観察する。中身や当時の使用法は、容器の外観だけで断定せず収蔵機関の解説で確かめる。",
+              "Compare a Roman glass perfume flask and a decorated perfume bottle. Observe the opening, grip and decoration. Consult the museum records rather than inferring the original contents or use from appearance alone."
+            ]
           }
         ],
         "sources": [
@@ -5734,18 +5784,22 @@
           {
             "name": "The Met collection: Perfume Bottle",
             "url": "https://www.metmuseum.org/art/collection/search/5593"
+          },
+          {
+            "name": "The Met: Roman glass amphoriskos (perfume flask)",
+            "url": "https://www.metmuseum.org/art/collection/search/245743"
           }
         ]
       },
       {
         "slug": "perfumery-choosing",
         "title": [
-          "調香：最初の試香道具",
-          "Perfumery: First sampling tools"
+          "調香を趣味にするには？初心者の試香紙・香水サンプルの選び方",
+          "Perfumery for Beginners: Choosing Scent Strips and Fragrance Samples"
         ],
         "intro": [
-          "展示から、次に試せる見方を三つ。",
-          "Three practical ways to look or try."
+          "調香に興味を持ったら、いきなり原料を混ぜずに香水サンプルと試香紙から。少量の香りを比較し、好みを記録する最初の道具を紹介します。",
+          "Start exploring perfumery with small commercial fragrance samples and scent strips rather than immediately blending raw materials. Learn what to choose and how to record preferences."
         ],
         "sections": [
           {
@@ -5776,6 +5830,16 @@
             "body": [
               "好みを押しつけず、どんな場所を思い出したかを交換します。",
               "Compare the places each scent evokes rather than trying to agree."
+            ]
+          },
+          {
+            "heading": [
+              "最初の比較セット",
+              "Your first comparison set"
+            ],
+            "body": [
+              "香りの系統が異なる市販サンプルを少数選び、試香紙を別々に用意する。名前と時刻を記録し、気に入った香りだけを次回試す。香料を直接肌に塗ったり原液を混ぜたりせず、製品の使用上の注意に従う。",
+              "Choose a few commercial samples with different scent characters and prepare separate strips. Record names and times, then revisit favourites on another day. Follow product directions rather than applying raw fragrance materials to skin or mixing concentrates."
             ]
           }
         ],
@@ -5947,12 +6011,12 @@
       {
         "slug": "chess-principle",
         "title": [
-          "チェス：詰みの見つけ方",
-          "Chess: How to find mate"
+          "チェスのチェックメイトとは？王手と詰みの違いを初心者向けに解説",
+          "What Is Checkmate in Chess? Check vs Mate for Beginners"
         ],
         "intro": [
-          "展示から、次に試せる見方を三つ。",
-          "Three practical ways to look or try."
+          "チェスの王手とチェックメイト（詰み）の違いを、王の逃げ道、駒を取る手、間に駒を置く手から理解します。ステイルメイトとの違いも学べます。",
+          "Learn the difference between check and checkmate by examining escapes, captures and blocking moves. Distinguish checkmate from stalemate using the official rules."
         ],
         "sections": [
           {
@@ -5984,6 +6048,16 @@
               "駒を取る・間に駒を置く・王が逃げる手が一つもなければ詰みです。",
               "It is mate only when capturing, interposing, and moving the king all fail."
             ]
+          },
+          {
+            "heading": [
+              "ステイルメイトと区別する",
+              "Distinguish stalemate"
+            ],
+            "body": [
+              "手番の側に合法手がなくても、王手がかかっていないならステイルメイトで引き分け。王手があり、合法手で解消できなければチェックメイト。盤に並べた問題では、まず王手の有無を確認してから合法手を探そう。",
+              "If the side to move has no legal move but is not in check, the result is a draw by stalemate. If the king is in check and no legal move removes it, the result is checkmate. For a puzzle, check the king’s status before looking for legal replies."
+            ]
           }
         ],
         "sources": [
@@ -6004,12 +6078,12 @@
       {
         "slug": "chess-history",
         "title": [
-          "形から見るチェス史",
-          "Chess history through objects"
+          "チェスの歴史｜古い駒から見るイスラーム圏とヨーロッパの文化",
+          "History of Chess Pieces: Islamic and European Traditions"
         ],
         "intro": [
-          "展示から、次に試せる見方を三つ。",
-          "Three practical ways to look or try."
+          "古いチェスの駒を比べると、同じ役割が抽象的な形や人物像として表されています。博物館の収蔵品から、盤上の造形と文化の違いを読み解きます。",
+          "Historic chess pieces represent roles through abstract shapes or carved figures. Explore how museum objects reveal different visual traditions."
         ],
         "sections": [
           {
@@ -6041,6 +6115,16 @@
               "異なる時代の盤や駒を比べ、同じ役割が何で表されるか探します。",
               "Compare sets from different periods and look for how each role is represented."
             ]
+          },
+          {
+            "heading": [
+              "現代の駒と並べる",
+              "Compare with a modern set"
+            ],
+            "body": [
+              "収蔵品のルークやビショップの写真を現代のセットと見比べ、同じ役割をどう見分けるか考える。現代の駒の名称や形を古い資料にそのまま当てはめず、年代や地域は資料名とともに記録する。",
+              "Compare museum photographs of rooks and bishops with a modern set and consider how their roles are recognized. Do not assume older pieces share modern shapes or names; record their dates and regions from the catalogue."
+            ]
           }
         ],
         "sources": [
@@ -6061,12 +6145,12 @@
       {
         "slug": "chess-choosing",
         "title": [
-          "チェス：最初の盤と駒",
-          "Chess: Your first board and pieces"
+          "チェスセットの選び方｜初心者の盤・駒・座標のポイント",
+          "How to Choose a Chess Set: Boards, Pieces and Coordinates for Beginners"
         ],
         "intro": [
-          "展示から、次に試せる見方を三つ。",
-          "Three practical ways to look or try."
+          "チェス初心者が初めて盤と駒を購入するなら、見分けやすさ、盤の大きさ、座標表示を確認。対局や棋譜の振り返りに使いやすいセットを選びます。",
+          "Choose a first chess set by comparing piece readability, board size and coordinate labels. Learn what makes a set practical for games and reviewing moves."
         ],
         "sections": [
           {
@@ -6097,6 +6181,16 @@
             "body": [
               "まず一手問題を一緒に考えると、勝ち負け以外の会話が生まれます。",
               "Start with a shared one-move puzzle to make room for conversation beyond wins and losses."
+            ]
+          },
+          {
+            "heading": [
+              "買う前に机で確かめる",
+              "Check the table before buying"
+            ],
+            "body": [
+              "机の上に予定の盤と同じ大きさの紙を置く。盤の周りに取った駒や棋譜を置く余裕があるか、座った位置から駒を区別しやすいかを考える。装飾性より一局を快適に指せることを初回の基準にする。",
+              "Put paper matching the proposed board size on your table. Check room for captured pieces and notes, and whether pieces will be recognizable from your seat. Prioritize comfortable play over decoration for a first set."
             ]
           }
         ],
@@ -6283,12 +6377,12 @@
       {
         "slug": "classical-ciphers-contexts",
         "title": [
-          "古典暗号の歴史資料：古い文字と暗号を区別する",
-          "Historical cipher artifacts: Distinguish old writing from cipher"
+          "暗号と古代文字の違い｜歴史資料の記号を見分ける方法",
+          "Cipher or Ancient Writing? How to Interpret Historical Symbols"
         ],
         "intro": [
-          "資料の用途を知る三つの見方。",
-          "Three ways to understand historical use."
+          "読めない文字がすべて暗号とは限りません。粘土板の文字と暗号文の違いを、収蔵機関の説明、年代、媒体、使用目的から区別する方法を紹介します。",
+          "Unreadable writing is not necessarily encrypted. Learn to distinguish ancient writing and cipher records by checking catalogue descriptions, dates, media and purpose."
         ],
         "sections": [
           {
@@ -6320,6 +6414,16 @@
               "粘土板、紙の手紙、回転する器具は別の目的で作られています。媒体と用途を分けて記録します。",
               "Clay tablets, paper letters and rotary devices are different media. Record medium and documented use separately."
             ]
+          },
+          {
+            "heading": [
+              "まず資料名を読む",
+              "Start with the catalogue title"
+            ],
+            "body": [
+              "古い記号を見つけたら、まず博物館の資料名と解説を読む。文法を記録した粘土板と暗号化された外交書簡では、文字の見え方より目的が異なる。分からない点は「未確認」として残す。",
+              "When you encounter unfamiliar symbols, read the museum title and description first. A grammatical tablet and an encrypted diplomatic letter differ in purpose, not merely appearance. Record unresolved points as unknown."
+            ]
           }
         ],
         "sources": [
@@ -6344,12 +6448,12 @@
       {
         "slug": "classical-ciphers-history",
         "title": [
-          "古典暗号の歴史資料：外交文書と展示資料",
-          "Historical cipher artifacts: Diplomacy and museum records"
+          "古典暗号の歴史｜マディソンとジェファソンの暗号書簡",
+          "History of Classical Ciphers: Madison and Jefferson’s Encoded Letters"
         ],
         "intro": [
-          "資料の用途を知る三つの見方。",
-          "Three ways to understand historical use."
+          "米国議会図書館が所蔵する1789年の暗号を含む手紙と、国立暗号博物館の18世紀の器具を紹介。暗号が使われた目的と資料の見方を考えます。",
+          "Explore a partially enciphered letter from 1789 held by the Library of Congress and an eighteenth-century device exhibited by the National Cryptologic Museum. Learn to contextualize the objects."
         ],
         "sections": [
           {
@@ -6381,6 +6485,16 @@
               "粘土板と外交書簡は同時代ではありません。並べる理由は、記号が何に使われたのかを比べるためです。",
               "Clay tablets and diplomatic letters are not contemporary. Place them together to compare documented uses of marks."
             ]
+          },
+          {
+            "heading": [
+              "暗号を含む手紙を資料として読む",
+              "Read an enciphered letter as a historical record"
+            ],
+            "body": [
+              "議会図書館の資料では、1789年5月23日のジェームズ・マディソンからトマス・ジェファソンへの手紙が確認できる。暗号部分だけでなく、差出人、宛先、日付を見て、歴史的な文脈を整理しよう。",
+              "The Library of Congress catalogues a letter dated May 23, 1789, from James Madison to Thomas Jefferson. Examine the sender, recipient and date as well as the enciphered portion to establish historical context."
+            ]
           }
         ],
         "sources": [
@@ -6399,18 +6513,22 @@
           {
             "name": "The Met: Cuneiform tablet: number-syllabary",
             "url": "https://www.metmuseum.org/art/collection/search/321988"
+          },
+          {
+            "name": "Library of Congress: James Madison’s Ciphers",
+            "url": "https://www.loc.gov/collections/james-madison-papers/articles-and-essays/james-madisons-ciphers/"
           }
         ]
       },
       {
         "slug": "classical-ciphers-choosing",
         "title": [
-          "古典暗号の歴史資料：観察記録の残し方",
-          "Historical cipher artifacts: How to record observations"
+          "古典暗号を趣味で学ぶ｜博物館資料の観察ノートの作り方",
+          "Studying Classical Ciphers as a Hobby: A Museum Notebook"
         ],
         "intro": [
-          "資料の用途を知る三つの見方。",
-          "Three ways to understand historical use."
+          "古い暗号器具や手紙を観察する初心者へ。資料カードに年代・収蔵元・媒体・見えた特徴を記録し、事実と解釈を分けるノートの作り方を紹介します。",
+          "Start studying historical cipher artifacts with a notebook. Record date, holding institution, medium and observed characteristics, keeping facts separate from interpretations."
         ],
         "sections": [
           {
@@ -6441,6 +6559,16 @@
             "body": [
               "同じ資料を選び、相手がどこを手がかりにしたか話し合います。",
               "Choose the same object and discuss which details each person noticed first."
+            ]
+          },
+          {
+            "heading": [
+              "観察カードのひな形",
+              "A specimen note template"
+            ],
+            "body": [
+              "一枚のカードに資料名、年代、素材、収蔵元URL、観察した特徴、未確認の疑問を書く。別の資料にも同じ項目を使うと、違いを比較しやすい。解読の成否より、記録の根拠を大切にする。",
+              "Use one card per object with its title, date, material, catalogue URL, observed features and unanswered questions. Apply the same fields to other objects to compare them. Prioritize the evidence behind each note."
             ]
           }
         ],
