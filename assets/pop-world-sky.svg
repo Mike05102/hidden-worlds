@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" fill="none">
+ <defs>
+  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.7" fill="#254b93" opacity=".22"/></pattern>
+  <pattern id="sunGrid" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#e66d42" opacity=".22"/></pattern>
+  <clipPath id="window"><rect width="1440" height="760"/></clipPath>
+ </defs>
+ <g clip-path="url(#window)">
+ <path fill="#FFF7E9" d="M0 0h1440v760H0z"/>
+ <path fill="#D7F2FF" d="M582 0h858v760H407L665 454l-84-83L717 100Z"/>
+ <path fill="#87DBEB" d="M1163 0h277v760h-698l110-163 270-204-65-108Z"/>
+ <circle cx="1089" cy="202" r="272" fill="#FFE269"/>
+ <circle cx="1089" cy="202" r="236" fill="url(#sunGrid)"/>
+ <path fill="#FF785E" d="M1396 36l44 23v282l-115 47-34-71-63 17 59-98-41-18 98-72-30-32Z"/>
+ <path fill="#FFE269" d="M1440 444l-154 118-48-32-81 61-29-22-76 57 14 24 374 4Z"/>
+ <path fill="#9DFFE1" d="M800 605c59-12 99-64 178-70 101-11 123 85 210 83 89-2 143-55 252-13v155H698Z"/>
+ <g fill="#FFF8E6">
+ <path d="M586 128c-15-21 3-48 28-47 5-33 35-53 68-45 18 4 29 14 36 27 29-9 51 12 51 31 18 0 32 16 27 35Z"/>
+ <path d="M1188 104c-12-15-1-33 15-35-2-20 17-38 37-34 11 2 19 7 24 15 16-5 29 6 31 19 12 3 20 13 17 35Z"/>
+ <path d="M1338 515c-12-17 3-36 22-36 4-25 23-34 45-30 12 2 21 12 24 21 5-1 8-1 11-1v46Z"/>
+ </g>
+ <!-- A compact original city silhouette, built from simple graphic architectural shapes. -->
+ <g fill="#F8F9F5" stroke="#305D86" stroke-width="3" stroke-linejoin="round">
+ <path d="M829 760V616h39v-37h39v181Z"/><path d="M905 760V638h24v-103h44v225Z"/><path d="M970 760V587l69-21v194Z"/><path d="M1040 760V650h32V618h52v142Z"/>
+ <path d="M1120 760V561h52v-34h37v233Z"/><path d="M1212 760V604h52v156Z"/><path d="M1267 760V531h29v-28h19v28h22v229Z"/><path d="M1336 760V577l77-24v207Z"/><path d="M1412 760V631h28v129Z"/>
+ </g>
+ <g stroke="#305D86" stroke-width="3" opacity=".55">
+ <path d="M850 638v11m22-11v11m-22 13v11m22-11v11m73-65v13m0 12v13m0 12v13m75-86v13m0 12v13m0 12v13m88-12v13m-18-13v13m18 12v13m-18-13v13m66-60v13m20-13v13m-20 12v13m20-13v13m74 0v13m-19-13v13m19 12v13m-19-13v13m78-82v15m0 13v15m0 13v15m82-42v13m16-13v13m-16 12v13m16-13v13"/>
+ </g>
+ <path d="M676 718 842 540M728 742l96-104M597 681l64-70" stroke="#305D86" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+ <path d="M684 630l15-30 15 30 30 15-30 15-15 30-15-30-30-15Z" fill="#FF785E"/>
+ <path d="M1331 7l8 18 18 8-18 8-8 18-8-18-18-8 18-8Z" fill="#17396D"/>
+ <path d="m787 219 10 20 20 10-20 10-10 20-10-20-20-10 20-10Z" fill="#FF785E"/>
+ <path d="M545 545h220v215H545z" fill="url(#dots)" opacity=".65"/>
+ <path d="M1163 313h277v165h-277z" fill="url(#dots)" opacity=".5"/>
+ <path d="M0 721 235 667l161 93H0Z" fill="#FDDC84"/>
+ <path d="M0 740 213 689 330 760H0Z" fill="#FF927B"/>
+ <path d="M0 0h260v76H0z" fill="url(#dots)" opacity=".33"/>
+ </g>
+</svg>

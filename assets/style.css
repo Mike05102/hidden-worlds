@@ -530,3 +530,146 @@
 .mix-corner{display:none}
 
 @media(max-width:650px){.home-entry a:nth-child(odd){border-left:0}.home-entry a:nth-child(n+3){border-top:1px solid #adc3b44a}}
+
+/* HIDDEN WORLDS / DAYBREAK
+   A light-hearted, graphic world around the photographic collection.
+   The film/experiment surfaces keep their own colors and controls. */
+:root{
+ --paper:#fffcf5;
+ --white:#fffefa;
+ --ink:#18304a;
+ --muted:#4b5d70;
+ --line:#e3dfd3;
+ --pop-ink:#17376a;
+ --pop-blue:#265fbb;
+ --pop-yellow:#ffe16b;
+ --pop-coral:#ff8b74;
+ --pop-mint:#a1ead8;
+}
+body{
+ background-color:var(--paper);
+ background-image:url('/assets/pop-world-margins.svg');
+ background-repeat:repeat-y;
+ background-position:center top;
+ background-size:100% auto;
+}
+.top{background:#fffaf0;border-bottom:2px solid #265fbb;color:var(--pop-ink)}
+.top .brand .mark{color:var(--pop-blue)}
+.top .brand b{font-family:var(--sans);font-weight:850;letter-spacing:.08em}
+.top .brand small{color:#405a68}
+.top .language{border:1px solid #5579a9;border-radius:6px;color:var(--pop-ink);background:white}
+.top .language:hover{background:#17376a;color:white}
+.top nav a:not(.language):hover{color:#245caf}
+.eyebrow{color:#355b93}
+.museum-strip{background:#fff3cd;border-color:#e8d392;color:#183b6b}
+.museum-strip strong{color:#17376a}
+.film-library-banner{background:#e2f4fc;color:#17376a;border-block:1px solid #bdd9eb}
+.film-library-banner a{color:#17376a}
+.home-entry a+a{border-left-color:#b6d6e9}
+.home-entry a:nth-child(n+3){border-top-color:#b6d6e9}
+
+/* Opening composition: original flat artwork, not a photoreal AI background. */
+.mix-hero{
+ background:#fff7e9 url('/assets/pop-world-sky.svg') center 57%/cover no-repeat;
+ border-bottom:5px solid #ffcc61;color:#17376a;
+}
+.mix-inner{position:relative;padding-block:clamp(30px,5vw,70px)}
+.mix-copy{position:relative}
+.mix-kicker{color:#315f95;font-weight:850}
+.mix-kicker>span{background:#f86e5a;width:26px;height:3px}
+.mix-kicker b{color:#983e2d}
+.mix-copy h1{font-family:var(--sans);font-weight:850;color:#17376a;letter-spacing:-.058em;text-wrap:balance}
+.mix-copy p{color:#27415c;font-weight:600}
+.mix-explore{min-height:52px;border-radius:7px;background:#265fbb;color:white;box-shadow:0 4px 0 #15376e;border:1px solid #183a73;transition:transform .15s,box-shadow .15s}
+.mix-explore:hover{background:#204e97;color:white;transform:translateY(-2px);box-shadow:0 6px 0 #15376e}
+.mix-explore:active{transform:translateY(2px);box-shadow:0 1px 0 #15376e}
+.mix-screen{border:3px solid #fff8e9;border-radius:12px;box-shadow:0 0 0 2px #254f8c,6px 7px 0 #254f8c,0 16px 40px #254f8c25;background:#12263e}
+.mix-screen video{background:#071422}
+.mix-tabs button[aria-pressed=true]{background:#ffe16b;border-color:#ffe16b;color:#17376a}
+.mix-tabs button[aria-pressed=true] span{color:#855322}
+.mix-film-footer{color:#e2edf4}
+.mix-progress span{background:#ffe16b}
+.mix-play-symbol{background:#ffe16b;border-color:#ffe16b;color:#183c77}
+.mix-credits{color:#455b78}
+
+/* The extended finder becomes a breezy editorial panel, not a dark dashboard. */
+.future-discovery{
+ background:
+ radial-gradient(ellipse at 95% 7%,#ffe39c 0 105px,transparent 106px),
+ radial-gradient(ellipse at 0 94%,#b6edf0 0 140px,transparent 141px),
+ linear-gradient(135deg,#fff5d9 0%,#fffdf2 55%,#e5f6fc 100%);
+ border-block:1px solid #e0dfcf;color:#17376a;
+}
+.future-heading .eyebrow{color:#9d402d}
+.future-heading h2{font-family:var(--sans);font-weight:850;color:#17376a;letter-spacing:-.045em}
+.future-heading p{color:#364e66}
+.future-choice-label{color:#244b7d}
+.future-choices button,.future-modes button{
+ background:#fffefa;border:1px solid #aac3db;color:#244369;border-radius:8px;
+}
+.future-choices button span{color:#526e8c}
+.future-choices button[aria-pressed=true],.future-modes button[aria-pressed=true]{
+ background:#265fbb;color:#fff;border-color:#17376a;box-shadow:0 3px 0 #17376a;
+}
+.future-choices button[aria-pressed=true] span{color:#e0f4ff}
+.future-choices button:focus-visible,.future-modes button:focus-visible,.future-route a:focus-visible{outline-color:#16396c}
+.future-story{background:#fffefa;border:1px solid #cbdde4;border-radius:10px;box-shadow:0 6px 0 #85ccda50}
+.future-story-kicker{color:#265fbb}
+.future-story-copy h3,.future-story-copy p{color:#173c61}
+.future-route{border-radius:9px;background:#fffdf4;color:#17376a;border-top-color:#43b9aa;border:1px solid #d6e3de;border-top:5px solid #43b9aa}
+.future-surprise{background:#ffeae3;color:#17376a;border-color:#f5c1ae;border-top-color:#f18465}
+.future-route-tag{color:#1d7068}
+.future-surprise .future-route-tag{color:#a2412c}
+.future-route-actions a,.future-surprise .future-route-actions a{border-color:#355b93;color:#17376a;background:#fffefa}
+.future-route-actions a:first-child,.future-surprise .future-route-actions a:first-child{background:#265fbb;color:#fff;border-color:#265fbb}
+.future-credits,.future-credits a{color:#4c6680}
+
+/* Consistent on the actual exhibits. Light category panels frame, never retint, the photographs. */
+.atlas-lead,.exhibit-motion .atlas-lead,.exhibit-optical .atlas-lead,.exhibit-textile .atlas-lead,.exhibit-object .atlas-lead,.exhibit-paper .atlas-lead{
+ --atlas-pop:#afdce9;background-color:#e9f5fa;color:#213b5a;
+ border:1px solid #c7dce6;border-radius:10px;box-shadow:0 5px 0 #a4c4db55;
+}
+.exhibit-motion .atlas-lead{--atlas-pop:#ffd263;background-color:#fff1c5;border-color:#ead59c}
+.exhibit-optical .atlas-lead{--atlas-pop:#acacef;background-color:#e9e9ff;border-color:#cbc9f0}
+.exhibit-textile .atlas-lead{--atlas-pop:#f5b29e;background-color:#fff0e7;border-color:#eed4c9}
+.exhibit-object .atlas-lead{--atlas-pop:#b6dba9;background-color:#edf4d7;border-color:#d0dfb6}
+.exhibit-paper .atlas-lead{--atlas-pop:#ffd26e;background-color:#fff6d7;border-color:#eddfad}
+.atlas-lead-text{background-image:radial-gradient(circle at 100% 0,var(--atlas-pop) 0 66px,transparent 67px);background-repeat:no-repeat}
+.atlas-series,.atlas-series span{color:#3c5674}
+.atlas-lead h1{color:#17376a}
+.atlas-invitation{color:#244466}
+.potential-mast{border-radius:12px;background:linear-gradient(140deg,#e3f5ff 0%,#fff7de 66%,#fffdf4 100%);padding:clamp(14px,3vw,36px);border:1px solid #d9e1d6}
+.potential-mast h1{color:#17376a}
+.potential-mast .exhibit-definition{color:#2e4f70}
+.card{border-radius:9px;overflow:hidden;box-shadow:0 3px 0 #c5dce737,0 5px 17px #22466b0c}
+.card:hover{border-color:#7aa0c7}
+.index .section-heading h2,.closing h2{color:#17376a}
+.find-box{border-radius:7px;border-color:#98b7d2}
+.chip{border-color:#afc8dc;border-radius:6px;background:#fffefa;color:#29476a}
+.chip[aria-pressed=true]{background:#265fbb;border-color:#17376a;color:#fff}
+.chip:not([aria-pressed=true]):hover{background:#dcf1fb}
+.look-closer{background:#e8f5f8;border-left-color:#53a8bb}
+.quick-start{background:#fffdf4;border-color:#e6d69e}
+details summary:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline-color:#265fbb}
+@media(max-width:780px){
+ .mix-hero{background-image:linear-gradient(180deg,rgba(255,248,233,.98) 0%,rgba(255,248,233,.93) 29%,rgba(255,248,233,.38) 50%,rgba(255,248,233,0) 70%),url('/assets/pop-world-sky.svg');background-position:center,right bottom;background-size:100% 100%,auto 94%;background-repeat:no-repeat}
+ .mix-copy h1{font-size:clamp(2.12rem,8vw,3rem);letter-spacing:-.045em}
+ .mix-inner{padding:23px 16px 24px}
+ .mix-screen{border-width:2px;box-shadow:0 0 0 1.5px #254f8c,4px 4px 0 #254f8c}
+ .future-discovery{background:radial-gradient(ellipse at 100% 0,#ffebae 0 66px,transparent 67px),linear-gradient(155deg,#fff7de,#fffdf5 58%,#e6f6f9)}
+ .potential-mast{gap:1rem}
+}
+@media(max-width:650px){
+ body{background-image:linear-gradient(90deg,#e8f5fc 0 4px,transparent 4px calc(100% - 4px),#fff0ce calc(100% - 4px))}
+ .atlas-lead-text{background-image:radial-gradient(circle at 100% 0,var(--atlas-pop) 0 44px,transparent 45px)}
+ .home-entry a+a{border-left-color:#bdd9eb}
+ .home-entry a:nth-child(odd){border-left:0}
+}
+@media(prefers-reduced-motion:reduce){.mix-explore{transition:none}}
+/* Keep Japanese phrases whole; avoid an isolated kana at narrower widths. */
+.mix-copy h1{font-size:clamp(2.25rem,3.5vw,3.65rem);text-wrap:normal}
+.mix-copy p,.future-heading h2,.future-heading p{text-wrap:pretty}
+.atlas-lead h1{font-size:clamp(31px,3.7vw,54px);text-wrap:pretty}
+@media(max-width:780px){.mix-copy h1{font-size:clamp(2.04rem,8vw,2.8rem)}}
+@media(max-width:740px){.atlas-lead h1{font-size:clamp(28px,7.7vw,48px)}}
+@media(max-width:650px){.future-heading h2{font-size:clamp(1.45rem,6.5vw,1.8rem);text-wrap:balance}}

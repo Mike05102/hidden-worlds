@@ -58,3 +58,44 @@
 @keyframes wj-iris{0%{transform:scale(2.4);opacity:0}35%{opacity:.68}100%{transform:scale(.25);opacity:0}}
 @media(max-width:650px){.wj .wj-world{grid-template-columns:38% minmax(0,1fr);min-height:94px}.wj-world .wj-world-copy{border-top:0;border-left:3px solid var(--world)}.wj-world-copy strong{font-size:1.04rem}.wj-world-copy i{color:#101727;background:var(--world);width:21px;height:21px;text-align:center;line-height:21px;top:8px;border-radius:3px}}
 @media(prefers-reduced-motion:reduce){.wj-play[data-world] .wj-stage[data-reveal=true] .wj-flare{animation:none}}
+
+/* Daybreak: a cheerful world outside the dark, cinematic viewing stage. */
+.wj{--wj-bg:#f7f5ff;--wj-accent:#265fbb;color:#17376a;
+ background:
+ radial-gradient(circle at 100% 0,#ffe16b 0 100px,transparent 101px),
+ radial-gradient(circle at 0 100%,#b3eedd 0 104px,transparent 105px),
+ linear-gradient(125deg,#eef7ff,#fbf7ff 62%,#fff3df);
+ border-block:1px solid #dbdfea;
+}
+.wj-head h2{font-family:var(--sans);font-weight:850;color:#17376a;letter-spacing:-.045em}
+.wj-head p{color:#38536e}
+.wj-head .wj-label{color:#315f95}
+.wj [data-wj-sound]{background:#fffefa;border:1px solid #6d9bc8;color:#17376a}
+.wj .wj-world{background:#fffefa;color:#17376a;border:1px solid #c8dbea;box-shadow:0 3px 0 #c0d5e960}
+.wj-world.wj-body{--world:#ffce5c}.wj-world.wj-create{--world:#8ddec4}.wj-world.wj-discover{--world:#cdb7f6}
+.wj-world-art::after{background:linear-gradient(0deg,#17376a22,transparent 52%)}
+.wj-world-copy small{color:#355b93}
+.wj-world-copy>span{color:#46617e}
+.wj-world-copy i{color:#17376a;background:var(--world);padding:1px 5px;border-radius:3px}
+.wj .wj-world[aria-pressed=true]{background:#e4f3ff;border-color:#265fbb;box-shadow:0 0 0 1px #265fbb}
+.wj-static a{color:#245da6}
+.wj-credits,.wj-credits a,.wj-credits p{color:#516982}
+.wj-play{background:#141d30;border-color:#315783;box-shadow:0 4px 0 #bfd5eb}
+.wj-play-bottom p{color:#d5e0f2}
+.wj-play .wj-label{color:var(--wj-accent)}
+.wj-result p{color:#dbe4ef}
+.wj-stage-top span{color:white}
+.wj-choice button,.wj-result-actions button{color:white}
+.wj :focus-visible{outline-color:#265fbb}
+.wj-play :focus-visible{outline-color:#faffb0}
+@media(max-width:650px){
+ .wj{background:radial-gradient(circle at 100% 0,#ffe78d 0 57px,transparent 58px),radial-gradient(circle at 0 100%,#bdeedc 0 60px,transparent 61px),linear-gradient(140deg,#eaf6ff,#fcf8ff 66%,#fff3df)}
+ .wj-world-copy i{padding:0}
+}
+@media(max-width:650px){
+ .wj-head{position:relative;display:block}
+ .wj-head h2{font-size:clamp(1.42rem,6.3vw,1.65rem);margin-top:24px;text-wrap:balance}
+ .wj-head>div{width:100%}
+ .wj-head p{text-wrap:pretty}
+ .wj-head [data-wj-sound]{position:absolute;right:0;top:0}
+}
