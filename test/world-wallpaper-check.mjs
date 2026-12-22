@@ -6,7 +6,7 @@ const routes=[...fs.readFileSync('dist/sitemap.xml','utf8').matchAll(/<loc>([^<]
 const read=route=>fs.readFileSync('dist'+route+'index.html','utf8');
 for(const route of routes){
  const h=read(route),id=h.match(/data-world-wallpaper="([^"]+)"/)?.[1];
- assert.ok(id,route+' has a viewport wallpaper');
+ assert.ok(id?.startsWith('jp-'),route+' must use the redesigned character artwork');
  assert.ok(h.includes('<source media="(max-width:780px) and (orientation:portrait)" srcset="/assets/pop-backdrop-'+id+'-mobile.webp">'));
 }
 const bytes=f=>fs.readFileSync('dist/assets/'+f);
