@@ -8,6 +8,12 @@ export const worldBackgrounds = Object.freeze({
   'calligraphy-brush': 'calligraphy',
   'rc-crawling': 'rc',
   'parkour': 'parkour',
+  'street-dance': 'dance',
+  'bouldering': 'boulder',
+  'lunar-observing': 'lunar',
+  'urban-night-photography': 'night',
+  'bonsai': 'bonsai',
+  'speedcubing': 'cube',
 });
 export function withWorldBackground(route,body) {
   const m=/^hobbies\/([^/]+)\/$/.exec(route);
@@ -27,6 +33,6 @@ export function fixedWorldBackground(route, group) {
     group==='motion'||group==='body'||group==='culture'||group==='mind'?'city':'ocean';
   const id=dedicated||fallback;
   return '<picture class="fixed-world-backdrop" aria-hidden="true" data-world-wallpaper="'+id+'"'+
-    (!route?' data-pop-background="ocean,city,crystal,moss,calligraphy,rc,parkour"':'')+
+    (!route?' data-pop-background="ocean,city,crystal,moss,calligraphy,rc,parkour,dance,boulder,lunar,night,bonsai,cube"':'')+
     '><source media="(max-width:780px) and (orientation:portrait)" srcset="/assets/pop-backdrop-'+id+'-mobile.webp"><img src="/assets/pop-backdrop-'+id+'-1600.webp" srcset="/assets/pop-backdrop-'+id+'-960.webp 960w, /assets/pop-backdrop-'+id+'-1600.webp 1600w, /assets/pop-backdrop-'+id+'-2200.webp 2200w" sizes="(max-width:780px) 960px, 100vw" width="1600" height="900" alt="" '+(!route?'fetchpriority="high"':'fetchpriority="low"')+' decoding="async"></picture>';
 }
