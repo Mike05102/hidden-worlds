@@ -124,8 +124,12 @@
   ],
   "gear": [
    [
-    "バードウォッチング 双眼鏡 見口",
-    "Binoculars for birdwatching"
+    "双眼鏡 8x32 バードウォッチング",
+    "8×32 binoculars for birding"
+   ],
+   [
+    "双眼鏡 8x42 バードウォッチング",
+    "8×42 binoculars for lower light"
    ]
   ],
   "watch": [
@@ -450,8 +454,8 @@
     "Watch an insect from a permitted path without cornering it."
    ],
    [
-    "寄らずにズームし、目付近にピントを合わせる。",
-    "Use zoom rather than crowding and focus near the eye."
+    "少し距離を保てるマクロレンズを使い、昆虫の目にピントを合わせる。光は拡散させ、虫を追い詰めない。",
+    "Use a macro lens with comfortable working distance, focus on the eye and diffuse the light without cornering the insect."
    ],
    [
     "背景が変わる高さからもう一枚撮る。",
@@ -460,8 +464,12 @@
   ],
   "gear": [
    [
-    "スマホ マクロレンズ または 接写対応",
-    "Macro-capable camera or phone attachment"
+    "等倍 マクロレンズ カメラ",
+    "1:1 macro lens (check the camera mount)"
+   ],
+   [
+    "マクロ フラッシュ ディフューザー",
+    "Flash diffuser for macro photography"
    ]
   ],
   "watch": [
@@ -712,8 +720,12 @@
   ],
   "gear": [
    [
-    "スマホ ミニ三脚 接写",
-    "Small phone tripod for close-ups"
+    "カメラ 三脚 ローアングル",
+    "Low-angle camera tripod"
+   ],
+   [
+    "マクロレンズ カメラ",
+    "Macro lens (check the camera mount)"
    ]
   ],
   "watch": [
@@ -1048,8 +1060,12 @@
   ],
   "gear": [
    [
-    "海岸観察 双眼鏡 防水メモ",
-    "Binoculars and a water-resistant notebook"
+    "マリンシューズ 岩場 滑りにくい",
+    "Grippy closed-toe water shoes"
+   ],
+   [
+    "防水 フィールドノート",
+    "Waterproof field notebook"
    ]
   ],
   "watch": [
@@ -3424,12 +3440,12 @@
   ],
   "gear": [
    [
-    "陶芸 手びねり 道具 ヘラ",
-    "Ceramic handbuilding tools"
+    "陶芸 手びねり ヘラ 道具 セット",
+    "Handbuilding tools and ribs"
    ],
    [
-    "手びねり 陶芸 入門 本",
-    "Handbuilding beginner book"
+    "陶芸 粘土 手びねり 焼成",
+    "Handbuilding clay (check your studio’s firing range)"
    ]
   ],
   "difficulty": 2,
@@ -3597,8 +3613,12 @@
   ],
   "gear": [
    [
+    "メカニカルキーボード ホットスワップ",
+    "Hot-swappable mechanical keyboard"
+   ],
+   [
     "メカニカルキーボード スイッチ テスター",
-    "Keyboard switch tester"
+    "Switch tester"
    ],
    [
     "キーキャップ プラー",
@@ -3850,12 +3870,12 @@
   ],
   "gear": [
    [
-    "木製 帆船模型 初心者 キット 小型",
-    "Beginner wooden sailing-ship kit"
+    "木製 帆船模型 初心者 キット",
+    "Beginner wooden sailing-ship model kit"
    ],
    [
-    "帆船模型 入門 本",
-    "Model ship beginner book"
+    "模型 ピンバイス ドリル 細径",
+    "Pin vise with fine drill bits"
    ]
   ],
   "difficulty": 2,
@@ -4023,12 +4043,12 @@
   ],
   "gear": [
    [
-    "ステンドグラス 図案 本",
-    "Stained-glass pattern book"
+    "ステンドグラス 初心者 キット ガラス コパーテープ",
+    "Stained-glass starter kit with glass and copper foil"
    ],
    [
-    "トレーシングペーパー 色 工作用",
-    "Colored translucent craft paper"
+    "ステンドグラス ガラスカッター プライヤー",
+    "Glass cutter and running pliers"
    ]
   ],
   "photos": [
@@ -4105,16 +4125,20 @@
    [
     "肩や足元を簡単にスケッチし、所蔵ラベルで年代と来歴を確かめる。",
     "Sketch shoulders and feet and read the label for date and provenance."
+   ],
+   [
+    "鑑賞から作る趣味へ進むなら、焼成できる陶芸教室で温度に合う粘土を選び小さな像を作る。",
+    "If you want to make your own, choose clay suited to the kiln at a pottery studio and start with a small figure."
    ]
   ],
   "gear": [
    [
-    "古代ギリシャ テラコッタ 人形 図録",
-    "Terracotta figurine catalogue"
+    "テラコッタ 粘土 陶芸",
+    "Terracotta clay (check your studio’s firing range)"
    ],
    [
-    "スケッチノート 小型",
-    "Small sketchbook"
+    "陶芸 粘土 細工 ヘラ",
+    "Small modeling tools for clay"
    ]
   ],
   "photos": [
@@ -4194,12 +4218,16 @@
   ],
   "gear": [
    [
+    "機械式 腕時計 自動巻き",
+    "Automatic mechanical watch"
+   ],
+   [
     "腕時計 収納ケース 2本",
     "Two-watch storage case"
    ],
    [
-    "機械式 時計 入門 図鑑",
-    "Guide to mechanical watches"
+    "腕時計 ルーペ 時計用",
+    "Watch loupe"
    ]
   ],
   "difficulty": 1,
@@ -4280,12 +4308,12 @@
   ],
   "gear": [
    [
-    "陶芸 ろくろ 道具 スポンジ",
-    "Pottery sponge and tools"
+    "陶芸 ろくろ ヘラ スポンジ 道具",
+    "Wheel-throwing tool kit with ribs and sponge"
    ],
    [
-    "陶芸 ろくろ 初心者 本",
-    "Wheel pottery beginner book"
+    "陶芸 粘土 ろくろ 焼成",
+    "Throwing clay (check your studio’s firing range)"
    ]
   ],
   "difficulty": 2,
@@ -4438,6 +4466,10 @@
   ],
   "steps": [
    [
+    "最初は木工教室で講師の指導を受け、機械の固定・防護具・安全な操作を学ぶ。旋盤の購入はその後に検討する。",
+    "Start at a supervised woodworking class and learn securing workpieces, protection and safe operation before considering a lathe."
+   ],
+   [
     "設備を買う前に指導者のいる実演を見学する。",
     "Watch a supervised demonstration before buying equipment."
    ],
@@ -4448,12 +4480,16 @@
   ],
   "gear": [
    [
-    "木工旋盤 木工ろくろ 入門 本",
-    "Introduction to woodturning"
+    "木工旋盤 木工ろくろ 卓上",
+    "Benchtop wood lathe (try a supervised class first)"
    ],
    [
-    "無垢 木製 ボウル 手作り",
-    "Handmade wooden bowl"
+    "木工旋盤 バイト 木工ろくろ",
+    "Woodturning tools (match the lathe and training)"
+   ],
+   [
+    "木工 フェイスシールド 保護面",
+    "Face shield for woodwork"
    ]
   ],
   "difficulty": 3,
@@ -4530,7 +4566,11 @@
   ],
   "gear": [
    [
-    "35mm カラー ネガ フィルム 初心者",
+    "中古 35mm フィルム 一眼レフ カメラ",
+    "Used 35 mm film SLR (check operation and condition)"
+   ],
+   [
+    "35mm カラー ネガ フィルム",
     "35 mm color negative film"
    ],
    [
@@ -4617,7 +4657,11 @@
    ],
    [
     "コイン 観察 ルーペ",
-    "Coin inspection loupe"
+    "Coin-inspection loupe"
+   ],
+   [
+    "コイン トレー 収納 ケース",
+    "Coin display tray"
    ]
   ],
   "difficulty": 1,
@@ -4862,12 +4906,12 @@
   ],
   "gear": [
    [
-    "月面 地図 観察 初心者",
-    "Beginner lunar map"
+    "天体観測 双眼鏡 7x50",
+    "7×50 binoculars for Moon observing"
    ],
    [
-    "双眼鏡 月面 観察 7倍",
-    "7× binoculars for lunar viewing"
+    "屈折式 天体望遠鏡 70mm 架台",
+    "70 mm refractor with mount"
    ]
   ],
   "difficulty": 1,
@@ -4945,11 +4989,11 @@
   "gear": [
    [
     "日時計 工作 キット",
-    "Sundial craft kit"
+    "Sundial construction kit"
    ],
    [
-    "日時計 観察 天文 入門",
-    "Beginner sundial guide"
+    "方位磁石 コンパス 目盛り",
+    "Marked compass for orienting a sundial"
    ]
   ],
   "difficulty": 1,
@@ -4993,12 +5037,12 @@
    "Urban Night Photography"
   ],
   "intro": [
-   "雨の夜、足元にもう一つの街が見える。",
-   "After rain, another city appears at your feet."
+   "街が眠り始めると、カメラだけが見つける色と時間がある。",
+   "When the city starts to sleep, a camera finds colors and traces of time."
   ],
   "story": [
-   "いつもの駅前でも、雨上がりは地面に窓や文字が裏返って映る。明るい看板を集めるより、看板と反射が一枚に収まる場所を探すと、遠出をしなくても街に撮りたい理由ができます。",
-   "After rain, signs and windows appear upside down underfoot. Find a frame that contains both a sign and its reflection before seeking a more dramatic destination."
+   "夜景撮影は、昼間には見えない光と時間を自分で作品にする趣味です。橋の上を車が通り過ぎる数秒を一枚に重ねれば、普段の街にも白と赤の光の川が現れる。雨上がりの反射、街明かりの奥行き、レンズの画角を変える発見があり、同じ場所で何度でも違う作品をつくれます。",
+   "Night photography turns invisible stretches of time and light into art. Accumulate a few seconds of traffic and an ordinary city becomes a river of white and red. Wet reflections, distant lights and a different lens angle offer new compositions, even from the same place."
   ],
   "watch": [
    "店先の明るい線が濡れた路面のどこで切れ、どこまで伸びるかを見ます。",
@@ -5016,22 +5060,34 @@
   ],
   "steps": [
    [
-    "歩道の安全な場所で立ち止まり、反射とその光源が同時に見える構図を選ぶ。",
-    "Stop somewhere safe on the pavement and frame both light source and reflection."
+    "ミラーレス一眼などのカメラとキットレンズを三脚に固定し、通行を妨げない安全な場所で構図を決める。",
+    "Mount a camera with its kit lens on a tripod and frame from a safe place without obstructing pedestrians."
    ],
    [
-    "同じ場面を明るさを一段変えて撮り、看板の白飛びを比べる。",
-    "Take the same scene at two brightness settings and compare lost highlight detail."
+    "マニュアルまたはシャッター優先で同じ構図の1秒と5秒を比べる。明るすぎる場合はISO感度を下げるか絞りを調整する。",
+    "Compare 1 s and 5 s from the same position in manual or shutter priority. If too bright, lower ISO or stop down."
+   ],
+   [
+    "最初は2秒タイマーで十分。街を広く入れるなら広角レンズ、カメラを触らずシャッターを開閉したいなら対応するレリーズを選ぶ。",
+    "Start with the two-second self-timer. A wide-angle lens includes more of the city; a compatible remote releases the shutter without touching the camera."
    ]
   ],
   "gear": [
    [
-    "スマホ グリップ 撮影 夜景",
-    "Phone grip for photography"
+    "ミラーレス一眼 レンズキット",
+    "Mirrorless camera with kit lens"
    ],
    [
-    "写真 夜景 スナップ 入門",
-    "Night photography field guide"
+    "カメラ 三脚 雲台",
+    "Camera tripod with head"
+   ],
+   [
+    "カメラ 広角ズームレンズ",
+    "Wide-angle zoom lens"
+   ],
+   [
+    "カメラ リモートレリーズ",
+    "Remote shutter release"
    ]
   ],
   "difficulty": 1,
@@ -5108,12 +5164,12 @@
   ],
   "gear": [
    [
-    "スポーツ観戦 双眼鏡 小型",
-    "Compact binoculars for spectators"
+    "自転車 ヘルメット MTB",
+    "Cycling helmet"
    ],
    [
-    "自転車 トライアル 写真 図鑑",
-    "Bicycle trials photo guide"
+    "自転車 プロテクター すね MTB",
+    "Shin guards for trials"
    ]
   ],
   "difficulty": 2,
@@ -5134,18 +5190,18 @@
     "thumbWidth": 480
    },
    {
-     "file": "bike-trials-platform.webp",
-     "alt": [
-       "自転車トライアル大会で台に向かって跳ぶ選手",
-       "Rider jumping by the platform at a bicycle trials event"
-     ],
-     "author": "Carlos Delgado",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festibike2006TresCantos-Trial.jpg",
-     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Festibike2006TresCantos-Trial.jpg",
-     "width": 1290,
-     "height": 1720
+    "file": "bike-trials-platform.webp",
+    "alt": [
+     "自転車トライアル大会で台に向かって跳ぶ選手",
+     "Rider jumping by the platform at a bicycle trials event"
+    ],
+    "author": "Carlos Delgado",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festibike2006TresCantos-Trial.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Festibike2006TresCantos-Trial.jpg",
+    "width": 1290,
+    "height": 1720
    }
   ]
  },

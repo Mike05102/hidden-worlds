@@ -41,10 +41,30 @@ for(const [s,d] of Object.entries(photoJourneys)){
 console.log('PASS: bilingual visual journeys and on-demand video, real-image credits, labeled illustrative photo, chapter navigation and all photographs in Article metadata.');
 for(const prefix of ['', 'en/']){
  const html=readFileSync(new URL('../dist/'+prefix+'hobbies/urban-night-photography/index.html',import.meta.url),'utf8');
- assert.ok(html.includes('href="#shutter-lab"')&&html.includes('data-shutter-output')&&html.includes('data-shutter-compare'));
- assert.match(html,/<video data-shutter-video data-source="\/assets\/night-shutter-bridge-v1\.mp4" muted playsinline preload="none"/);
+ assert.ok(html.includes('href="#shutter-lab"')&&html.includes('paired-window')&&html.includes('data-shutter-example'));
+ assert.match(html,/<video data-shutter-video data-source="\/assets\/night-shutter-compare-v2\.mp4" poster="\/assets\/night-shutter-compare-v2\.webp" width="750" height="724" muted playsinline preload="none"/);
  assert.match(html,/<noscript><p class="shutter-method">/);
  assert.ok(html.includes('Traffic_on_bridge_at_night.webm')&&html.includes('CC BY 3.0'));
 }
-assert.ok(statSync(new URL('../dist/assets/night-shutter-bridge-v1.mp4',import.meta.url)).size<550000);
+assert.ok(statSync(new URL('../dist/assets/night-shutter-compare-v2.mp4',import.meta.url)).size<1000000);
 console.log('PASS: bilingual shutter experiment, no video preload, static fallback and attribution.');
+for(const prefix of ['', 'en/']){
+ for(const [slug,id,script] of [
+  ['kaleidoscope-collecting','mirror-lab','mirror-lab-v1.mjs'],
+  ['sundial-observation','sundial-lab','sundial-lab-v1.mjs'],
+  ['tablet-weaving','turning-band','turning-band-v1.mjs'],
+  ['birdwatching','bird-lab','bird-lab-v1.mjs']]){
+  const html=readFileSync(new URL('../dist/'+prefix+'hobbies/'+slug+'/index.html',import.meta.url),'utf8');
+  assert.ok(html.includes('href="#'+id+'"')&&html.includes('id="'+id+'"')&&html.includes('/assets/'+script));
+  assert.ok(html.includes('<noscript>'));
+  if(slug==='birdwatching'){
+   assert.equal((html.match(/<audio controls preload="none"/g)||[]).length,2);
+   assert.ok(html.includes('SND_4458a.ogg')&&html.includes('The Nature Box'));
+  }
+ }
+}
+const {poleShadow}=await import('../assets/sundial-lab-v1.mjs');
+assert.ok(Math.abs(poleShadow(35.68,23.44,720).meters-.217)<.005);
+assert.ok(Math.abs(poleShadow(35.68,-23.44,720).meters-1.67)<.01);
+assert.ok(poleShadow(0,0,720).meters<1e-8&&poleShadow(0,0,360)===null);
+console.log('PASS: four bilingual experiment entry points, licensed bird audio and solar-shadow calculation.');

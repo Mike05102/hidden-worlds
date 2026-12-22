@@ -1,3 +1,4 @@
+import {gearEditorial} from './gear-editorial.mjs';
 import {journeyPhotos} from './photo-journeys.mjs';
 import {newBySlug,newExhibits,nextExhibits} from './expansion.mjs';
 import {newExhibitLayout} from './expansion-layout.mjs';
@@ -147,14 +148,15 @@ function productList(l,s,row){
  const paid=[], ordinary=[];
  row[6].forEach((a,i)=>{
   const link=affiliateConfigured?affiliate.links[s]?.[i]:undefined;
+  const editorial=gearEditorial[s]?.[i];
   let href='https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(a[0])+'/';
   if(link){const u=new URL(link);if(u.protocol!=='https:'||!['hb.afl.rakuten.co.jp','a.r10.to'].includes(u.hostname))throw Error('Expected an official Rakuten affiliate URL for '+s);href=u.href;}
-  (link?paid:ordinary).push('<li><span class="kit-number">'+String(i+1).padStart(2,'0')+'</span><strong>'+E(j(a,l))+'</strong><a href="'+E(href)+'" target="_blank" rel="'+(link?'sponsored ':'')+'noopener noreferrer">'+(link?t(l,'楽天市場','Rakuten Japan'):t(l,'楽天市場で検索','Search Rakuten Japan'))+' <span aria-hidden="true">↗</span></a></li>');
+  (link?paid:ordinary).push('<li'+(editorial?' class="kit-with-advice"':'')+'><span class="kit-number">'+String(i+1).padStart(2,'0')+'</span><strong>'+E(j(editorial||a,l))+'</strong>'+(editorial?'<span class="kit-advice">'+E(editorial[l==='ja'?2:3])+'</span>':'')+'<a href="'+E(href)+'" target="_blank" rel="'+(link?'sponsored ':'')+'noopener noreferrer">'+(link?t(l,'楽天市場','Rakuten Japan'):t(l,'楽天市場で検索','Search Rakuten Japan'))+' <span aria-hidden="true">↗</span></a></li>');
  });
  const n=queryNotes[s];
  const steps='<ol class="steps">'+row[5].map(a=>'<li>'+E(j(a,l))+'</li>').join('')+'</ol>';
  const start=n?'<div class="how-to"><h3>'+E(j(n.title,l))+'</h3><p>'+E(j(n.lead,l))+'</p>'+steps+'<p>'+E(j(n.extra,l))+'</p></div>':'<details class="quick-start"><summary>'+t(l,'はじめて試すときのポイント','Quick start tips')+'</summary>'+steps+'</details>';
- return '<section id="gear" class="gear"><span class="eyebrow">03 / TOOLKIT</span><h2>'+t(l,'最初の道具を選ぶ','Choose your first tools')+'</h2><p>'+t(l,'この展示の最初の作品に使う道具を選びました。価格・送料・セット内容は楽天市場の販売ページで確認してください。','Tools and materials for the first project. Check current prices, shipping and kit contents on Rakuten Japan. Overseas shipping is not verified.')+'</p>'+start+(row[7]?'<p class="safety">'+E(j(row[7],l))+'</p>':'')+(pilot[s]?'<div class="compare">'+pilot[s].map(x=>'<div><h3>'+E(j(x,l))+'</h3><p>'+E(j(x.slice(2),l))+'</p></div>').join('')+'</div>':'')+(paid.length?(l==='en'?'<p class="paid-links-note">Paid links</p>':'')+'<ul class="kit-list">'+paid.join('')+'</ul>':'')+(ordinary.length?(paid.length?'<p class="standard-notice">'+t(l,'通常の楽天市場検索','Regular Rakuten Japan search')+'</p>':'')+'<ul class="kit-list">'+ordinary.join('')+'</ul>':'')+'</section>';
+ return '<section id="gear" class="gear"><span class="eyebrow">03 / TOOLKIT</span><h2>'+t(l,'最初の道具を選ぶ','Choose your first tools')+'</h2><p>'+t(l,'趣味を始めるための基本装備と、上達したときに役立つ道具を選びました。価格・送料・対応機種・セット内容は販売ページで確認してください。','Core equipment and tools for developing this hobby. Check prices, shipping, compatibility and kit contents on Rakuten Japan. Overseas shipping is not verified.')+'</p>'+start+(row[7]?'<p class="safety">'+E(j(row[7],l))+'</p>':'')+(pilot[s]?'<div class="compare">'+pilot[s].map(x=>'<div><h3>'+E(j(x,l))+'</h3><p>'+E(j(x.slice(2),l))+'</p></div>').join('')+'</div>':'')+(paid.length?(l==='en'?'<p class="paid-links-note">Paid links</p>':'')+'<ul class="kit-list">'+paid.join('')+'</ul>':'')+(ordinary.length?(paid.length?'<p class="standard-notice">'+t(l,'通常の楽天市場検索','Regular Rakuten Japan search')+'</p>':'')+'<ul class="kit-list">'+ordinary.join('')+'</ul>':'')+'</section>';
 }
 function story(l,s,r){
  const note=notes[s], galleryText=galleries[s], jp=l==='ja';
@@ -233,6 +235,18 @@ for(const l of langs){
  for(const k of Object.keys(guideData))pages.set(guideUrl(l,k),collectionGuide(l,k));
 }
 fs.rmSync(dist,{force:true,recursive:true});fs.mkdirSync(dist,{recursive:true});fs.cpSync(path.join(root,'assets'),path.join(dist,'assets'),{recursive:true});
+// Batch-delivered binary media is reconstructed byte-for-byte at build time.
+// It is not served as base64 or fetched at runtime.
+const packedMedia=JSON.parse(fs.readFileSync(path.join(root,'src/media-release-20261222.json'),'utf8'));
+for(const [name,record] of Object.entries(packedMedia)){
+ if(!/^[a-z0-9-]+\.(mp3|mp4|webp)$/.test(name))throw Error('Invalid media path: '+name);
+ const bytes=Buffer.from(record.base64,'base64');
+ if(createHash('sha256').update(bytes).digest('hex')!==record.sha256)throw Error('Invalid media digest: '+name);
+ const target=path.join(dist,'assets',name);
+ if(fs.existsSync(target)&&!fs.readFileSync(target).equals(bytes))throw Error('Conflicting media: '+name);
+ fs.writeFileSync(target,bytes);
+}
+
 if(!preview){
  // Keep Google's owner verification file public after verification.
  const f='google220f539104775fea.html';
