@@ -1,0 +1,14 @@
+.sf-work{display:grid;grid-template-columns:minmax(0,1fr);gap:1.2rem;align-items:start;border-bottom:1px solid var(--line)}
+.sf-work h2{font-size:clamp(1.7rem,3vw,3rem);margin:.55em 0}
+.sf-work .sf-bench{min-width:0;position:relative}
+.sf-bench canvas,.sf-bench video{width:100%;height:auto;display:block;background:#26312c;border-radius:5px}
+.sf-bench canvas.sf-draw{touch-action:none;cursor:crosshair}
+.sf-work .sf-knobs{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+.sf-knobs label{flex:1 1 140px;display:flex;flex-direction:column;font-size:.92rem;min-width:0}
+.sf-knobs input{accent-color:#285340;min-width:0;width:100%;height:44px;margin:0}
+.sf-work .sf-knobs button{border:1px solid #536f61;border-radius:3px;min-height:44px;padding:6px 14px;color:var(--forest);background:var(--white);font-size:.94rem}
+.sf-knobs button[aria-pressed=true]{color:var(--white);background:var(--forest)}
+.sf-bench output{display:block;margin:.5rem 0;font-weight:bold;font-variant-numeric:tabular-nums}
+.sf-bench small{display:block;color:var(--muted);font-size:.78rem}
+.sf-mark{position:absolute;width:10%;aspect-ratio:1;border:2px dashed white;box-shadow:0 0 0 1px #242724;left:55%;top:0;transform:translateY(530%);border-radius:50%;pointer-events:none}
+@media(min-width:820px){.sf-work{grid-template-columns:2fr 3fr;column-gap:5%;grid-template-rows:auto 1fr}.sf-bench{grid-column:2;grid-row:1/3}}

@@ -1,0 +1,146 @@
+{
+  "kokedama": {
+    "width": 1200,
+    "height": 1800,
+    "alt": [
+      "橙色の実をつけた木と丸い苔玉",
+      "An orange-fruited tree on a round moss ball"
+    ],
+    "note": [
+      "実を隠して眺めると、丸い苔と幹の細さが際立ちます。",
+      "Cover the fruit for a moment. Notice how fine the trunk looks above that round cushion."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kokedama_Citrus.JPG",
+    "author": "La Florida studio",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "leaf-printing": {
+    "width": 1194,
+    "height": 1800,
+    "alt": [
+      "ブラッドベリーが自然印刷で写したシダ",
+      "Nature print of a fern by Henry Bradbury"
+    ],
+    "note": [
+      "細かな葉の先まで線が続く場所を探しましょう。これは植物そのものから原版を取った歴史的な印刷例です。",
+      "Trace a line to the tip of a leaflet. In this historic print the plant itself made the impression for the plate."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cryptogramma_crispa_Moore8.png",
+    "author": "by Thomas Moore ; edited by John Lindley ; nature-printed by Henry Bradbury.",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "pressed-flower": {
+    "width": 1737,
+    "height": 1224,
+    "alt": [
+      "白い背景に並べた押し花と葉",
+      "Pressed blossoms and leaves on white"
+    ],
+    "note": [
+      "透ける小さな葉と、色の深い花。重ねる前に白い紙で濃淡を見比べます。",
+      "Look for translucent leaves beside dark blooms. Try white paper under your own collection before layering it."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Changsui.jpg",
+    "author": "鄧盈玉 (DENG Yingyu)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "botanical-drawing": {
+    "width": 1078,
+    "height": 1800,
+    "alt": [
+      "果実と花を別々に描いた植物図版",
+      "A botanical plate showing fruit and flower separately"
+    ],
+    "note": [
+      "果実の稜線と花びらの重なり。ひと枝を丸ごと描かず、部分ごとに余白を取る方法です。",
+      "Follow the ribs of the fruit and the overlap of the petals. Leave each detail its own space on the page."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:VDS_pg517_Fleur_%26_Fruit_du_Bamia_des_deux_esprices.jpg",
+    "author": "",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "miniature-landscape": {
+    "width": 1800,
+    "height": 1038,
+    "alt": [
+      "層状の岩の上から枝が伸びる盆景",
+      "A penjing with branches reaching over layers of stone"
+    ],
+    "note": [
+      "右へ張り出す枝の下の空間を、崖の高さとして見てみましょう。",
+      "Read the empty space below the branch on the right as the height of a cliff."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autumn_Winds,_Rock_Penjing_-_National_Bonsai_%26_Penjing_Museum_-_Washington,_D.C._-_Sarah_Stierch.jpg",
+    "author": "Sarah Stierch",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "cyanotype": {
+    "width": 1287,
+    "height": 1800,
+    "alt": [
+      "深い青の中央に白く浮かぶ羽根の青写真",
+      "A pale feather in a field of Prussian blue"
+    ],
+    "note": [
+      "羽根の軸から端へ。白が細い青にほどける所まで拡大してみましょう。",
+      "Zoom in from the shaft to the edge where fine blue lines start to interrupt the white."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_cyanotype.png",
+    "author": "Fluffigkatt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bookbinding": {
+    "width": 1604,
+    "height": 1800,
+    "alt": [
+      "手製本の背で紙が開く様子",
+      "Pages fanning out from the spine of a handmade book"
+    ],
+    "note": [
+      "背に近い所と小口の開き方を比較。折った紙を重ねたら、綴じる前に同じ角度から見てみましょう。",
+      "Compare the gaps at the spine and at the page edge. Check your folded stack from the same angle before sewing."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230606_hjemmegjort_bokinnbinding.jpg",
+    "author": "Kolbkorr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "visible-mending": {
+    "width": 1800,
+    "height": 1800,
+    "alt": [
+      "布の穴に向けて用意したダーニングマッシュルームと糸",
+      "Darning mushroom and thread beside a worn patch"
+    ],
+    "note": [
+      "布の裏に丸い台を当てると、穴のまわりに残る糸が見分けやすくなります。",
+      "A rounded support beneath the cloth helps you pick out intact threads around the hole."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darning_mushroom_to_mend_a_hole.JPG",
+    "author": "Wuerzele",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "nalbinding": {
+    "width": 1378,
+    "height": 1800,
+    "alt": [
+      "膝の上で毛糸を扱う針編みの実演",
+      "A nålebinding demonstration with yarn held above the lap"
+    ],
+    "note": [
+      "膝の上に余る糸と、手元に集まる編み地。まずは片腕で引き抜ける長さで試してみてください。",
+      "Notice the loose yarn below the hands. Start with a length you can pull through in one sweep of your arm."
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ambacht_Naaldbinden.jpg",
+    "author": "HenkvD",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+}

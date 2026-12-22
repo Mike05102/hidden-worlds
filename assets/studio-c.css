@@ -1,0 +1,32 @@
+.field-practice {
+  display:grid; gap:1.25rem 6%; grid-template-columns: 36% 58%;
+  align-items:start; border-top:1px solid var(--line);
+  padding-block:clamp(2rem,6vw,6rem);
+}
+.field-practice header {align-self:end}
+.field-practice h2 {margin:.45em 0; font-size:clamp(1.7rem,3.5vw,3.5rem);text-wrap:balance}
+.field-practice p {line-height:1.95}
+.field-stage {grid-area:1 / 2 / 3 / 3;min-width:0}
+.field-stage canvas {
+  display:block; width:100%; height:auto; max-width:66vh;
+  background:#e1dece; margin:auto; cursor:crosshair;
+}
+.field-stage canvas[data-draw] {touch-action:none}
+.field-stage output {
+  display:block; background:var(--forest); color:var(--white); padding:.7rem 1rem;
+  font-size:.93rem; font-variant-numeric:tabular-nums; min-height:3rem
+}
+.field-tools {display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .75rem; margin:1rem 0}
+.field-tools button {
+  border:1px solid var(--forest); border-radius:2rem; padding:.5rem 1rem; min-height:46px;
+  color:var(--forest); background:transparent
+}
+.field-tools button[aria-pressed=true] {background:var(--forest);color:white}
+.field-tools label {flex:1 1 14rem; font-size:.94rem; font-weight:600; min-width:0}
+.field-tools span {float:right;font-variant-numeric:tabular-nums}
+.field-tools input {display:block; width:100%; margin:0; height:44px; accent-color:#35593d}
+.field-stage small {display:block; color:var(--muted); overflow-wrap:anywhere}
+@media(max-width:820px) {
+ .field-practice {display:flex; flex-direction:column}
+ .field-stage {width:100%}
+}

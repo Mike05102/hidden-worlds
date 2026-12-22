@@ -1,0 +1,13 @@
+section.sa-work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:1.5rem 5%;align-items:start;grid-template-rows:auto 1fr;max-width:1240px;margin:auto;padding-block:clamp(24px,5vw,65px);border-top:1px solid var(--line)}
+.sa-work h2{font-size:clamp(24px,3vw,40px);line-height:1.35;margin:.6em 0}
+.sa-work .sa-story{color:var(--muted);border-top:1px solid var(--line);padding-top:1rem;line-height:1.95}
+.sa-desk{grid-area:1/2/3/3;min-width:0}
+.sa-work canvas{width:100%;height:auto;display:block;background:#efe7d7;border-radius:5px}
+.sa-work canvas.sa-touch{touch-action:none;cursor:crosshair}
+.sa-tools{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:14px 0 6px}
+.sa-tools button{color:var(--forest);background:var(--white);border:1px solid #9eaa98;min-height:44px;border-radius:30px;font-size:14px;padding:6px 15px}
+.sa-tools button:is([aria-pressed=true],:active){background:var(--forest);color:var(--white)}
+.sa-tools label{display:flex;align-items:center;gap:14px;min-height:44px;font-size:14px;flex:1 0 100%}
+.sa-tools input{flex:1;min-width:0;width:0;height:40px;accent-color:var(--forest)}
+.sa-work output{color:var(--muted);font-size:14px}
+@media(max-width:760px){section.sa-work{display:block;padding-inline:20px}.sa-desk,.sa-story{margin-top:18px}}

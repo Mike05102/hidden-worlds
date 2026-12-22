@@ -1,0 +1,19 @@
+.fiber { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); align-items:center; column-gap:6%; row-gap:1.2rem; }
+.fiber-copy { align-self:end }
+.fiber-copy h2 { font-size:clamp(1.65rem,3.3vw,2.8rem); margin:1rem 0; text-wrap:balance }
+.fiber-story { align-self:start; padding-top:1em; border-top:1px solid var(--line); color:var(--muted) }
+.fiber-board { grid-column:2; grid-row:1/3; padding:.6rem; background:var(--white); border:1px solid var(--line); box-shadow:0 14px 32px #3120080d }
+.fiber canvas { width:100%; height:auto; display:block }
+.fiber canvas[tabindex] { touch-action:none; cursor:crosshair }
+.fiber-tools { display:flex; align-items:center; gap:.5rem; flex-wrap:wrap; margin:.75rem 0 .35rem }
+.fiber-tools label { flex:1 1 45%; font-size:.85rem; font-weight:600; min-width:8.5rem }
+.fiber-tools input { display:block; width:100%; min-height:44px; accent-color:#235854; margin:0 }
+.fiber-tools button { background:#17403e; color:white; border:1px solid transparent; font-size:.86rem; min-height:44px; padding:.45em .96em; border-radius:2px }
+.fiber-tools button[data-act=reset] { background:transparent; color:var(--ink); border-color:var(--line); margin-left:auto }
+.fiber-tools button[aria-pressed=true] { outline:2px solid #a26b25; outline-offset:1px }
+.fiber-tools button:disabled { opacity:.5; cursor:default }
+.fiber output { display:block; font: 500 .9rem/1.6 var(--sans); color:var(--muted); padding:.2rem .15rem }
+@media (max-width:800px) {
+ .fiber { grid-template-columns:minmax(0,1fr); row-gap:1rem }
+ .fiber-board { grid-column:auto; grid-row:auto }
+}
