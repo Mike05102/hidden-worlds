@@ -6,7 +6,14 @@ CASES=[
  ('lunar-observing','moon-binoculars-telescope','telescope','focal','1200','48'),
  ('model-railways','model-scale-gauge','rail','cars','5','66.7'),
  ('analog-film-photography','used-film-camera-choosing','film','shots','25','140'),
- ('urban-night-photography','night-shutter-light-trails','exposure','newISO','100','0.49')
+ ('urban-night-photography','night-shutter-light-trails','exposure','newISO','100','0.49'),
+ ('cross-stitch','cross-stitch-fabric-count-first-kit','cross','w','70','12.7'),
+ ('quilting','quilting-beginner-materials-tools','quilt','cols','6','60'),
+ ('paper-model-making','papercraft-paper-glue-tools','paperScale','target','50','24'),
+ ('model-sailing-ships','first-sailing-ship-model-kit','ship','scale','50','110'),
+ ('mosaic-art','first-mosaic-kit-pieces','mosaic','w','18','195'),
+ ('flipbook-animation','flipbook-first-kit','flipbook','seconds','4','48'),
+ ('zine-making','zine-starter-paper-staples','zine','pages','17','40')
 ]
 async def run(b,l,case,sem):
  async with sem:

@@ -43,12 +43,12 @@ const labs = {
    [['筆幅','Brush size',5,40,18,'%'],['一筆戻す','Undo stroke'],['6枚合成を見る','View six-frame stack']]
  ],
  'kusamono': [
-   'pot',[1],'正面を決める、小さな回転台','Choose a front on a turntable',
-   '手前を棚の正面に見立てて鉢を回そう。白い葉を手前に置いたときと奥に置いたときを、二つの角度で並べて比べられます。',
-   'Treat the bottom edge as the front of a shelf. Rotate the pot and compare two positions side by side, with pale foliage near you or further back.',
+   'pot',[0,1],'同じ鉢を、真上と横から見る。','The same pot, from above and the side.',
+   '同じシダとイチゴの鉢を二方向から撮影した写真。気になる葉をタップして拡大し、上から見た広がりと横から見た高さを比べよう。',
+   'These photographs show the same fern and strawberry planting from two actual viewpoints. Tap a leaf to magnify it and compare spread from above with height from the side.',
    '浅鉢を仕事机に飾る数分間、葉の重なりを見ます。先週は隠れていた新芽に気づいたら、家族にも同じ席から見てもらいましょう。寄せ植えには光と水の好みが近い草を選びます。',
    'Bring a shallow pot to your desk for a few minutes. A shoot hidden last week appears through the fronds. Invite someone to sit in your chair to see it too. Pair plants with similar light and water needs.',
-   [['回す','Turn',-180,180,35,'°'],['今の向きを左に残す','Pin this view on the left']]
+   [['拡大率','Magnification',2,6,3,'×'],['横・上を交互に拡大','Switch magnified view']]
  ],
  'landscape-nature-journaling': [
    'sketch',[1],'三本の線で散歩を残す','Keep a walk in three lines',
@@ -107,7 +107,7 @@ export function studio(slug,l) {
  const [key,indexes,j,e,ij,ie,sj,se,inputs]=labs[slug]
  const photos=journeyPhotos(newBySlug[slug])
  const sources=indexes.map(i=>photos[i])
- const height=({pot:620,palette:900,rosette:1000,wall:750})[key]||Math.round(1000*sources[0].height/sources[0].width)
+ const height=({pot:1000,palette:900,rosette:1000,wall:750})[key]||Math.round(1000*sources[0].height/sources[0].width)
  const controls=inputs.map(([j,e,min,max,value,unit])=>min===undefined
    ? `<button type="button">${t(j,e)}</button>`
    : `<label>${t(j,e)} <span>${value}${unit}</span><input type="range" min="${min}" max="${max}" value="${value}" data-unit="${unit}"></label>`).join('')

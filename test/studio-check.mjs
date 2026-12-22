@@ -30,7 +30,7 @@ for(const [,number,slug,decision] of rows){
     assert.ok(readFileSync('dist/assets/'+name+'.'+digest+'.'+ext).equals(data));
    }
    const panel=page.split('id="hands-on"')[1].split('</section>')[0];
-   assert.match(panel,/<(canvas|video)\b|data-obscura/);
+   if(slug==='terracotta-figurines'){assert.match(panel,/class="sf-model"/);assert.match(panel,/1926\.522/);assert.ok(readFileSync('dist/assets/terracotta-cma-1926-522.glb').subarray(0,4).toString()==='glTF');assert.ok(readFileSync('dist/assets/terracotta-3d.mjs','utf8').includes('loadAsync'));}else assert.match(panel,/<(canvas|video)\b|data-obscura/);
    assert.doesNotMatch(panel,/\bundefined\b|\[object Object\]/);
    titles.push(panel.match(/<h2[^>]*>([^<]+)<\/h2>/)[1]);
   }

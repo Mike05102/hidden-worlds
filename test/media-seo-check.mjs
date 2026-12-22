@@ -58,9 +58,11 @@ for(const [key,d] of Object.entries(guideCalculators))for(const prefix of ['', '
  assert.ok(html.includes('data-guide-calc="'+d.kind+'"')&&html.includes('data-calc-out'));
  assert.match(html,/<script type="module" defer src="\/assets\/guide-calculators\.[a-f0-9]+\.mjs"/);
 }
-console.log('PASS: five useful bilingual guide calculators and reference-value math.');
+console.log('PASS: twelve useful bilingual guide calculators and reference-value math.');
 import {expansionGuideTopics} from '../src/field-columns.mjs';
-assert.equal(Object.keys(expansionGuideTopics).length,24);
+assert.equal(Object.keys(expansionGuideTopics).length,65);
+assert.equal(Object.keys(columnTopics).length,Object.keys(catalog).length);
+assert.ok(Object.values(columnTopics).every(c=>Object.keys(c.articles).length===3));
 const guidePhotos=Object.values(expansionGuideTopics).flat().map(g=>g.photo);
 assert.equal(new Set(guidePhotos).size,guidePhotos.length,'Each new article gets a distinct image');
 for(const [s,guides] of Object.entries(expansionGuideTopics)){
@@ -71,9 +73,25 @@ for(const [s,guides] of Object.entries(expansionGuideTopics)){
    const html=read(lang+'guides/'+s+'/'+g.slug+'/index.html');
    assert.ok(g.photoCredit.author&&g.photoCredit.sourceUrl&&g.photoCredit.license);
    assert.ok(html.includes(g.photoCredit.sourceUrl)&&html.includes('/assets/'+g.photo+'.webp'));
+   assert.match(html,new RegExp('og:image" content="[^"]+/assets/'+g.photo+'\\.webp"'));
    if(html.includes('data-guide-gear="'+s+'"'))n++;
   }
   assert.equal(n,1,s+' gear guide');
  }
 }
-console.log('PASS: 24 distinct photo-backed guide clusters and purchase decision shortlists in both languages.');
+console.log('PASS: 65 distinct photo-backed guide clusters and purchase decision shortlists in both languages.');
+
+assert.deepEqual(calculations.quilt(10,5,7,.7),[50,70,11.4]);
+assert.ok(Math.abs(calculations.cross(60,85,14,5)[2]-20.885714285714286)<1e-8);
+assert.ok(Math.abs(calculations.paperScale(100,75,12,19)[1]-16)<1e-8);
+assert.deepEqual(calculations.ship(55,100,10,75),[55,65,10]);
+assert.deepEqual(calculations.mosaic(15,15,12,10),[169,186]);
+assert.deepEqual(calculations.flipbook(3,12,4),[36,40]);
+assert.deepEqual(calculations.zine(14,8),[4,32,2]);
+assert.equal(Object.keys(guideCalculators).length,12);
+console.log('PASS: new seven craft and shopping calculators, arithmetic references.');
+
+const sweepAudit=JSON.parse(fs.readFileSync('docs/quality-audit-132.json','utf8'));
+assert.deepEqual(sweepAudit.map(x=>x.slug).sort(),Object.keys(catalog).sort());
+assert.ok(sweepAudit.every(x=>x.observed&&x.preferredUpgrade&&typeof x.implementedInPatch==='boolean'));
+console.log('PASS: audit coverage of 132 distinct exhibits, actual implementations separately counted.');

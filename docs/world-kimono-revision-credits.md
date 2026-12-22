@@ -1,0 +1,10 @@
+# HIDDEN WORLDS — WORLD MIX: natural smiling kimono revision
+23.333333 seconds / 560 frames at 24 fps / H264 1280×720 / AAC copied from the current WORLD MIX / faststart. All imagery is authentic moving footage. No AI, face editing or fabricated movement.
+## Source revisions (free commercial reuse)
+- Ivan S — woman performing a tea ceremony and bowing, wearing a warm rust-colored kimono. https://www.pexels.com/video/a-woman-bowing-at-a-tea-ceremony-8508072/ ; source https://videos.pexels.com/video-files/8508072/8508072-hd_1080_1920_25fps.mp4 ; 2.75–4.4167 seconds in the 24fps conversion at 00:01.667–00:03.333 (right panel), 9.5–11.1667 seconds at 00:21.667–00:23.333 (center panel). Poster frame separate at 12 sec. The model smiles with natural makeup, and is not identified as the calligrapher, Japanese national or any professional title.
+- Yaroslav Shuraev – actual calligraphy brushwork, https://www.pexels.com/video/person-writing-japanese-characters-on-white-textile-7957921/ ; source https://videos.pexels.com/video-files/7957921/7957921-hd_1920_1080_24fps.mp4 ; 2–3.6667s in the first revised section (left panel); poster frame at 19 sec. Brushwork sourced from a different black-clad artist, not the model. Existing previously selected different brushwork sequences preserved.
+- License: https://www.pexels.com/license/
+## Preserved materials
+- All other current film action, including brush strokes (00:08.333–00:09.167), black-clad artist showing actual brushwork (00:15.000–00:16.667), actual calligraphy artwork, the other hobbies, title, and the exact original AAC data.
+- Yaroslav Shuraev, https://www.pexels.com/video/person-writing-japanese-characters-on-white-textile-7957921/ ; https://www.pexels.com/video/man-painting-japanese-characters-on-white-textile-7957647/
+- Existing credit list and rock music attribution retained, except Yaroslav's replaced model footage 7956617 and poster 7957831, which are no longer used in this film. The cottonbro alternative was not selected.

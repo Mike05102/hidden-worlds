@@ -4,6 +4,7 @@ const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
 const t=(ja,en)=>document.documentElement.lang.startsWith('ja')?ja:en;
 function mount(section){
  const slug=section.dataset.sf;
+ if(slug==='terracotta-figurines'){section.querySelector('.sf-bench').hidden=false;import('./terracotta-3d.mjs').then(m=>m.mountMuseum(section)).catch(()=>{section.querySelector('output').textContent=t('写真または美術館公式サイトでご覧ください。','View the photograph or visit the museum website.')});return;}
  const bench=section.querySelector('.sf-bench'), controls=bench.querySelector('.sf-knobs');
  const out=bench.querySelector('output');
  const tell=s=>{if(out.textContent!==s)out.textContent=s};
@@ -181,20 +182,49 @@ function mount(section){
   });break;
  }
  case 'model-sailing-ships':photo('large',im=>{
-  let x=28,extra=10;
-  function draw(){
-   const zoom=.64;
-   ctx.drawImage(im,0,0,im.width*zoom,im.width*zoom*2/3,0,0,720,480);
-   const end=[x/zoom,(250+(x-28)*.41)/zoom],start=[290/zoom,35/zoom];
-   const span=hypot(end[0]-start[0],end[1]-start[1]),sag=span*Math.sqrt(3*extra/800);
-   ctx.beginPath();ctx.moveTo(...start);
-   ctx.quadraticCurveTo((start[0]+end[0])/2,(start[1]+end[1])/2+2*sag,...end);
-   ctx.strokeStyle='#75371f';ctx.lineWidth=4;ctx.stroke();
-   for(const [px,py] of [start,end]){oval(px,py,8,8,'#312217');oval(px,py,5,5,'#eeaf5d')}
-   tell(t('たるみの深さ ','Sag depth ')+round(sag/span*100)+t('％（両端の距離に対して）','% of span'));
+  // Real source coordinates, not fabricated ropes or a synthetic rigging model.
+  c.height=905;
+  const W=720,topH=W*im.height/im.width,bottomTop=Math.round(topH)+8,detailH=c.height-bottomTop;
+  const tasks=[
+   {name:t('船首から突き出た棒','Bowsprit'),clue:t('左端に向けて斜めに伸びる細長い棒の先端を探そう。','Find the tip of the long spar projecting at the left.'),x:63,y:559,rx:108,ry:74,explain:t('船首の外へ伸びるバウスプリット。先端からマストに向かう細い線を拡大して見よう。','This spar extends forward from the bow. Inspect the fine lines running from its tip towards the mast.')},
+   {name:t('畳まれた帆','Furled sail'),clue:t('一番左のマストの上半分から、まだ開かれていない白い布を探そう。','Find a white fabric bundle high on the leftmost mast.'),x:606,y:254,rx:90,ry:100,explain:t('マストの近くに白い布が折り畳まれている。風を受けて広がる前の形を観察しよう。','White cloth is folded near the mast. Observe the form before the sail is spread to the wind.')},
+   {name:t('甲板上の小舟','Deck boat'),clue:t('中央の甲板に、青みがかった小さな船体が二つ見える。一つを探そう。','Two small bluish boat hulls sit on the central deck. Find either one.'),x:695,y:698,rx:90,ry:60,alternates:[[972,700]],explain:t('航海用の船の上にも小舟が載る。細かな甲板の装備を拡大して模型の精密さを味わえる。','The large ship carries smaller boats. Zoom into deck fittings to appreciate the model’s fine construction.')}
+  ];
+  let quest=0,cx=800,cy=520,zoom=2.5,found=new Set();
+  function clampView(){
+   const cropW=im.width/zoom,cropH=cropW*detailH/W;
+   cx=clamp(cx,0,im.width);cy=clamp(cy,0,im.height);
+   return [cropW,cropH,clamp(cx,cropW/2,im.width-cropW/2),clamp(cy,cropH/2,im.height-cropH/2)];
   }
-  knob(t('糸の余り（目安 %）','Approx. slack (%)'),0,12,extra,v=>{extra=v;draw()});
-  options([t('先端','Tip'),t('内側','Inboard')],i=>{x=i?100:28;draw()});draw();
+  function draw(){
+   const [cw,ch,px,py]=clampView();
+   ctx.fillStyle='#f4efe4';ctx.fillRect(0,0,W,c.height);
+   ctx.drawImage(im,0,0,W,topH);
+   // Only the actual source crop is marked; no virtual rigging is overlaid.
+   ctx.strokeStyle='#234f42';ctx.lineWidth=3;ctx.strokeRect((px-cw/2)*W/im.width,(py-ch/2)*topH/im.height,cw*W/im.width,ch*topH/im.height);
+   oval(cx*W/im.width,cy*topH/im.height,6,6,'#b06f27');
+   ctx.fillStyle='#283f37';ctx.fillRect(0,topH,W,8);
+   ctx.drawImage(im,px-cw/2,py-ch/2,cw,ch,0,bottomTop,W,detailH);
+   c.dataset.crop=[cx,cy,zoom].map(x=>x.toFixed(2)).join(',');
+  }
+  function report(msg=''){tell((quest+1)+'/3 · '+tasks[quest].name+' — '+(msg||tasks[quest].clue)+' · '+found.size+'/3')}
+  pad((x,y)=>{
+   if(y>topH)return;
+   cx=x/W*im.width;cy=y/topH*im.height;draw();
+  });
+  c.tabIndex=0;
+  c.onkeydown=e=>{if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();if(e.key==='ArrowLeft')cx-=42;if(e.key==='ArrowRight')cx+=42;if(e.key==='ArrowUp')cy-=42;if(e.key==='ArrowDown')cy+=42;draw()};
+  c.setAttribute('aria-label',t('上の写真で拡大位置をドラッグ。下に同じ写真の拡大像。矢印キーでも移動可。','Drag on the upper photograph to change the enlarged crop below, or use arrow keys.'));
+  const label=document.createElement('label'),slider=document.createElement('input');label.textContent=t('拡大率','Magnification');Object.assign(slider,{type:'range',min:2,max:6,step:.5,value:zoom});slider.oninput=()=>{zoom=+slider.value;draw()};label.append(slider);controls.append(label);
+  button(t('ここを確認','Check this detail'),()=>{
+   const q=tasks[quest],locations=[[q.x,q.y],...(q.alternates||[])];
+   if(locations.some(([x,y])=>Math.abs(cx-x)<=q.rx&&Math.abs(cy-y)<=q.ry)){found.add(quest);report(t('発見！ ','Found! ')+q.explain)}
+   else report(t('もう少し探そう。 ','Look again. ')+q.clue)
+  });
+  button(t('答えの場所を拡大','Reveal the location'),()=>{const q=tasks[quest];zoom=4.5;slider.value=zoom;cx=q.x;cy=q.y;draw();report(q.explain)});
+  button(t('次の謎','Next clue'),()=>{quest=(quest+1)%tasks.length;report()});
+  button(reset,()=>{quest=0;cx=800;cy=520;zoom=2.5;slider.value=zoom;found.clear();draw();report()});
+  draw();report();
  });return;
  case 'stained-glass':photo('close',im=>{
   let angle=50,blur=2;
@@ -225,23 +255,6 @@ function mount(section){
   }
   knob(t('太陽の高さ','Solar elevation'),27,75,angle,v=>{angle=v;draw()});
   knob(t('光の広がり','Diffusion'),0,16,blur,v=>{blur=v;draw()});draw();
- });return;
- case 'terracotta-figurines':photo('large',im=>{
-  let angle=45,strength=3;
-  const buf=scratch(720,480), w=im.width;
-  buf.drawImage(im,.28*w,.28*w,.42*w,.28*w,0,0,720,480);
-  const raw=buf.getImageData(0,0,720,480).data,pixels=buf.createImageData(720,480);
-  function draw(){
-   const dx=cos(angle*tau/360)*strength,dy=sin(angle*tau/360)*strength;
-   for(let i=0;i<raw.length;i+=4){
-    const light=i<2884||i>=raw.length-2884?0:(raw[i-4]-raw[i+4])*dx+(raw[i-2880]-raw[i+2880])*dy;
-    for(let k=0;k<3;k++)pixels.data[i+k]=raw[i+k]+light;
-    pixels.data[i+3]=255;
-   }
-   ctx.putImageData(pixels,0,0);tell(angle+'° · '+t('強さ ','Strength ')+strength);
-  }
-  knob(t('照らす向き','Light direction'),0,360,angle,v=>{angle=v;draw()});
-  knob(t('強さ','Strength'),0,8,strength,v=>{strength=v;draw()});draw();
  });return;
  case 'watch-collecting':photo('large',im=>{
   const f=im.width/720;

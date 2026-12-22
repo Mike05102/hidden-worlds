@@ -95,12 +95,14 @@ for(const [p,s] of maps){
     for(const photo of ['fluor-macro-fluorite.webp','fluor-macro-fluorite-base.webp','fluor-macro-willemite.webp','fluor-macro-calcite.webp'])assert.ok(s.includes('/assets/'+photo));
    }
    if(slug==='bismuth-crystals'){
-    assert.equal(count(s,/data-crystal-pick="/g),6);
+    assert.equal(count(s,/data-crystal-pick="/g),3);
     assert.ok(s.includes('id="atomic"')&&s.includes('id="lattice"')&&s.includes('CC BY 3.0')&&s.includes('CC BY-SA 3.0'));
-    assert.equal(count(s,/data-crystal-set/g),2);
+    assert.equal(count(s,/data-crystal-set/g),1);
     assert.ok(s.includes('data-crystal-angle="0"><a class="variant-photo" href="/assets/bi-rainbow-facets.webp"'));
     for(const n of ['facets','specimen','rim'])assert.ok(s.includes('/assets/bi-rainbow-'+n+'.webp'));
-    for(const name of ['bi-atlas-atomic-oblique','bi-atlas-atomic-layers','bi-atlas-atomic-close'])assert.ok(s.includes('/assets/'+name+'.webp'));
+    assert.doesNotMatch(s,/bi-atlas-atomic-(?:oblique|layers|close)\.webp/);
+    assert.ok(s.includes('data-bi-three')&&s.includes('data-three-canvas')&&s.includes('data-three-mode="crystal"')&&s.includes('data-three-mode="atoms"'));
+    assert.ok(s.includes('0.307 nm')&&s.includes('0.353 nm')&&s.includes('data-three-reset'));
    }
    if(slug==='letterpress'){assert.equal(count(s,/data-lp-pick="/g),3);assert.ok(s.includes('/assets/lp-type.webp')&&s.includes('/assets/lp-paper.webp'));}
    if(slug==='kintsugi'){assert.ok(s.includes('data-path=')&&s.includes('/assets/kintsugi-large.webp'));}

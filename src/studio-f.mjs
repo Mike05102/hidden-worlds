@@ -21,9 +21,9 @@ const instruments = {
   ['友だちが線路ぎわにカメラを置いた。貨物列車を狙った位置で止めて一枚。最初のセットは低速の調整がしやすいものを、店頭で試してみよう。','A friend has set a camera by the track. Give them a still portrait of the freight train. Try a starter set in the shop and feel how finely its controller handles low speeds.']
  ],
  'model-sailing-ships': [
-  ['糸一本に、船の重みを。','The weight of a single stay'],
-  ['取り付け位置を選び、糸の余りを減らそう。拡大した船首で、マストから伸びる糸のたるみを放物線で近似します。','Choose an anchor and take up slack. The enlarged bow shows a parabolic approximation of the sag in a line from the mast.'],
-  ['棚の船を横からのぞくと、昨日結んだ一本が波打っている。端材と細糸で先に練習しよう。張りすぎると細いマストを曲げてしまう。','At eye level yesterday’s thread bows over the deck. Practise tying fine thread between scraps first. Pulling too hard can bend a delicate spar.']
+  ['四本のマスト、帆船の謎を解く。','Four masts, three clues'],
+  ['博物館の帆船模型写真を使った探索。船首・畳まれた帆・甲板のボートを探し、指で拡大位置を動かして解答しよう。','Explore a museum photograph of a sailing model. Locate the bowsprit, furled sail and deck boat, moving your magnified view to answer.'],
+  ['離れて見ると細い糸はほぼ見えません。近づくとマストを支える索具や畳まれた帆、甲板の装備が読める。同じ写真を拡大して模型の細部を観察しよう。','Fine lines almost disappear from a distance. A closer look reveals supporting rigging, furled sails and deck equipment. Zoom the same photograph to inspect model details.']
  ],
  'stained-glass': [
   ['足元に青い光が届くまで。','When blue reaches your feet'],
@@ -31,9 +31,9 @@ const instruments = {
   ['日曜の午後、廊下に一瞬だけ赤い四角が現れた。まず透明な色フィルムを窓にかざし、家族と時間を決めて光の位置に紙を置こう。ガラス加工は教室で。','A red square appears in the hallway on Sunday afternoon. Hold colored film at the window. Have someone mark the patch with paper and come back an hour later. Learn glass cutting in a class.']
  ],
  'terracotta-figurines': [
-  ['衣のひだを光で読む。','Read a fold by its shadow'],
-  ['光を横から回し、肩から腕までの粘土の筋をたどろう。写真の明暗差を浅い凹凸とみなす疑似照明で、実測した形状ではありません。','Turn the light and follow the clay folds down the arm. This relief study uses differences in image brightness as texture, so it cannot recover the actual depth.'],
-  ['布を一枚肩に掛けて家族にポーズを頼む。最も深いひだを三本だけ、湿った土に丸いヘラで押し、卓上灯を動かして確かめよう。','Ask someone to pose with a cloth over one shoulder. Press just three deep folds into damp clay with a rounded modeling tool and move a desk lamp to inspect them.']
+  ['2300年前の像を、手の中で回す。','Turn an ancient figure in your hands.'],
+  ['美術館が公開したタナグラの女性像（紀元前330～200年、23.5cm）の3Dモデル。指で360°回し、正面だけでは見えない背面の衣のひだや、髪に残る色を拡大して観察できます。','Explore the Cleveland Museum of Art’s 3D model of a Tanagra female figure (330–200 BCE, 23.5 cm tall). Rotate freely to inspect drapery on the reverse and zoom into surviving colour on the hair.'],
+  ['この像はページの他の写真とは別の作品です。衣服と突き出した肘の対比、表面に残る彩色、角度によって変わる陰影から、小さな像の表現を発見してみよう。','This figure is a different work from the other photographs on the page. Explore the contrast of drapery and elbow, traces of paint, and the sculpted forms revealed from different angles.']
  ],
  'watch-collecting': [
   ['一秒に何歩進む？','How many steps in a second?'],
@@ -61,13 +61,13 @@ export function studio(slug,l){
  if(!rows)return '';
  const t=(j,e)=>l==='ja'?j:e;
  const [title,guide,story]=rows.map(r=>t(...r));
- const rail=slug==='model-railways';
+ const rail=slug==='model-railways',scan=slug==='terracotta-figurines';
  const photo=['miniature-dollhouse','model-sailing-ships','watch-collecting','stained-glass','terracotta-figurines','wooden-marquetry'].includes(slug);
  return `<section class="section sf-work" data-sf="${slug}" aria-labelledby="sf-caption">
  <div><span class="eyebrow">HANDS ON</span><h2 id="sf-caption">${title}</h2><p>${guide}</p></div>
  <div class="sf-bench" hidden>
- ${rail?'<video muted playsinline aria-labelledby="sf-caption" width="760" height="600" poster="/assets/rail-freight.webp" src="/assets/rail-freight.mp4" preload="none"></video><span class="sf-mark" aria-hidden="true"></span>':'<canvas width="720" height="480" role="img"></canvas>'}
+ ${scan?'<div class="sf-model"><img src="/assets/terracotta-cma-1926-522.webp" alt="'+t('タナグラの女性像 1926.522','Tanagra female figure 1926.522')+'" loading="lazy" width="1220" height="2000"><button type="button">'+t('像を回して観察する','Open the rotatable sculpture')+'</button></div>':rail?'<video muted playsinline aria-labelledby="sf-caption" width="760" height="600" poster="/assets/rail-freight.webp" src="/assets/rail-freight.mp4" preload="none"></video><span class="sf-mark" aria-hidden="true"></span>':'<canvas width="720" height="480" role="img"></canvas>'}
  <div class="sf-knobs"></div><output aria-live="polite"></output>
- ${photo||rail?'<small>'+t('写真・映像を用いた体験用の加工。原作の出典・ライセンスはページ下部に記載。','Interactive adaptation. See original media credits and licenses below.')+(slug==='miniature-dollhouse'||rail?' CC BY-SA 4.0':'')+'</small>':''}
+ ${scan?'<small><a href="https://www.clevelandart.org/art/1926.522">The Cleveland Museum of Art · 1926.522</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> · '+t('写真をWebP変換。3Dデータは美術館の公開モデルを使用。','Photograph resized and converted to WebP; museum-supplied 3D model.')+'</small>':photo||rail?'<small>'+t('写真・映像を用いた体験用の加工。原作の出典・ライセンスはページ下部に記載。','Interactive adaptation. See original media credits and licenses below.')+(slug==='miniature-dollhouse'||rail?' CC BY-SA 4.0':'')+'</small>':''}
  </div><p>${story}</p></section>`;
 }

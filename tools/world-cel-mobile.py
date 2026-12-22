@@ -7,7 +7,7 @@ import asyncio, os, pathlib, shutil, subprocess, json
 from playwright.async_api import async_playwright
 BASE=os.getenv('TEST_BASE','http://127.0.0.1:8098')
 DIST=pathlib.Path(os.getenv('TEST_DIST','dist'))
-NAMES={'real':'world-people-rock','cel':'world-cel-film'}
+NAMES={'real':'world-people-rock-v2','cel':'world-flow-film'}
 
 def media_preflight():
     for kind,name in NAMES.items():
@@ -22,10 +22,10 @@ def media_preflight():
         assert vid['codec_name']=='h264' and aud['codec_name']=='aac',(vid['codec_name'],aud['codec_name'])
         assert (28<=duration<=32) if kind=='cel' else (23<=duration<=24),(name,duration)
         print(f'{name}: H.264 + AAC, {duration:.2f}s; {movie.stat().st_size:,} bytes')
-    assert (DIST/'assets'/'world-cel-film.mp4').read_bytes()!=(DIST/'assets'/'world-people-rock.mp4').read_bytes()
-    for old in ['world-anime.mp4','world-anime-characters.mp4']:
+    assert (DIST/'assets'/'world-flow-film.mp4').read_bytes()!=(DIST/'assets'/'world-people-rock-v2.mp4').read_bytes()
+    for old in ['world-anime.mp4','world-anime-characters.mp4','world-cel-film.mp4']:
         p=DIST/'assets'/old
-        assert not p.exists() or p.read_bytes()!=(DIST/'assets'/'world-cel-film.mp4').read_bytes(),f'Old CG content reused: {old}'
+        assert not p.exists() or p.read_bytes()!=(DIST/'assets'/'world-flow-film.mp4').read_bytes(),f'Old CG content reused: {old}'
 
 async def test(browser,lang,engine):
     opts={'viewport':{'width':390,'height':844},'device_scale_factor':2,'is_mobile':True,'has_touch':True}
@@ -38,7 +38,7 @@ async def test(browser,lang,engine):
     assert await v.count()==1 and await root.locator('[data-mix-choice=anime]').count()==0
     assert await root.get_attribute('data-mix-kind')=='real'
     assert await real.get_attribute('aria-pressed')=='true' and await cel.get_attribute('aria-pressed')=='false'
-    assert await v.evaluate('e=>e.paused&&e.currentTime===0&&e.src.endsWith("world-people-rock.mp4")')
+    assert await v.evaluate('e=>e.paused&&e.currentTime===0&&e.src.endsWith("world-people-rock-v2.mp4")')
     assert 'world-anime' not in (await root.inner_html())
     assert await cel.evaluate('e=>e.getBoundingClientRect().height>=44')
     assert await page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
@@ -46,12 +46,12 @@ async def test(browser,lang,engine):
     await page.wait_for_function('document.querySelector("[data-mix-video]").currentTime>.6 && !document.querySelector("[data-mix-video]").paused',timeout=12000)
     assert await v.evaluate('e=>!e.muted&&e.videoWidth===1280&&e.videoHeight===720')
     await sound.tap();assert await v.evaluate('e=>e.muted')
-    assert await sound.get_attribute('aria-pressed')=='true'
+    await page.wait_for_function('document.querySelector("[data-mix-sound]").getAttribute("aria-pressed")==="true"')
     # Switch while actual live action playing. Single element must pause with time reset.
     await cel.tap()
     assert await cel.get_attribute('aria-pressed')=='true' and await real.get_attribute('aria-pressed')=='false'
-    await page.wait_for_function('(()=>{const v=document.querySelector("[data-mix-video]");return v.paused&&v.currentTime===0&&v.src.endsWith("world-cel-film.mp4")})()')
-    assert await v.get_attribute('poster')=='/assets/world-cel-film-poster.webp'
+    await page.wait_for_function('(()=>{const v=document.querySelector("[data-mix-video]");return v.paused&&v.currentTime===0&&v.src.endsWith("world-flow-film.mp4")})()')
+    assert await v.get_attribute('poster')=='/assets/world-flow-film-poster.webp'
     assert await launch.is_visible()
     await launch.tap()
     await page.wait_for_function('document.querySelector("[data-mix-video]").currentTime>.6 && !document.querySelector("[data-mix-video]").paused',timeout=15000)
@@ -64,7 +64,7 @@ async def test(browser,lang,engine):
     await page.wait_for_function('(()=>{const v=document.querySelector("[data-mix-video]");return !v.paused&&v.currentTime>.2&&v.currentTime<2})()',timeout=15000)
     # Switch back midway through real replay; must stop this one before another user gesture.
     await real.tap()
-    await page.wait_for_function('(()=>{const v=document.querySelector("[data-mix-video]");return v.paused&&v.currentTime===0&&v.src.endsWith("world-people-rock.mp4")})()')
+    await page.wait_for_function('(()=>{const v=document.querySelector("[data-mix-video]");return v.paused&&v.currentTime===0&&v.src.endsWith("world-people-rock-v2.mp4")})()')
     await launch.tap()
     await page.wait_for_function('document.querySelector("[data-mix-video]").currentTime>.6 && !document.querySelector("[data-mix-video]").paused',timeout=12000)
     assert await v.evaluate('e=>!e.muted&&e.duration>=23&&e.duration<=24')

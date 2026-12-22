@@ -12,3 +12,9 @@
 .sf-bench small{display:block;color:var(--muted);font-size:.78rem}
 .sf-mark{position:absolute;width:10%;aspect-ratio:1;border:2px dashed white;box-shadow:0 0 0 1px #242724;left:55%;top:0;transform:translateY(530%);border-radius:50%;pointer-events:none}
 @media(min-width:820px){.sf-work{grid-template-columns:2fr 3fr;column-gap:5%;grid-template-rows:auto 1fr}.sf-bench{grid-column:2;grid-row:1/3}}
+.sf-model{position:relative;background:#ebe3d3;border-radius:7px;overflow:hidden;display:grid;justify-items:center;align-items:center;min-height:240px}
+.sf-model img{display:block;width:auto;height:auto;max-width:100%;max-height:520px;object-fit:contain}
+.sf-model img[hidden],.sf-model button[hidden]{display:none}
+.sf-model button{position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;font-size:1rem;font-weight:600;min-height:48px;border:1px solid #d3a56a;border-radius:3px;background:#23362e;color:white;padding:.65rem 1.1rem}
+.sf-model canvas.sf-scan-canvas{width:100%;height:auto;aspect-ratio:1/.83;touch-action:none;cursor:grab;display:block}
+.sf-model canvas.sf-scan-canvas:active{cursor:grabbing}

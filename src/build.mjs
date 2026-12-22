@@ -62,7 +62,7 @@ const labFiles={
  ])),
 
  fluorescence:['fluor-exhibit.css','fluor-exhibit.js'],
- bismuth:['bismuth-cinema.mjs'],
+ bismuth:['bismuth-cinema.mjs','bismuth-three.css'],
  decision:['decision-tools.mjs'],
  'guide-calc':['guide-calculators.mjs'],
  kintsugi:['kintsugi-proof.css','kintsugi-proof.js'],
@@ -171,7 +171,7 @@ function editorialColumn(l,subject,k){
  const body='<article class="section utility narrow field-column"><nav class="crumb" aria-label="'+t(l,'パンくず','Breadcrumb')+'"><a href="'+url(l)+'">'+t(l,'趣味図鑑','Collection')+'</a> / <a href="'+exhibit+'">'+E(name)+'</a></nav><span class="eyebrow">FIELD NOTES / '+meta.label+'</span><h1>'+E(title)+'</h1><p class="intro">'+E(desc)+'</p><figure class="field-column-art"><img src="/assets/'+d.photo+'.webp" alt="'+E(j(d.alt,l))+'" fetchpriority="high" decoding="async"></figure>'+ (hasDecision?decisionSection(l,subject,exhibit):'') +'<div class="field-column-copy">'+(headline===title?'':'<p class="field-column-line">'+E(headline)+'</p>')+d.sections.map(([h,p])=>'<section><h2>'+E(j(h,l))+'</h2><p>'+E(j(p,l))+'</p></section>').join('')+calculatorSection(l,subject,k)+guideGearSection(l,subject,k)+'<p class="field-column-cta"><a href="'+exhibit+d.cta[2]+'" class="text-link">'+E(j(d.cta,l))+' ↗</a></p>'+columnLinks(l,subject,k)+'<details class="field-column-sources"><summary>'+t(l,'参考資料','Sources')+'</summary><ul>'+sources+'</ul>'+photoCredit+'</details></div></article>';
  const crumbs=[[t(l,'趣味図鑑','Collection'),origin+url(l)],[name,origin+exhibit],[title,canonical]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}));
  const schema={'@context':'https://schema.org','@graph':[{'@type':'Article',headline:title,description:desc,image:origin+'/assets/'+d.photo+'.webp',inLanguage:l,mainEntityOfPage:canonical,author:{'@type':'Organization',name:'HIDDEN WORLDS'},publisher:{'@type':'Organization',name:'HIDDEN WORLDS'}},{'@type':'BreadcrumbList',itemListElement:crumbs}]};
- return shell(l,key,title+' | HIDDEN WORLDS',desc,body,{image:subject,schema,lab:[hasDecision&&subject==='book-nook'?'decision':null,hasCalc?'guide-calc':null].filter(Boolean)});
+ return shell(l,key,title+' | HIDDEN WORLDS',desc,body,{imageFile:d.photo+'.webp',schema,lab:[hasDecision&&subject==='book-nook'?'decision':null,hasCalc?'guide-calc':null].filter(Boolean)});
 }
 function collectionGuide(l,k){
  const data=guideData[k], title=j(data.title,l), desc=j(data.desc,l), slugs=all.filter(s=>catalog[s][0]===k);
@@ -212,7 +212,18 @@ const guideGearMap={
 const extraGuideGear={
  'ikebana':[0,1],'orchid-display':[0,1],'miniature-dollhouse':[1,0],'stained-glass':[2,4],
  'crochet-amigurumi':[0,1],'needle-felting':[0,1],'macrame':[0,1],'watch-collecting':[0,1],
- 'coin-collecting':[0,1],'disc-golf':[0,1],'bicycle-trials':[0,1],'kite-flying':[0,2]
+ 'coin-collecting':[0,1],'disc-golf':[0,1],'bicycle-trials':[0,1],'kite-flying':[0,2],
+ // Each follows the third field-note article's actual purchase decision.
+ 'alpine-plant-growing':[0,4],'cloud-spotting':[0,1],'kusamono':[0,1],'landscape-nature-journaling':[0,3],
+ 'mushroom-photography':[0,1],'rock-gardening':[1,3],'succulent-arranging':[0,4],'tide-pooling':[0,2],
+ 'asemic-writing':[0,4],'collage-art':[0,1],'flipbook-animation':[0,1],'paper-making':[0,3],
+ 'paper-model-making':[2,1],'pastel-drawing':[4,3],'pop-up-paper':[2,1],'relief-linocut':[3,1],
+ 'urban-sketching':[0,1],'watercolor-sketchbook':[2,1],'woodblock-printing':[2,1],'zine-making':[0,1],
+ 'basket-weaving':[0,4],'block-print-textile':[0,1],'bobbin-lace':[0,4],'cross-stitch':[0,4],
+ 'natural-indigo':[0,1],'quilting':[0,1],'shibori':[0,4],'tablet-weaving':[0,1],'tapestry-weaving':[0,1],'tatting':[0,1],
+ 'ceramics-handbuilding':[0,4],'model-sailing-ships':[0,3],'mosaic-art':[0,3],'terracotta-figurines':[4,1],
+ 'wooden-marquetry':[3,4],'woodturning':[2,3],'fountain-pen-ink-swatches':[0,1],
+ 'kaleidoscope-collecting':[0,2],'sundial-observation':[0,1],'fingerboarding':[0,3],'yo-yo-tricks':[0,1]
 };
 function guideGearSection(l,s,key){
  const mapped=guideGearMap[s]||(extraGuideGear[s]&&columnTopics[s]?[Object.keys(columnTopics[s].articles).at(-1),extraGuideGear[s]]:null);
@@ -418,7 +429,7 @@ fs.rmSync(dist,{force:true,recursive:true});fs.mkdirSync(dist,{recursive:true});
 // Batch-delivered binary media is reconstructed byte-for-byte at build time.
 // It is not served as base64 or fetched at runtime.
 for(const [name,record] of Object.entries(packedMedia)){
- if(!/^[a-z0-9-]+\.(mp3|mp4|webp)$/.test(name))throw Error('Invalid media path: '+name);
+ if(!/^(?:[a-z0-9-]+\.(?:mp3|mp4|webp|glb)|vendor\/draco\/draco_decoder\.wasm)$/.test(name))throw Error('Invalid media path: '+name);
  const bytes=Buffer.from(record.base64,'base64');
  if(createHash('sha256').update(bytes).digest('hex')!==record.sha256)throw Error('Invalid media digest: '+name);
  const target=path.join(dist,'assets',name);

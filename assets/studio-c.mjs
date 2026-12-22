@@ -193,20 +193,32 @@ async function mount(root) {
       break
     }
     case 'pot': {
-      let fixed=0
-      buttons[0].onclick=()=>{fixed=+sliders[0].value;paint()}
-      paint=([angle])=>{
-        ctx.fillStyle='#182920';ctx.fillRect(0,0,W,H)
-        for(const [i,a] of [fixed,angle].entries()){
-          ctx.save()
-          ctx.translate(250+500*i,300)
-          circle(0,0,244);ctx.clip()
-          ctx.rotate(a*rad)
-          ctx.drawImage(photo,-258,-260,516,516)
-          ctx.restore()
-          line(250+i*500,552,250+i*500,593)
-        }
-        note(t('記録','Pinned')+' '+fixed+'°    /    '+t('手前 ↓','Front ↓')+'    /    '+t('回転台','Turntable')+' '+angle+'°')
+      const bounds=images.map((im,i)=>{const w=480,h=Math.min(460,w*im.height/im.width),ww=h*im.width/im.height;return {x:i*500+(500-ww)/2,y:33+(460-h)/2,w:ww,h}})
+      const points=[[.51,.48],[.51,.48]]
+      let current=0;
+      buttons[0].addEventListener('click',()=>{current=1-current;paint()})
+      tap=(x,y)=>{
+        if(y>500)return;
+        const i=x<500?0:1,b=bounds[i];
+        if(x>=b.x&&x<=b.x+b.w&&y>=b.y&&y<=b.y+b.h){current=i;points[i]=[(x-b.x)/b.w,(y-b.y)/b.h]}
+      }
+      paint=([zoom])=>{
+        ctx.fillStyle='#ede6d8';ctx.fillRect(0,0,W,H)
+        const labels=[t('横から','Side view'),t('真上から','Overhead')]
+        images.forEach((im,i)=>{
+          const b=bounds[i];ctx.drawImage(im,b.x,b.y,b.w,b.h)
+          ctx.font='600 25px sans-serif';ctx.textAlign='center';ctx.fillStyle='#214437';ctx.fillText(labels[i],250+500*i,30)
+          if(i===current){
+            const [x,y]=points[i];
+            ctx.lineWidth=5;ctx.strokeStyle='#214437';ctx.strokeRect(b.x,b.y,b.w,b.h);mark(b.x+x*b.w,b.y+y*b.h)
+          }
+        });
+        const im=images[current], [x,y]=points[current],dh=H-530, ratio=W/dh;
+        const cw=im.width/zoom,ch=cw/ratio;
+        const px=clamp(x*im.width,cw/2,im.width-cw/2),py=clamp(y*im.height,ch/2,im.height-ch/2);
+        ctx.fillStyle='#213d32';ctx.fillRect(0,505,W,25);ctx.drawImage(im,px-cw/2,py-ch/2,cw,ch,0,530,W,dh);
+        canvas.dataset.crop=[current,points[current][0],points[current][1],zoom].join(',')
+        note(labels[current]+' · '+zoom+'× '+t('写真上の拡大 — 葉と鉢縁の高さ、広がりを見比べる。','image crop — compare the height of leaves and the rim with their spread.'))
       }
       break
     }

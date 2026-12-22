@@ -2,7 +2,7 @@
 
 [本番サイト](https://hidden-worlds-91b.pages.dev/) · [学びの索引](https://hidden-worlds-91b.pages.dev/learn/) · [映像図鑑](https://hidden-worlds-91b.pages.dev/watch/)
 
-132の趣味を日本語・英語で紹介する静的図鑑。個別展示264ページを含む860 URL。会員登録・データベース・有料API・ランタイム課金なし。
+132の趣味を日本語・英語で紹介する静的図鑑。個別展示264ページを含む1,106 URL。会員登録・データベース・有料API・ランタイム課金なし。
 
 [全100テーマの展示監査](docs/exhibits.md) に各体験の内容と改修判定を記載。ビルド後に `python tools/mobile-check.py` で日英の全展示をスマホ相当の表示で検証できる。この追加検証のみ Python の Playwright と Chromium が必要。個別に調べる場合はスラッグを引数に渡す。
 
@@ -96,3 +96,11 @@ This SEO release adds 24 subject clusters (72 original editorial guides, Japanes
 Run `npm run build && npm test`, `tools/watch-seo-mobile.py` and `tools/guide-calc-mobile.py`. The latter use a local server and `BROWSER_EXECUTABLE` for Chromium. The 30 mobile checks cover actual playback, scene seeks, guide math and both index languages. Search indexing and ranking are independently measured in Search Console; these implementations do not imply a ranking or traffic result.
 
 All 660 gear selections across 132 topics now use official Rakuten-generated links. The 275 previously ordinary links were replaced after checking each actual destination and tracking ID. The shared keyword appears in two appropriately related selections; no links have been guessed. Revenue/traffic are measured separately in the Rakuten report.
+
+### 2026-12-22: complete 132-theme field-note coverage
+All 132 hobbies now have three substantive Japanese and English field notes: 396 original articles, 792 localized article routes. The final 41 clusters add 123 new articles/246 localized routes and 32 newly licensed photographs. All 195 articles in the 65 expansion clusters have different main photographs and source credits; start with mechanism/observation, deepen understanding by cultural or technical comparison, then help the reader make a useful first purchase decision. No ordinary shopping links remain; 660 original official Rakuten selections are retained. Seven additional calculators compare fabric dimensions (cross-stitch and quilting), model/paper scales, mosaic pieces, flipbook timing and zine sheets; total twelve practical bilingual calculators. Public sitemap now lists 1,106 canonical URLs; media sitemap has 2,002 image placements plus 18 existing video entries. Actual search indexing and ranking remain separately measured in Search Console. All 1,106 routes and 24 mobile calculator cases were verified locally.
+
+### Exhibition quality sweep and WORLD JUMP redesign
+The public audit `docs/quality-audit-132.json` covers all 132 exhibits, with specifically observed shortcomings and independent priorities, not a claim that all are approved. Four high-priority replacements are implemented: Bismuth genuine interactive WebGL 3D with iridescent hopper morphology and data-based A7 lattice; a Cleveland Museum CC0 Tanagra figure 3D scan; a loupe and rigging-discovery tasks on a real four-masted ship model; two authentic viewpoints of the same kusamono vessel with a free source-image loupe. The previous bead still switches and simulated figure turntables are no longer presented. Remaining audit P0/P1 items are a documented worklist.
+
+WORLD JUMP uses four full-scene original video generations (six edited unique-frame sections, no source-frame reuse) and the rock edit. The older cel-composite cut is not presented. WORLD MIX uses a different natural-smiling adult model in kimono and keeps the separate calligrapher's actual brushwork and licensed music. No form-of-production labels in the opening; source credits remain inside their details. Run `tools/world-cel-mobile.py`, `tools/bismuth-three-mobile.py` and `tools/quality-sweep-mobile.py` on a locally served production build for real decode, WebGL and mobile tests.

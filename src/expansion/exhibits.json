@@ -3845,8 +3845,8 @@
    "A fine hull is only the first impression. Follow the threads between masts and the model invites questions about how the ship moved."
   ],
   "watch": [
-   "三本のマストの間に張った糸を目でたどり、船体と甲板の色が変わるところを探します。",
-   "Trace the rigging between three masts and find where the colors of hull and deck meet."
+   "四本のマストの間に張った糸を目でたどり、船体と甲板の色が変わるところを探します。",
+   "Trace the rigging between four masts and find where the colors of hull and deck meet."
   ],
   "variants": [
    [
@@ -3883,8 +3883,8 @@
    {
     "file": "model-sailing-ships-large.webp",
     "alt": [
-     "三本のマストと索具を備えた帆船模型",
-     "Three-masted sailing-ship model with detailed rigging"
+     "四本のマストと索具を備えた帆船模型",
+     "Four-masted sailing-ship model with detailed rigging"
     ],
     "author": "Auckland Museum Tāmaki Paenga Hira",
     "license": "CC BY 2.0",

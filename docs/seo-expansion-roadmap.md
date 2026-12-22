@@ -1,6 +1,6 @@
-# Remaining field-note clusters after the 24-topic SEO release
+# Field-note clusters completed after the 24-topic SEO release
 
-These are an editorial backlog, **not published articles or evidence of search volume**. Validate query intent against Search Console as data arrives. Each cluster should have one mechanism/observation entry, one cultural or practical comparison, and one beginner purchase decision article. Use primary/official references, distinct credited real photos, direct hand-offs between the exhibit and its guides, and an honest view of what a beginner can do. Prefer a working comparator, relevant real visual demonstration, or printable checklist when it offers specific practical value.
+These 41 topic clusters have now been implemented as original bilingual articles. The planned query intents below are **not evidence of search volume or achieved ranking**. Validate query intent against Search Console as data arrives. Each cluster should have one mechanism/observation entry, one cultural or practical comparison, and one beginner purchase decision article. Use primary/official references, distinct credited real photos, direct hand-offs between the exhibit and its guides, and an honest view of what a beginner can do. Prefer a working comparator, relevant real visual demonstration, or printable checklist when it offers specific practical value.
 
 | Theme | Mechanism / question | Culture / alternatives | First purchase / decision |
 |---|---|---|---|
