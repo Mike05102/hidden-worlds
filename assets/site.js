@@ -3,16 +3,18 @@ const input=document.getElementById('find'),easy=document.getElementById('easy')
 const cards=[...document.querySelectorAll('#grid [data-card]')],buttons=[...controls.querySelectorAll('[data-filter]')],goalButtons=[...document.querySelectorAll('[data-goal-finder] [data-goal]')],ja=document.documentElement.lang==='ja';
 let active='all',simpler=false,goal='all';
 const norm=s=>s.normalize('NFKC').toLocaleLowerCase().replace(/[ぁ-ゖ]/g,ch=>String.fromCharCode(ch.charCodeAt(0)+96));
+const categoryMatch=(c,category)=>category==='all'||(category==='new'?c.hasAttribute('data-fresh'):category==='craft'?['paper','textile','object'].includes(c.dataset.category):category===c.dataset.category);
+const goalMatch=c=>goal==='all'||(c.dataset.goals||'').split(' ').includes(goal);
+const setGoal=value=>{goal=value;for(const x of goalButtons)x.setAttribute('aria-pressed',String(x.dataset.goal===goal));};
 const run=()=>{let count=0;const words=norm(input.value).trim().split(/\s+/).filter(Boolean);for(const c of cards){
- const goalMatch=goal==='all'||(c.dataset.goals||'').split(' ').includes(goal);
- const categoryMatch=active==='all'||(active==='new'?c.hasAttribute('data-fresh'):active==='craft'?['paper','textile','object'].includes(c.dataset.category):active===c.dataset.category);
- const match=goalMatch&&categoryMatch&&(!simpler||c.dataset.level==='1')&&words.every(w=>norm(c.dataset.search).includes(w));c.hidden=!match;if(match)count++;
+ const match=goalMatch(c)&&categoryMatch(c,active)&&(!simpler||c.dataset.level==='1')&&words.every(w=>norm(c.dataset.search).includes(w));c.hidden=!match;if(match)count++;
  const why=c.querySelector('[data-path-reason]');if(why)why.hidden=goal==='all'||!match;
  }empty.hidden=count>0;results.textContent=ja?count+'件の展示':count+' '+(count===1?'exhibit':'exhibits');
- if(feedback){const selected=goalButtons.find(b=>b.dataset.goal===goal);feedback.textContent=goal==='all'?(ja?'すべての世界から探せます。':'Explore every world.'):(selected.dataset.goalDesc+' '+(ja?count+'件の世界が見つかりました。':count+' matching worlds found.'));}
+ for(const b of buttons.filter(b=>b.hasAttribute('data-world-groups'))){const n=cards.filter(c=>categoryMatch(c,b.dataset.filter)&&goalMatch(c)&&(!simpler||c.dataset.level==='1')&&words.every(w=>norm(c.dataset.search).includes(w))).length;const box=b.querySelector('[data-world-count]');if(box)box.firstChild.textContent=n+' ';}
+ if(feedback){const selected=goalButtons.find(b=>b.dataset.goal===goal);feedback.textContent=goal==='all'?(ja?'目的指定なし。カテゴリーを選んで探せます。':'No purpose selected. Choose a category to explore.'):(selected.dataset.goalDesc+' '+(ja?count+'件の世界が見つかりました。':count+' matching worlds found.'));}
 };
-for(const b of buttons)b.addEventListener('click',()=>{active=b.dataset.filter;for(const x of buttons)x.setAttribute('aria-pressed',String(x===b));run();});
-for(const b of goalButtons)b.addEventListener('click',()=>{goal=b.dataset.goal;for(const x of goalButtons)x.setAttribute('aria-pressed',String(x===b));run();});
+for(const b of buttons)b.addEventListener('click',()=>{active=b.dataset.filter;if(!cards.some(c=>categoryMatch(c,active)&&goalMatch(c)))setGoal('all');for(const x of buttons)x.setAttribute('aria-pressed',String(x===b));run();});
+for(const b of goalButtons)b.addEventListener('click',()=>{setGoal(b.dataset.goal);run();});
 if(easy)easy.addEventListener('click',()=>{simpler=!simpler;easy.setAttribute('aria-pressed',String(simpler));run();});
 input.addEventListener('input',run);controls.hidden=false;if(finder)finder.hidden=false;run();})();
 
@@ -330,4 +332,19 @@ for(const root of document.querySelectorAll('[data-depth-exhibit="collage"]')){
  bind('save',()=>{draw(false);canvas.toBlob(blob=>{draw(true);if(!blob){message.textContent=t('画像を保存できませんでした。','The artwork could not be saved.');return;}if(saveUrl)URL.revokeObjectURL(saveUrl);saveUrl=URL.createObjectURL(blob);const a=document.createElement('a');a.href=saveUrl;a.download='hidden-worlds-collage.png';a.click();message.textContent=t('作品のPNGを作成しました。','Your PNG artwork is ready.');},'image/png');});
  Promise.all(ids.map(load)).then(()=>{controls.hidden=false;reset();}).catch(()=>{message.textContent=t('作品素材の読み込みに失敗しました。','The art fragments could not be loaded.');});
  window.addEventListener('pagehide',()=>{if(saveUrl)URL.revokeObjectURL(saveUrl);});
+}
+
+
+// A deliberate tap starts original sound and motion; no unsolicited audio.
+for(const player of document.querySelectorAll('[data-mix-player]')){
+ const v=player.querySelector('[data-mix-video]'), launch=player.querySelector('[data-mix-play]'), sound=player.querySelector('[data-mix-sound]'), chapter=player.querySelector('[data-mix-chapter]'), progress=player.querySelector('[data-mix-progress]'), ja=document.documentElement.lang==='ja';
+ const chapters=[[0,'創る。','CREATE.'],[2,'手の先に、世界が生まれる。','MAKE.'],[4,'小さな世界に、驚く。','MARVEL.'],[6,'重力と遊ぶ。','MOVE.'],[8,'自分を超える。','GROW.'],[10,'文化を、身体で知る。','CONNECT.'],[12,'仕組みを、見つける。','DISCOVER.'],[14,'世界は、もっと面白い。','A WORLD OF WONDER.']];
+ const update=()=>{const f=chapters.filter(c=>v.currentTime>=c[0]).at(-1);chapter.textContent=f[ja?1:2];progress.style.width=(Math.min(1,v.currentTime/(v.duration||16))*100)+'%';};
+ v.controls=false;
+ const soundState=()=>{sound.textContent=v.muted?(ja?'音を出す':'Unmute'):(ja?'音を消す':'Mute');};
+ launch.addEventListener('click',async()=>{if(v.ended)v.currentTime=0;v.muted=false;try{await v.play();}catch{v.controls=true;launch.hidden=true;}});
+ v.addEventListener('play',()=>{v.controls=true;launch.hidden=true;player.dataset.playing='true';sound.hidden=false;update();soundState();});
+ v.addEventListener('timeupdate',update);
+ v.addEventListener('volumechange',soundState);sound.addEventListener('click',()=>{v.muted=!v.muted;});
+ v.addEventListener('ended',()=>{player.dataset.playing='false';launch.hidden=false;launch.querySelector('b').textContent=ja?'もう一度見る':'Watch again';});
 }

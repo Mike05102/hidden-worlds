@@ -28,7 +28,7 @@ const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const canonical=new Map(), titles=new Set, alt=(s,l)=>s.match(new RegExp('hreflang="'+l+'" href="([^"]+)"'))?.[1];
 for(const [p,s] of maps){
  const isEN=p.startsWith('/en/'), lg=isEN?'en':'ja', counterpart=isEN?p.slice(3):'/en'+p;
- assert.match(s,new RegExp('<html lang="'+lg+'"'));assert.equal(count(s,/<h1>/g),1);
+ assert.match(s,new RegExp('<html lang="'+lg+'"'));assert.equal(count(s,/<h1(?:\s[^>]*)?>/g),1);
  assert.doesNotMatch(s,/class="commercial"/);
  const title=s.match(/<title>([^<]+)<\/title>/)?.[1];assert.ok(title);assert.ok(!titles.has(title),p+' duplicate title');titles.add(title);
  assert.match(s,/<meta name="description" content=".{28,}"/);

@@ -21,3 +21,17 @@ for(const prefix of ['', 'en/']){
  assert.equal((html.match(/data-goals=/g)||[]).length,124);
 }
 console.log('PASS: 124 fully covered discovery profiles, unique cross-collection connections, bilingual 5 experiential studios, 7 goal filters.');
+
+import {worlds,worldCount,worldFor} from '../src/world-portals.mjs';
+assert.equal(worlds.length,7);assert.equal(worlds.reduce((sum,w)=>sum+worldCount(w),0),124);
+assert.equal(worldFor('calisthenics').key,'body');assert.equal(worldFor('capoeira').key,'culture');
+for(const slug of Object.keys(catalog).filter(s=>['body','culture'].includes(catalog[s][0])))assert.ok(!paths[slug].goals.includes('create'),slug);
+for(const prefix of ['', 'en/']){
+ const html=readFileSync('dist/'+prefix+'index.html','utf8');
+ assert.equal((html.match(/class="world-portal"/g)||[]).length,7);
+ assert.match(html,/data-filter="body"/);assert.match(html,/data-filter="culture"/);assert.match(html,/<details class="world-guide-details">/);
+ assert.match(html,/<video data-mix-video playsinline preload="none" controls poster="\/assets\/world-mix-poster.webp" src="\/assets\/world-mix.mp4"/);
+ assert.doesNotMatch(html,/<video[^>]*autoplay/);
+ assert.equal((readFileSync('dist/'+prefix+'start/index.html','utf8').match(/class="start-world"/g)||[]).length,7);
+}
+console.log('PASS: seven distinct main categories, no body/martial themes in creation purpose, independent goal filtering, original opt-in opening film and seven starter paths.');
