@@ -459,3 +459,79 @@ for(const root of document.querySelectorAll('[data-learning-index]')){
   result.textContent=(ja?count+'の趣味が見つかりました。':count+' hobbies found.');
  });
 }
+// Export a shareable result card entirely on device. No upload or personal data.
+// The actual recommendation is derived from the existing future/mode choices.
+for(const root of document.querySelectorAll('[data-future]')){
+ const scenes=[...root.querySelectorAll('[data-future-scene]')],ja=document.documentElement.lang==='ja';
+ const trigger=root.querySelector('[data-future-card]'),panel=root.querySelector('[data-future-card-panel]'),preview=root.querySelector('[data-future-card-preview]'),save=root.querySelector('[data-future-card-save]'),share=root.querySelector('[data-future-card-send]'),close=root.querySelector('[data-future-card-close]'),notice=root.querySelector('[data-future-card-status]');
+ if(!trigger||!panel||!preview||!save||!share)continue;
+ let rendered=null,objectUrl='',serial=0;
+ const value=sel=>root.querySelector(sel+'[aria-pressed="true"]');
+ const waitImage=im=>{if(im.complete&&im.naturalWidth)return Promise.resolve();return new Promise((resolve,reject)=>{im.addEventListener('load',resolve,{once:true});im.addEventListener('error',reject,{once:true});im.loading='eager';if(im.complete&&im.naturalWidth)resolve();});};
+ const font=(ctx,size,weight=800)=>{ctx.font=weight+' '+size+'px system-ui, "Noto Sans CJK JP", sans-serif';};
+ const line=(ctx,text,x,y,max,px,min=30)=>{let z=px;font(ctx,z);while(ctx.measureText(text).width>max&&z>min)font(ctx,--z);ctx.fillText(text,x,y);};
+ const wrap=(ctx,text,x,y,max,px,space,maxLines=3)=>{font(ctx,px);let parts=ja?Array.from(text):text.split(/\s+/),lines=[],cur='';for(const p of parts){let cand=cur+(ja||!cur?'':' ')+p;if(cur&&ctx.measureText(cand).width>max){lines.push(cur);cur=p}else cur=cand;}if(cur)lines.push(cur);lines.slice(0,maxLines).forEach((str,i)=>ctx.fillText(str,x,y+i*space));return Math.min(lines.length,maxLines);};
+ const accents={body:'#fb7c52',adventure:'#ffe04d',create:'#8ce1e8',home:'#a3e071',culture:'#f6a3ca',science:'#93b9ff'};
+ const reset=()=>{serial++;panel.hidden=true;rendered=null;if(objectUrl){URL.revokeObjectURL(objectUrl);objectUrl='';}notice.textContent='';};
+ for(const b of root.querySelectorAll('[data-future-choice],[data-future-mode]'))b.addEventListener('click',reset);
+ close.addEventListener('click',reset);
+ trigger.addEventListener('click',async()=>{
+  const turn=++serial,chosen=value('[data-future-choice]'),m=value('[data-future-mode]');
+  if(!chosen||!m)return;
+  trigger.disabled=true;notice.textContent=ja?'カードを作成しています。':'Creating your card…';
+  try{
+   const scene=scenes.find(s=>s.dataset.futureScene===chosen.dataset.futureChoice),route=scene.querySelector('[data-future-route="'+m.dataset.futureMode+'"]'),surprise=scene.querySelector('[data-future-route="surprise"]');
+   const im=new Image(),secondImage=new Image();im.src=route.dataset.futureCardPhoto;secondImage.src=surprise.dataset.futureCardPhoto;
+   await Promise.all([waitImage(im),waitImage(secondImage)]);if(turn!==serial)return;
+   const c=document.createElement('canvas');c.width=1080;c.height=1350;const ctx=c.getContext('2d');
+   const accent=accents[chosen.dataset.futureChoice]||'#ffe04d',ink='#101d31',white='#fffdf4';
+   ctx.fillStyle=ink;ctx.fillRect(0,0,1080,1350);
+   // Full-scale editorial photograph; no fake rendering or photographic character overlay.
+   const pictureH=850,scale=Math.max(1080/im.naturalWidth,pictureH/im.naturalHeight),iw=im.naturalWidth*scale,ih=im.naturalHeight*scale;
+   ctx.save();ctx.beginPath();ctx.rect(0,0,1080,pictureH);ctx.clip();ctx.drawImage(im,(1080-iw)/2,(pictureH-ih)/2,iw,ih);ctx.restore();
+   const g=ctx.createLinearGradient(0,0,0,pictureH);g.addColorStop(0,'rgba(9,18,34,.70)');g.addColorStop(.27,'rgba(9,18,34,0)');g.addColorStop(.55,'rgba(9,18,34,.08)');g.addColorStop(1,ink);
+   ctx.fillStyle=g;ctx.fillRect(0,0,1080,pictureH);
+   ctx.fillStyle=accent;ctx.fillRect(55,60,62,10);ctx.fillStyle=white;font(ctx,30,850);ctx.fillText('HIDDEN WORLDS',55,117);
+   ctx.fillStyle=accent;font(ctx,24,850);ctx.fillText('MY NEXT WORLD  /  '+chosen.querySelector('span').textContent,55,190);
+   const label=chosen.textContent.replace(/^\s*\d+\s*/,'').trim();ctx.fillStyle=white;
+   wrap(ctx,label,55,706,970,77,90,2);
+   ctx.fillStyle=accent;ctx.fillRect(0,870,1080,8);
+   const primary=route.querySelector('h4').textContent,second=surprise.querySelector('h4').textContent;
+   ctx.fillStyle=white;font(ctx,25,650);ctx.fillText(ja?'次に飛び込む世界':'MY NEXT CHALLENGE',55,930);
+   ctx.fillStyle=accent;line(ctx,primary,55,1015,970,62,35);
+   ctx.fillStyle=white;font(ctx,25,650);ctx.fillText(ja?'意外なもうひとつの世界':'AN UNEXPECTED CONNECTION',55,1075);
+   ctx.fillStyle=white;line(ctx,second,55,1139,650,45,27);
+   const rx=735,ry=1040,rw=290,rh=150,rs=Math.max(rw/secondImage.naturalWidth,rh/secondImage.naturalHeight);
+   ctx.save();ctx.beginPath();ctx.rect(rx,ry,rw,rh);ctx.clip();ctx.drawImage(secondImage,rx+(rw-secondImage.naturalWidth*rs)/2,ry+(rh-secondImage.naturalHeight*rs)/2,secondImage.naturalWidth*rs,secondImage.naturalHeight*rs);ctx.restore();
+   ctx.strokeStyle=accent;ctx.lineWidth=5;ctx.strokeRect(rx,ry,rw,rh);
+   const credits=[route,surprise].filter(e=>e.dataset.futureCardCredit).map(e=>({label:e.dataset.futureCardCredit,source:e.dataset.futureCardSource,license:e.dataset.futureCardLicense}));
+   ctx.fillStyle=white;credits.forEach((c,i)=>{font(ctx,17,550);ctx.fillText(c.label,55,1180+i*22);});
+   ctx.fillStyle=accent;ctx.beginPath();ctx.moveTo(0,1220);ctx.lineTo(1080,1190);ctx.lineTo(1080,1350);ctx.lineTo(0,1350);ctx.closePath();ctx.fill();
+   ctx.fillStyle=ink;line(ctx,ja?'あなたの次の世界は？':'WHAT IS YOUR NEXT WORLD?',55,1281,970,42,25);font(ctx,26,700);ctx.fillText('hidden-worlds-91b.pages.dev',55,1322);
+   const blob=await new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(new Error('No image')),'image/png'));if(turn!==serial)return;
+   if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=URL.createObjectURL(blob);
+   const u=new URL(location.pathname,location.origin);u.searchParams.set('self',chosen.dataset.futureChoice);u.searchParams.set('start',m.dataset.futureMode);u.hash='future';
+   const name='hidden-worlds-'+chosen.dataset.futureChoice+'-'+m.dataset.futureMode+'.png';
+   rendered={blob,href:u.href,title:label,primary,name,credits};
+   preview.src=objectUrl;preview.alt=ja?label+'：'+primary+'の結果カード':label+': '+primary+' result card';save.href=objectUrl;save.download=name;panel.hidden=false;
+   notice.textContent=ja?'カードができました。保存または共有できます。':'Your result card is ready to save or share.';
+  }catch(e){if(turn===serial)notice.textContent=ja?'画像を読み込めませんでした。時間をおいて、もう一度お試しください。':'The image could not be prepared. Please try again.';}
+  finally{trigger.disabled=false;}
+ });
+ share.addEventListener('click',async()=>{
+  if(!rendered)return;const r=rendered;
+  const text=(ja?'次の趣味は '+r.primary+'。あなたならどんな世界へ？':'My next hobby is '+r.primary+'. What world would you explore?')+(r.credits.length?'\n'+r.credits.map(c=>c.label+' '+c.source+' '+c.license).join('\n'):'');
+  try{const file=new File([r.blob],r.name,{type:'image/png'});if(navigator.share&&navigator.canShare?.({files:[file]})){await navigator.share({files:[file],title:'HIDDEN WORLDS',text,url:r.href});return;}
+   if(navigator.share){await navigator.share({title:'HIDDEN WORLDS',text,url:r.href});return;}
+   if(navigator.clipboard){await navigator.clipboard.writeText(text+' '+r.href);notice.textContent=ja?'投稿文とリンクをコピーしました。画像は保存ボタンから。':'Caption and link copied. Save the image separately.';return;}
+  }catch(e){if(e.name==='AbortError')return;}
+  const link=root.querySelector('[data-future-share-link]');link.hidden=false;link.value=r.href;link.select();notice.textContent=ja?'このリンクをコピーして共有できます。':'Copy this link to share.';
+ });
+}
+
+// Share the entire free checklist without a personal selection or account.
+for(const b of document.querySelectorAll('[data-lc-reference-copy]')){
+ const box=b.closest('.lc-reference'),note=box.querySelector('[data-lc-reference-status]'),input=box.querySelector('[data-lc-reference-input]'),ja=document.documentElement.lang==='ja';
+ b.addEventListener('click',async()=>{const u=b.dataset.referenceUrl;try{if(navigator.clipboard){await navigator.clipboard.writeText(u);note.textContent=ja?'紹介リンクをコピーしました。':'Reference link copied.';return;}}catch(e){}
+ input.value=u;input.hidden=false;input.select();note.textContent=ja?'表示されたURLをコピーできます。':'Copy the displayed URL.';});
+}
