@@ -119,19 +119,39 @@ for(const nav of document.querySelectorAll('[data-journey-video-steps]')){
  nav.hidden=false;
 }
 
-// The player operates the captured footage itself, never substitutes unrelated stills.
+// Load a local Blob only when a user needs seeking and the CDN offers no usable
+// byte range. A Blob is random-access even when the original response was 200.
 document.querySelectorAll('[data-real-motion]').forEach(root=>{
  const video=root.querySelector('video'),slider=root.querySelector('[data-motion-scrub]'),clock=root.querySelector('[data-motion-clock]'),play=root.querySelector('[data-motion-play]'),slow=root.querySelector('[data-motion-slow]'),moments=[...root.querySelectorAll('[data-motion-at]')],result=root.querySelector('[data-motion-result]'),en=root.lang==='en';
  if(!video||!slider||!play)return;
- const update=()=>{if(Number.isFinite(video.duration)&&video.duration>0)slider.max=video.duration;slider.value=video.currentTime;clock.value=video.currentTime.toFixed(1)+' s';};
- const seek=time=>{video.pause();video.currentTime=Number(time);update();};
+ let pending=null,preparing=null,blobUrl=null,rate=1;
+ const original=video.getAttribute('src');
+ const update=()=>{if(Number.isFinite(video.duration)&&video.duration>0)slider.max=video.duration;const t=pending??video.currentTime;slider.value=t;clock.value=Number(t).toFixed(1)+' s';};
+ const canSeek=t=>video.readyState>0&&Array.from({length:video.seekable.length},(_,i)=>t>=video.seekable.start(i)-.03&&t<=video.seekable.end(i)+.03).some(Boolean);
+ const ready=()=>new Promise((ok,no)=>{const done=()=>{cleanup();ok();},fail=()=>{cleanup();no(Error('video metadata unavailable'));},cleanup=()=>{clearTimeout(timer);video.removeEventListener('loadedmetadata',done);video.removeEventListener('error',fail);};const timer=setTimeout(fail,18000);video.addEventListener('loadedmetadata',done,{once:true});video.addEventListener('error',fail,{once:true});});
+ const ensureSeekable=async t=>{
+  if(canSeek(t)||blobUrl)return;
+  if(!preparing)preparing=(async()=>{
+   root.setAttribute('aria-busy','true');
+   const response=await fetch(original,{cache:'force-cache'});if(!response.ok)throw Error('Video unavailable');
+   const bytes=await response.blob();blobUrl=URL.createObjectURL(bytes);
+   const metadata=ready();video.src=blobUrl;video.load();await metadata;video.playbackRate=rate;
+  })().finally(()=>{preparing=null;root.removeAttribute('aria-busy');});
+  await preparing;
+ };
+ const seek=async time=>{
+  pending=Math.max(0,Math.min(Number(slider.max),Number(time)));video.pause();update();
+  try{await ensureSeekable(pending);if(pending===null)return;const target=pending;pending=null;video.currentTime=target;update();}
+  catch(e){pending=null;root.removeAttribute('aria-busy');result.textContent=en?'The clip is still loading. Use Play or select the moment again.':'映像を読み込めませんでした。再生するか、もう一度場面を選んでください。';update();}
+ };
  video.addEventListener('loadedmetadata',update);video.addEventListener('timeupdate',update);video.addEventListener('seeked',update);
  const sync=()=>{play.textContent=video.paused?(en?'Play ▶':'再生 ▶'):(en?'Pause Ⅱ':'一時停止 Ⅱ');};
  ['play','pause','ended'].forEach(x=>video.addEventListener(x,sync));
- play.addEventListener('click',()=>{if(video.paused){if(video.ended)video.currentTime=0;video.play().catch(()=>{result.textContent=en?'Use the native video controls to play.':'映像の再生ボタンから操作してください。';});}else video.pause();});
- slow.addEventListener('click',()=>{const on=video.playbackRate===1;video.playbackRate=on?.5:1;slow.setAttribute('aria-pressed',String(on));});
+ play.addEventListener('click',async()=>{if(video.paused){try{if(preparing)await preparing;if(video.ended)video.currentTime=0;video.playbackRate=rate;await video.play();}catch(e){result.textContent=en?'Use the native video controls to play.':'映像の再生ボタンから操作してください。';}}else video.pause();});
+ slow.addEventListener('click',()=>{rate=rate===1?.5:1;video.playbackRate=rate;slow.setAttribute('aria-pressed',String(rate===.5));});
  slider.addEventListener('input',()=>{moments.forEach(b=>b.setAttribute('aria-pressed','false'));seek(slider.value);});
- moments.forEach(b=>b.addEventListener('click',()=>{moments.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));seek(b.dataset.motionAt);result.textContent=b.dataset.motionDetail;}));
+ moments.forEach(b=>b.addEventListener('click',()=>{moments.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));result.textContent=b.dataset.motionDetail;seek(b.dataset.motionAt);}));
+ window.addEventListener('pagehide',event=>{if(!event.persisted&&blobUrl)URL.revokeObjectURL(blobUrl);});
 });
 (()=>{
  for(const r of document.querySelectorAll('[data-hwl]')){
