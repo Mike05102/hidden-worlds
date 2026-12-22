@@ -1,0 +1,82 @@
+// Two practical discovery guides. Each entry points to an already researched exhibit.
+// The first steps are editorial examples, not surveyed costs or guaranteed social outcomes.
+import {starterRoutes} from './starter-finder.mjs';
+const pair=(ja,en)=>[ja,en];
+const R=(slug,ja,en)=>({slug,note:pair(ja,en)});
+const G=(ja,en,overviewJa,overviewEn,rows)=>({title:pair(ja,en),overview:pair(overviewJa,overviewEn),rows});
+export const intentGuides={
+ 'low-cost':{
+  title:pair('お金のかからない趣味12選｜道具を買わずに始める大人の趣味','12 Low-Cost Hobbies for Adults: Start with What You Own'),
+  h1:pair('お金のかからない趣味12選','12 Low-Cost Hobbies for Adults'),
+  description:pair('紙とペン、スマホ、身の回りのものから楽しめる12の趣味。家でできるもの、外で体験するもの、身体を動かすものを、始め方と将来かかる費用の観点から比較します。','Compare 12 low-cost hobby ideas using paper, a phone or other things you may already own. Explore home projects, outdoor observations and movement, with first steps and ways to avoid unnecessary purchases.'),
+  hero:'urban-sketching',heroFile:{file:'guide-urban-sketching-37386154.webp',width:1600,height:1067,alt:pair('屋外で建築物を観察しながら鉛筆でスケッチする手','A hand sketching a building in a notebook outdoors'),author:'Sami Raad',sourceUrl:'https://www.pexels.com/photo/hand-sketching-of-urban-architecture-outdoors-37386154/',license:'Pexels License',licenseUrl:'https://www.pexels.com/license/'},kicker:'START WITH WHAT YOU HAVE',
+  intro:pair('週末に新しい楽しみを増やしたい。でも、大きな買い物をする前に、自分に合うか試したい。机にある紙を動く絵に変える。帰り道に空の模様を記録する。同じ日常でも、見方が変わる瞬間から趣味は始まります。まずは買わずに試し、本当に面白かったものへ少しずつ投資しましょう。','A new hobby need not begin with a shopping trip. Turn paper into a moving drawing or record the patterns in the sky on your way home. An ordinary day can become more interesting when you look at it differently. Try first, and only invest in what really interests you.'),
+  methodTitle:pair('初期費用と続ける費用を分けて考える','Separate first-day costs from ongoing costs'),
+  method:pair('初日は手持ちの道具・無料で入れる場所を使う前提です。交通費や通信費、入場料が必要な場合は0円ではありません。繰り返し楽しみたくなってから、消耗品・教材・教室・専用道具のうち本当に必要なものを一つだけ選ぶと、無駄な買い物を避けやすくなります。','First-day trials assume supplies you already own and locations you can access for free. Transport, data or admission can still cost money. Only after you want to repeat an activity, decide which consumable, learning resource, class or dedicated tool actually helps.'),
+  groups:[
+   G('紙とペンで、小さな発見をつくる','Turn paper into small discoveries','家の机にあるものを作品や記録に変える。道具ではなく、変化を見る目が主役です。','Make an object or record from things on your desk. What matters is noticing a change, not buying a tool.',[
+    R('flipbook-animation','完成した数秒の絵をスマホで撮れば、自分が作った動きが誰かにも伝わる。市販の専用ノートは何度も作りたくなってから。','Film your finished animation to share the motion you created. A dedicated notebook can wait until you want to make many more.'),
+    R('origami-tessellation','同じ紙でも折る方向や間隔を変えると立体の表情が変わる。まずメモ用紙で一つの規則を見つけよう。','Changing the spacing and direction of folds gives ordinary paper a new relief. Begin by discovering one pattern on scrap paper.'),
+    R('collage-art','捨てる紙が色や質感の素材になる。最初の一枚には雑誌の代わりに自分の写真や包装紙も使える。','Discarded paper becomes a collection of colours and textures. Start with packaging or your own photographs.'),
+    R('memory-palace','よく知っている部屋が頭の中の舞台になる。今日一度、明日もう一度と同じ項目を記録して違いを見る。','A familiar room becomes an imaginary stage. Record the same items on two days and notice differences, without assuming a guaranteed memory benefit.')
+   ]),
+   G('散歩が、世界の観察に変わる','Turn a walk into an observation','遠くへ出かけるのではなく、いつもの場所を新しく見る。','Explore a familiar place in a new way instead of travelling far.',[
+    R('cloud-spotting','同じ空を朝と夕方で比べると、日々に自分だけの観測記録が増えていく。手持ちのスマホで十分。','Compare the same sky in the morning and evening to build a personal record. A phone you already own is enough.'),
+    R('birdwatching','見慣れた公園でも鳥の色・声・動きが気になるようになる。双眼鏡は、もっと細部を見たい場面が増えたら。','Notice markings, sounds and movements in a familiar park. Consider binoculars only when you want to see more detail.'),
+    R('lunar-observing','月の形は日ごとに違う。観察日と見え方を手帳に残せば、月が身近な研究対象になる。','The Moon changes shape from day to day. Date each observation in a notebook and turn it into a personal study.'),
+    R('urban-sketching','街の窓や階段をゆっくり観察すれば、いつも通り過ぎる建物にもデザインの理由が見える。','Slow down to study a window or staircase and discover design choices you usually pass by.')
+   ]),
+   G('頭も身体も、日常で動かす','Move your mind and body','特別な施設なしでも始められる入門体験。習得したいと思ったら次の段階へ。','Try introductory experiences without a dedicated venue. Take the next step only if you want to learn more.',[
+    R('chess','一つの問題を考え抜く面白さから始める。対局したくなったら友人や初心者向けの会へ。','Enjoy working through one problem. When you want a match, invite a friend or seek a beginner-friendly session.'),
+    R('world-mythology','図書館の一冊を入口に、国や時代の異なる人物の物語を比較する。知った話は次の会話にも使える。','Use a library book to compare figures across cultures and eras; what you learn can become a topic of conversation.'),
+    R('calisthenics','自分の体を少し支える動作ができるだけでも達成感になる。高度な技より安全で無理のない継続を優先。','A comfortable bodyweight movement can offer a small sense of achievement. Prioritize safe, manageable practice over advanced tricks.'),
+    R('street-dance','好きな一曲を選ぶと、練習が音楽を楽しむ時間になる。最初は安全な床と十分な広さで、簡単なステップから。','Choose one favourite song and turn practice into listening time. Start with an easy step on a safe floor with ample space.')
+   ])
+  ]
+ },
+ 'with-others':{
+  title:pair('大人の趣味で友達を作るには？一人参加しやすい趣味9選','9 Hobbies for Meeting People as an Adult: How to Start Solo'),
+  h1:pair('一人参加から始める、仲間と出会う趣味9選','9 Hobbies to Meet People, Starting Solo'),
+  description:pair('社会人になってから趣味の仲間を見つけたい人へ。教室・対局・観察会など、初対面でも共通の話題が生まれやすい9の趣味と、一人で参加する際の選び方を紹介します。','Looking to meet people as an adult? Explore nine hobbies that create shared tasks and natural conversation, with guidance on joining classes, clubs or observation events alone.'),
+  hero:'street-dance',heroFile:{file:'active-street-dance-2820896.webp',width:1500,height:1000,alt:pair('観客に囲まれて行われるブレイキンのパフォーマンス','A breaking performance in a crowd'),author:'Wallace Chuck',sourceUrl:'https://www.pexels.com/photo/man-performing-hip-hop-dance-2820896/',license:'Pexels License',licenseUrl:'https://www.pexels.com/license/'},kicker:'SHARE A NEW WORLD',
+  intro:pair('大人になると、初対面の相手と何を話せばいいか迷うことがあります。でも、目の前に同じ課題があれば、会話はずっと自然になります。壁のコース、陶器の形、鳥の声。好きなことを教え合える場所へ行けば、仕事以外の自分を知るきっかけにもなります。','As an adult, talking to someone new can feel awkward. A shared challenge changes the situation: a climbing route, a pottery shape, or a bird call becomes an immediate topic. Explore a place where you can learn with others and discover a side of yourself outside work.'),
+  methodTitle:pair('一人参加する前に、確認したい三つのこと','Three things to check before coming alone'),
+  method:pair('初心者や一人参加者を受け入れているか、見学・体験・貸出の有無、料金と持ち物。最初は一度の体験で十分です。会話は無理につくるより、目の前の活動について「初めてなのですが、どこから始めましたか？」と聞くと自然。相手の都合や距離感を尊重しましょう。','Check whether solo beginners are welcome, whether trial sessions or rentals are available, and the fees and what to bring. One trial is enough to start. An easy opening is to ask about the activity: “I’m new—how did you get started?” Respect other people’s time and boundaries.'),
+  groups:[
+   G('身体を動かす仲間と出会う','Meet people through movement','練習内容が共通の話題になる。最初は初心者向け施設・教室を選び、指導者の案内に従いましょう。','Shared practice gives you something to talk about. Choose beginner-friendly instruction and follow the venue’s guidance.',[
+    R('bouldering','「この色の課題は初めにどう見るんですか？」と聞くことから。壁ごとに違う解き方があり、上手な人の動きを見るだけでも楽しい。','Ask, “How do you read this colour of route?” There are different ways to solve a wall, and watching experienced climbers can be fascinating.'),
+    R('street-dance','同じ曲を練習するクラスでは動きについて話題が生まれる。ジャンル・レベル・一人参加者の有無を確認する。','A class practising the same song creates easy topics about movement. Check style, level and whether solo learners are welcome.'),
+    R('capoeira','音楽と動きが結びつく文化。初回は初心者向け教室で、楽器や歌の背景を聞いてみる。','Music and movement are connected. At an introductory class, ask about the instruments and songs as well as the movement.')
+   ]),
+   G('一緒に観察し、知識を分け合う','Observe together and exchange knowledge','同じものを眺めても、見つけるポイントは人それぞれ。小さな発見が会話の入口になります。','People notice different details in the same scene. A small discovery can start a conversation.',[
+    R('birdwatching','初心者向けの観察会で、鳥の見分け方や安全な観察距離を教わる。見つからない時間も同じ景色を楽しめる。','At a beginner observation event, learn identification and respectful distances. Enjoy the shared scene even when no birds appear.'),
+    R('urban-sketching','公開のスケッチ会で同じ街並みを描き、どこを切り取ったか見比べる。作風の違いが面白い。','At an open sketching session, draw the same streetscape and compare what others chose to frame.'),
+    R('chess','初心者歓迎の交流会なら、対局の後にどこが分岐点だったか話すことができる。対戦相手の希望する速度やレベルも確認。','At a beginner-friendly event, discuss turning points after a game. Respect your opponent’s preferred level and pace.')
+   ]),
+   G('作品や機材を通じて話が広がる','Share projects and equipment interests','完成品や走行の感想など、共通の体験に自然と会話のきっかけが生まれます。','A finished piece or a driving result naturally creates things to discuss.',[
+    R('wheel-pottery','隣で同じ粘土から違う形が生まれる。作品の工夫を聞く楽しさがある教室を選ぶ。会話より作業に集中する時間も尊重。','Watch different shapes emerge from the same clay. Choose a class where you can share ideas while respecting quiet working time.'),
+    R('rc-crawling','コースでゆっくり車を走らせると、ライン取りや車体の違いが具体的な話題に。見学歓迎や貸し出し可能か先に確認。','A crawler course creates topics about routes and vehicle differences. Confirm whether visitors and rentals are welcome.'),
+    R('kintsugi','器の思い出や直したい形を共有できる体験教室。割れた器の扱いと材料の安全は講師の説明を優先する。','A workshop can offer conversation about the pieces people wish to repair. Follow instruction on broken ceramics and safe material handling.')
+   ])
+  ]
+ }
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const loc=(l,s)=>s[l==='ja'?0:1];
+const t=(l,a,b)=>l==='ja'?a:b;
+const j=(l,s)=>esc(loc(l,s));
+export function intentBody(l,key,{name,url,image,guideExists,credit}){
+ const v=intentGuides[key],L=(a,b)=>t(l,a,b),groups=v.groups,all=groups.flatMap(g=>g.rows);
+ const cards=groups.map((g,i)=>'<section class="hi-group" id="choose-'+(i+1)+'"><div class="hi-heading"><span class="eyebrow">0'+(i+1)+'</span><h2>'+j(l,g.title)+'</h2><p>'+j(l,g.overview)+'</p></div><div class="hi-grid">'+g.rows.map(r=>{
+ const row=starterRoutes.find(x=>x.slug===r.slug);if(!row||!guideExists(r.slug,row.guide))throw Error('Missing discovery guide '+r.slug);
+ if(key==='low-cost'&&row.cost!=='owned')throw Error('Not an owned-equipment start '+r.slug);
+ const href=url('hobbies/'+r.slug+'/');
+ return '<article class="hi-card" data-intent-choice="'+r.slug+'"><a href="'+href+'" class="hi-photo">'+image(r.slug)+'</a><div class="hi-copy"><h3><a href="'+href+'">'+esc(name(r.slug))+'</a></h3><p>'+j(l,r.note)+'</p><p><b>'+L('まず試すこと','Try first')+'</b> '+j(l,row.first)+'</p><p><b>'+L('確認したいこと','Before you start')+'</b> '+j(l,row.check)+'</p><a class="hi-guide" href="'+url('guides/'+r.slug+'/'+row.guide+'/')+'">'+L('始め方・道具の選び方','Getting started and choosing gear')+' ↗</a></div></article>';
+ }).join('')+'</div><a class="hi-compare" href="'+url('start/')+'#hobby-finder">'+L('場所・費用・時間・人数で比較する','Compare by place, cost, time and company')+' ↗</a></section>').join('');
+ return '<article class="section utility home-interest"><nav class="crumb"><a href="'+url('')+'">'+L('ホーム','Home')+'</a> / <a href="'+url('start/')+'">'+L('趣味の見つけ方','Find a hobby')+'</a></nav><span class="eyebrow">'+v.kicker+'</span><h1>'+j(l,v.h1)+'</h1><figure class="hi-hero"><img src="/assets/'+v.heroFile.file+'" alt="'+j(l,v.heroFile.alt)+'" width="'+v.heroFile.width+'" height="'+v.heroFile.height+'" fetchpriority="high" decoding="async"></figure><p class="intro">'+j(l,v.intro)+'</p><nav class="hi-jumps" aria-label="'+L('興味から探す','Explore by interest')+'">'+groups.map((g,i)=>'<a href="#choose-'+(i+1)+'">'+j(l,g.title)+' ↓</a>').join('')+'</nav><section class="hi-heading"><h2>'+j(l,v.methodTitle)+'</h2><p>'+j(l,v.method)+'</p></section>'+cards+credit(all.map(r=>r.slug))+'<section class="hi-next"><h2>'+L('次の休日、何から始める？','What will you try next weekend?')+'</h2><p>'+L('気になる体験を選び、まず一つ試してみよう。家で楽しめる趣味や、他の興味からも探せます。','Pick one experience and try it. Explore at-home hobbies or other interests too.')+'</p>'+intentLinks(l,url,key)+'<p><a class="text-link" href="'+url('learn/')+'">'+L('全132テーマの無料チェックリスト','Free checklist of all 132 hobbies')+' ↗</a></p></section></article>';
+}
+export function intentLinks(l,url,exclude){return '<div class="hi-entry">'+Object.entries(intentGuides).filter(([k])=>k!==exclude).map(([k,v])=>'<a href="'+url('start/'+k+'/')+'">'+j(l,v.h1)+' ↗</a>').join('')+(exclude==='at-home'?'':'<a href="'+url('start/at-home/')+'">'+t(l,'家でできる趣味12選','12 hobbies to do at home')+' ↗</a>')+'</div>'}
+export function intentSchema(l,key,origin,title,description,name,url){
+ const canonical=origin+url('start/'+key+'/'),all=intentGuides[key].groups.flatMap(g=>g.rows);
+ return {'@context':'https://schema.org','@type':'CollectionPage','@id':canonical,name:title,description,url:canonical,inLanguage:l,mainEntity:{'@type':'ItemList',itemListElement:all.map((r,i)=>({'@type':'ListItem',position:i+1,name:name(r.slug),url:origin+url('hobbies/'+r.slug+'/')}))}};
+}

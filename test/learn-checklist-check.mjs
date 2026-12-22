@@ -10,7 +10,7 @@ assert.equal(ed.pages,3);
 assert.equal(checklistRows.length,132);
 assert.equal(new Set(checklistRows.map(x=>x.world)).size,8);
 const sitemap=fs.readFileSync('dist/sitemap.xml','utf8');
-assert.equal((sitemap.match(/<loc>/g)||[]).length,1108);
+assert.equal((sitemap.match(/<loc>/g)||[]).length,1112);
 assert.doesNotMatch(sitemap,/hobby-discovery-checklist/);
 for(const l of ['ja','en']){
  const prefix=l==='ja'?'':'en/',p='dist/'+prefix+'learn/index.html',html=fs.readFileSync(p,'utf8');
@@ -30,4 +30,4 @@ for(const l of ['ja','en']){
  const csv=fs.readFileSync('dist/assets/hobby-discovery-checklist-'+l+'.csv','utf8');
  assert.equal(csv,checklistCSV(l,origin));assert.equal(csv.trimEnd().split('\r\n').length,133);
 }
-console.log('PASS bilingual 132-hobby checklist, live catalogue/edition digest, 8 worlds, PDF integrity, exact CSV, Dataset metadata, canonical and 1108 sitemap URLs preserved.');
+console.log('PASS bilingual 132-hobby checklist, live catalogue/edition digest, 8 worlds, PDF integrity, exact CSV, Dataset metadata, canonical and 1112 sitemap URLs preserved.');

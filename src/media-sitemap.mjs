@@ -46,7 +46,7 @@ export function mediaSitemap({pages,origin,watch}){
   // Article/exhibit and watch pages have page-specific media. Don't list
   // an entire index/catalog of navigational photos against the home page.
   const isHome=route==='/'||route==='/en/';
-  if(!isHome&&!/^\/(?:en\/)?(?:hobbies|guides|stories|watch)\/.+\/$/.test(route)&&!/^\/(?:en\/)?(?:start\/at-home|collections\/body)\/$/.test(route))continue;
+  if(!isHome&&!/^\/(?:en\/)?(?:hobbies|guides|stories|watch)\/.+\/$/.test(route)&&!/^\/(?:en\/)?(?:start\/(?:at-home|low-cost|with-others)|collections\/body)\/$/.test(route))continue;
   const images=isHome?[...new Set([...html.matchAll(/src="\/assets\/(future-[a-z]+\.webp)"/g)].map(x=>x[1]))]:mainImages(html);const v=watch[route];
   if(!images.length&&!v)continue;
   lines.push('<url><loc>'+e(origin+route)+'</loc>');

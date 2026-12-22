@@ -9,6 +9,7 @@ import fs from 'node:fs'; import path from 'node:path';
 import {catalog,custom,featured,groups} from '../src/collections.mjs';
 import {watchFilms} from '../src/watch-library.mjs';
 import {queryNotes,guideData} from '../src/search-guides.mjs';
+import {intentGuides} from '../src/intent-guides.mjs';
 import {intros} from '../src/exhibit-intros.mjs';
 import {createHash} from 'node:crypto';
 import {benefits} from '../src/exhibit-benefits.mjs';
@@ -22,7 +23,7 @@ function walk(dir){
  }
 }
 walk(root);
-assert.equal(maps.size,Object.keys(catalog).length*2+10+2*(Object.keys(watchFilms).length+2)+Object.keys(guideData).length*2+Object.values(columnTopics).reduce((n,x)=>n+Object.keys(x.articles).length*2,0));
+assert.equal(maps.size,Object.keys(catalog).length*2+10+Object.keys(intentGuides).length*2+2*(Object.keys(watchFilms).length+2)+Object.keys(guideData).length*2+Object.values(columnTopics).reduce((n,x)=>n+Object.keys(x.articles).length*2,0));
 assert.equal(Object.keys(intros).length+newExhibits.length+potential.length,Object.keys(catalog).length);
 assert.equal(Object.keys(benefits).length+newExhibits.length+potential.length,Object.keys(catalog).length);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
