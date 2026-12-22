@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1100" role="img" aria-labelledby="title"><title id="title">HIDDEN WORLDS — The world is your playground</title>
+<defs>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.5" fill="#223373" opacity=".22"/></pattern>
+ <pattern id="spots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#fff9e6" opacity=".7"/></pattern>
+ <clipPath id="view"><rect width="1000" height="1100"/></clipPath>
+ <g id="spark" stroke="#202953" stroke-width="5" stroke-linejoin="round"><path fill="#fff8df" d="M0-31 8-8 31 0 8 8 0 31-8 8-31 0-8-8Z"/></g>
+ <g id="cloud" fill="#fff8e6" stroke="#202953" stroke-width="6" stroke-linejoin="round"><path d="M0 34Q-10 1 29 2Q34-32 71-19Q90-39 118-15Q151-20 161 10Q194 10 183 34Z"/></g>
+</defs>
+<g clip-path="url(#view)">
+<path fill="#ffe365" d="M0 0H1000V1100H0Z"/>
+<!-- diagonal sunburst and poster-like ink screen -->
+<path fill="#ffad42" d="M500 415 0 70V0H125ZM500 415 330 0H430ZM500 415 655 0H805ZM500 415 1000 60V180ZM500 415 1000 415V530ZM500 415 990 895 850 1100 724 1100ZM500 415 80 1100H0V965ZM500 415 0 550V430Z"/>
+<path fill="#ff8d89" d="M0 905 1000 625V1100H0Z"/>
+<path fill="#63d7d0" stroke="#202953" stroke-width="8" d="M-80 615Q230 465 453 510T1035 287L1090 550Q771 718 550 711T-20 905Z"/>
+<path fill="url(#dots)" d="M0 0H1000V1100H0Z"/>
+<path fill="none" stroke="#fffbdf" stroke-width="18" stroke-linecap="round" d="M-20 784Q243 649 433 656T1020 424M-10 809Q236 693 434 696T1020 464"/>
+<g transform="translate(36 103) scale(.75)"><use href="#cloud"/></g><g transform="translate(760 100) scale(1.13)"><use href="#cloud"/></g>
+<g transform="translate(813 274) scale(.56)"><use href="#cloud"/></g>
+<!-- playful city backdrop, angled rooftops -->
+<g stroke="#202953" stroke-width="7" stroke-linejoin="round">
+<path fill="#fff5e2" d="M0 660V391L73 372 139 394V659Z"/><path fill="#ffa191" d="M71 373V658H139V395Z"/>
+<path fill="#fff5e2" d="M124 650V463L191 437 254 466V650Z"/>
+<path fill="#f5bdf5" d="M833 666V437L906 408 967 431V666Z"/><path fill="#98e0d5" d="M911 409V666H967V431Z"/>
+<path fill="#fff4db" d="M943 686V352L1000 330V686Z"/>
+<g fill="#3d5eb0" stroke="none"><path d="M18 416h29v32H18zm0 55h29v32H18zm0 55h29v32H18zm69-109h33v33H87zm0 55h33v33H87zm61 29h32v31h-32zm0 51h32v31h-32zm54-53h28v31h-28zm0 51h28v31h-28zm652-57h29v32h-29zm0 54h29v32h-29zm73-52h20v32h-20zm0 52h20v32h-20zm37-116h25v40h-25zm0 61h25v40h-25z"/></g>
+</g>
+<!-- giant robot explorer: asymmetrical jumping pose, strong silhouette -->
+<g transform="translate(482 73) rotate(10)" stroke="#202953" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+<!-- raised arm and hand -->
+<path fill="#284d94" d="M104 199 171 172 234 100 263 125 210 226 147 253Z"/>
+<path fill="#f7f2dd" d="M165 182 218 123 254 143 209 214 190 224Z"/>
+<path fill="#ff785d" d="M221 123 222 66 245 42 270 49 285 74 280 122 255 141Z"/>
+<path fill="#ffdf6c" d="M232 65 241 49 249 51 253 77 264 61 273 66 270 89 263 112 237 107Z"/>
+<path fill="none" d="M244 81 263 88"/>
+<!-- back leg -->
+<path fill="#324788" d="M109 351 179 350 219 420 198 463 148 454 113 409Z"/>
+<path fill="#fff5dc" d="M183 411 229 427 263 465 255 486 174 480 155 452Z"/>
+<path fill="#70dcd0" d="M175 457 255 470 255 486 175 480Z"/>
+<!-- nearer leg -->
+<path fill="#284d94" d="M19 349 83 360 58 455 13 489-27 459 5 419Z"/>
+<path fill="#fff5dc" d="M-10 443 49 467 20 518-58 524-74 502-48 469Z"/>
+<path fill="#fb826b" d="M-67 489-29 493 20 477 20 518-58 524-74 502Z"/>
+<!-- body -->
+<path fill="#ff7962" d="M-28 204 54 167 142 199 161 293 128 369 27 386-42 321Z"/>
+<path fill="#fff5d9" d="M-5 221 62 201 125 219 137 282 111 330 33 345-11 311Z"/>
+<path fill="#52c8bf" d="M22 242 107 235 113 284 44 311 12 286Z"/>
+<path fill="#202953" stroke="none" d="M49 248H77L66 264H87L49 293 57 274H37Z"/>
+<path fill="#283e7e" d="M-28 329 28 351 126 336 128 367 27 386-42 321Z"/>
+<!-- forward arm: foreshortened waving fist -->
+<path fill="#2c4d94" d="M-33 217-94 218-148 273-126 311-68 300-24 267Z"/>
+<path fill="#fff5dc" d="M-88 229-146 251-170 287-141 322-78 306-54 278Z"/>
+<path fill="#ff7765" d="M-170 252-215 269-230 310-209 340-161 336-141 310-151 275Z"/>
+<path fill="#ffdf79" d="M-207 279-195 271-180 276-175 300-151 292-144 309-169 331-210 330-222 314Z"/>
+<path fill="none" d="M-194 277-185 303M-205 284-198 308"/>
+<!-- helmet -->
+<path fill="#f9f4dc" d="M-20 55Q27 5 105 26L147 57 152 133 122 182 36 192-11 151Z"/>
+<path fill="#ff7864" d="M-13 59 15 31 47 23 34 66-4 86-14 113Z"/>
+<path fill="#ffc954" d="M89 27 110 27 147 57 151 89 120 73Z"/>
+<path fill="#263878" d="M10 83Q77 59 129 75L133 122 107 151 43 159 14 134Z"/>
+<path fill="#a6e7de" stroke="none" d="M20 90 60 78 38 135 24 127Z"/>
+<path fill="none" stroke="#fff8de" stroke-width="11" d="M50 104 52 117M99 98 102 112"/>
+<path fill="none" stroke="#ffe365" stroke-width="6" d="M66 131Q80 143 92 126"/>
+<path fill="#ffdc68" d="M21 159 47 155 70 172 105 159 122 163 107 188 39 195Z"/>
+<path fill="#69d2c9" d="M60 23 61-14 86-14 93 26Z"/><circle fill="#ff7d6a" cx="75" cy="-21" r="15"/>
+</g>
+<!-- winding ribbon behind two young heroes -->
+<path fill="#fff5dd" stroke="#202953" stroke-width="8" d="M-60 928C125 825 277 738 424 719S717 782 1019 583L1060 664C796 844 626 833 447 815S173 924-12 1036Z"/>
+<path fill="#ff7971" d="M-19 967Q211 834 438 765T1010 621L1010 644Q733 826 449 791T0 1000Z"/>
+<path fill="none" stroke="#202953" stroke-width="4" stroke-dasharray="15 18" d="M-5 1011Q238 850 450 805T1010 650"/>
+<!-- young artist flying on a giant paintbrush -->
+<g transform="translate(114 463) rotate(-13)" stroke="#202953" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<!-- huge brush -->
+<path fill="#e85e76" d="M-113 322 247 270 335 284 247 303-109 355Z"/>
+<path fill="#ffc963" d="M247 270 277 265 292 299 247 303Z"/>
+<path fill="#334785" d="M278 266Q330 238 380 265Q355 277 345 312L292 299Z"/>
+<path fill="#6bdad0" d="M345 312Q355 277 380 265L401 279 389 308Z"/>
+<!-- trailing paint stroke -->
+<path fill="none" stroke="#fff4db" stroke-width="17" d="M-113 338Q-160 345-179 374"/>
+<!-- feet and legs -->
+<path fill="#354689" d="M88 206 140 210 193 261 243 274 235 299 171 290 121 257 61 284 18 295-2 273 61 227Z"/>
+<path fill="#fff5dc" d="M-7 273 28 274 40 289 31 310-18 313-30 297Z"/>
+<path fill="#ff7667" d="M-24 297 33 297 31 310-18 313Z"/>
+<path fill="#fff5dc" d="M226 271 253 267 287 287 281 305 236 299Z"/>
+<path fill="#ff7667" d="M235 292 281 296 281 305 236 299Z"/>
+<!-- jacket and pose -->
+<path fill="#50c8c7" d="M67 114 108 106 147 128 166 174 135 220 68 222 36 182 46 145Z"/>
+<path fill="#fff8e0" d="M83 119 123 121 132 166 114 217 88 217 71 159Z"/>
+<path fill="#ffcf62" d="M48 139 4 166-32 137-44 156-3 207 54 190Z"/>
+<path fill="#f4bd98" d="M-41 139-49 118-37 101-24 113-19 134-31 151Z"/>
+<path fill="#50c8c7" d="M138 129 171 99 204 72 218 91 182 138 153 172Z"/>
+<path fill="#f4bd98" d="M204 75 203 51 216 36 229 45 230 68 219 91Z"/>
+<path fill="#f4bd98" d="M86 100 87 119 110 133 119 111 116 89Z"/>
+<!-- face and hair -->
+<path fill="#353568" d="M52 25Q68-4 111-1Q158 1 156 50L151 86 127 100 78 108 47 80Z"/>
+<path fill="#f5bf99" d="M72 37Q93 15 133 36L141 67Q142 93 117 108L94 104Q69 96 65 76Z"/>
+<path fill="#353568" d="M61 64 61 40 84 18 123 18 144 38 143 64 121 43 111 53 96 38 83 65 72 59 73 86 57 79Z"/>
+<path fill="#ff886d" d="M62 25Q82 3 125 4L143 20 120 25Q82 14 62 40Z"/>
+<path fill="none" stroke-width="5" d="M86 68 94 64M120 64 128 69M100 88Q111 98 120 86"/>
+<path fill="#fff5dc" stroke-width="4" d="M99 88 119 85Q112 99 99 88Z"/>
+<path fill="#ea7a73" stroke="none" d="M76 82 90 82 91 88 78 90ZM122 80 135 79 135 86 124 87Z"/>
+<path fill="#ffdb64" d="M56 81 64 73 72 83 60 93Z"/>
+<!-- scarf trails -->
+<path fill="#ff785e" d="M86 116 59 105Q23 128-7 118L-35 101-22 130Q28 157 72 136 86 136 97 131Z"/>
+</g>
+<!-- second young explorer, exuberant jump holding camera -->
+<g transform="translate(661 579) rotate(15)" stroke="#202953" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<!-- back bent leg -->
+<path fill="#304482" d="M58 183 112 172 159 202 176 262 149 274 124 232 87 226Z"/>
+<path fill="#f6efd6" d="M171 251 194 260 218 290 208 302 159 277 151 264Z"/>
+<path fill="#f88c79" d="M174 281 216 291 208 302 159 277Z"/>
+<!-- forward leg -->
+<path fill="#4057a1" d="M44 176 97 197 71 266 14 304-4 282 38 244Z"/>
+<path fill="#fff4df" d="M-1 270 25 291 8 318-44 325-50 308Z"/>
+<path fill="#f88c79" d="M-50 308 10 310 8 318-44 325Z"/>
+<!-- sweater -->
+<path fill="#ffce61" d="M39 85 81 76 123 94 137 147 111 186 49 195 24 150Z"/>
+<path fill="#ffeaa4" d="M45 113 114 105 120 141 44 151Z"/>
+<path fill="#f77b68" d="M31 126 129 115 135 133 28 144Z"/>
+<!-- throwing both arms up -->
+<path fill="#ffce61" d="M31 92-1 55-28 23-46 36-19 90 18 143 38 129Z"/>
+<path fill="#f5bd9e" d="M-28 27-44 6-40-11-27-15-12 2-12 21-22 44Z"/>
+<path fill="#ffce61" d="M119 94 145 51 169 51 167 92 140 139 123 126Z"/>
+<path fill="#f5bd9e" d="M145 54 141 28 154 15 171 21 182 39 175 54Z"/>
+<!-- neck/head -->
+<path fill="#f5bd9e" d="M55 69 55 92 78 109 94 86 89 68Z"/>
+<path fill="#303466" d="M35 15 38-11 58-25 95-29 124-7 115 43 103 68 61 83 32 49Z"/>
+<path fill="#f5bd9e" d="M56 3Q79-12 109 7L113 39Q108 68 84 81L58 72 43 45Z"/>
+<path fill="#303466" d="M39 33 48 0 69-17 103-11 119 3 113 21 97 10 87 23 76 4 62 31 52 26 50 50Z"/>
+<path fill="none" stroke-width="5" d="M59 43 69 38M91 36 101 42M70 59Q85 75 96 56"/>
+<path fill="#fff5dc" stroke-width="4" d="M70 59 96 56Q88 75 70 59Z"/>
+<path fill="#57d0c4" d="M35 9 39-11Q62-35 100-24L126-6 104 1Q70-9 35 9Z"/>
+<!-- camera in right hand -->
+<g transform="translate(142 23) rotate(-12)"><rect x="-6" y="-15" width="77" height="48" rx="8" fill="#2f427c"/><rect x="3" y="-24" width="24" height="12" rx="3" fill="#f9efd4"/><rect x="43" y="-9" width="20" height="11" rx="3" fill="#ffcb60"/><circle cx="35" cy="10" r="18" fill="#f1e9d4"/><circle cx="35" cy="10" r="10" fill="#50c8c8"/><path fill="none" stroke-width="3" stroke="#fff5dc" d="M31 7 34 4"/></g>
+</g>
+<!-- playful RC car speeding to bottom-left -->
+<g transform="translate(105 872) rotate(-15)" stroke="#202953" stroke-width="7" stroke-linejoin="round">
+<path fill="#f9f0d9" d="M-42 48-17 20 35 2 94-1 143 29 174 42 181 64 170 80-31 80Z"/>
+<path fill="#f4776c" d="M-44 51 39 40 77 49 100 33 144 31 177 50 181 65 170 80-31 80Z"/>
+<path fill="#50c8c6" d="M2 22 34 8 88 5 114 32 66 35 31 32Z"/>
+<path fill="#ffce60" d="M-34 54-4 48 6 59-27 64Z"/>
+<circle fill="#28366b" cx="4" cy="79" r="27"/><circle fill="#ffcc61" cx="4" cy="79" r="12"/>
+<circle fill="#28366b" cx="144" cy="79" r="27"/><circle fill="#ffcc61" cx="144" cy="79" r="12"/>
+<path fill="none" d="M93 10 105-27"/><circle fill="#f4776c" cx="105" cy="-27" r="7"/>
+</g>
+<!-- giant moss terrarium portal -->
+<g transform="translate(870 810) rotate(9)" stroke="#202953" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#a1e6de" d="M-95 28Q-104 6-80-6L-65-26H65L80-6Q104 6 95 28L105 147Q108 175 76 184H-76Q-108 175-105 147Z"/>
+<path fill="#fff2da" d="M-67-29H67V-12H-67Z"/>
+<path fill="#738b5a" d="M-99 140Q-75 84-34 111L0 83 37 95 65 84 99 131 105 147Q108 175 76 184H-76Q-106 175-105 147Z"/>
+<path fill="#388f82" d="M-80 146Q-47 112-15 136 29 113 60 140 89 131 103 153L89 176H-74Z"/>
+<path fill="#ff9474" d="M-23 113-15 83 0 62 14 82 19 114Z"/><path fill="#ffe065" d="M39 114 44 84 57 70 73 86 78 118Z"/>
+<path fill="none" stroke="#fff9dc" stroke-width="10" d="M-78 14-86 42-83 92M79 22 84 54"/>
+</g>
+<!-- faceted crystals float through the scene -->
+<g stroke="#202953" stroke-width="6" stroke-linejoin="round"><path fill="#62d6d1" d="M347 854 365 810 405 793 438 849 395 911 360 894Z"/><path fill="#fff5dc" d="M365 810 392 840 405 793Z"/><path fill="#806ed0" d="M392 840 438 849 395 911 360 894Z"/><path fill="#f38ccb" d="M392 840 360 894 347 854 365 810Z"/>
+<path fill="#f7a2c3" d="M323 931 350 894 363 940 344 975 317 962Z"/><path fill="#ffeb8b" d="M323 931 344 975 350 894Z"/>
+<path fill="#d798e5" d="M876 183 898 150 927 180 909 221 880 215Z"/><path fill="#a1e8da" d="M898 150 899 195 927 180Z"/></g>
+<g fill="none" stroke="#202953" stroke-width="7" stroke-linecap="round"><path d="M49 305 97 327M30 337 75 348M803 367 853 348M807 385 875 371M339 562 289 528M323 578 278 557M564 860 522 878M569 884 537 901"/></g>
+<g><use href="#spark" transform="translate(259 212) scale(1.25)"/><use href="#spark" transform="translate(848 218) scale(.8)"/><use href="#spark" transform="translate(556 556) scale(1.3)"/><use href="#spark" transform="translate(72 774) scale(.8)"/><use href="#spark" transform="translate(562 958) scale(.9)"/><use href="#spark" transform="translate(910 739) scale(.75)"/></g>
+<!-- bottom edge: diagonal comic finish -->
+<path fill="#263a76" d="M0 1049 1000 1008V1100H0Z"/>
+<path fill="#ffe365" d="M0 1049 1000 1008V1028L0 1070Z"/>
+<path fill="url(#spots)" opacity=".7" d="M0 1070 1000 1028V1100H0Z"/>
+</g></svg>

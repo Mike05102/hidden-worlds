@@ -812,3 +812,12 @@ details summary:focus-visible,a:focus-visible,button:focus-visible,input:focus-v
  .mix-key-art img{aspect-ratio:4/5;object-position:50% 43%}
  .mix-hero{background-size:auto 640px}
 }
+
+/* A single coherent, original pop adventure illustration; no stock character cover. */
+.mix-hero{background:#ffe365;border:0}
+.mix-inner{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);max-width:1500px;margin:auto;background:linear-gradient(180deg,transparent 0 48%,#fff6dd 64%,#e7f4ff 100%);align-items:center}
+.mix-key-art{background:transparent;box-shadow:none;align-self:center;max-width:575px;justify-self:center;width:100%;margin:0}
+.mix-key-art img{aspect-ratio:10/11;width:100%;height:auto;object-fit:contain;object-position:center;max-height:590px}
+.mix-copy{background:#fff9e5;box-shadow:7px 7px 0 #28366b;border:3px solid #28366b;transform:rotate(-1deg);padding:clamp(20px,3vw,40px)}
+@media(max-width:780px){.mix-inner{grid-template-columns:1fr;row-gap:0;padding-top:0}.mix-key-art{max-width:none;justify-self:stretch;margin:0}.mix-key-art img{max-height:none;aspect-ratio:10/11;object-fit:contain}.mix-copy{transform:none;border:0;box-shadow:none;margin:0;padding:22px 13px;background:#fff9e5}.mix-inner{background:#fff9e5}.mix-screen{margin-top:10px}}
+@media(max-width:650px){.mix-key-art{width:calc(100% + 30px);margin-inline:-15px}.mix-copy{margin-inline:-15px;padding:19px 20px 26px}.mix-hero{background:#ffe365}}
