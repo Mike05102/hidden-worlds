@@ -388,3 +388,5 @@
 .potential-photo-credits{max-width:1100px;margin:12px auto 20px;padding:0 18px;color:#5e6a5b;font-size:.75rem}.potential-photo-credits summary{cursor:pointer;min-height:44px;padding:10px 0}.potential-photo-credits ul{padding-left:20px}.potential-photo-credits .potential-credit{display:inline;font-size:inherit}
 .moss-film-chapters{padding:14px 0 0}.moss-film-chapters strong{color:#2c4b36;font-size:1rem}.moss-film-chapters p{font-size:.86rem;color:#526358;margin:5px 0 14px;line-height:1.7}.moss-real-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.moss-real-gallery figure{margin:0;aspect-ratio:1.05;overflow:hidden;border-radius:3px}.moss-real-gallery img{display:block;width:100%;height:100%;object-fit:cover}
 @media(max-width:650px){.moss-real-gallery{grid-template-columns:1fr;gap:8px}.moss-real-gallery figure{aspect-ratio:1.45;max-height:265px}.moss-real-gallery figure:first-child img,.moss-real-gallery figure:last-child img{object-fit:contain;background:#e9ebde}}
+
+.mix-tabs.mix-tabs-single{grid-template-columns:1fr}.mix-tabs.mix-tabs-single button{flex:1;width:100%;text-align:left}
