@@ -30,7 +30,7 @@ for(const [,number,slug,decision] of rows){
     assert.ok(readFileSync('dist/assets/'+name+'.'+digest+'.'+ext).equals(data));
    }
    const panel=page.split('id="hands-on"')[1].split('</section>')[0];
-   assert.match(panel,/<(canvas|video)\b/);
+   assert.match(panel,/<(canvas|video)\b|data-obscura/);
    assert.doesNotMatch(panel,/\bundefined\b|\[object Object\]/);
    titles.push(panel.match(/<h2[^>]*>([^<]+)<\/h2>/)[1]);
   }

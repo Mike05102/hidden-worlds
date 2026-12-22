@@ -118,3 +118,43 @@ for(const nav of document.querySelectorAll('[data-journey-video-steps]')){
  for(const b of buttons)b.addEventListener('click',()=>{pending=b;if(clip.readyState===0){if(clip.preload==='none'){clip.preload='metadata';clip.load();}}else apply();});
  nav.hidden=false;
 }
+
+// The player operates the captured footage itself, never substitutes unrelated stills.
+document.querySelectorAll('[data-real-motion]').forEach(root=>{
+ const video=root.querySelector('video'),slider=root.querySelector('[data-motion-scrub]'),clock=root.querySelector('[data-motion-clock]'),play=root.querySelector('[data-motion-play]'),slow=root.querySelector('[data-motion-slow]'),moments=[...root.querySelectorAll('[data-motion-at]')],result=root.querySelector('[data-motion-result]'),en=root.lang==='en';
+ if(!video||!slider||!play)return;
+ const update=()=>{if(Number.isFinite(video.duration)&&video.duration>0)slider.max=video.duration;slider.value=video.currentTime;clock.value=video.currentTime.toFixed(1)+' s';};
+ const seek=time=>{video.pause();video.currentTime=Number(time);update();};
+ video.addEventListener('loadedmetadata',update);video.addEventListener('timeupdate',update);video.addEventListener('seeked',update);
+ const sync=()=>{play.textContent=video.paused?(en?'Play ▶':'再生 ▶'):(en?'Pause Ⅱ':'一時停止 Ⅱ');};
+ ['play','pause','ended'].forEach(x=>video.addEventListener(x,sync));
+ play.addEventListener('click',()=>{if(video.paused){if(video.ended)video.currentTime=0;video.play().catch(()=>{result.textContent=en?'Use the native video controls to play.':'映像の再生ボタンから操作してください。';});}else video.pause();});
+ slow.addEventListener('click',()=>{const on=video.playbackRate===1;video.playbackRate=on?.5:1;slow.setAttribute('aria-pressed',String(on));});
+ slider.addEventListener('input',()=>{moments.forEach(b=>b.setAttribute('aria-pressed','false'));seek(slider.value);});
+ moments.forEach(b=>b.addEventListener('click',()=>{moments.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));seek(b.dataset.motionAt);result.textContent=b.dataset.motionDetail;}));
+});
+(()=>{
+ for(const r of document.querySelectorAll('[data-hwl]')){
+  if(r.dataset.hwlBound)continue;
+  r.dataset.hwlBound='yes';
+  const pick=[...r.querySelectorAll('[data-hwl-pick]')], panels=[...r.querySelectorAll('[data-hwl-panel]')], lens=r.querySelector('[data-hwl-lens]'), action=r.querySelector('[data-hwl-action]'), comp=r.querySelector('[data-hwl-compare]'), tog=r.querySelector('[data-hwl-compare-toggle]');
+  let current=0,zoom=false,comparing=false;
+  const draw=()=>{
+   panels.forEach((panel,n)=>{panel.hidden=comparing||n!==current;panel.classList.toggle('hwl-magnified',n===current&&zoom&&!comparing);});
+   pick.forEach((b,n)=>b.setAttribute('aria-pressed',String(!comparing&&n===current)));
+   lens.setAttribute('aria-pressed',String(zoom&&!comparing));
+   lens.textContent=zoom&&!comparing?lens.dataset.labelOn:lens.dataset.labelOff;
+   lens.disabled=comparing;
+   if(comp){comp.hidden=!comparing;tog.setAttribute('aria-pressed',String(comparing));}
+  };
+  pick.forEach((b,n)=>b.addEventListener('click',()=>{current=n;zoom=false;comparing=false;draw();}));
+  lens.addEventListener('click',()=>{zoom=!zoom;draw();});
+  if(tog){
+   tog.addEventListener('click',()=>{comparing=!comparing;zoom=false;draw();});
+   const range=r.querySelector('[data-hwl-range]'),stage=comp.querySelector('.hwl-compare-window');
+   range.addEventListener('input',()=>stage.style.setProperty('--hwl-divider',range.value+'%'));
+  }
+  action.hidden=false;draw();
+ }
+})();
+document.querySelectorAll('[data-obscura]').forEach(r=>{const turn=r.querySelector('[data-obscura-rotate]'),zoom=r.querySelector('[data-obscura-zoom]'),note=r.querySelector('[data-obscura-note]'),en=r.lang==='en';const draw=()=>{let a=r.classList.contains('is-rotated'),b=r.classList.contains('is-zoomed');turn.setAttribute('aria-pressed',String(a));zoom.setAttribute('aria-pressed',String(b));note.textContent=a?(en?'Now the street is upright, but the real bed and air conditioner are upside down: the projected image was inverted!':'街並みは正しい向きになった。でも本物のベッドとエアコンが逆さまに。投影された景色は反転していたのです。'):b?(en?'Inspect the windows and the dark tree canopy projected across the wall.':'壁に映った窓や、木の葉の影に注目。'):(en?'The air conditioner belongs to the room. The house and trees are projected from outside.':'エアコンは本物の部屋。白い家と木は外から映った景色。');};turn.addEventListener('click',()=>{r.classList.toggle('is-rotated');draw();});zoom.addEventListener('click',()=>{r.classList.toggle('is-zoomed');draw();});});

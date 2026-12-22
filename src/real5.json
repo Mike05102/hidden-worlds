@@ -1,0 +1,234 @@
+{
+  "wheel-pottery": {
+    "title": [
+      "指が離れても、輪郭は回り続ける。",
+      "The rim keeps turning when the fingers lift"
+    ],
+    "intro": [
+      "工房の実写を、指で一コマずつ動かしてください。回転盤の上で、同じ粘土の中央がひらき、縁が光を拾う場所を探します。",
+      "Scrub this real workshop footage to follow the opening in the clay and the highlight on its turning rim."
+    ],
+    "width": 640,
+    "height": 650,
+    "duration": 11,
+    "poster": "real5-pottery.webp",
+    "video": "real5-pottery.mp4",
+    "author": "Alvin Ategyeka · Pottery making process",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pottery_making_process.webm",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edits": [
+      "32–43秒を切り出し、手元を切り抜き・無音化。静止画は同じ動画から抽出。",
+      "Source 32–43 s, cropped to the hands, muted. Poster extracted from the clip."
+    ],
+    "chapters": [
+      {
+        "sec": 0.3,
+        "label": [
+          "土と回転盤",
+          "Clay and wheel"
+        ],
+        "detail": [
+          "淡い色の大きな円は回転盤。形が変わるのは、その中心にある小さな器です。",
+          "The large pale circle is the wheel head. The small form at its center is the part changing shape."
+        ]
+      },
+      {
+        "sec": 6,
+        "label": [
+          "中央と縁",
+          "Opening and rim"
+        ],
+        "detail": [
+          "指の横に見える濃い部分が器の内側。光る縁のすぐ隣にくぼみがあります。",
+          "The darker area beside the fingers is inside the vessel. Look for the hollow right next to the bright rim."
+        ]
+      },
+      {
+        "sec": 9.6,
+        "label": [
+          "別の角度へ",
+          "The angle shifts"
+        ],
+        "detail": [
+          "撮影者が上から寄ると、手前の縁に隠れていた器の内側が見やすくなります。",
+          "As the camera moves in from above, more of the interior becomes visible behind the near rim."
+        ]
+      }
+    ]
+  },
+  "woodturning": {
+    "title": [
+      "木から、細いリボンが巻き出される。",
+      "A fine ribbon curls away from the wood"
+    ],
+    "intro": [
+      "歴史的な木工旋盤の実演。回転している白木と、削りくずが離れるところを見比べます。これは操作手順ではなく、木の形が生まれる瞬間を見る展示です。",
+      "Watch a historical turning demonstration. Follow the pale rotating wood and the shavings as they separate. This is an observation exhibit, not operating instructions."
+    ],
+    "width": 880,
+    "height": 500,
+    "duration": 6.5,
+    "poster": "real5-turning.webp",
+    "video": "real5-turning.mp4",
+    "author": "Frank Vincentz · Boulevard Gevelsberg 2012",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gevelsberg_-_Mittelstraße_-_Boulevard_2012_(mT)_03_ies.ogv",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "edits": [
+      "冒頭を抜粋し、木材付近を切り抜き・無音化。静止画は同じ動画から抽出。",
+      "Opening excerpt cropped around the work and muted; poster extracted from the clip."
+    ],
+    "chapters": [
+      {
+        "sec": 0.3,
+        "label": [
+          "白木の輪郭",
+          "Pale wood profile"
+        ],
+        "detail": [
+          "白い木の左側に丸み、右寄りに細い筋が見えます。まず削りくずではなく、外形に目を置きます。",
+          "Look for the bulb on the left and fine rings toward the right before following any shavings."
+        ]
+      },
+      {
+        "sec": 4.7,
+        "label": [
+          "削りくずが現れる",
+          "A shaving appears"
+        ],
+        "detail": [
+          "白木の左下に注目。薄い削りくずが、木の表面から離れてきます。",
+          "Watch below the left side of the work as a thin shaving separates from the surface."
+        ]
+      },
+      {
+        "sec": 5.4,
+        "label": [
+          "くるりと垂れる",
+          "The ribbon curls"
+        ],
+        "detail": [
+          "細い帯は垂れながら巻いていきます。残った木のつやと、削りくずの薄さを見比べてください。",
+          "The loose ribbon curls as it hangs. Compare its thinness with the sheen on the remaining wood."
+        ]
+      }
+    ]
+  },
+  "disc-golf": {
+    "title": [
+      "チェーンの脇を、円盤がすり抜ける一瞬。",
+      "Catch the disc as it slips beside the chains"
+    ],
+    "intro": [
+      "デラヴィーガの林間コース。左奥の黄シャツから右手前のバスケットへ。白く光る円盤が少し低く、左手前へ抜けます。まず普通に再生し、次に指で減速して探してください。",
+      "On DeLaveaga’s wooded course, look from the player in yellow at back left to the basket in front. The disc flashes pale and passes low on the left. Play it once, then scrub to catch it."
+    ],
+    "width": 1120,
+    "height": 630,
+    "duration": 5.1,
+    "poster": "real5-disc.webp",
+    "video": "real5-disc.mp4",
+    "author": "Scott Schiller · Eric Wu and Scott Schiller playing disc golf at DeLaveaga",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eric_Wu_and_Scott_Schiller_playing_disc_golf_at_DeLaveaga.webm",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "edits": [
+      "52秒付近を抜粋・縮小・無音化。静止画は同じ動画から抽出。",
+      "Excerpt around 52 s, resized and muted; poster extracted from the clip."
+    ],
+    "chapters": [
+      {
+        "sec": 1.7,
+        "label": [
+          "奥から狙う",
+          "Pick the target"
+        ],
+        "detail": [
+          "左奥の選手から、手前の金属チェーンまでの空間を見ます。距離は映像から測っていません。",
+          "Trace the space from the player at back left to the chains in front. The distance has not been measured from the clip."
+        ]
+      },
+      {
+        "sec": 2.46,
+        "label": [
+          "白い円盤",
+          "Track the flash"
+        ],
+        "detail": [
+          "チェーンより左、バスケットの上縁に近い高さに白い影が現れます。前後に動かして追ってください。",
+          "A pale blur appears left of the chains, around basket-rim height. Scrub back and forth to follow it."
+        ]
+      },
+      {
+        "sec": 2.59,
+        "label": [
+          "左へ抜ける",
+          "Watch it pass left"
+        ],
+        "detail": [
+          "円盤は画面左下へ流れます。チェーンに当たった成功例としてではなく、わずかに外す場面として見てください。",
+          "The disc moves down and left. This is a near miss to study, not a successful chain hit."
+        ]
+      }
+    ]
+  },
+  "bicycle-trials": {
+    "title": [
+      "前輪だけが、段差の上へ飛ぶ。",
+      "The front wheel rises before the rear"
+    ],
+    "intro": [
+      "フランス・ベルフォールの大会映像を、車輪いっぱいに切り出しました。二つのタイヤが同時に跳ぶのか、順番があるのか。指でコマを送り、木の段差との隙間に注目してください。",
+      "A tight crop from a trials event in Belfort, France. Do the wheels rise together or in sequence? Scrub to compare the gaps below each tire."
+    ],
+    "width": 420,
+    "height": 254,
+    "duration": 6.4,
+    "video": "real5-trials.mp4",
+    "poster": "real5-trials.webp",
+    "author": "Thomas Bresson · 2019-09-14 vtt-trial-Belfort",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-09-14_vtt-trial-Belfort.webm",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "edits": [
+      "1分43秒付近を抜粋し、人物の顔を避け車輪周辺を切り抜き、原音を除去。静止画は同じ動画から抽出。",
+      "Excerpt around 1:43, cropped around the wheels to exclude faces; original audio removed. Poster extracted from the clip."
+    ],
+    "chapters": [
+      {
+        "sec": 1.2,
+        "label": [
+          "二輪と段差",
+          "Wheels and step"
+        ],
+        "detail": [
+          "前輪の先に、小さな木の段差。その奥に、もっと高い曲面が続きます。",
+          "A low wooden step sits ahead of the front wheel, followed by a higher curved surface."
+        ]
+      },
+      {
+        "sec": 3.05,
+        "label": [
+          "前輪が離れる",
+          "Front wheel lifts"
+        ],
+        "detail": [
+          "前輪が後輪より上にあります。この瞬間はまだ後輪が路面近くです。",
+          "The front wheel is above the rear, which is still close to the ground."
+        ]
+      },
+      {
+        "sec": 4.45,
+        "label": [
+          "後輪も移る",
+          "Rear wheel follows"
+        ],
+        "detail": [
+          "前輪が大きい木の曲面に重なって見え、後輪も手前の段差へ移っています。静止画だけで接地や荷重は測れません。",
+          "The front wheel overlaps the larger curved obstacle, and the rear has moved onto the near step. The frame does not measure contact force."
+        ]
+      }
+    ]
+  }
+}

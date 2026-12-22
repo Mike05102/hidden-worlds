@@ -66,3 +66,10 @@ The 65 additions live in src/expansion/exhibits.json. Each exhibit ships with tw
 ## 身体・文化・知性の24テーマ追加
 
 既存サイトにカテゴリー3件と総合手仕事タグを追加。新規24テーマの日英展示、各テーマ3本（計72本の日英144ページ）の独立したコラム、写真・実資料について出典、商用利用可能な条件を各ページに記載。テーマ固有の操作を用意し、数値や模型を実技指導や実測として扱いません。素材・編集データは src/potential/topics.json、専用アセットは assets/potential-* で管理。楽天リンクの既存202件を保ち、新規50件を公式生成・計測IDと実際のリンク先を確認して追加しました。npm run build / npm test に加えて tools/potential-mobile.py が48の新規日英展示を390pxのタッチ対応Chromiumで確認する。実機Safariは別途検証が必要。
+
+### 2026-12-22: evidence-led exhibition and product review
+
+- All 124 catalogue entries have a topic-specific quality and commerce audit in `docs/quality-audit-124.json`. Its statuses distinguish actual replacements from proposed next improvements.
+- Eighteen documentary motion exhibits now use licensed real-world motion, three verified playback positions and visual frame previews, scrub and half-speed controls. Nine additional exhibits use real-image detail or historical comparison. The remaining 97 have a documented audit, not a claim of completed visual redesign.
+- All 124 topics display five distinct product searches with bilingual selection labels. Only links returned by Rakuten's official generator (and verified for the account's tracking ID) are rendered as sponsored; other searches are ordinary until generated. The generation run received HTTP 429 and stopped. Do not manufacture affiliate destinations.
+- `tools/real-review-mobile.py` exercises all 27 revised displays in both languages, and npm tests validate all 620 gear destinations and the existing 628-route sitemap.

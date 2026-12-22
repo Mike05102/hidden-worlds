@@ -1,3 +1,5 @@
+import {real5} from './real5.mjs';
+import {motionPanel,pinholePanel,realMotion} from './real-motion.mjs';
 import {potential,potentialBySlug,potentialLabGroups} from './potential.mjs';
 import {studio as studioa} from './studio-a.mjs';
 import {studio as studiob} from './studio-b.mjs';
@@ -62,6 +64,8 @@ const origin=new URL(process.env.SITE_URL||production).origin;
 if(!preview&&origin!==production)throw Error('Production SITE_URL must match '+production);
 const gsc=process.env.GOOGLE_SITE_VERIFICATION||'';
 const googleTags=preview?[]:[...new Set(['USYRUMpyJrDEqU0dEbRUyqYXUFuYISu4D9ho8TJRTpE',gsc].filter(Boolean))];
+const photoLabs=Object.fromEntries(JSON.parse(fs.readFileSync(path.join(root,'src/real-photo-labs.json'),'utf8')).map(x=>[x.slug,x.lab]));
+const reviewedGear=JSON.parse(fs.readFileSync(path.join(root,'src/gear-reviewed.json'),'utf8'));
 const affiliate=JSON.parse(fs.readFileSync(path.join(root,'src/affiliate.json'),'utf8'));
 const additional=fs.readFileSync(path.join(root,'src/editorial.jsonl'),'utf8').trim().split('\n').filter(Boolean).map(x=>JSON.parse(x));
 const items=new Map([...custom,...additional].map(row=>[row[0],row]));
@@ -165,15 +169,20 @@ function home(l){
  const tags=(potential.length?'<button type="button" class="chip" data-filter="craft" aria-pressed="false">'+t(l,'手仕事・創作','Craft & making')+'</button>':'')+(newest?'<button type="button" class="chip" data-filter="new" aria-pressed="false">'+t(l,'新着 '+newest,'New · '+newest)+'</button>':'')+Object.entries(groups).map(([k,a])=>'<button type="button" class="chip" data-filter="'+k+'" aria-pressed="false"><span aria-hidden="true">'+a[5]+'</span> '+E(j(a,l))+'</button>').join('');
  return shell(l,'',homeTitle(l),descr(l),'<section class="hero"><div class="hero-media">'+picture('hero',l,'hero-photo',true)+'</div><div class="hero-content"><div class="hero-kicker"><span></span> FIELD GUIDE FOR THE CURIOUS <span>01</span></div><h1>'+t(l,'まだ知らない趣味が、<br>待っている。','There are worlds<br>you haven’t tried.')+'</h1><p>'+t(l,'身体を磨く。新しい技を身につける。<br>まだ知らない世界が、日常を広げる。','Move with purpose. Discover a new skill.<br>Find the world you want to bring into everyday life.')+'</p><a class="primary" href="#index">'+t(l,all.length+'の展示を巡る','Explore '+all.length+' exhibits')+' <span aria-hidden="true">↗</span></a></div><div class="hero-caption"><span>FIG. 01</span>'+t(l,'ガラスの中の苔の風景','A world under glass')+'</div></section><div class="museum-strip"><span><strong>'+all.length+'</strong> '+t(l,'の展示','EXHIBITS')+'</span><span><strong>'+String(Object.keys(groups).length).padStart(2,'0')+'</strong> '+t(l,'の展示室','COLLECTIONS')+'</span><span><strong>JA / EN</strong> '+t(l,'日英で読める','BILINGUAL')+'</span></div>'+homeEssay(l)+'<section class="section index" id="index" aria-labelledby="directory"><div class="section-heading"><span class="eyebrow">01 / THE COLLECTION</span><h2 id="directory">'+t(l,all.length+'の趣味を巡る','The collection of '+all.length)+'</h2><p>'+t(l,'岩場を四駆で登る。暗闇で石が光る。棚の隙間に街をつくる。知らなかった世界から、ひとつ選んでみてください。','Crawl a tiny truck up a rock, see a mineral glow, or build a street between two books. Pick a world you haven’t tried.')+'</p></div>'+guideLinks(l)+'<div class="filter-box" data-controls hidden><label for="find" class="sr">'+t(l,'趣味を検索','Search hobbies')+'</label><div class="find-box"><span aria-hidden="true">⌕</span><input id="find" type="search" placeholder="'+t(l,'苔、筋トレ、忍者、記憶術…','Moss, calisthenics, ninja, memory…')+'"></div><div class="filters"><button type="button" class="chip" data-filter="all" aria-pressed="true">'+t(l,'すべて','All')+'</button>'+tags+'<button type="button" class="chip easy" id="easy" aria-pressed="false">'+t(l,'気軽に始める','Easy first projects')+'</button></div><p id="results" aria-live="polite"></p></div><div class="grid" id="grid">'+homeOrder.map(s=>card(l,s,all.indexOf(s))).join('')+'</div><p id="empty" hidden>'+t(l,'該当する展示がありません。別の言葉で検索してみてください。','No matches. Try a different search or clear your filters.')+'</p></section><section class="section closing"><span class="eyebrow">THE FIRST PROJECT</span><h2>'+t(l,'最初の作品は、ひとつでいい。','One small project is enough.')+'</h2><p>'+t(l,'買うものを増やす前に、どんな作業が楽しいかを知る。','Find out which part feels good before you buy more gear.')+'</p><a href="'+url(l,'start/')+'" class="text-link">'+t(l,'3つの入り口を比較する','Compare three easy starts')+' ↗</a></section>');
 }
+function reviewedCards(l,s){
+ const list=reviewedGear[s];if(!list||list.length!==5)throw Error('Five relevant gear selections required: '+s);
+ const paid=[],ordinary=[];
+ for(const [i,v] of list.entries()){
+  const link=affiliateConfigured?v.href:null;
+  let href='https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(v.keyword)+'/';
+  if(link){const u=new URL(link), dest=new URL(u.searchParams.get('pc'));if(u.protocol!=='https:'||u.hostname!=='hb.afl.rakuten.co.jp'||!u.pathname.endsWith('_RTLink169759')||dest.hostname!=='search.rakuten.co.jp'||decodeURIComponent(dest.pathname.split('/').at(-2))!==v.keyword)throw Error('Unverified affiliate destination: '+s+' '+v.keyword);href=u.href;}
+  const reason=j(v.reason,l);
+  (link?paid:ordinary).push('<li class="kit-with-advice" data-gear-index="'+i+'"><span class="kit-number">'+String(i+1).padStart(2,'0')+'</span><strong>'+E(j(v.name,l))+'</strong>'+(reason?'<span class="kit-advice">'+E(reason)+'</span>':'')+'<a href="'+E(href)+'" target="_blank" rel="'+(link?'sponsored ':'')+'noopener noreferrer">'+t(l,'楽天市場で見る','View on Rakuten Japan')+' ↗</a></li>');
+ }
+ return {paid,ordinary};
+}
 function productList(l,s,row){
- const paid=[], ordinary=[];
- row[6].forEach((a,i)=>{
-  const link=affiliateConfigured?affiliate.links[s]?.[i]:undefined;
-  const editorial=gearEditorial[s]?.[i];
-  let href='https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(a[0])+'/';
-  if(link){const u=new URL(link);if(u.protocol!=='https:'||!['hb.afl.rakuten.co.jp','a.r10.to'].includes(u.hostname))throw Error('Expected an official Rakuten affiliate URL for '+s);href=u.href;}
-  (link?paid:ordinary).push('<li'+(editorial?' class="kit-with-advice"':'')+'><span class="kit-number">'+String(i+1).padStart(2,'0')+'</span><strong>'+E(j(editorial||a,l))+'</strong>'+(editorial?'<span class="kit-advice">'+E(editorial[l==='ja'?2:3])+'</span>':'')+'<a href="'+E(href)+'" target="_blank" rel="'+(link?'sponsored ':'')+'noopener noreferrer">'+(link?t(l,'楽天市場','Rakuten Japan'):t(l,'楽天市場で検索','Search Rakuten Japan'))+' <span aria-hidden="true">↗</span></a></li>');
- });
+ const {paid,ordinary}=reviewedCards(l,s);
  const n=queryNotes[s];
  const steps='<ol class="steps">'+row[5].map(a=>'<li>'+E(j(a,l))+'</li>').join('')+'</ol>';
  const start=n?'<div class="how-to"><h3>'+E(j(n.title,l))+'</h3><p>'+E(j(n.lead,l))+'</p>'+steps+'<p>'+E(j(n.extra,l))+'</p></div>':'<details class="quick-start"><summary>'+t(l,'はじめて試すときのポイント','Quick start tips')+'</summary>'+steps+'</details>';
@@ -218,7 +227,7 @@ function workshop(slug,lang){
  const [[key,html]]=matches;
  return {
   jump:'<a class="studio-jump" href="#hands-on">'+t(lang,'手を動かして試す','Try it yourself')+' ↓</a>',
-  panel:'<div id="hands-on">'+html+'</div>',
+  panel:'<div id="hands-on">'+(slug==='miniature-landscape'?motionPanel(lang,slug)+html:motionPanel(lang,slug)||(slug==='pinhole-camera'?pinholePanel(lang):html))+'</div>',
   lab:'studio-'+key
  };
 }
@@ -228,18 +237,14 @@ function potentialDetail(l,x){
  const plate=(im,hero=false)=>'<figure class="potential-plate"><a class="variant-photo" href="/assets/'+E(im.file)+'"><img src="/assets/'+E(im.file)+'" alt="'+E(j(im.alt,l))+'" '+(hero?'fetchpriority="high"':'loading="lazy"')+' decoding="async"></a>'+caption(im)+'</figure>';
  const guide=guideUrl(l,g);
  const related=all.filter(y=>y!==s&&catalog[y][0]===g).slice(0,3);
- const gear=x.gear.map((v,i)=>{
-  const link=affiliateConfigured?affiliate.links[s]?.[i]:null;
-  if(link){const u=new URL(link);if(u.hostname!=='hb.afl.rakuten.co.jp'||u.protocol!=='https:')throw Error('Unverified affiliate link '+s);}
-  const destination=link||'https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(v.keyword)+'/';
-  return '<li class="kit-with-advice"><span class="kit-number">'+String(i+1).padStart(2,'0')+'</span><strong>'+E(j(v.name,l))+'</strong><span class="kit-advice">'+E(j(v.description,l))+'</span><a href="'+E(destination)+'" target="_blank" rel="'+(link?'sponsored ':'')+'noopener noreferrer">'+(link?t(l,'楽天市場','Rakuten Japan'):t(l,'楽天市場で検索','Search Rakuten Japan'))+' ↗</a></li>';
- }).join('');
+ const {paid,ordinary}=reviewedCards(l,s);
+ const gear=paid.join('')+ordinary.join('');
  const hero='<section class="section potential-opening" data-atlas-opening="'+s+'"><nav class="crumb"><a href="'+url(l)+'#index">'+t(l,'趣味図鑑','Collection')+'</a> / <a href="'+guide+'">'+tag(s,l)+'</a></nav><div class="potential-mast"><div><span class="eyebrow">N° '+String(all.indexOf(s)+1).padStart(3,'0')+' / '+E(groups[g][1].toUpperCase())+'</span><h1>'+E(name)+'</h1><p class="exhibit-definition">'+E(desc)+'</p><div class="atlas-jumps"><a href="#hands-on">'+t(l,'実際に体験する','Try it yourself')+' ↓</a><a href="#story">'+t(l,'魅力を知る','Discover its appeal')+' ↓</a></div></div>'+plate(x.images[0],true)+'</div></section>';
  const stories='<section id="story" class="section potential-story"><span class="eyebrow">01 / THE STORY</span><h2>'+t(l,'始めたら、世界がどう変わる？','How might your world change?')+'</h2><p class="intro">'+E(j(x.story,l))+'</p><div class="potential-photo-grid">'+x.images.slice(1).map(im=>plate(im)).join('')+'</div><h3>'+t(l,'歴史と背景','History & context')+'</h3><p>'+E(j(x.history,l))+'</p></section>';
  const styles='<section id="styles" class="section potential-varieties"><span class="eyebrow">02 / THE VARIATIONS</span><h2>'+t(l,'どんな種類がある？','Ways to explore')+'</h2><div class="potential-type-grid">'+x.types.map(v=>'<article><img src="/assets/'+E(v.image)+'" alt="'+E(j(v.name,l))+'" loading="lazy" decoding="async"><h3>'+E(j(v.name,l))+'</h3><p>'+E(j(v.description,l))+'</p></article>').join('')+'</div></section>';
- const toolkit='<section class="section potential-toolkit" id="gear"><span class="eyebrow">03 / TOOLKIT</span><h2>'+t(l,'はじめ方・道具の選び方','Getting started & choosing tools')+'</h2><p>'+t(l,'初めてなら見学や入門講座から。道具は目的と使用条件に合わせて選びましょう。価格・仕様・送料は販売ページで確認してください。','Begin with observation or an introductory class where appropriate. Choose tools for the activity and check the seller’s specifications, price and shipping.')+'</p>'+(l==='en'&&Object.keys(affiliate.links[s]||{}).length?'<p class="paid-links-note">Paid links · Overseas shipping is not verified.</p>':'')+'<ul class="kit-list">'+gear+'</ul></section>';
+ const toolkit='<section class="section potential-toolkit" id="gear"><span class="eyebrow">03 / TOOLKIT</span><h2>'+t(l,'はじめ方・道具の選び方','Getting started & choosing tools')+'</h2><p>'+t(l,'初めてなら見学や入門講座から。道具は目的と使用条件に合わせて選びましょう。価格・仕様・送料は販売ページで確認してください。','Begin with observation or an introductory class where appropriate. Choose tools for the activity and check the seller’s specifications, price and shipping.')+'</p>'+(l==='en'&&paid.length?'<p class="paid-links-note">Paid links · Overseas shipping is not verified.</p>':'')+'<ul class="kit-list">'+gear+'</ul></section>';
  const reading='<div class="section potential-reading"><a class="text-link" href="#'+s+'-reading">'+t(l,'関連コラムを読む','Read related field notes')+' ↓</a>'+columnLinks(l,s)+'</div>';
- const body=hero+'<div id="hands-on" class="section potential-experience">'+j(x.lab,l)+'</div>'+stories+styles+toolkit+reading+'<section class="section related"><h2>'+t(l,'この世界から、もうひとつ','Explore another world')+'</h2><div class="grid">'+related.map(y=>card(l,y,all.indexOf(y))).join('')+'</div></section>';
+ const body=hero+'<div id="hands-on" class="section potential-experience">'+(motionPanel(l,s)||j(photoLabs[s]||x.lab,l))+'</div>'+stories+styles+toolkit+reading+'<section class="section related"><h2>'+t(l,'この世界から、もうひとつ','Explore another world')+'</h2><div class="grid">'+related.map(y=>card(l,y,all.indexOf(y))).join('')+'</div></section>';
  const canonical=origin+url(l,p), schema={'@context':'https://schema.org','@graph':[{'@type':'Article',headline:title,description:desc,image:x.images.map(im=>origin+'/assets/'+im.file),inLanguage:l,mainEntityOfPage:canonical,author:{'@type':'Organization',name:'HIDDEN WORLDS'}},{'@type':'BreadcrumbList',itemListElement:[[t(l,'趣味図鑑','Collection'),url(l)],[j(groups[g],l),guide],[name,url(l,p)]].map(([name,href],i)=>({'@type':'ListItem',position:i+1,name,item:origin+href}))}]};
  return shell(l,p,title,desc,body,{image:s,schema,lab:'potential-'+x.labGroup});
 }
@@ -255,7 +260,9 @@ function detail(l,s){
   const links=near.map(x=>'<li><a href="'+itemUrl(l,x)+'">'+E(j(items.get(x)[1],l))+'</a></li>').join('');
   for(const p of fresh.photos)if(!fs.existsSync(path.join(root,'assets',p.file)))throw Error('Missing new exhibit photo '+p.file);
   if(!artExt(s,'large')||!artExt(s,'small'))throw Error('Missing new card artwork '+s);
-  const body=newExhibitLayout(l,fresh,{work,ordinal,group,guide,home,item:itemUrl(l,s),labGear:productList(l,s,r),allRelated:'<section class="section extension-related"><span class="eyebrow">KEEP EXPLORING</span><h2>'+t(l,'この展示室から、もうひとつ','Another world in this collection')+'</h2><ul>'+links+'</ul></section>'});
+  let body=newExhibitLayout(l,fresh,{work,ordinal,group,guide,home,item:itemUrl(l,s),labGear:productList(l,s,r),allRelated:'<section class="section extension-related"><span class="eyebrow">KEEP EXPLORING</span><h2>'+t(l,'この展示室から、もうひとつ','Another world in this collection')+'</h2><ul>'+links+'</ul></section>'});
+  if(s==='urban-night-photography')body=body.replace('<div class="article-wrap section">',real5(s,l)+'<div class="article-wrap section">');
+  if(s==='calligraphy-brush')body=body.replace('<div class="article-wrap section">',motionPanel(l,s)+'<div class="article-wrap section">');
   const schema={'@context':'https://schema.org','@graph':[{'@type':'Article',headline:ttl,description:desc,image:journeyPhotos(fresh).map(x=>origin+'/assets/'+x.file),inLanguage:l,mainEntityOfPage:canonical,author:{'@type':'Organization',name:'HIDDEN WORLDS'}},{'@type':'BreadcrumbList',itemListElement:[[t(l,'趣味図鑑','Collection'),home],[j(group,l),guide],[name,itemUrl(l,s)]].map(([name,href],i)=>({'@type':'ListItem',position:i+1,name,item:origin+href}))}]};
   return shell(l,p,ttl,desc,body,{image:s,schema,lab:work.lab});
  }

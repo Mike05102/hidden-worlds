@@ -211,20 +211,25 @@ for(const file of ['style.css','site.js']){
 }
 
 console.log('PASS: '+maps.size+' HTML routes, '+Object.keys(catalog).length+' entries × 2 languages; anchors and local assets; reciprocal hreflang, unique SEO metadata, robots/sitemap, cover WebP size checks, shopping disclosure/link separation, one home catalog per language, bilingual close-looking notes, toolkit migration, story openings, unlabelled galleries, variant fallbacks, no diagrams, and localized ad disclosures.');
-const affiliateConfig=JSON.parse(fs.readFileSync('src/affiliate.json','utf8'));
-const draft=process.env.POTENTIAL_PENDING_AFFILIATE==="1";
-assert.equal(Object.keys(affiliateConfig.links).filter(s=>!potentialBySlug[s]).length,Object.keys(catalog).length-potential.length);
-if(!draft)assert.equal(Object.keys(affiliateConfig.links).length,Object.keys(catalog).length);
-let tracked=0;
+const reviewed=JSON.parse(fs.readFileSync('src/gear-reviewed.json','utf8'));
+assert.deepEqual(Object.keys(reviewed),Object.keys(catalog));
+let tracked=0,ordinary=0;
 for(const slug of Object.keys(catalog)){
- const gear=newBySlug[slug]?.gear||allRows.get(slug)?.[6];
- const links=affiliateConfig.links[slug];if(draft&&potentialBySlug[slug]&&!links)continue; assert.equal(Object.keys(links).length,gear.length,slug);
- for(const [i,[query]] of gear.entries()){
-  const u=new URL(links[i]);assert.equal(u.hostname,'hb.afl.rakuten.co.jp');assert.ok(u.pathname.endsWith('_RTLink169759'));
-  const destination=new URL(u.searchParams.get('pc'));assert.equal(destination.hostname,'search.rakuten.co.jp');
-  assert.equal(decodeURIComponent(destination.pathname.split('/').at(-2)),query,slug+' '+i);
-  if(!preview)for(const prefix of ['/','/en/'])assert.ok(maps.get(prefix+'hobbies/'+slug+'/').includes('href="'+esc(links[i])+'"'),slug);
-  tracked++;
+ const gear=reviewed[slug];assert.equal(gear.length,5,slug);
+ assert.equal(new Set(gear.map(x=>x.keyword)).size,5,slug);
+ for(const [i,x] of gear.entries()){
+  assert.equal(x.name.length,2);assert.notEqual(x.name[0],x.name[1]);
+  if(x.href){
+   const u=new URL(x.href);assert.equal(u.hostname,'hb.afl.rakuten.co.jp');assert.ok(u.pathname.endsWith('_RTLink169759'));
+   const dest=new URL(u.searchParams.get('pc'));assert.equal(dest.hostname,'search.rakuten.co.jp');assert.equal(decodeURIComponent(dest.pathname.split('/').at(-2)),x.keyword,slug+' '+i);
+   if(!preview)for(const prefix of ['/','/en/'])assert.ok(maps.get(prefix+'hobbies/'+slug+'/').includes('href="'+esc(x.href)+'"'),slug);
+   tracked++;
+  }else{
+   ordinary++;
+   for(const prefix of ['/','/en/'])assert.ok(maps.get(prefix+'hobbies/'+slug+'/').includes('href="https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(x.keyword)+'/'),slug);
+  }
  }
+ for(const prefix of ['/','/en/'])assert.equal(count(maps.get(prefix+'hobbies/'+slug+'/'),/data-gear-index="/g),5,slug);
 }
-console.log('PASS: '+tracked+' official tracked gear links match every displayed topic and destination in both languages.');
+assert.equal(tracked+ordinary,620);
+console.log('PASS: '+tracked+' verified official gear links, '+ordinary+' ordinary search destinations; 5 distinct selections on each of 124 bilingual exhibits.');

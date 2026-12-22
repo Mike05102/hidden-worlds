@@ -1,0 +1,9 @@
+.real5{background:#171a18;color:#fff5e2;border-radius:18px;padding:clamp(16px,4vw,54px);box-sizing:border-box;margin-block:28px!important;max-width:1060px}
+.real5 .real5-head h2,.real5 .real5-head p,.real5 a{color:#fff5e2}.real5 .eyebrow{color:#e9c386}
+.real5 .real5-head p,.real5 .real5-detail{max-width:66ch;margin:10px 0 18px}
+.real5-figure{margin:0;background:#0b0c0b;display:grid;place-items:center;border-radius:12px;overflow:hidden}
+.real5-figure video{display:block;width: min(100%,calc(63vh * var(--real5-aspect)));max-height:63vh;height:auto;aspect-ratio:var(--real5-aspect);object-fit:contain}
+.real5-scrub{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px;margin:14px 0}.real5-scrub input{width:100%;grid-column:span 2;min-height:44px;accent-color:#e9c386}.real5 output{font-variant-numeric:tabular-nums}
+.real5-chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.real5-chapters button{min-height:48px;border:1px solid #7e7a6d;background:#282b25;color:#fff5e2;border-radius:8px;font:inherit;font-size:.85rem;text-align:left;padding:6px 8px;cursor:pointer}.real5-chapters button span{color:#e9c386}.real5-chapters button[aria-pressed=true]{border:2px solid #e9c386}.real5 button:focus-visible,.real5 input:focus-visible{outline:2px solid #fff5e2;outline-offset:3px}.real5 details{font-size:.8rem}
+.real5-night-frame{overflow:hidden;border-radius:9px;margin:0 0 12px}.real5-night-frame img{display:block;width:100%;height:auto}.real5-chapters[hidden]{display:none}

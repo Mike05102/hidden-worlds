@@ -1,0 +1,1100 @@
+{
+  "parkour": {
+    "title": [
+      "街が、自由な舞台に変わる。",
+      "A city becomes a stage."
+    ],
+    "intro": [
+      "目の前のベンチや段差を見る目が変わる。3人のアスリートが街の遊具を使い、空中でほぼ同時に回転する一瞬を、本物の映像で見てみよう。",
+      "An obstacle becomes a possibility. Watch three athletes turn an ordinary park structure into a shared moment of movement."
+    ],
+    "video": "real-parkour.mp4",
+    "poster": "real-parkour-poster.webp",
+    "duration": 8.68,
+    "source": "https://www.pexels.com/video/dynamic-parkour-jump-sequence-in-city-park-32260622/",
+    "author": "Manish Jain",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "moments": [
+      {
+        "at": 2.8,
+        "label": [
+          "3人が集まる",
+          "Three athletes gather"
+        ],
+        "detail": [
+          "一人で黙々と鍛えるだけではない。仲間と動きを合わせるパフォーマンスもパルクールの魅力。",
+          "The appeal is not just individual fitness: movement can become a shared performance."
+        ],
+        "thumb": "real-cue-parkour-1.webp"
+      },
+      {
+        "at": 5.35,
+        "label": [
+          "空中の一瞬",
+          "A moment in the air"
+        ],
+        "detail": [
+          "同じフレームのなかで、3人が別々の軌跡を描く。写真一枚ではわからなかった動きの速さを実感できる。",
+          "Three distinct paths cross the same frame. The speed becomes tangible when you watch the motion rather than a still photograph."
+        ],
+        "thumb": "real-cue-parkour-2.webp"
+      },
+      {
+        "at": 7.4,
+        "label": [
+          "動きの余韻",
+          "The moment after"
+        ],
+        "detail": [
+          "一瞬の動きが終わると、またいつもの公園に戻る。身近な風景が特別な記憶を持つようになる。",
+          "After a brief movement the ordinary park returns, now carrying a very different memory."
+        ],
+        "thumb": "real-cue-parkour-3.webp"
+      }
+    ],
+    "note": [
+      "熟練者の撮影映像。技をまねる教材ではありません。入門は指導者のいる施設で。",
+      "Footage of skilled performers, not an instruction video. Begin in a supervised venue."
+    ],
+    "width": 960,
+    "height": 540
+  },
+  "paper-making": {
+    "title": [
+      "水から、一枚の紙が現れる",
+      "Watch a sheet emerge from water"
+    ],
+    "intro": [
+      "岩国・美和の工房で手すきの工程を間近から。水が落ちる枠の下、湿った繊維の縁、光を受ける一枚。その違いを三つの場面で追えます。",
+      "Follow handmade washi at a workshop in Miwa, Iwakuni: water draining below the mould, the edge of the wet fibers, and a whole sheet lifted to the light."
+    ],
+    "video": "real-paper-making.mp4",
+    "poster": "real-paper-making-poster.webp",
+    "duration": 9.25,
+    "source": "https://commons.wikimedia.org/wiki/File:Washi_Paper_Making%2C_Miwa%2C_Iwakuni%2C_Japan%2C_2025_%28987591%29.webm",
+    "author": "U.S. Marine Corps video by Lance Cpl. Eliza Fremont",
+    "license": "Public domain (U.S. government work)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "moments": [
+      {
+        "at": 0.2,
+        "label": [
+          "水が落ちる",
+          "Watch the water drain"
+        ],
+        "detail": [
+          "木枠の下に注目。水が落ちる一方で、繊維は網の上に残ります。",
+          "Look below the wooden mould. Water drains while fibers stay on the screen."
+        ],
+        "thumb": "real-cue-paper-making-1.webp"
+      },
+      {
+        "at": 2,
+        "label": [
+          "毛羽立つ縁",
+          "See the feathered edge"
+        ],
+        "detail": [
+          "黄色い台の上の枠。湿った紙の輪郭は、機械で裁断したような直線になっていません。",
+          "See the mould on the yellow table: the wet outline is soft rather than trimmed straight."
+        ],
+        "thumb": "real-cue-paper-making-2.webp"
+      },
+      {
+        "at": 6.4,
+        "label": [
+          "光を受ける一枚",
+          "A whole sheet catches the light"
+        ],
+        "detail": [
+          "枠が起きると、紙の面全体と厚みの見え方が変わります。",
+          "As the mould tilts upwards, the whole surface and its translucency become easier to see."
+        ],
+        "thumb": "real-cue-paper-making-3.webp"
+      }
+    ],
+    "note": [
+      "工房の実写を三場面に抜粋。乾燥までの連続映像ではありません。無音化・短尺編集。",
+      "Three excerpts from real workshop footage, not an uninterrupted drying sequence. Edited and muted."
+    ],
+    "width": 960,
+    "height": 540
+  },
+  "insect-macro-photography": {
+    "title": [
+      "葉の上で、蜂は何をしている？",
+      "What is the bee doing on the leaf?"
+    ],
+    "intro": [
+      "遠目には小さな黒い点。葉の上で動かず待つと、前脚が顔へ届く瞬間が見えてきます。画角を寄せて、脚・触角・翅を同じ実写の中で見つけてください。",
+      "From a distance it looks like a tiny dark spot. Wait with the frame and watch for a front leg reaching the face. The closer crop helps you find the legs, antennae and wings in the same real footage."
+    ],
+    "video": "real-insect-macro-photography.mp4",
+    "poster": "real-insect-macro-photography-poster.webp",
+    "duration": 10.958333,
+    "source": "https://commons.wikimedia.org/wiki/File:Bee_wash_and_brush_up._Andrena_dorsata_video.webm",
+    "author": "Gail (gails_pictures on Flickr)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "moments": [
+      {
+        "at": 0.8,
+        "label": [
+          "葉の中に見つける",
+          "Find it on the leaf"
+        ],
+        "detail": [
+          "葉の反射と影を残した広い画角。蜂の位置だけでなく、どこから光が来るかも見えます。",
+          "The wider crop retains reflections and shadows, showing both the bee and the direction of light."
+        ],
+        "thumb": "real-cue-insect-macro-photography-1.webp"
+      },
+      {
+        "at": 4.5,
+        "label": [
+          "顔のそばの前脚",
+          "Watch the foreleg by the face"
+        ],
+        "detail": [
+          "顔の近くで小さく動く前脚を追ってください。背の翅より動く部分に目を向けると見つけやすくなります。",
+          "Follow the small movement beside the head. Look for a moving leg rather than the folded wings."
+        ],
+        "thumb": "real-cue-insect-macro-photography-2.webp"
+      },
+      {
+        "at": 9.8,
+        "label": [
+          "反射する翅",
+          "Notice the folded wings"
+        ],
+        "detail": [
+          "背中に重なる翅は姿勢が少し変わるだけでも光り方が違います。",
+          "The overlapping wings on its back catch the light differently as its posture shifts."
+        ],
+        "thumb": "real-cue-insect-macro-photography-3.webp"
+      }
+    ],
+    "note": [
+      "実写の画角変更・短尺編集・消音。合成によるピント変更ではありません。",
+      "Edited, cropped and muted live footage; no refocusing or focus stacking."
+    ],
+    "width": 960,
+    "height": 540
+  },
+  "tide-pooling": {
+    "title": [
+      "小さな潮だまりで、足音のない通行人",
+      "Watch a tiny passerby in a tide pool"
+    ],
+    "intro": [
+      "ドイツ北海のワンゲローゲ島で実際に撮影された潮だまり。岩に付いたフジツボの群れの間を、カニが横切ります。「色」より輪郭の動きを追ってみてください。",
+      "In footage from a real pool on Wangerooge in the German North Sea, a small crab crosses a cluster of barnacles. Follow its moving outline rather than searching by color."
+    ],
+    "video": "real-tide-pooling.mp4",
+    "poster": "real-tide-pooling-poster.webp",
+    "duration": 16.5,
+    "source": "https://commons.wikimedia.org/wiki/File:Rankenfusskrebse_%28Gezeitent%C3%BCmpel%29.webm",
+    "author": "Rhetos",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "moments": [
+      {
+        "at": 1.8,
+        "label": [
+          "殻の群れを見分ける",
+          "Find the shells first"
+        ],
+        "detail": [
+          "動かない黄色がかった殻の並びを基準にすると、その陰で何かが動いても見失いにくくなります。",
+          "Use the stationary yellowish shells as landmarks before looking for movement."
+        ],
+        "thumb": "real-cue-tide-pooling-1.webp"
+      },
+      {
+        "at": 7,
+        "label": [
+          "横に進む脚",
+          "Follow the sideways steps"
+        ],
+        "detail": [
+          "画面の中央付近。岩と似た色でも、脚の輪郭が横へ移ると見つけやすくなります。",
+          "Near the middle of the frame, the legs moving sideways reveal an animal colored like the rocks."
+        ],
+        "thumb": "real-cue-tide-pooling-2.webp"
+      },
+      {
+        "at": 13.8,
+        "label": [
+          "岩肌に溶け込む",
+          "See camouflage from above"
+        ],
+        "detail": [
+          "上側の暗い岩肌との境を見てください。止まると輪郭がどれほど見えにくいか比べられます。",
+          "Look against the darker rock toward the top. Notice how hard the outline becomes to detect when it pauses."
+        ],
+        "thumb": "real-cue-tide-pooling-3.webp"
+      }
+    ],
+    "note": [
+      "実写の一部を切り出し・拡大し、無音化。現地では潮位と戻り道を確認し、生き物を動かさずに観察。",
+      "Cropped and muted excerpts from real footage. In person, check tide and exit routes and observe without moving wildlife."
+    ],
+    "width": 960,
+    "height": 540
+  },
+  "calligraphy-brush": {
+    "title": [
+      "筆を置いたところから、線を見る",
+      "See the line where the brush first meets the page"
+    ],
+    "intro": [
+      "逗子で開かれた書道体験の手元を実写で見る。筆の動きと、隣にある一枚前の練習紙を見比べると、画面の線だけでは気づきにくい手書きの揺れが見えてきます。",
+      "Watch the hands at a calligraphy workshop in Zushi. Comparing the moving brush with the practice sheets beside it reveals variations that are easy to miss in a drawing simulation."
+    ],
+    "video": "real-calligraphy-brush.mp4",
+    "poster": "real-calligraphy-brush-poster.webp",
+    "duration": 5.208333,
+    "source": "https://commons.wikimedia.org/wiki/File:Ikego_Cultural_Exchange_Club_-_Calligraphy_Workshop_%28998074%29.webm",
+    "author": "U.S. Navy video by Eryn Navarro",
+    "license": "Public domain (U.S. government work)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "moments": [
+      {
+        "at": 0.5,
+        "label": [
+          "紙に向かう筆",
+          "The brush approaches the sheet"
+        ],
+        "detail": [
+          "筆の先と、反対の手が紙に置かれる位置を見ます。紙の上で生まれる線は、腕だけの動きとは違います。",
+          "Look at the tip and where the other hand rests. A line on paper involves more than the motion of the writing arm."
+        ],
+        "thumb": "real-cue-calligraphy-brush-1.webp"
+      },
+      {
+        "at": 2.25,
+        "label": [
+          "並んだ練習紙",
+          "Practice sheets side by side"
+        ],
+        "detail": [
+          "同じ形が並んでいても線の太さや空きは一点ずつ違います。見本との差だけでなく、それぞれの線の個性を見てください。",
+          "Even repeated shapes differ in width and spacing. Look for the character of each stroke, not just its difference from the model."
+        ],
+        "thumb": "real-cue-calligraphy-brush-2.webp"
+      },
+      {
+        "at": 4,
+        "label": [
+          "線と余白の関係",
+          "The stroke and the space around it"
+        ],
+        "detail": [
+          "紙の白いところまで含めて字の印象が決まります。最後の画面では隣の練習紙まで視線を広げてみましょう。",
+          "The white paper helps define the mark. Let your eye travel to the sheet beside it in the final shot."
+        ],
+        "thumb": "real-cue-calligraphy-brush-3.webp"
+      }
+    ],
+    "note": [
+      "人物の顔を除いて手元を切り出した実写。撮影順の短尺編集・消音。",
+      "Real workshop excerpts reframed to show hands rather than faces, cut in source order and muted."
+    ],
+    "width": 960,
+    "height": 540
+  },
+  "calisthenics": {
+    "title": [
+      "鉄棒は動かない。身体だけが上がる。",
+      "The bar stays put. The body rises."
+    ],
+    "intro": [
+      "実写の懸垂を背面から観察。止めたい場面を選ぶと、固定された鉄棒と身体の位置を比較できます。",
+      "Inspect a real pull-up from behind. Pause at a marked moment and compare the body with the fixed bar."
+    ],
+    "video": "hwn-motion-calisthenics.mp4",
+    "poster": "hwn-motion-calisthenics.webp",
+    "duration": 6.0,
+    "source": "https://commons.wikimedia.org/wiki/File:Pull-ups_-_exercise_demonstration_video.webm",
+    "author": "FitnessScape",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "moments": [
+      {
+        "at": 0.45,
+        "label": [
+          "近づく頭",
+          "Near the bar"
+        ],
+        "detail": [
+          "頭が手に近い高さに見え、肘の位置はまだ下です。",
+          "The head is near the height of the hands, with elbows below them."
+        ],
+        "thumb": "real-cue-calisthenics-1.webp"
+      },
+      {
+        "at": 2.55,
+        "label": [
+          "下がった位置",
+          "The lower position"
+        ],
+        "detail": [
+          "身体が下がる間も、固定バーと背景は同じ位置。",
+          "The bar and background stay fixed as the body lowers."
+        ],
+        "thumb": "real-cue-calisthenics-2.webp"
+      },
+      {
+        "at": 4.6,
+        "label": [
+          "もう一度",
+          "The next rise"
+        ],
+        "detail": [
+          "再び頭がバーの高さに近づく。同じ撮影角度だから変化が読みやすい。",
+          "The head rises toward the bar again; the fixed camera makes the change legible."
+        ],
+        "thumb": "real-cue-calisthenics-3.webp"
+      }
+    ],
+    "note": [
+      "原映像をモバイル向けに再エンコード。実演の観察用です。",
+      "Re-encoded for mobile; shown for observation."
+    ],
+    "width": 960,
+    "height": 540
+  },
+  "capoeira": {
+    "title": [
+      "逆光のローダ。踊る人だけを見ない。",
+      "A backlit roda. Look past the performers."
+    ],
+    "intro": [
+      "ウルグアイのプンタ・デル・エステで撮影された実演。影の輪郭と、中央の周りに残る人に目を向けます。",
+      "Watch an actual capoeira gathering in Punta del Este, Uruguay, through its silhouettes and the changing space around the center."
+    ],
+    "video": "hwn-motion-capoeira.mp4",
+    "poster": "hwn-motion-capoeira.webp",
+    "duration": 11.0,
+    "source": "https://commons.wikimedia.org/wiki/File:Capoeira.webm",
+    "author": "Pipe310593",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "moments": [
+      {
+        "at": 0.7,
+        "label": [
+          "屋根と輪",
+          "Under the pavilion"
+        ],
+        "detail": [
+          "柱の間に人が集まり、中央と周囲が光の輪郭で見えます。",
+          "People gather between the pillars; the backlight separates center and perimeter."
+        ],
+        "thumb": "real-cue-capoeira-1.webp"
+      },
+      {
+        "at": 4.2,
+        "label": [
+          "動く影",
+          "Moving silhouettes"
+        ],
+        "detail": [
+          "中央で変化する人影と、縁に残る何人かの位置を比べます。",
+          "Compare the moving people in the center with those who stay at the edge."
+        ],
+        "thumb": "real-cue-capoeira-2.webp"
+      },
+      {
+        "at": 8.3,
+        "label": [
+          "縁の気配",
+          "The circle holds"
+        ],
+        "detail": [
+          "床に落ちる長い影を見ると、人物の動きとは別に場全体の形が見えます。",
+          "The long shadows on the floor reveal the shape of the gathering, not just individual movements."
+        ],
+        "thumb": "real-cue-capoeira-3.webp"
+      }
+    ],
+    "note": [
+      "原映像の抜粋。音声を除いて再エンコード、同じCC BY-SA 4.0で提供。",
+      "Excerpt re-encoded without audio, distributed under the same CC BY-SA 4.0 license."
+    ],
+    "width": 540,
+    "height": 958
+  },
+  "tai-chi": {
+    "title": [
+      "同じ場所で、身体の向きが変わる",
+      "Same spot, different orientation"
+    ],
+    "intro": [
+      "マデイラ島フンシャルの公園で撮影された太極拳。石の縁を目印にして、足元と腕の変化を別々に見ます。",
+      "Watch a tai chi sequence filmed in a Funchal park in Madeira. Use the stone edge as a visual reference while observing the changing arms and feet."
+    ],
+    "video": "hwn-motion-taichi.mp4",
+    "poster": "hwn-motion-taichi.webp",
+    "duration": 9.0,
+    "source": "https://commons.wikimedia.org/wiki/File:Tai_Chi_Arround_the_World_(Cap_4)_Funchal.webm",
+    "author": "Todo Tai Chi",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "moments": [
+      {
+        "at": 1.1,
+        "label": [
+          "石の縁を基準に",
+          "Find the stone edge"
+        ],
+        "detail": [
+          "斜めから見える背景の石の縁は動かず、足元の位置変化を追う基準になります。",
+          "The diagonal stone edge stays fixed and gives the feet a reference."
+        ],
+        "thumb": "real-cue-tai-chi-1.webp"
+      },
+      {
+        "at": 4.4,
+        "label": [
+          "身体が正面へ",
+          "Turning toward the camera"
+        ],
+        "detail": [
+          "身体の向きが変わり、腕の形も横から正面寄りの見え方に変わります。",
+          "As the body turns, the arm silhouette changes from a side view toward a frontal view."
+        ],
+        "thumb": "real-cue-tai-chi-2.webp"
+      },
+      {
+        "at": 7.5,
+        "label": [
+          "残る足と動く腕",
+          "Feet and arms"
+        ],
+        "detail": [
+          "同じ位置に近い足と、位置が変わる両腕を見比べます。",
+          "Compare the feet near the same spot with the changing position of the arms."
+        ],
+        "thumb": "real-cue-tai-chi-3.webp"
+      }
+    ],
+    "note": [
+      "原映像7:52から抜粋。音声を除いて再エンコード、姿勢の再現ではなく鑑賞向け。",
+      "Excerpt starting at 7:52 in the original; re-encoded without sound for observation, not instruction."
+    ],
+    "width": 854,
+    "height": 480
+  },
+  "wheel-pottery": {
+    "title": [
+      "指が離れても、輪郭は回り続ける。",
+      "The rim keeps turning when the fingers lift"
+    ],
+    "intro": [
+      "工房の実写を、指で一コマずつ動かしてください。回転盤の上で、同じ粘土の中央がひらき、縁が光を拾う場所を探します。",
+      "Scrub this real workshop footage to follow the opening in the clay and the highlight on its turning rim."
+    ],
+    "video": "real5-pottery.mp4",
+    "poster": "real5-pottery.webp",
+    "duration": 11.0,
+    "source": "https://commons.wikimedia.org/wiki/File:Pottery_making_process.webm",
+    "author": "Alvin Ategyeka · Pottery making process",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "moments": [
+      {
+        "at": 0.3,
+        "label": [
+          "土と回転盤",
+          "Clay and wheel"
+        ],
+        "detail": [
+          "淡い色の大きな円は回転盤。形が変わるのは、その中心にある小さな器です。",
+          "The large pale circle is the wheel head. The small form at its center is the part changing shape."
+        ],
+        "thumb": "real-cue-wheel-pottery-1.webp"
+      },
+      {
+        "at": 6,
+        "label": [
+          "中央と縁",
+          "Opening and rim"
+        ],
+        "detail": [
+          "指の横に見える濃い部分が器の内側。光る縁のすぐ隣にくぼみがあります。",
+          "The darker area beside the fingers is inside the vessel. Look for the hollow right next to the bright rim."
+        ],
+        "thumb": "real-cue-wheel-pottery-2.webp"
+      },
+      {
+        "at": 9.6,
+        "label": [
+          "別の角度へ",
+          "The angle shifts"
+        ],
+        "detail": [
+          "撮影者が上から寄ると、手前の縁に隠れていた器の内側が見やすくなります。",
+          "As the camera moves in from above, more of the interior becomes visible behind the near rim."
+        ],
+        "thumb": "real-cue-wheel-pottery-3.webp"
+      }
+    ],
+    "note": [
+      "32–43秒を切り出し、手元を切り抜き・無音化。静止画は同じ動画から抽出。",
+      "Source 32–43 s, cropped to the hands, muted. Poster extracted from the clip."
+    ],
+    "width": 640,
+    "height": 650
+  },
+  "woodturning": {
+    "title": [
+      "木から、細いリボンが巻き出される。",
+      "A fine ribbon curls away from the wood"
+    ],
+    "intro": [
+      "歴史的な木工旋盤の実演。回転している白木と、削りくずが離れるところを見比べます。これは操作手順ではなく、木の形が生まれる瞬間を見る展示です。",
+      "Watch a historical turning demonstration. Follow the pale rotating wood and the shavings as they separate. This is an observation exhibit, not operating instructions."
+    ],
+    "video": "real5-turning.mp4",
+    "poster": "real5-turning.webp",
+    "duration": 6.52,
+    "source": "https://commons.wikimedia.org/wiki/File:Gevelsberg_-_Mittelstraße_-_Boulevard_2012_(mT)_03_ies.ogv",
+    "author": "Frank Vincentz · Boulevard Gevelsberg 2012",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "moments": [
+      {
+        "at": 0.3,
+        "label": [
+          "白木の輪郭",
+          "Pale wood profile"
+        ],
+        "detail": [
+          "白い木の左側に丸み、右寄りに細い筋が見えます。まず削りくずではなく、外形に目を置きます。",
+          "Look for the bulb on the left and fine rings toward the right before following any shavings."
+        ],
+        "thumb": "real-cue-woodturning-1.webp"
+      },
+      {
+        "at": 4.7,
+        "label": [
+          "削りくずが現れる",
+          "A shaving appears"
+        ],
+        "detail": [
+          "白木の左下に注目。薄い削りくずが、木の表面から離れてきます。",
+          "Watch below the left side of the work as a thin shaving separates from the surface."
+        ],
+        "thumb": "real-cue-woodturning-2.webp"
+      },
+      {
+        "at": 5.4,
+        "label": [
+          "くるりと垂れる",
+          "The ribbon curls"
+        ],
+        "detail": [
+          "細い帯は垂れながら巻いていきます。残った木のつやと、削りくずの薄さを見比べてください。",
+          "The loose ribbon curls as it hangs. Compare its thinness with the sheen on the remaining wood."
+        ],
+        "thumb": "real-cue-woodturning-3.webp"
+      }
+    ],
+    "note": [
+      "冒頭を抜粋し、木材付近を切り抜き・無音化。静止画は同じ動画から抽出。",
+      "Opening excerpt cropped around the work and muted; poster extracted from the clip."
+    ],
+    "width": 880,
+    "height": 500
+  },
+  "disc-golf": {
+    "title": [
+      "チェーンの脇を、円盤がすり抜ける一瞬。",
+      "Catch the disc as it slips beside the chains"
+    ],
+    "intro": [
+      "デラヴィーガの林間コース。左奥の黄シャツから右手前のバスケットへ。白く光る円盤が少し低く、左手前へ抜けます。まず普通に再生し、次に指で減速して探してください。",
+      "On DeLaveaga’s wooded course, look from the player in yellow at back left to the basket in front. The disc flashes pale and passes low on the left. Play it once, then scrub to catch it."
+    ],
+    "video": "real5-disc.mp4",
+    "poster": "real5-disc.webp",
+    "duration": 5.071733,
+    "source": "https://commons.wikimedia.org/wiki/File:Eric_Wu_and_Scott_Schiller_playing_disc_golf_at_DeLaveaga.webm",
+    "author": "Scott Schiller · Eric Wu and Scott Schiller playing disc golf at DeLaveaga",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "moments": [
+      {
+        "at": 1.7,
+        "label": [
+          "奥から狙う",
+          "Pick the target"
+        ],
+        "detail": [
+          "左奥の選手から、手前の金属チェーンまでの空間を見ます。距離は映像から測っていません。",
+          "Trace the space from the player at back left to the chains in front. The distance has not been measured from the clip."
+        ],
+        "thumb": "real-cue-disc-golf-1.webp"
+      },
+      {
+        "at": 2.46,
+        "label": [
+          "白い円盤",
+          "Track the flash"
+        ],
+        "detail": [
+          "チェーンより左、バスケットの上縁に近い高さに白い影が現れます。前後に動かして追ってください。",
+          "A pale blur appears left of the chains, around basket-rim height. Scrub back and forth to follow it."
+        ],
+        "thumb": "real-cue-disc-golf-2.webp"
+      },
+      {
+        "at": 2.59,
+        "label": [
+          "左へ抜ける",
+          "Watch it pass left"
+        ],
+        "detail": [
+          "円盤は画面左下へ流れます。チェーンに当たった成功例としてではなく、わずかに外す場面として見てください。",
+          "The disc moves down and left. This is a near miss to study, not a successful chain hit."
+        ],
+        "thumb": "real-cue-disc-golf-3.webp"
+      }
+    ],
+    "note": [
+      "52秒付近を抜粋・縮小・無音化。静止画は同じ動画から抽出。",
+      "Excerpt around 52 s, resized and muted; poster extracted from the clip."
+    ],
+    "width": 960,
+    "height": 540
+  },
+  "bicycle-trials": {
+    "title": [
+      "前輪だけが、段差の上へ飛ぶ。",
+      "The front wheel rises before the rear"
+    ],
+    "intro": [
+      "フランス・ベルフォールの大会映像を、車輪いっぱいに切り出しました。二つのタイヤが同時に跳ぶのか、順番があるのか。指でコマを送り、木の段差との隙間に注目してください。",
+      "A tight crop from a trials event in Belfort, France. Do the wheels rise together or in sequence? Scrub to compare the gaps below each tire."
+    ],
+    "video": "real5-trials.mp4",
+    "poster": "real5-trials.webp",
+    "duration": 6.373033,
+    "source": "https://commons.wikimedia.org/wiki/File:2019-09-14_vtt-trial-Belfort.webm",
+    "author": "Thomas Bresson · 2019-09-14 vtt-trial-Belfort",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "moments": [
+      {
+        "at": 1.2,
+        "label": [
+          "二輪と段差",
+          "Wheels and step"
+        ],
+        "detail": [
+          "前輪の先に、小さな木の段差。その奥に、もっと高い曲面が続きます。",
+          "A low wooden step sits ahead of the front wheel, followed by a higher curved surface."
+        ],
+        "thumb": "real-cue-bicycle-trials-1.webp"
+      },
+      {
+        "at": 3.05,
+        "label": [
+          "前輪が離れる",
+          "Front wheel lifts"
+        ],
+        "detail": [
+          "前輪が後輪より上にあります。この瞬間はまだ後輪が路面近くです。",
+          "The front wheel is above the rear, which is still close to the ground."
+        ],
+        "thumb": "real-cue-bicycle-trials-2.webp"
+      },
+      {
+        "at": 4.45,
+        "label": [
+          "後輪も移る",
+          "Rear wheel follows"
+        ],
+        "detail": [
+          "前輪が大きい木の曲面に重なって見え、後輪も手前の段差へ移っています。静止画だけで接地や荷重は測れません。",
+          "The front wheel overlaps the larger curved obstacle, and the rear has moved onto the near step. The frame does not measure contact force."
+        ],
+        "thumb": "real-cue-bicycle-trials-3.webp"
+      }
+    ],
+    "note": [
+      "1分43秒付近を抜粋し、人物の顔を避け車輪周辺を切り抜き、原音を除去。静止画は同じ動画から抽出。",
+      "Excerpt around 1:43, cropped around the wheels to exclude faces; original audio removed. Poster extracted from the clip."
+    ],
+    "width": 420,
+    "height": 254
+  },
+  "loom-weaving": {
+    "title": [
+      "糸が布になる境目",
+      "The seam where yarn becomes cloth"
+    ],
+    "intro": [
+      "織り機を真上に近い角度から見る。糸がばらばらに並ぶ場所と、指のすぐ先で面になった場所を、実写の一続きで確かめる。",
+      "Look down on a real hand loom. Follow the boundary where separate threads become a surface, in one unbroken shot."
+    ],
+    "video": "real-loom-weaving.mp4",
+    "poster": "real-loom-weaving-poster.webp",
+    "duration": 11.25,
+    "source": "https://www.pexels.com/video/a-person-weaving-using-a-hand-loom-6653603/",
+    "author": "www.kaboompics.com",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "moments": [
+      {
+        "at": 0.15,
+        "label": [
+          "平行な糸と、左の織り面",
+          "Parallel threads beside the cloth"
+        ],
+        "detail": [
+          "画面手前の細い平行線と、奥の色が揃った部分を見分ける。まだ平行糸の間には隙間がある。",
+          "Find the parallel bare threads nearest you and the coloured surface beyond them. The threads still have gaps."
+        ],
+        "thumb": "real-cue-loom-weaving-1.webp"
+      },
+      {
+        "at": 3.5,
+        "label": [
+          "指で境目を扱う",
+          "Hands work at the boundary"
+        ],
+        "detail": [
+          "指が近づく位置は、布と未加工の糸が切り替わる細い帯に沿っている。",
+          "Watch the fingertips work along the narrow transition between cloth and open strands."
+        ],
+        "thumb": "real-cue-loom-weaving-2.webp"
+      },
+      {
+        "at": 8.9,
+        "label": [
+          "織り面を押さえて確かめる",
+          "Check the firm woven face"
+        ],
+        "detail": [
+          "指で押さえた場所では色に面がある。手前の独立した糸と見比べると織りの意味が見える。",
+          "The part under the hands has a continuous coloured surface, in contrast with the individual strands in the foreground."
+        ],
+        "thumb": "real-cue-loom-weaving-3.webp"
+      }
+    ],
+    "note": [
+      "実写の抜粋。手織り機の例で、別の織機や綾織りの工程を示すものではありません。",
+      "Excerpt of real hand-loom work, not a demonstration of every loom type or of twill specifically."
+    ],
+    "width": 508,
+    "height": 960
+  },
+  "bookbinding": {
+    "title": [
+      "一枚の紙に、背をつくる",
+      "Give a sheet of paper a spine"
+    ],
+    "intro": [
+      "机上の実写を見て、白い紙が開閉する面になる境目を探す。完成した本では隠れがちな、背の始まりだけを追う。",
+      "Find the instant a white sheet acquires a hinge. This real close-up isolates the making of an early fold, often hidden in a finished book."
+    ],
+    "video": "real-bookbinding.mp4",
+    "poster": "real-bookbinding-poster.webp",
+    "duration": 9.708333,
+    "source": "https://www.pexels.com/video/hand-crafting-bookbinding-on-work-desk-35144724/",
+    "author": "Özgür Sürmeli",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "moments": [
+      {
+        "at": 0.25,
+        "label": [
+          "紙を持ち上げる",
+          "Lift the sheet"
+        ],
+        "detail": [
+          "紙が机から離れ、まだ背になる折り目を押さえていない。",
+          "The sheet lifts clear of the mat. A firm spine fold has not yet been set."
+        ],
+        "thumb": "real-cue-bookbinding-1.webp"
+      },
+      {
+        "at": 2.8,
+        "label": [
+          "折る位置を取る",
+          "Set the fold"
+        ],
+        "detail": [
+          "両手で紙の端を扱い、マットの中央へ面を開く。紙の白い縁同士と、折りの位置を区別する。",
+          "The hands handle the edges while opening the sheet onto the work surface. Distinguish the outer paper edges from the line that will fold."
+        ],
+        "thumb": "real-cue-bookbinding-2.webp"
+      },
+      {
+        "at": 5.2,
+        "label": [
+          "指に沿って折り筋が定まる",
+          "Set the crease under the fingers"
+        ],
+        "detail": [
+          "紙の一辺を手で押さえ、もう片方が中央をならす。背は表紙とは別の、開くための線だと分かる。",
+          "One hand steadies the paper while the other smooths the central region. The hinge line is different from the outer edges of a cover."
+        ],
+        "thumb": "real-cue-bookbinding-3.webp"
+      }
+    ],
+    "note": [
+      "手製本作業のうち、紙を扱う場面だけを切り出した実写。穴あけ・糸綴じ・背の接着はこの抜粋では行っていません。",
+      "Real footage cropped in time to the paper-handling stage. This excerpt does not show hole-making, thread sewing or gluing."
+    ],
+    "width": 960,
+    "height": 540
+  },
+  "botanical-drawing": {
+    "title": [
+      "花から線へ、視線を往復させる",
+      "From the flower to the line"
+    ],
+    "intro": [
+      "手元に置かれた本物の花と、ノートに残る線を一画面で見る。紫の花よりも、茎や小さな形にどれだけ目が向くかを試す。",
+      "A real flower sits beside the developing drawing. Keep both in view, and see how many structural clues you find beyond the splash of purple."
+    ],
+    "video": "real-botanical-drawing.mp4",
+    "poster": "real-botanical-drawing-poster.webp",
+    "duration": 14.5,
+    "source": "https://www.pexels.com/video/close-up-view-of-a-person-drawing-a-flower-5098232/",
+    "author": "ArtHouse Studio",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "moments": [
+      {
+        "at": 0.25,
+        "label": [
+          "実物の花を見つける",
+          "Locate the specimen"
+        ],
+        "detail": [
+          "紫の花と緑の葉は描かれた線ではなく、ノートの上に置かれた実物。左下の花から視線を戻す。",
+          "The purple flower and green leaf are like a reference sample laid on the notebook, separate from the ink lines."
+        ],
+        "thumb": "real-cue-botanical-drawing-1.webp"
+      },
+      {
+        "at": 4.6,
+        "label": [
+          "線の密度へ目を移す",
+          "Watch the density of marks"
+        ],
+        "detail": [
+          "ペン先の周囲では細い筆跡が集まり、花の明暗や小さな形が濃淡として見えてくる。",
+          "Fine ink marks group around the tip, turning small shapes and variations in value into something visible."
+        ],
+        "thumb": "real-cue-botanical-drawing-2.webp"
+      },
+      {
+        "at": 11.9,
+        "label": [
+          "花以外の手掛かりを読む",
+          "Read beyond the blossom"
+        ],
+        "detail": [
+          "花の横の葉・茎と、右側に走る細い線を見比べる。花一色では見落とす構造がノートに残る。",
+          "Compare leaves and stems against the fine drawn structures on the right. The sketch records features a single blossom colour would miss."
+        ],
+        "thumb": "real-cue-botanical-drawing-3.webp"
+      }
+    ],
+    "note": [
+      "実写の時間抜粋。植物種や、この描画の順序を標準手法として断定していません。",
+      "An excerpt of one real drawing session, not a species identification or a prescribed drawing sequence."
+    ],
+    "width": 960,
+    "height": 540
+  },
+  "paper-cutting": {
+    "title": [
+      "一回の切り込みで、形が二つになる",
+      "One cut turns one shape into two"
+    ],
+    "intro": [
+      "赤い台紙と黄色い紙片を真上から追う。はさみの外側に残る余りも、机に置かれた瞬間から次の材料に見えてくる。",
+      "Follow the yellow paper against the red backing. When an offcut lands, the shape outside the scissors becomes another piece of material."
+    ],
+    "video": "real-paper-cutting.mp4",
+    "poster": "real-paper-cutting-poster.webp",
+    "duration": 14.916667,
+    "source": "https://www.pexels.com/video/a-person-is-cutting-out-paper-with-scissors-4965871/",
+    "author": "cottonbro studio",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "moments": [
+      {
+        "at": 0.25,
+        "label": [
+          "刃が通る前の輪郭",
+          "The outline before the cut"
+        ],
+        "detail": [
+          "黄色い紙片が指で支えられ、刃の手前と奥がまだつながっている。",
+          "The yellow piece is still held and connected on both sides of the working scissors."
+        ],
+        "thumb": "real-cue-paper-cutting-1.webp"
+      },
+      {
+        "at": 7.6,
+        "label": [
+          "形の向きを変える",
+          "Turn the shape rather than the scene"
+        ],
+        "detail": [
+          "指が黄色い紙を向け直す。はさみの位置だけでなく、紙の回転で作りやすい向きも変わる。",
+          "The hand turns the yellow sheet; changing the paper orientation changes how the next edge meets the scissors."
+        ],
+        "thumb": "real-cue-paper-cutting-2.webp"
+      },
+      {
+        "at": 13.65,
+        "label": [
+          "別れた二つの縁",
+          "Compare the edges after separation"
+        ],
+        "detail": [
+          "黄色い小片が、大きい紙から独立して台上に残る。出来上がった形と余りの形を別々に見る。",
+          "Small yellow shapes are now separate on the surface. Read the cut piece and the remaining material as different outlines."
+        ],
+        "thumb": "real-cue-paper-cutting-3.webp"
+      }
+    ],
+    "note": [
+      "紙を切る構成作業の実写。伝統切り絵の流派や細工の再現とは区別しています。",
+      "Real paper-cutting and arrangement footage; not an example of a specific traditional silhouette-cutting school."
+    ],
+    "width": 960,
+    "height": 506
+  },
+  "miniature-landscape": {
+    "title": [
+      "小景の視点を、家具一つで変える",
+      "A tiny scene changes when one object moves"
+    ],
+    "intro": [
+      "ミニチュアの実写。白い壁を目印に、同じ部屋で手前と奥を入れ替えたとき、人の目に何が隠れて何が見えるかを確かめる。",
+      "In real miniature footage, use the white walls as fixed references. Follow the objects and see what becomes hidden or visible as their positions change."
+    ],
+    "video": "real-miniature-landscape.mp4",
+    "poster": "real-miniature-landscape-poster.webp",
+    "duration": 16.916667,
+    "source": "https://www.pexels.com/video/woman-arranging-miniature-8086503/",
+    "author": "Ron Lach",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "moments": [
+      {
+        "at": 1.4,
+        "label": [
+          "白い三面で空間を固定",
+          "Find the fixed white walls"
+        ],
+        "detail": [
+          "白いケースの奥と左に小さい家具が離れて見える。まず壁の角を目印にする。",
+          "Use the corner of the white walls as a reference; the furniture starts in separate parts of the scene."
+        ],
+        "thumb": "real-cue-miniature-landscape-1.webp"
+      },
+      {
+        "at": 9.4,
+        "label": [
+          "手前で椅子が大きく見える",
+          "The chair moves into the foreground"
+        ],
+        "detail": [
+          "手で椅子を手前に持つ間は、奥の白い形より画面で大きい。真上で全部見えることと、一つの目線から見えることは別。",
+          "The chair held in the foreground fills more of the frame than objects behind it. An overhead plan would not reveal the same occlusion."
+        ],
+        "thumb": "real-cue-miniature-landscape-2.webp"
+      },
+      {
+        "at": 16.3,
+        "label": [
+          "ばらばらの部品が一場面になる",
+          "Separate objects create one scene"
+        ],
+        "detail": [
+          "右の小さな脚付き家具と左側のパーツが離れて並び、空いている手前も部屋の一部として読める。",
+          "The small legged piece on the right and the details on the left are distinct; the open area in front reads as part of the room."
+        ],
+        "thumb": "real-cue-miniature-landscape-3.webp"
+      }
+    ],
+    "note": [
+      "ミニチュアの室内を並べる実写で、屋外の山野模型や縮尺の測定映像ではありません。",
+      "Real footage of composing a miniature room, not an outdoor terrain model or a measurement of scale."
+    ],
+    "width": 960,
+    "height": 508
+  },
+  "pressed-flower": {
+    "title": [
+      "花弁を一枚ずつ光に返す",
+      "Bring pressed petals back into the light"
+    ],
+    "intro": [
+      "黒い台紙に置かれた押し花を実写の近接で見る。生花の立体ではなく、紙と重なるほど薄くなった輪郭と、透明感の差が作品をつくる。",
+      "See real dried flowers close up on a dark backing. The flattened edges and differences in translucency become the composition, replacing the volume of a fresh flower."
+    ],
+    "video": "real-pressed-flower.mp4",
+    "poster": "real-pressed-flower-poster.webp",
+    "duration": 12.333333,
+    "source": "https://www.pexels.com/video/a-person-is-holding-a-piece-of-paper-with-dried-flowers-20032387/",
+    "author": "Camille Brodard",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "moments": [
+      {
+        "at": 0.4,
+        "label": [
+          "黒に浮く薄い花弁",
+          "Thin petals against black"
+        ],
+        "detail": [
+          "黒い背景の上で花弁の境目が浮かぶ。縁と中心で透けかたが違う部分を探す。",
+          "Find where the petal edge lifts off the dark background and where the centre looks less translucent."
+        ],
+        "thumb": "real-cue-pressed-flower-1.webp"
+      },
+      {
+        "at": 6.45,
+        "label": [
+          "柄の間に余白を残す",
+          "Read the negative space"
+        ],
+        "detail": [
+          "上の花、右の花と手前の手を区別し、花の間に残っている黒い形を見る。",
+          "Read the dark spaces between the upper flower, the one on the right, and the hand in the foreground."
+        ],
+        "thumb": "real-cue-pressed-flower-2.webp"
+      },
+      {
+        "at": 11.7,
+        "label": [
+          "手に持つと重なりが見える",
+          "Separate the petal layers"
+        ],
+        "detail": [
+          "手前の花が動くと黒地の輪郭が変わる。上の花との間にどの部分が重なっているかを追う。",
+          "As the foreground flower moves, its outline against the dark backing changes. Track how the petal edges approach or overlap the one above."
+        ],
+        "thumb": "real-cue-pressed-flower-3.webp"
+      }
+    ],
+    "note": [
+      "押し花を並べる実写の抜粋。乾燥日数や退色の比較試験ではありません。",
+      "Real footage of arranging pressed flowers, not a controlled comparison of drying time or fading."
+    ],
+    "width": 540,
+    "height": 960
+  }
+}
