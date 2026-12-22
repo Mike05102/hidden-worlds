@@ -171,7 +171,7 @@ document.querySelectorAll('[data-real-motion]').forEach(root=>{
   let current=0,zoom=false,comparing=false;
   const draw=()=>{
    panels.forEach((panel,n)=>{panel.hidden=comparing||n!==current;panel.classList.toggle('hwl-magnified',n===current&&zoom&&!comparing);});
-   pick.forEach((b,n)=>b.setAttribute('aria-pressed',String(!comparing&&n===current)));
+   pick.forEach((b,n)=>{b.setAttribute('aria-pressed',String(!comparing&&n===current));const thumbnail=b.querySelector('img');if(thumbnail)thumbnail.hidden=comparing||n===current;});
    lens.setAttribute('aria-pressed',String(zoom&&!comparing));
    lens.textContent=zoom&&!comparing?lens.dataset.labelOn:lens.dataset.labelOff;
    lens.disabled=comparing;
@@ -339,7 +339,7 @@ for(const root of document.querySelectorAll('[data-depth-exhibit="collage"]')){
 // the old film, so they cannot overlap. Audio only begins on a deliberate tap.
 for(const player of document.querySelectorAll('[data-mix-player]')){
  const v=player.querySelector('[data-mix-video]'),launch=player.querySelector('[data-mix-play]'), sound=player.querySelector('[data-mix-sound]'),chapter=player.querySelector('[data-mix-chapter]'),corner=player.querySelector('[data-mix-corner]'),progress=player.querySelector('[data-mix-progress]'),choices=[...player.querySelectorAll('[data-mix-choice]')],ja=document.documentElement.lang==='ja';
- let kind='anime',ticket=0;
+ let kind=player.dataset.mixKind||'real',ticket=0;
  const chapters=[[0,'集中する。','FOCUS.'],[1.67,'美を、手で生む。','CREATE.'],[3.33,'小さな森を育てる。','NURTURE.'],[6.67,'日常の、その先へ。','EXPLORE.'],[10,'自分を超える。','MOVE.'],[13.33,'仲間と、世界を広げる。','CONNECT.'],[16.67,'技を磨く。','GROW.'],[21.67,'知らない自分へ。','A NEW SIDE OF YOU.']];
  const titles={anime:[ja?'音とアニメで、世界へ飛び込む':'Jump into the world',ja?'17秒 · 音が出ます':'17 sec · sound on','WORLD JUMP / 00:17',ja?'17秒のオリジナルCGアニメーション':'17-second original CG animation'],real:[ja?'音と映像で世界を開く':'Open the world in sound & motion',ja?'23秒 · 音が出ます':'23 sec · sound on','WORLD MIX / 00:23',ja?'23秒の実写ミックス':'23-second live-action mix']};
  const update=()=>{if(kind==='real'){const f=chapters.filter(c=>v.currentTime>=c[0]).at(-1);chapter.textContent=f[ja?1:2];}progress.style.width=(Math.min(1,(v.currentTime||0)/(Number.isFinite(v.duration)?v.duration:kind==='anime'?16.67:23.33))*100)+'%';};
@@ -362,3 +362,15 @@ for(const root of document.querySelectorAll('[data-people-world]')){
  button.addEventListener('click',()=>{if(v.paused){if(v.ended)v.currentTime=0;v.play().catch(()=>{});}else v.pause();});
  for(const e of ['play','pause','ended'])v.addEventListener(e,state);
 }
+
+// The variation's photo lives in the actual photograph-based exhibit above.
+// Open the matching observation rather than printing a second copy.
+for(const a of document.querySelectorAll('[data-lab-photo]'))a.addEventListener('click',e=>{
+ const root=document.getElementById('hands-on');if(!root)return;
+ const f='/assets/'+a.dataset.labPhoto;const imgs=[...root.querySelectorAll('img')].filter(x=>x.getAttribute('src')===f);
+ if(!imgs.length)return;
+ const target=imgs.find(x=>x.closest('[data-hwl-panel],[data-panel]'))||imgs[0];
+ const hwl=target.closest('[data-hwl-panel]');if(hwl){const btn=root.querySelector('[data-hwl-pick="'+hwl.dataset.hwlPanel+'"]');btn?.click();}
+ const myth=target.closest('[data-panel]');if(myth){root.querySelector('[data-myth="'+myth.dataset.panel+'"]')?.click();}
+ e.preventDefault();requestAnimationFrame(()=>{target.scrollIntoView({block:'center',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});target.classList.add('photo-focus-pulse');setTimeout(()=>target.classList.remove('photo-focus-pulse'),1400);});
+});

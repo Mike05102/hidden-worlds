@@ -40,6 +40,6 @@ export function atlasOpening(lang,{row, name, definition, ordinal, family, group
 }
 export function atlasSpread(lang,row,{anchor=false,compact=false}={}){
  const photos=row.plates.slice(1);
- if(!photos.length)return '';
+ if(!photos.length)return anchor?'<span id="try-it" data-atlas-spread class="legacy-exhibit-anchor" aria-hidden="true"></span>':'';
  return '<section class="section atlas-spread'+(compact?' atlas-spread-compact':'')+'"'+(anchor?' id="try-it"':'')+' data-atlas-spread aria-label="'+l(lang,'見どころを写真で','Photographic highlights')+'">'+photos.map((p,i)=>'<figure class="atlas-plate">'+link(p,lang,'(max-width: 680px) 100vw, '+(photos.length===2?'45vw':'82vw'))+'<figcaption class="atlas-plate-title">'+J(lang,p.title)+'</figcaption></figure>').join('')+'</section>';
 }

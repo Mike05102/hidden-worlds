@@ -14,7 +14,7 @@ export const morningNature={
    ]}
  ]},
  'kusamono':{tone:'paper',label:['同じ小鉢を上から見る','See the same pot from above'],title:['同じ小鉢なのに、目線を変えると別の景色。','Change your eye level and the same pot opens into a different landscape.'],deck:['草ものは、小さな鉢に季節の草花を植えて眺める趣味です。棚に置いた時と、机の横でのぞいた時。二つの写真から、自分が毎日見たい角度を探します。','Kusamono is the practice of arranging seasonal grasses and other small plants in a pot. Imagine it on a shelf, then beside a desk, and use two photographs to find the angle you would enjoy each day.'],scenes:[
-  {...scene('kusamono-eye-level',['同じ鉢を見比べる','Two views of the same pot'],['鉢を動かさず、目線だけを動かす','Move your eyes, not the pot'],['冒頭と同じ、シダとイチゴを植えた鉢です。横からは葉が重なって見え、真上からは葉が広がる方向や鉢の輪郭まで見えます。','This is the fern-and-strawberry pot from the opening. From the side the leaves overlap; overhead you can read their directions and the rim of the pot.'],0),
+  {...scene('kusamono-eye-level',['同じ鉢を見比べる','Two views of the same pot'],['鉢を動かさず、目線だけを動かす','Move your eyes, not the pot'],['シダとイチゴを植えた実物の鉢です。横からは葉が重なって見え、真上からは葉が広がる方向や鉢の輪郭まで見えます。','This is a real fern-and-strawberry planting. From the side the leaves overlap; overhead you can read their directions and the rim of the pot.'],0),
    legend:['この鉢を眺める角度','Choose an angle for this pot'],compareNote:['同じ植栽の別角度・WebP変換','Two separately photographed angles of the same planting, encoded as WebP'],compare:[
     [['横から','From the side'],['鉢の青い縁と、葉の重なりが目に入ります。','Notice the blue rim and the overlap of the leaves.'],null],
     [['真上から','From directly above'],['横では隠れていた土と鉢の輪郭が見えます。','The soil and outline of the pot are easier to see.'],p('kusamono-overhead','青い鉢のシダとイチゴを真上から見た実写','Overhead photograph of the ferns and strawberry plants in the same blue pot')]

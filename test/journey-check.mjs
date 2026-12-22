@@ -15,7 +15,8 @@ for(const [s,d] of Object.entries(photoJourneys)){
   assert.ok(html.includes('data-photo-journey="'+s+'"'));
   for(const scene of d.scenes){assert.ok(html.includes('href="#'+scene.id+'"'));assert.ok(html.includes('id="'+scene.id+'"'));}
   const schema=JSON.parse(html.match(/application\/ld\+json">([^<]+)<\/script>/)[1]);
-  assert.equal(schema['@graph'][0].image.length,photo.length);
+  assert.equal(schema['@graph'][0].image.length,photo.length+(s==="kusamono"?1:0));
+  for(const p of photo)assert.ok(schema['@graph'][0].image.some(u=>u.endsWith("/"+p.file)));
   if(s==='kaleidoscope-collecting'){
    assert.equal((html.match(/data-video-cue=/g)||[]).length,3);
    assert.ok(html.includes('src="/assets/kaleido-view.mp4"')&&html.includes('Clément Bucco-Lechat'));

@@ -1,0 +1,1468 @@
+{
+  "baseline": {
+    "themes": 124,
+    "imagePlacements": 755,
+    "uniqueAssets": 557,
+    "themesWithRepeats": 61,
+    "repeatedPlacements": 198
+  },
+  "current": {
+    "themes": 124,
+    "englishThemes": 124,
+    "imagePlacements": 583,
+    "uniqueAssets": 579,
+    "repeatedPlacements": 4,
+    "unexpectedRepeatThemes": [],
+    "languageMismatches": [],
+    "exactAcross": [],
+    "nearAcross": []
+  },
+  "intentionalRepeats": {
+    "fluorescent-minerals": "Three aligned fluorescence overlays within one controlled comparison",
+    "kintsugi": "One magnifying lens over the actual photograph",
+    "insect-macro-photography": "Three deliberately related focus-depth images"
+  },
+  "themes": {
+    "alpine-plant-growing": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "alpine-plant-growing-large.webp",
+        "nature-alpine-rock.webp",
+        "nature-alpine-eleven.webp",
+        "alpine-plant-growing-close.webp"
+      ]
+    },
+    "analog-film-photography": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "analog-film-photography-large.webp",
+        "negative-lab-raw.webp",
+        "negative-lab-reference.webp",
+        "analog-film-photography-close.webp"
+      ]
+    },
+    "asemic-writing": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "asemic-writing-large.webp",
+        "asemic-writing-close.webp"
+      ]
+    },
+    "basket-weaving": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "basket-weaving-large.webp",
+        "basket-weaving-1.webp",
+        "basket-weaving-close.webp",
+        "basket-weaving-4.webp"
+      ]
+    },
+    "bicycle-trials": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "bicycle-trials-large.webp",
+        "real5-trials.webp",
+        "real-cue-bicycle-trials-1.webp",
+        "real-cue-bicycle-trials-2.webp",
+        "bike-trials-platform.webp",
+        "bike-trials-frame.webp",
+        "bike-trials-outdoor.webp"
+      ]
+    },
+    "birdwatching": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "birdwatching-large.webp",
+        "bird-field-war.webp",
+        "bird-field-tit.webp",
+        "birdwatching-close.webp",
+        "depth-bird-1.webp"
+      ]
+    },
+    "bismuth-crystals": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "bismuth-crystals-shelf-extra.webp",
+        "bismuth-crystals-large.webp",
+        "bi-rainbow-facets.webp",
+        "bi-atlas-atomic-oblique.webp",
+        "bismuth-crystals-variant-1.webp",
+        "bismuth-crystals-variant-2.webp",
+        "bismuth-crystals-variant-3.webp"
+      ]
+    },
+    "block-print-textile": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "block-print-textile-large.webp",
+        "block-print-textile-close.webp"
+      ]
+    },
+    "bobbin-lace": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "bobbin-lace-large.webp",
+        "bobbin-lace-close.webp"
+      ]
+    },
+    "bonsai": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "bonsai-large.webp",
+        "bonsai-close.webp",
+        "nature-bonsai-larch.webp",
+        "nature-bonsai-spruce.webp"
+      ]
+    },
+    "book-nook": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "book-nook-shelf-atlas.webp",
+        "book-nook-large.webp",
+        "book-nook-variant-1.webp",
+        "book-nook-variant-2.webp",
+        "book-nook-variant-3.webp"
+      ]
+    },
+    "bookbinding": {
+      "placements": 9,
+      "uniqueFiles": 9,
+      "files": [
+        "bookbinding-large.webp",
+        "real-bookbinding-poster.webp",
+        "real-cue-bookbinding-1.webp",
+        "real-cue-bookbinding-2.webp",
+        "real-cue-bookbinding-3.webp",
+        "field-bookbinding.webp",
+        "bookbinding-variant-1.webp",
+        "bookbinding-variant-2.webp",
+        "bookbinding-variant-3.webp"
+      ]
+    },
+    "botanical-drawing": {
+      "placements": 9,
+      "uniqueFiles": 9,
+      "files": [
+        "botanical-drawing-observation.webp",
+        "real-botanical-drawing-poster.webp",
+        "real-cue-botanical-drawing-1.webp",
+        "real-cue-botanical-drawing-2.webp",
+        "real-cue-botanical-drawing-3.webp",
+        "field-botanical-drawing.webp",
+        "botanical-drawing-large.webp",
+        "botanical-drawing-variant-1.webp",
+        "botanical-drawing-variant-2.webp"
+      ]
+    },
+    "bouldering": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "hw124-bouldering-shoes.webp",
+        "hw124-bouldering-pad.webp",
+        "hw124-bouldering-gym.webp",
+        "hw124-bouldering-rock.webp",
+        "hw124-bouldering-wall.webp"
+      ]
+    },
+    "calisthenics": {
+      "placements": 8,
+      "uniqueFiles": 8,
+      "files": [
+        "hw124-calisthenics-4.webp",
+        "hwn-motion-calisthenics.webp",
+        "real-cue-calisthenics-2.webp",
+        "real-cue-calisthenics-3.webp",
+        "hw124-calisthenics-2.webp",
+        "hw124-calisthenics-1.webp",
+        "hw124-calisthenics-3.webp",
+        "hw124-calisthenics-8.webp"
+      ]
+    },
+    "calligraphy-brush": {
+      "placements": 8,
+      "uniqueFiles": 8,
+      "files": [
+        "calligraphy-brush-large.webp",
+        "calligraphy-brush-close.webp",
+        "brush-artist-portrait.webp",
+        "brush-artist-poster.webp",
+        "real-calligraphy-brush-poster.webp",
+        "real-cue-calligraphy-brush-1.webp",
+        "real-cue-calligraphy-brush-2.webp",
+        "real-cue-calligraphy-brush-3.webp"
+      ]
+    },
+    "capoeira": {
+      "placements": 10,
+      "uniqueFiles": 10,
+      "files": [
+        "hw124-capoeira-f10.webp",
+        "hwn-motion-capoeira.webp",
+        "real-cue-capoeira-1.webp",
+        "real-cue-capoeira-2.webp",
+        "real-cue-capoeira-3.webp",
+        "hw124-capoeira-f17.webp",
+        "hw124-capoeira-f18.webp",
+        "hw124-capoeira-2.webp",
+        "hw124-capoeira-1.webp",
+        "hw124-capoeira-f4.webp"
+      ]
+    },
+    "ceramics-handbuilding": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "ceramics-handbuilding-large.webp",
+        "ceramics-handbuilding-close.webp"
+      ]
+    },
+    "chess": {
+      "placements": 6,
+      "uniqueFiles": 6,
+      "files": [
+        "chess-466114.webp",
+        "chess-472935.webp",
+        "chess-199920.webp",
+        "chess-451771.webp",
+        "chess-451001.webp",
+        "chess-450745.webp"
+      ]
+    },
+    "classical-ciphers": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "visual-alphabets-321878.webp",
+        "visual-alphabets-322022.webp",
+        "visual-alphabets-321996.webp",
+        "visual-alphabets-321843.webp",
+        "visual-alphabets-321677.webp",
+        "visual-alphabets-321988.webp",
+        "visual-alphabets-321991.webp"
+      ]
+    },
+    "cloud-spotting": {
+      "placements": 3,
+      "uniqueFiles": 3,
+      "files": [
+        "cloud-spotting-large.webp",
+        "depth-cloud-01.webp",
+        "cloud-spotting-close.webp"
+      ]
+    },
+    "coin-collecting": {
+      "placements": 6,
+      "uniqueFiles": 6,
+      "files": [
+        "coin-collecting-large.webp",
+        "coin-1909-obverse.webp",
+        "coin-1909-mark.webp",
+        "coin-1909-reverse.webp",
+        "coin-1909-initials.webp",
+        "coin-collecting-close.webp"
+      ]
+    },
+    "collage-art": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "collage-art-large.webp",
+        "collage-art-close.webp"
+      ]
+    },
+    "crochet-amigurumi": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "crochet-amigurumi-large.webp",
+        "crochet-amigurumi-close.webp",
+        "crochet-amigurumi-1.webp",
+        "crochet-amigurumi-5.webp"
+      ]
+    },
+    "cross-stitch": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "cross-stitch-large.webp",
+        "cross-stitch-close.webp"
+      ]
+    },
+    "cyanotype": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "cyanotype-room.webp",
+        "field-cyanotype.webp",
+        "cyanotype-making.webp",
+        "cyanotype-large.webp",
+        "cyanotype-variant-1.webp",
+        "cyanotype-variant-2.webp",
+        "cyanotype-variant-3.webp"
+      ]
+    },
+    "dip-pen-lettering": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "dip-pen-lettering-large.webp",
+        "dip-pen-lettering-observation.webp",
+        "dip-pen-lettering-variant-1.webp",
+        "dip-pen-lettering-variant-2.webp"
+      ]
+    },
+    "disc-golf": {
+      "placements": 3,
+      "uniqueFiles": 3,
+      "files": [
+        "disc-golf-large.webp",
+        "real5-disc.webp",
+        "disc-golf-close.webp"
+      ]
+    },
+    "dorset-button": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "dorset-button-large.webp",
+        "dorset-button-observation.webp",
+        "dorset-button-variant-1.webp",
+        "dorset-button-variant-2.webp"
+      ]
+    },
+    "fingerboarding": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "fingerboarding-large.webp",
+        "fingerboarding-close.webp"
+      ]
+    },
+    "flipbook-animation": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "flipbook-animation-large.webp",
+        "flipbook-animation-close.webp"
+      ]
+    },
+    "fluorescent-minerals": {
+      "placements": 11,
+      "uniqueFiles": 8,
+      "files": [
+        "fluorescent-minerals-large.webp",
+        "fluor-macro-calcite.webp",
+        "fluor-macro-calcite.webp",
+        "fluor-macro-willemite.webp",
+        "fluor-macro-willemite.webp",
+        "fluor-macro-fluorite.webp",
+        "fluor-macro-fluorite.webp",
+        "fluorescent-minerals-macro-extra.webp",
+        "fluorescent-minerals-variant-1.webp",
+        "fluorescent-minerals-variant-2.webp",
+        "fluorescent-minerals-variant-3.webp"
+      ]
+    },
+    "fountain-pen-collecting": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "fountain-pen-collecting-large.webp",
+        "fountain-pen-collecting-close.webp"
+      ]
+    },
+    "fountain-pen-ink-swatches": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "fountain-pen-ink-swatches-large.webp",
+        "fountain-pen-ink-swatches-close.webp"
+      ]
+    },
+    "grip-sport": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "hw124-grip-sport-3.webp",
+        "hw124-grip-sport-2.webp",
+        "hw124-grip-sport-1.webp",
+        "hw124-grip-sport-4.webp",
+        "hw124-grip-sport-5.webp"
+      ]
+    },
+    "gymnastics-rings": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "hw124-gymnastics-rings-d7014687.webp",
+        "hw124-gymnastics-rings-d7014689.webp",
+        "hw124-gymnastics-rings-d6137080.webp",
+        "hw124-gymnastics-rings-d8871825.webp",
+        "hw124-gymnastics-rings-d4139387.webp",
+        "hw124-gymnastics-rings-p6.webp",
+        "rings-practice-new.webp"
+      ]
+    },
+    "hand-balancing": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "hw124-hand-balancing-6.webp",
+        "hw124-hand-balancing-5.webp",
+        "hw124-hand-balancing-2.webp",
+        "hw124-hand-balancing-1.webp",
+        "hw124-hand-balancing-4.webp"
+      ]
+    },
+    "hema-history": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "hema-armor-new.webp",
+        "hw124-hema-history-met475399.webp",
+        "hw124-hema-history-met466368.webp",
+        "hw124-hema-history-met21983.webp",
+        "hw124-hema-history-met466281.webp",
+        "hw124-hema-history-met26445.webp",
+        "hw124-hema-history-met21923.webp"
+      ]
+    },
+    "iaido": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "hw124-iaido-kyoto.webp",
+        "hw124-iaido-venue.webp",
+        "hw124-iaido-hall.webp",
+        "hw124-iaido-budokan.webp",
+        "hw124-iaido-event.webp"
+      ]
+    },
+    "ikebana": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "ikebana-large.webp",
+        "ikebana-close.webp"
+      ]
+    },
+    "indian-clubs": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "indian-clubs-archive-new.webp",
+        "hw124-indian-clubs-4.webp",
+        "hw124-indian-clubs-6.webp",
+        "hw124-indian-clubs-1.webp",
+        "hw124-indian-clubs-2.webp",
+        "indian-14583279968.webp",
+        "hw124-indian-clubs-5.webp"
+      ]
+    },
+    "indoor-rc-drift": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "indoor-rc-drift-large.webp",
+        "indoor-rc-drift-close.webp",
+        "rc-event-kyiv.webp",
+        "rc-pit-table.webp"
+      ]
+    },
+    "insect-macro-photography": {
+      "placements": 11,
+      "uniqueFiles": 11,
+      "files": [
+        "insect-macro-photography-large.webp",
+        "real-insect-macro-photography-poster.webp",
+        "real-cue-insect-macro-photography-1.webp",
+        "real-cue-insect-macro-photography-2.webp",
+        "real-cue-insect-macro-photography-3.webp",
+        "insect-focus-eyes.webp",
+        "insect-focus-wings.webp",
+        "insect-focus-stack.webp",
+        "insect-macro-photography-close.webp",
+        "insect-hover-on-leaf.webp",
+        "insect-macro-rail.webp"
+      ]
+    },
+    "intaglio-drypoint": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "intaglio-drypoint-observation.webp",
+        "intaglio-drypoint-large.webp",
+        "intaglio-drypoint-variant-1.webp",
+        "intaglio-drypoint-variant-2.webp"
+      ]
+    },
+    "kaleidoscope-collecting": {
+      "placements": 6,
+      "uniqueFiles": 6,
+      "files": [
+        "kaleidoscope-collecting-large.webp",
+        "kaleido-glass-v1.webp",
+        "kaleido-tube.webp",
+        "kaleido-view.webp",
+        "kaleido-rays.webp",
+        "kaleidoscope-collecting-close.webp"
+      ]
+    },
+    "kettlebell-sport": {
+      "placements": 6,
+      "uniqueFiles": 6,
+      "files": [
+        "hw124-kettlebell-sport-4.webp",
+        "hw124-kettlebell-sport-3.webp",
+        "kettlebell-athlete-poster.webp",
+        "hw124-kettlebell-sport-1.webp",
+        "hw124-kettlebell-sport-2.webp",
+        "hw124-kettlebell-sport-6.webp"
+      ]
+    },
+    "kintsugi": {
+      "placements": 6,
+      "uniqueFiles": 5,
+      "files": [
+        "kintsugi-glaze-atlas.webp",
+        "kintsugi-large.webp",
+        "kintsugi-large.webp",
+        "kintsugi-variant-1.webp",
+        "kintsugi-variant-2.webp",
+        "kintsugi-variant-3.webp"
+      ]
+    },
+    "kite-flying": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "kite-flying-large.webp",
+        "kite-flying-close.webp"
+      ]
+    },
+    "kokedama": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "kokedama-observation.webp",
+        "field-kokedama.webp",
+        "kokedama-large.webp",
+        "kokedama-variant-1.webp",
+        "kokedama-variant-2.webp"
+      ]
+    },
+    "kumihimo": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "kumihimo-large.webp",
+        "kumihimo-variant-1.webp",
+        "kumihimo-variant-2.webp",
+        "kumihimo-variant-3.webp"
+      ]
+    },
+    "kusamono": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "kusamono-new.webp",
+        "kusamono-large.webp",
+        "nature-kusamono-overhead.webp",
+        "nature-kusamono-ferns.webp",
+        "kusamono-close.webp"
+      ]
+    },
+    "landscape-nature-journaling": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "landscape-nature-journaling-large.webp",
+        "landscape-nature-journaling-close.webp"
+      ]
+    },
+    "leaf-printing": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "leaf-printing-observation.webp",
+        "field-leaf-printing.webp",
+        "leaf-printing-large.webp",
+        "leaf-printing-variant-1.webp",
+        "leaf-printing-variant-2.webp"
+      ]
+    },
+    "letterpress": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "letterpress-press-atlas.webp",
+        "letterpress-large.webp",
+        "lp-type.webp",
+        "lp-paper.webp",
+        "letterpress-variant-1.webp",
+        "letterpress-variant-2.webp",
+        "letterpress-variant-3.webp"
+      ]
+    },
+    "loom-weaving": {
+      "placements": 9,
+      "uniqueFiles": 9,
+      "files": [
+        "loom-weaving-thread-atlas.webp",
+        "real-loom-weaving-poster.webp",
+        "real-cue-loom-weaving-1.webp",
+        "real-cue-loom-weaving-2.webp",
+        "real-cue-loom-weaving-3.webp",
+        "loom-weaving-large.webp",
+        "loom-weaving-variant-1.webp",
+        "loom-weaving-variant-2.webp",
+        "loom-weaving-variant-3.webp"
+      ]
+    },
+    "lunar-observing": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "lunar-observing-large.webp",
+        "lunar-quarter.webp",
+        "lunar-observing-close.webp",
+        "lunar-tycho.webp"
+      ]
+    },
+    "macrame": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "macrame-large.webp",
+        "macrame-4.webp",
+        "macrame-1.webp",
+        "macrame-close.webp",
+        "macrame-2.webp"
+      ]
+    },
+    "marbling": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "marbling-large.webp",
+        "marbling-variant-1.webp",
+        "marbling-variant-2.webp",
+        "marbling-variant-3.webp"
+      ]
+    },
+    "mechanical-keyboards": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "mechanical-keyboards-large.webp",
+        "key-switch-blue.webp",
+        "key-switch-red.webp",
+        "mechanical-keyboards-close.webp"
+      ]
+    },
+    "memory-palace": {
+      "placements": 11,
+      "uniqueFiles": 11,
+      "files": [
+        "memory-library-new.webp",
+        "memory-palace-room.webp",
+        "memory-palace-1761.webp",
+        "memory-palace-449664.webp",
+        "memory-palace-451836.webp",
+        "memory-palace-8339.webp",
+        "memory-palace-1386.webp",
+        "memory-palace-2102.webp",
+        "memory-room-type-new.webp",
+        "memory-route-type-new.webp",
+        "memory-gallery-type-new.webp"
+      ]
+    },
+    "miniature-dollhouse": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "miniature-dollhouse-large.webp",
+        "miniature-dollhouse-close.webp"
+      ]
+    },
+    "miniature-landscape": {
+      "placements": 8,
+      "uniqueFiles": 8,
+      "files": [
+        "miniature-landscape-large.webp",
+        "real-miniature-landscape-poster.webp",
+        "real-cue-miniature-landscape-1.webp",
+        "real-cue-miniature-landscape-3.webp",
+        "field-miniature-landscape.webp",
+        "miniature-landscape-observation.webp",
+        "miniature-landscape-variant-1.webp",
+        "miniature-landscape-variant-2.webp"
+      ]
+    },
+    "model-railways": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "model-railways-large.webp",
+        "model-railways-close.webp",
+        "rail-kaohsiung.webp",
+        "rail-perspective.webp",
+        "rail-freight.webp"
+      ]
+    },
+    "model-sailing-ships": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "model-sailing-ships-large.webp",
+        "model-sailing-ships-close.webp"
+      ]
+    },
+    "mosaic-art": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "mosaic-art-large.webp",
+        "mosaic-art-close.webp"
+      ]
+    },
+    "moss-terrarium": {
+      "placements": 13,
+      "uniqueFiles": 13,
+      "files": [
+        "moss-terrarium-room.webp",
+        "moss-terrarium-making.webp",
+        "moss-terrarium-large.webp",
+        "moss-room-shelf-before.webp",
+        "moss-room-shelf-after.webp",
+        "moss-maker-portrait.webp",
+        "moss-terrarium-film-poster.webp",
+        "moss-jar-detail-new.webp",
+        "moss-glass-domes-new.webp",
+        "moss-overhead-new.webp",
+        "moss-terrarium-variant-1.webp",
+        "moss-terrarium-variant-2.webp",
+        "moss-terrarium-variant-3.webp"
+      ]
+    },
+    "motorcycle-gymkhana": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "motorcycle-gymkhana-observation.webp",
+        "motorcycle-gymkhana-large.webp",
+        "motorcycle-gymkhana-variant-1.webp",
+        "motorcycle-gymkhana-variant-2.webp",
+        "motorcycle-gymkhana-variant-3.webp"
+      ]
+    },
+    "mushroom-photography": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "mushroom-photography-large.webp",
+        "mushroom-photography-close.webp"
+      ]
+    },
+    "nalbinding": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "nalbinding-observation.webp",
+        "field-nalbinding.webp",
+        "nalbinding-large.webp",
+        "nalbinding-variant-1.webp",
+        "nalbinding-variant-2.webp"
+      ]
+    },
+    "natural-indigo": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "natural-indigo-large.webp",
+        "natural-indigo-close.webp"
+      ]
+    },
+    "needle-felting": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "needle-felting-large.webp",
+        "needle-felting-2.webp",
+        "needle-felting-close.webp",
+        "needle-felting-0.webp"
+      ]
+    },
+    "ninja-history": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "ninja-castle-new.webp",
+        "hw124-ninja-history-print.webp",
+        "hw124-ninja-history-castle.webp",
+        "hw124-ninja-history-book.webp",
+        "hw124-ninja-history-museum.webp",
+        "hw124-ninja-history-house.webp",
+        "ninja-print-new.webp"
+      ]
+    },
+    "orchid-display": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "orchid-display-large.webp",
+        "nature-orchid-show.webp",
+        "orchid-display-close.webp",
+        "nature-orchid-ten.webp"
+      ]
+    },
+    "origami-tessellation": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "origami-tessellation-observation.webp",
+        "origami-tessellation-large.webp",
+        "origami-tessellation-variant-1.webp",
+        "origami-tessellation-variant-2.webp"
+      ]
+    },
+    "paper-clay-miniatures": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "paper-clay-miniatures-observation.webp",
+        "paper-clay-miniatures-large.webp",
+        "paper-clay-miniatures-variant-1.webp",
+        "paper-clay-miniatures-variant-2.webp"
+      ]
+    },
+    "paper-cutting": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "paper-cutting-large.webp",
+        "real-paper-cutting-poster.webp",
+        "real-cue-paper-cutting-1.webp",
+        "real-cue-paper-cutting-3.webp",
+        "paper-cutting-variant-1.webp",
+        "paper-cutting-variant-2.webp",
+        "paper-cutting-variant-3.webp"
+      ]
+    },
+    "paper-making": {
+      "placements": 8,
+      "uniqueFiles": 8,
+      "files": [
+        "paper-making-large.webp",
+        "real-paper-making-poster.webp",
+        "real-cue-paper-making-1.webp",
+        "real-cue-paper-making-2.webp",
+        "paper-wet-flax.webp",
+        "paper-making-close.webp",
+        "paper-fibre-100.webp",
+        "paper-fibre-1000.webp"
+      ]
+    },
+    "paper-model-making": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "paper-model-making-large.webp",
+        "paper-model-making-close.webp"
+      ]
+    },
+    "parkour": {
+      "placements": 9,
+      "uniqueFiles": 9,
+      "files": [
+        "hw124-parkour-f11.webp",
+        "real-parkour-poster.webp",
+        "real-cue-parkour-1.webp",
+        "real-cue-parkour-3.webp",
+        "hw124-parkour-f2.webp",
+        "hw124-parkour-f3.webp",
+        "hw124-parkour-f5.webp",
+        "hw124-parkour-f1.webp",
+        "hw124-parkour-1.webp"
+      ]
+    },
+    "pastel-drawing": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "pastel-drawing-large.webp",
+        "pastel-drawing-close.webp"
+      ]
+    },
+    "perfumery": {
+      "placements": 6,
+      "uniqueFiles": 6,
+      "files": [
+        "perfumery-206442.webp",
+        "perfumery-186376.webp",
+        "perfumery-186413.webp",
+        "perfumery-187384.webp",
+        "perfumery-5593.webp",
+        "perfumery-819490.webp"
+      ]
+    },
+    "pinhole-camera": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "pinhole-camera-observation.webp",
+        "real-pinhole-obscura.webp",
+        "pinhole-camera-large.webp",
+        "pinhole-camera-variant-1.webp",
+        "pinhole-camera-variant-2.webp"
+      ]
+    },
+    "pop-up-paper": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "pop-up-paper-large.webp",
+        "paper-cathedral-cover.webp",
+        "pop-up-paper-close.webp",
+        "paper-tab-mechanism.webp"
+      ]
+    },
+    "pressed-flower": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "pressed-flower-observation.webp",
+        "real-pressed-flower-poster.webp",
+        "real-cue-pressed-flower-1.webp",
+        "field-pressed-flower.webp",
+        "pressed-flower-large.webp",
+        "pressed-flower-variant-1.webp",
+        "pressed-flower-variant-2.webp"
+      ]
+    },
+    "quilling": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "quilling-large.webp",
+        "quilling-variant-1.webp",
+        "quilling-variant-2.webp",
+        "quilling-variant-3.webp"
+      ]
+    },
+    "quilting": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "quilting-large.webp",
+        "quilting-close.webp"
+      ]
+    },
+    "rc-crawling": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "rc-crawling-observation.webp",
+        "rc-crawling-large.webp",
+        "rc-crawling-variant-1.webp",
+        "rc-crawling-variant-2.webp",
+        "rc-crawling-variant-3.webp"
+      ]
+    },
+    "relief-linocut": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "relief-linocut-large.webp",
+        "relief-linocut-close.webp"
+      ]
+    },
+    "rock-gardening": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "rock-gardening-large.webp",
+        "rock-gardening-close.webp"
+      ]
+    },
+    "sashiko": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "sashiko-large.webp",
+        "sashiko-variant-1.webp",
+        "sashiko-variant-2.webp",
+        "sashiko-variant-3.webp"
+      ]
+    },
+    "shibori": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "shibori-large.webp",
+        "shibori-close.webp",
+        "exhibit-kanoko.webp",
+        "exhibit-miura.webp"
+      ]
+    },
+    "silat": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "hw124-silat-met309527.webp",
+        "hw124-silat-met501877.webp",
+        "hw124-silat-met501340.webp",
+        "hw124-silat-3.webp",
+        "hw124-silat-2.webp",
+        "silat-drum-new.webp",
+        "hw124-silat-q2.webp"
+      ]
+    },
+    "slacklining": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "slackline-hero-new.webp",
+        "hw124-slacklining-p8.webp",
+        "hw124-slacklining-p1.webp",
+        "hw124-slacklining-p3.webp",
+        "hw124-slacklining-p10.webp",
+        "slackline-long-new.webp",
+        "hw124-slacklining-p9.webp"
+      ]
+    },
+    "soroban": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "soro-museum.webp",
+        "soro-close.webp",
+        "soro-wood.webp",
+        "soro-suan.webp",
+        "soro-chm.webp"
+      ]
+    },
+    "speedcubing": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "cube-variety.webp",
+        "cube-corner.webp",
+        "cube-pocket.webp",
+        "cube-three.webp",
+        "cube-four.webp"
+      ]
+    },
+    "stained-glass": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "stained-glass-large.webp",
+        "stained-glass-close.webp"
+      ]
+    },
+    "stamp-carving": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "stamp-carving-large.webp",
+        "stamp-carving-variant-1.webp",
+        "stamp-carving-variant-2.webp",
+        "stamp-carving-variant-3.webp"
+      ]
+    },
+    "stereoscopy": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "stereoscopy-large.webp",
+        "depth-yosemite-left.webp",
+        "stereoscopy-observation.webp",
+        "stereoscopy-variant-1.webp",
+        "stereoscopy-variant-2.webp"
+      ]
+    },
+    "stone-lifting": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "stone-hero-new.webp",
+        "hw124-stone-lifting-japan.webp",
+        "hw124-stone-lifting-ice.webp",
+        "hw124-stone-lifting-basque.webp",
+        "stone-iceland-new.webp",
+        "hw124-stone-lifting-history.webp",
+        "hw124-stone-lifting-inscription.webp"
+      ]
+    },
+    "succulent-arranging": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "succulent-arranging-large.webp",
+        "succulent-arranging-close.webp"
+      ]
+    },
+    "suminagashi": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "suminagashi-room.webp",
+        "suminagashi-large.webp",
+        "suminagashi-variant-1.webp",
+        "suminagashi-variant-2.webp",
+        "suminagashi-variant-3.webp"
+      ]
+    },
+    "sundial-observation": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "sundial-observation-large.webp",
+        "sundial-observation-close.webp"
+      ]
+    },
+    "table-magic": {
+      "placements": 7,
+      "uniqueFiles": 7,
+      "files": [
+        "magic-performer.webp",
+        "magic-houdini.webp",
+        "magic-daniel.webp",
+        "magic-kellar.webp",
+        "magic-cards.webp",
+        "magic-cups.webp",
+        "magic-fan.webp"
+      ]
+    },
+    "tablet-weaving": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "tablet-weaving-large.webp",
+        "exhibit-belt.webp",
+        "tablet-weaving-close.webp",
+        "exhibit-bands.webp"
+      ]
+    },
+    "tai-chi": {
+      "placements": 9,
+      "uniqueFiles": 9,
+      "files": [
+        "hw124-tai-chi-q1.webp",
+        "hwn-motion-taichi.webp",
+        "real-cue-tai-chi-2.webp",
+        "real-cue-tai-chi-3.webp",
+        "hw124-tai-chi-p8.webp",
+        "hw124-tai-chi-q2.webp",
+        "hw124-tai-chi-p1.webp",
+        "hw124-tai-chi-4.webp",
+        "hw124-tai-chi-p4.webp"
+      ]
+    },
+    "tangram-design": {
+      "placements": 3,
+      "uniqueFiles": 3,
+      "files": [
+        "tangram-design-large.webp",
+        "tangram-design-variant-1.webp",
+        "tangram-design-variant-2.webp"
+      ]
+    },
+    "tapestry-weaving": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "tapestry-weaving-large.webp",
+        "tapestry-weaving-close.webp"
+      ]
+    },
+    "tatting": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "tatting-large.webp",
+        "tatting-close.webp"
+      ]
+    },
+    "temari": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "temari-large.webp",
+        "temari-variant-1.webp",
+        "temari-variant-2.webp",
+        "temari-variant-3.webp"
+      ]
+    },
+    "terracotta-figurines": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "terracotta-figurines-large.webp",
+        "terracotta-figurines-close.webp"
+      ]
+    },
+    "tide-pooling": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "tide-pooling-large.webp",
+        "real-tide-pooling-poster.webp",
+        "real-cue-tide-pooling-1.webp",
+        "real-cue-tide-pooling-3.webp",
+        "tide-pooling-close.webp"
+      ]
+    },
+    "urban-night-photography": {
+      "placements": 6,
+      "uniqueFiles": 6,
+      "files": [
+        "urban-night-photography-large.webp",
+        "night-shutter-compare-v2.webp",
+        "night-pan-car.webp",
+        "night-fixed-lanes.webp",
+        "urban-night-photography-close.webp",
+        "real5-night-photo.webp"
+      ]
+    },
+    "urban-sketching": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "urban-sketching-large.webp",
+        "urban-sketching-close.webp"
+      ]
+    },
+    "visible-mending": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "visible-mending-large.webp",
+        "field-visible-mending.webp",
+        "visible-mending-variant-1.webp",
+        "visible-mending-variant-2.webp",
+        "visible-mending-variant-3.webp"
+      ]
+    },
+    "watch-collecting": {
+      "placements": 3,
+      "uniqueFiles": 3,
+      "files": [
+        "watch-collecting-large.webp",
+        "depth-watch-poster.webp",
+        "watch-collecting-close.webp"
+      ]
+    },
+    "watercolor-sketchbook": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "watercolor-sketchbook-large.webp",
+        "watercolor-sketchbook-close.webp"
+      ]
+    },
+    "wheel-pottery": {
+      "placements": 5,
+      "uniqueFiles": 5,
+      "files": [
+        "wheel-pottery-large.webp",
+        "real5-pottery.webp",
+        "real-cue-wheel-pottery-1.webp",
+        "real-cue-wheel-pottery-3.webp",
+        "wheel-pottery-close.webp"
+      ]
+    },
+    "wire-sculpture": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "wire-sculpture-observation.webp",
+        "wire-sculpture-large.webp",
+        "wire-sculpture-variant-1.webp",
+        "wire-sculpture-variant-2.webp"
+      ]
+    },
+    "woodblock-printing": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "woodblock-printing-large.webp",
+        "woodblock-printing-close.webp"
+      ]
+    },
+    "wooden-marquetry": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "wooden-marquetry-large.webp",
+        "wooden-marquetry-close.webp"
+      ]
+    },
+    "woodturning": {
+      "placements": 3,
+      "uniqueFiles": 3,
+      "files": [
+        "woodturning-large.webp",
+        "real5-turning.webp",
+        "woodturning-close.webp"
+      ]
+    },
+    "world-mythology": {
+      "placements": 6,
+      "uniqueFiles": 6,
+      "files": [
+        "myth-facsimile-new.webp",
+        "myth-anubis.webp",
+        "myth-gem.webp",
+        "myth-anubis-type-new.webp",
+        "myth-ganesha-type-new.webp",
+        "myth-greek-type-new.webp"
+      ]
+    },
+    "yo-yo-tricks": {
+      "placements": 4,
+      "uniqueFiles": 4,
+      "files": [
+        "yo-yo-tricks-large.webp",
+        "yoyo-string-player.webp",
+        "yoyo-string-closeup.webp",
+        "yo-yo-tricks-close.webp"
+      ]
+    },
+    "zine-making": {
+      "placements": 2,
+      "uniqueFiles": 2,
+      "files": [
+        "zine-making-large.webp",
+        "zine-making-close.webp"
+      ]
+    }
+  },
+  "exactWithin": {
+    "fluorescent-minerals": [
+      [
+        {
+          "file": "fluor-macro-calcite.webp",
+          "role": "fx-frame / figure / fx-scenes / fx-stage",
+          "alt": "方解石の蛍光を表現した接写",
+          "tag": "img"
+        },
+        {
+          "file": "fluor-macro-calcite.webp",
+          "role": "fx-frame / figure / fx-scenes / fx-stage",
+          "alt": "",
+          "tag": "img"
+        }
+      ],
+      [
+        {
+          "file": "fluor-macro-willemite.webp",
+          "role": "fx-frame / figure / fx-scenes / fx-stage",
+          "alt": "ウィレマイトの蛍光を表現した接写",
+          "tag": "img"
+        },
+        {
+          "file": "fluor-macro-willemite.webp",
+          "role": "fx-frame / figure / fx-scenes / fx-stage",
+          "alt": "",
+          "tag": "img"
+        }
+      ],
+      [
+        {
+          "file": "fluor-macro-fluorite.webp",
+          "role": "fx-frame / figure / fx-scenes / fx-stage",
+          "alt": "蛍石の蛍光を表現した接写",
+          "tag": "img"
+        },
+        {
+          "file": "fluor-macro-fluorite.webp",
+          "role": "fx-frame / figure / fx-scenes / fx-stage",
+          "alt": "",
+          "tag": "img"
+        }
+      ]
+    ],
+    "kintsugi": [
+      [
+        {
+          "file": "kintsugi-large.webp",
+          "role": "kt-overview / kt-optics / kt-proof / section",
+          "alt": "黒い茶碗の縁から底近くまで、細い金色の継ぎ目が入る",
+          "tag": "img"
+        },
+        {
+          "file": "kintsugi-large.webp",
+          "role": "kt-loupe / kt-optics / kt-proof / section",
+          "alt": "",
+          "tag": "img"
+        }
+      ]
+    ]
+  },
+  "similarWithin": {
+    "insect-macro-photography": [
+      {
+        "a": {
+          "file": "insect-focus-eyes.webp",
+          "role": "variant-photo journey-image / figure / focus-frames / focus-selector",
+          "alt": "顔にピントが合い、奥側の翅と背中がぼけたヤドリバエ",
+          "tag": "img"
+        },
+        "b": {
+          "file": "insect-focus-wings.webp",
+          "role": "variant-photo journey-image / figure / focus-frames / focus-selector",
+          "alt": "目はぼけ、奥側の翅と背中の毛が鮮明な同じヤドリバエ",
+          "tag": "img"
+        },
+        "p": 4,
+        "d": 4
+      },
+      {
+        "a": {
+          "file": "insect-focus-eyes.webp",
+          "role": "variant-photo journey-image / figure / focus-frames / focus-selector",
+          "alt": "顔にピントが合い、奥側の翅と背中がぼけたヤドリバエ",
+          "tag": "img"
+        },
+        "b": {
+          "file": "insect-focus-stack.webp",
+          "role": "variant-photo journey-image / figure / focus-frames / focus-selector",
+          "alt": "顔から翅まで見えるよう6枚の撮影を合成した同じヤドリバエ",
+          "tag": "img"
+        },
+        "p": 2,
+        "d": 1
+      },
+      {
+        "a": {
+          "file": "insect-focus-wings.webp",
+          "role": "variant-photo journey-image / figure / focus-frames / focus-selector",
+          "alt": "目はぼけ、奥側の翅と背中の毛が鮮明な同じヤドリバエ",
+          "tag": "img"
+        },
+        "b": {
+          "file": "insect-focus-stack.webp",
+          "role": "variant-photo journey-image / figure / focus-frames / focus-selector",
+          "alt": "顔から翅まで見えるよう6枚の撮影を合成した同じヤドリバエ",
+          "tag": "img"
+        },
+        "p": 2,
+        "d": 3
+      }
+    ]
+  }
+}

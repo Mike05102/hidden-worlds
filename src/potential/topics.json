@@ -639,7 +639,7 @@
           "横向きの記録では、正面では重なりやすい前後の軌跡が浮かび上がる。実演の手順ではなく観察の角度として読む。",
           "The side view reveals how the paths extend forward and back, where a front-facing view would overlap them. Read the perspective rather than copying the action."
         ],
-        "image": "hw124-indian-clubs-4.webp"
+        "image": "indian-14583279968.webp"
       },
       {
         "name": [
@@ -732,6 +732,28 @@
           "Kehoe旧版の写真をもとにした図版：スカート姿の人物と両側の軌道",
           "Kehoe’s photo-derived period plate: figure in a skirt with paths on both sides"
         ]
+      },
+      {
+        "file": "indian-clubs-archive-new.webp",
+        "alt": [
+          "1866年のクラブ運動書に掲載された身体文化の肖像",
+          "A physical-culture portrait in the 1866 Indian club exercise book"
+        ],
+        "author": "Simon D. Kehoe / University of California Libraries",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Indian_club_exercise_-_with_explanatory_figures_and_positions_-_photographed_from_life_-_also,_general_remarks_on_physical_culture_-_illustrated_with_portraitures_of_celebrated_athletes,_(14769900505).jpg",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "indian-14583279968.webp",
+        "alt": [
+          "1866年のインディアンクラブの写真資料",
+          "Indian club exercise archive, 1866"
+        ],
+        "author": "S. D. Kehoe",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Indian_club_exercise_-_with_explanatory_figures_and_positions_-_photographed_from_life_-_also,_general_remarks_on_physical_culture_-_illustrated_with_portraitures_of_celebrated_athletes,_(14583279968).jpg",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
       }
     ],
     "guides": [
@@ -1880,7 +1902,7 @@
           "競技のつり輪の場面で、その趣味の表現や背景を観察する。",
           "Explore the setting and background of competition rings."
         ],
-        "image": "hw124-gymnastics-rings-d8871825.webp"
+        "image": "hw124-gymnastics-rings-d4139387.webp"
       },
       {
         "name": [
@@ -1902,7 +1924,7 @@
           "施設の練習風景の場面で、その趣味の表現や背景を観察する。",
           "Explore the setting and background of training venues."
         ],
-        "image": "hw124-gymnastics-rings-d6137080.webp"
+        "image": "rings-practice-new.webp"
       }
     ],
     "gear": [
@@ -2013,6 +2035,17 @@
           "体操リングの実物資料：U.S. Air Force Academy -- Air Force's Oliver Zavel perfoms on the rings during the Rocky Mountain Open at the Academy's West Gym in Colorado Springs, Colo., on Jan. 15, 2022. Air Force finished fifth with a score of 323.250. (U.S",
           "U.S. Air Force Academy -- Air Force's Oliver Zavel perfoms on the rings during the Rocky Mountain Open at the Academy's West Gym in Colorado Springs, Colo., on Jan. 15, 2022. Air Force finished fifth with a score of 323.250. (U.S"
         ]
+      },
+      {
+        "file": "rings-practice-new.webp",
+        "alt": [
+          "体操施設のつり輪で練習する人物",
+          "Athlete practicing on gymnastic rings"
+        ],
+        "author": "Tima Miroshnichenko",
+        "sourceUrl": "https://www.pexels.com/photo/6572635/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
       }
     ],
     "guides": [
@@ -2222,7 +2255,7 @@
           "長いラインの観察の場面で、その趣味の表現や背景を観察する。",
           "Explore the setting and background of longline observation."
         ],
-        "image": "hw124-slacklining-p1.webp"
+        "image": "slackline-long-new.webp"
       },
       {
         "name": [
@@ -2233,7 +2266,7 @@
           "体験会・交流の場面で、その趣味の表現や背景を観察する。",
           "Explore the setting and background of social sessions."
         ],
-        "image": "hw124-slacklining-p8.webp"
+        "image": "hw124-slacklining-p9.webp"
       }
     ],
     "gear": [
@@ -2330,6 +2363,28 @@
           "スラックラインの実物資料：2012 Dominion River Rock",
           "2012 Dominion River Rock"
         ]
+      },
+      {
+        "file": "slackline-long-new.webp",
+        "alt": [
+          "公園で長いラインを楽しむ人",
+          "Slacklining in Cameron Park"
+        ],
+        "author": "Tokenjoker21",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slacklining_in_Cameron_Park,_Waco.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "slackline-hero-new.webp",
+        "alt": [
+          "空を背景にライン上を渡る人物",
+          "Highliner against the open sky"
+        ],
+        "author": "Elisa Triviño",
+        "sourceUrl": "https://www.pexels.com/photo/13776712/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
       }
     ],
     "guides": [
@@ -2818,7 +2873,7 @@
           "ヒュサフェットの石。輪郭が不規則で、同じ重さでも持ちやすさは数字に表れない。",
           "The Húsafell stone has an irregular outline: weight alone says little about how easy something is to grasp."
         ],
-        "image": "hw124-stone-lifting-ice.webp"
+        "image": "stone-iceland-new.webp"
       },
       {
         "name": [
@@ -2829,7 +2884,7 @@
           "形や規格が異なる石を使う競技。写真では石の輪郭と、人が集まる風景に注目。",
           "A sport using stones with defined shapes and specifications. Notice the geometry and the gathering around it."
         ],
-        "image": "hw124-stone-lifting-basque.webp"
+        "image": "hw124-stone-lifting-history.webp"
       },
       {
         "name": [
@@ -2840,7 +2895,7 @@
           "神社などで保存される力石。銘や案内板から、いつ、誰にとって意味があったかをたどる。",
           "Chikaraishi are preserved at places such as shrines. An inscription or notice can help show who valued a stone and when."
         ],
-        "image": "hw124-stone-lifting-japan.webp"
+        "image": "hw124-stone-lifting-inscription.webp"
       }
     ],
     "gear": [
@@ -3071,6 +3126,28 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chikaraishi_of_Kushida_Shrine_1-41_Kami-kawabatamachi_Hakata-ku_Fukuoka_20240122.jpg"
+      },
+      {
+        "file": "stone-iceland-new.webp",
+        "alt": [
+          "アイスランドのディーパロンサンドゥルの力試しの石",
+          "Lifting stones at Djúpalónssandur, Iceland"
+        ],
+        "author": "Chris 73",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Djupalonsandur_stones_in_Iceland.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "file": "stone-hero-new.webp",
+        "alt": [
+          "バスクの石上げを記録した歴史写真",
+          "Historic photograph of Basque stone lifting"
+        ],
+        "author": "Indalecio Ojanguren",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DamasaAgirregabiriaandErrekartetxo.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
       }
     ],
     "lab": [
@@ -3119,7 +3196,7 @@
           "現代の城跡・城下を歩き、当時の地形や町の記録を博物館の解説と照らし合わせる。",
           "Walk the town today and use museum explanations to compare present terrain with historical records."
         ],
-        "image": "hw124-ninja-history-castle.webp"
+        "image": "hw124-ninja-history-house.webp"
       },
       {
         "name": [
@@ -3130,7 +3207,7 @@
           "版画から映像まで、どんな記号が「忍者らしい」と受け取られたかを考える。",
           "From prints to film, ask what markers made an image recognizable as a ninja."
         ],
-        "image": "hw124-ninja-history-print.webp"
+        "image": "ninja-print-new.webp"
       }
     ],
     "gear": [
@@ -3385,6 +3462,28 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sign,_Ninja_MUSEUM_of_Igaryu_-_Jun_28,_2014.jpg"
+      },
+      {
+        "file": "ninja-print-new.webp",
+        "alt": [
+          "歌川国芳が描いた物語上の自来也",
+          "Utagawa Kuniyoshi print of fictional Jiraiya"
+        ],
+        "author": "Utagawa Kuniyoshi",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eight_Hundred_Heroes_of_Our_Country_s_Suikoden_12.jpg",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "file": "ninja-castle-new.webp",
+        "alt": [
+          "桜と伊賀上野城",
+          "Iga Ueno Castle and cherry blossoms"
+        ],
+        "author": "正親町三条",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:伊賀上野城の桜.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     ],
     "lab": [
@@ -4043,7 +4142,7 @@
           "土地ごとの行事と衣装の違いを観察する。",
           "Notice how local events and dress differ."
         ],
-        "image": "hw124-silat-3.webp"
+        "image": "hw124-silat-2.webp"
       },
       {
         "name": [
@@ -4054,7 +4153,7 @@
           "地域の楽器資料から音楽文化の背景を知る。",
           "Explore the broader music culture through museum instruments."
         ],
-        "image": "hw124-silat-met501877.webp"
+        "image": "silat-drum-new.webp"
       },
       {
         "name": [
@@ -4176,6 +4275,17 @@
           "シラットの文化の実物資料：Dogdog lojor — late 19th century",
           "Dogdog lojor — late 19th century"
         ]
+      },
+      {
+        "file": "silat-drum-new.webp",
+        "alt": [
+          "ジャワのケティプンという太鼓",
+          "Ketipung drum from Java"
+        ],
+        "author": "The Metropolitan Museum of Art",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/501367",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       }
     ],
     "guides": [
@@ -4385,7 +4495,7 @@
           "金属工芸の美術的な意匠に注目する。",
           "Notice the artistic ornament of historical metalwork."
         ],
-        "image": "hw124-hema-history-met21983.webp"
+        "image": "hw124-hema-history-met26445.webp"
       },
       {
         "name": [
@@ -4507,6 +4617,17 @@
           "歴史的ヨーロッパ武芸の資料の実物資料：Manuscript Leaf from a Royal Psalter — 13th century",
           "Manuscript Leaf from a Royal Psalter — 13th century"
         ]
+      },
+      {
+        "file": "hema-armor-new.webp",
+        "alt": [
+          "アウクスブルクで作られた歴史的な甲冑",
+          "Historic armor made in Augsburg"
+        ],
+        "author": "The Metropolitan Museum of Art",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/22274",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       }
     ],
     "guides": [
@@ -5012,7 +5133,7 @@
           "家具を順にたどる室内の短い経路です。",
           "A short indoor route through familiar furniture."
         ],
-        "image": "memory-palace-1761.webp"
+        "image": "memory-room-type-new.webp"
       },
       {
         "name": [
@@ -5023,7 +5144,7 @@
           "交差点や看板など、違いがはっきりした地点を並べます。",
           "Use distinct landmarks such as signs and intersections."
         ],
-        "image": "memory-palace-449664.webp"
+        "image": "memory-route-type-new.webp"
       },
       {
         "name": [
@@ -5034,7 +5155,7 @@
           "入口、展示台、出口を順に思い浮かべます。",
           "Picture the entrance, displays, and exit in order."
         ],
-        "image": "memory-palace-451836.webp"
+        "image": "memory-gallery-type-new.webp"
       }
     ],
     "gear": [
@@ -5138,6 +5259,50 @@
         "license": "CC0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sourceUrl": "https://www.metmuseum.org/art/collection/search/9997"
+      },
+      {
+        "file": "memory-library-new.webp",
+        "alt": [
+          "木の書棚・椅子・窓のある図書室。記憶の目印を置く場所を想像できる",
+          "A warm library with bookshelves, seating and windows; a place to imagine memory landmarks"
+        ],
+        "author": "hello aesthe",
+        "sourceUrl": "https://www.pexels.com/photo/elegant-vintage-library-16092309/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "file": "memory-room-type-new.webp",
+        "alt": [
+          "花模様の椅子と縞の壁紙の部屋",
+          "Patterned chair in a striped-wall room"
+        ],
+        "author": "Filipp Romanovski",
+        "sourceUrl": "https://www.pexels.com/photo/36007916/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "file": "memory-route-type-new.webp",
+        "alt": [
+          "図書室の通路と窓",
+          "Library corridor and windows"
+        ],
+        "author": "Kübra Arslaner",
+        "sourceUrl": "https://www.pexels.com/photo/7768941/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "file": "memory-gallery-type-new.webp",
+        "alt": [
+          "展示室をつなぐ扉",
+          "Doorways connecting galleries"
+        ],
+        "author": "Valeriya Kobzar",
+        "sourceUrl": "https://www.pexels.com/photo/11516396/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
       }
     ],
     "guides": [
@@ -6334,7 +6499,7 @@
           "護符とローマ時代の彫石から、犬頭神の描かれ方を見比べる。",
           "Compare canine imagery on amulets and Roman gems."
         ],
-        "image": "myth-anubis.webp"
+        "image": "myth-anubis-type-new.webp"
       },
       {
         "name": [
@@ -6345,7 +6510,7 @@
           "ガネーシャの坐像と舞踊像をたどり、手や持物の違いを読む。",
           "Read gestures and attributes on seated and dancing images of Ganesha."
         ],
-        "image": "myth-ganesha.webp"
+        "image": "myth-ganesha-type-new.webp"
       },
       {
         "name": [
@@ -6356,7 +6521,7 @@
           "大きな壺に描かれたパリスの審判を、作品の用途と一緒に読む。",
           "Read the Judgment of Paris on a large vessel alongside its function."
         ],
-        "image": "myth-paris.webp"
+        "image": "myth-greek-type-new.webp"
       }
     ],
     "gear": [
@@ -6438,6 +6603,50 @@
           "ローマ時代のアヌビス彫石",
           "Roman gem engraved with standing Anubis"
         ]
+      },
+      {
+        "file": "myth-facsimile-new.webp",
+        "alt": [
+          "ナクトアムン墓の壁画に描かれたアヌビスの心臓の計量の模写",
+          "Facsimile of Anubis weighing the heart in the tomb of Nakhtamun"
+        ],
+        "author": "Nina de Garis Davies / The Metropolitan Museum of Art",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/557830",
+        "license": "Public Domain",
+        "licenseUrl": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access"
+      },
+      {
+        "file": "myth-anubis-type-new.webp",
+        "alt": [
+          "横たわるアヌビス像",
+          "Recumbent Anubis statue"
+        ],
+        "author": "The Metropolitan Museum of Art",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/544075",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "myth-ganesha-type-new.webp",
+        "alt": [
+          "四腕のガネーシャを描いた作品",
+          "Seated four-armed Ganesha"
+        ],
+        "author": "The Metropolitan Museum of Art",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/37928",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "file": "myth-greek-type-new.webp",
+        "alt": [
+          "テセウスとミノタウロスのギリシャ陶器",
+          "Greek amphora depicting Theseus and the Minotaur"
+        ],
+        "author": "The Metropolitan Museum of Art",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/251112",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       }
     ],
     "guides": [

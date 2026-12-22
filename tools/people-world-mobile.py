@@ -9,6 +9,9 @@ async def test(browser,lang,slug):
  await root.scroll_into_view_if_needed()
  # Native media element is deliberately silent/no autoplay; user click invokes it.
  await root.locator('[data-people-play]').tap();await p.wait_for_function('(slug)=>{const e=document.querySelector("[data-people-world="+slug+"] video");return e.currentTime>.3&&!e.paused}',arg=slug,timeout=10000)
+ if slug=='moss-terrarium':
+  assert await v.evaluate('e=>e.duration>=44.9 && e.videoWidth===1280')
+  await v.evaluate('e=>e.pause()'); assert await v.evaluate('e=>e.paused')
  assert await p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
  assert await p.locator('#gear [data-gear-index]').count()==5
  if lang=='ja':await root.screenshot(path='/tmp/hw-people-'+slug+'.png')
