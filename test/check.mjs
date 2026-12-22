@@ -231,5 +231,5 @@ for(const slug of Object.keys(catalog)){
  }
  for(const prefix of ['/','/en/'])assert.equal(count(maps.get(prefix+'hobbies/'+slug+'/'),/data-gear-index="/g),5,slug);
 }
-assert.equal(tracked+ordinary,620);
-console.log('PASS: '+tracked+' verified official gear links, '+ordinary+' ordinary search destinations; 5 distinct selections on each of 124 bilingual exhibits.');
+assert.equal(tracked+ordinary,Object.keys(catalog).length*5);
+console.log('PASS: '+tracked+' verified official gear links, '+ordinary+' ordinary search destinations; 5 distinct selections on each of '+Object.keys(catalog).length+' bilingual exhibits.');

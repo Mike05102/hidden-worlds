@@ -3,6 +3,7 @@ import {catalog} from './collections.mjs';
 // Entries remain in their existing canonical collections; no new URLs are needed.
 export const worlds=[
  {key:'body',groups:['body'],photo:'calisthenics',label:['筋トレ・身体能力','Fitness & body skills'],intro:['力・バランス・動きを磨く','Strength, balance and movement'],accent:'#c7da53',start:'calisthenics'},
+ {key:'adventure',groups:['adventure'],photo:'trail-running',label:['アウトドア・冒険','Outdoor adventure'],intro:['山・海・雪を舞台に新しい自分へ','Explore the outdoors, discover yourself'],accent:'#9fddcf',start:'trail-running'},
  {key:'culture',groups:['culture'],photo:'capoeira',label:['武術・身体文化','Martial arts & movement culture'],intro:['身体に宿る技と伝統を知る','Discover traditions in motion'],accent:'#efad73',start:'capoeira'},
  {key:'craft',groups:['paper','textile','object'],photo:'cyanotype',label:['手仕事・アート','Craft & art'],intro:['手を動かして作品を生み出す','Make something of your own'],accent:'#e9c88b',start:'collage-art'},
  {key:'nature',groups:['nature'],photo:'moss-terrarium',label:['自然・植物','Nature & plants'],intro:['身近な自然に驚く','Find wonders close to home'],accent:'#8cce79',start:'birdwatching'},

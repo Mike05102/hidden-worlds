@@ -1096,5 +1096,637 @@
     ],
     "width": 540,
     "height": 960
+  },
+  "trail-running": {
+    "source": "https://www.pexels.com/video/a-person-running-on-an-off-road-trail-in-the-forest-3209011/",
+    "author": "Pressmaster",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "sources": [
+      {
+        "source": "https://www.pexels.com/video/a-person-running-on-an-off-road-trail-in-the-forest-3209011/",
+        "author": "Pressmaster",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "source": "https://www.pexels.com/video/men-running-down-forest-path-5677394/",
+        "author": "Kelly",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ],
+    "title": [
+      "森の中へ、走る景色に飛び込む。",
+      "Run into a different landscape."
+    ],
+    "intro": [
+      "地面すれすれのカメラと、ランナーの後ろ姿。普段見落とす土の道を、異なる二つの角度から追ってみよう。",
+      "A ground-level camera and the view from behind a runner reveal two perspectives on the woodland path."
+    ],
+    "video": "active-motion-trail-running.mp4",
+    "poster": "active-motion-trail-running-poster.webp",
+    "duration": 18.0,
+    "width": 1280,
+    "height": 720,
+    "moments": [
+      {
+        "at": 2.5,
+        "start": 1.0,
+        "end": 4.7,
+        "label": [
+          "ランナーが近づく",
+          "The runner approaches"
+        ],
+        "detail": [
+          "土の粒と緑の縁が、ランナーの脚が近づくにつれてはっきり見える。",
+          "The surface and green trail margins stand out as the runner's legs approach."
+        ]
+      },
+      {
+        "at": 5.8,
+        "start": 4.6,
+        "end": 6.6,
+        "label": [
+          "地面の手触り",
+          "Read the surface"
+        ],
+        "detail": [
+          "足元の接写で砂利や凹凸が分かる。舗装路と違う視覚的な変化。",
+          "The close-up reveals gravel and irregularities that distinguish this ground from pavement."
+        ]
+      },
+      {
+        "at": 14.2,
+        "start": 9.0,
+        "end": 16.7,
+        "label": [
+          "森へ進む視点",
+          "Into the trees"
+        ],
+        "detail": [
+          "後ろ姿が遠くなるにつれて、木々と道の奥行きが印象に残る。",
+          "As the runner recedes, the woodland becomes a landscape in depth."
+        ]
+      }
+    ],
+    "note": [
+      "Pressmaster・Kellyの別々の実写を無音で編集。連続した同一人物の記録ではありません。入門はガイド付きの整備路で。",
+      "Edited silent footage by Pressmaster and Kelly, not a continuous record of one runner. Begin with a guided outing."
+    ],
+    "active": true
+  },
+  "mountain-biking": {
+    "source": "https://www.pexels.com/video/a-man-riding-a-bicycle-wearing-his-helmet-8927004/",
+    "author": "Anastasia Shuraeva",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "sources": [
+      {
+        "source": "https://www.pexels.com/video/a-man-riding-a-bicycle-wearing-his-helmet-8927004/",
+        "author": "Anastasia Shuraeva",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "source": "https://www.pexels.com/video/a-person-riding-a-bike-8927005/",
+        "author": "Anastasia Shuraeva",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ],
+    "title": [
+      "装備を整え、森の曲線へ。",
+      "Prepare, then enter a curve in the forest."
+    ],
+    "intro": [
+      "緑の森でヘルメットを整える姿と、バイクが地形に沿って進む場面。車体と地面の関係を観察してみよう。",
+      "See a rider prepare a helmet, then watch a bike follow the shape of a wooded trail."
+    ],
+    "video": "active-motion-mountain-biking.mp4",
+    "poster": "active-motion-mountain-biking-poster.webp",
+    "duration": 12.792,
+    "width": 1280,
+    "height": 720,
+    "moments": [
+      {
+        "at": 2.1,
+        "start": 0.2,
+        "end": 4.5,
+        "label": [
+          "準備に注目",
+          "Preparation"
+        ],
+        "detail": [
+          "ライダーが走行前にヘルメットを手で確認している。道具もこの趣味の一部。",
+          "The rider checks the helmet before moving; equipment is part of the activity."
+        ]
+      },
+      {
+        "at": 8.9,
+        "start": 6.8,
+        "end": 10.1,
+        "label": [
+          "曲面の入口",
+          "Into the bend"
+        ],
+        "detail": [
+          "土の盛り上がったカーブに向かって自転車が近づく。平坦路との景色の違いに注目する。",
+          "The bicycle approaches a curved bank of earth, a different landscape from flat roads."
+        ]
+      },
+      {
+        "at": 10.8,
+        "start": 9.9,
+        "end": 12.2,
+        "label": [
+          "車輪が近くなる",
+          "Wheels in close view"
+        ],
+        "detail": [
+          "車輪と乗り手が画面を大きく横切り、カーブの形と進行の関係が見える。",
+          "The wheels and rider sweep large across the screen, revealing the relationship of trail shape and motion."
+        ]
+      }
+    ],
+    "note": [
+      "同じ作者の二つの実写を編集・無音化。技の練習方法やコース案内ではありません。初回は許可されたコースで指導を受けてください。",
+      "Two silent excerpts by the same creator. Not riding instruction or a route recommendation. Use a supervised authorised venue."
+    ],
+    "active": true
+  },
+  "surfing": {
+    "source": "https://www.pexels.com/video/surfer-riding-a-wave-7498731/",
+    "author": "Jess Loiterton",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "sources": [
+      {
+        "source": "https://www.pexels.com/video/surfer-riding-a-wave-7498731/",
+        "author": "Jess Loiterton",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "source": "https://www.pexels.com/video/a-surfer-rides-a-wave-in-the-ocean-9542977/",
+        "author": "Marcus Cardoso",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ],
+    "title": [
+      "波のかたちが、刻々と変わる。",
+      "Watch the changing shape of a wave."
+    ],
+    "intro": [
+      "空撮で見た白い波と、水面近くの大きな波の実写。波の面と泡、サーファーの位置を追ってみよう。",
+      "See waves from above and from water level; follow the wave face, foam and the rider."
+    ],
+    "video": "active-motion-surfing.mp4",
+    "poster": "active-motion-surfing-poster.webp",
+    "duration": 15.792,
+    "width": 1280,
+    "height": 720,
+    "moments": [
+      {
+        "at": 2.5,
+        "start": 0.5,
+        "end": 4.8,
+        "label": [
+          "空から見る波",
+          "From above"
+        ],
+        "detail": [
+          "白波が広がり、周囲のサーファーや板の位置も見える。",
+          "Whitewater spreads, revealing the positions of other surfers and boards."
+        ]
+      },
+      {
+        "at": 6.2,
+        "start": 4.7,
+        "end": 9.2,
+        "label": [
+          "波頭が進む",
+          "The advancing crest"
+        ],
+        "detail": [
+          "波の崩れていく位置が時間とともに移動する。",
+          "The breaking point moves across the water over time."
+        ]
+      },
+      {
+        "at": 14.6,
+        "start": 10.6,
+        "end": 15.7,
+        "label": [
+          "海面の目線",
+          "At water level"
+        ],
+        "detail": [
+          "水面の近くから、経験豊かなサーファーが波の内側にいる様子が一瞬見える。",
+          "At water level an experienced surfer appears momentarily inside the breaking wave."
+        ]
+      }
+    ],
+    "note": [
+      "異なる海と熟練者の撮影映像を二本編集・無音化。波の大きさを推奨するものではありません。初回はスクールと監視員の判断に従う。",
+      "Two edited silent scenes of different waves and experienced riders. Wave size is not a recommendation; follow your school and local lifeguards."
+    ],
+    "active": true
+  },
+  "stand-up-paddleboarding": {
+    "source": "https://www.pexels.com/video/a-man-standing-on-a-sup-board-while-paddling-8711503/",
+    "author": "Kampus Production",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "sources": [
+      {
+        "source": "https://www.pexels.com/video/a-man-standing-on-a-sup-board-while-paddling-8711503/",
+        "author": "Kampus Production",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "source": "https://www.pexels.com/video/a-man-standing-on-a-sup-board-while-paddling-8711509/",
+        "author": "Kampus Production",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ],
+    "title": [
+      "一枚の板から、水上の視点へ。",
+      "A new viewpoint from a single board."
+    ],
+    "intro": [
+      "救命胴衣を着用したパドラーの実写で、水面の波紋とボードが進む方向を比べよう。",
+      "Follow a paddler wearing flotation gear and compare water ripples with the board’s movement."
+    ],
+    "video": "active-motion-stand-up-paddleboarding.mp4",
+    "poster": "active-motion-stand-up-paddleboarding-poster.webp",
+    "duration": 18.208,
+    "width": 1280,
+    "height": 720,
+    "moments": [
+      {
+        "at": 3.2,
+        "start": 1.2,
+        "end": 5.1,
+        "label": [
+          "水面と板",
+          "Board and water"
+        ],
+        "detail": [
+          "パドルを動かす人物と水面に映るシルエットの関係を眺める。",
+          "Observe the paddler reflected in the water while moving the paddle."
+        ]
+      },
+      {
+        "at": 8.0,
+        "start": 6.2,
+        "end": 10.4,
+        "label": [
+          "パドルの向き",
+          "Paddle and ripples"
+        ],
+        "detail": [
+          "パドルが水面を離れる時と水に近づく時で、オレンジ色のブレードの位置が変わる。",
+          "The orange blade changes position as it leaves and approaches the water."
+        ]
+      },
+      {
+        "at": 16.0,
+        "start": 13.5,
+        "end": 17.6,
+        "label": [
+          "板の向き",
+          "The board from nearby"
+        ],
+        "detail": [
+          "近い角度から見ると、ボードの向きと進む景色がよりはっきり分かる。",
+          "From closer range the board’s orientation and surrounding scenery become clearer."
+        ]
+      }
+    ],
+    "note": [
+      "同作者の別々の撮影映像を編集・無音化。漕ぎ方の指示ではありません。初回は監督付きの適した水域で、装備を指導者に確認。",
+      "Two silent clips from the same creator; observational rather than instruction. Begin with appropriate equipment and supervision."
+    ],
+    "active": true
+  },
+  "kayaking": {
+    "source": "https://www.pexels.com/video/person-kayaking-5104153/",
+    "author": "Gustavo Fring",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "sources": [
+      {
+        "source": "https://www.pexels.com/video/person-kayaking-5104153/",
+        "author": "Gustavo Fring",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "source": "https://www.pexels.com/video/two-people-kayaking-in-aerial-view-3782816/",
+        "author": "Taryn Elliott",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ],
+    "title": [
+      "水紋が描く、小さな旅の軌跡。",
+      "Read a small journey in the ripples."
+    ],
+    "intro": [
+      "艇の後ろから見たパドルの動き、そして上空から見た二艇。水面に残る変化をじっくり眺める。",
+      "Look behind a kayak, then view two kayaks from above. Observe the changing patterns on the water."
+    ],
+    "video": "active-motion-kayaking.mp4",
+    "poster": "active-motion-kayaking-poster.webp",
+    "duration": 20.0,
+    "width": 1280,
+    "height": 720,
+    "moments": [
+      {
+        "at": 3.4,
+        "start": 1.3,
+        "end": 5.4,
+        "label": [
+          "一本のパドル",
+          "One paddle, two blades"
+        ],
+        "detail": [
+          "両端のブレードの片方が高く上がり、艇の後ろからその形が分かる。",
+          "One blade rises and the double-ended paddle shape is visible from behind."
+        ]
+      },
+      {
+        "at": 6.2,
+        "start": 5.1,
+        "end": 10.0,
+        "label": [
+          "水紋を見つける",
+          "Look for the wake"
+        ],
+        "detail": [
+          "艇のそばの水面に新しい波紋が広がっていく。",
+          "New ripples spread beside the hull."
+        ]
+      },
+      {
+        "at": 17.9,
+        "start": 15.5,
+        "end": 19.7,
+        "label": [
+          "空から見る二艇",
+          "Two boats from above"
+        ],
+        "detail": [
+          "遠く上空から水上の二艇の位置と岸の関係を眺める。",
+          "From above, compare the positions of two boats relative to the bank."
+        ]
+      }
+    ],
+    "note": [
+      "二つの異なる撮影映像を編集・無音化。初回は監督付きの穏やかな水域で、救命装備と施設の案内に従う。",
+      "Two distinct scenes, edited and muted. Start on supervised flatwater with appropriate flotation and local guidance."
+    ],
+    "active": true
+  },
+  "street-dance": {
+    "source": "https://www.pexels.com/video/a-man-dancing-on-the-street-8929221/",
+    "author": "RDNE Stock project",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "sources": [
+      {
+        "source": "https://www.pexels.com/video/a-man-dancing-on-the-street-8929221/",
+        "author": "RDNE Stock project",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "source": "https://www.pexels.com/video/a-man-and-woman-dancing-together-8714541/",
+        "author": "Kampus Production",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ],
+    "title": [
+      "音楽に、自分の動きで返事をする。",
+      "Answer music with movement."
+    ],
+    "intro": [
+      "街角で全身を使って踊るソロの実写。そして二人が笑顔で動く場面を見比べ、動きの個性を感じよう。",
+      "Compare a full-body solo in the street with a joyful duet and spot the individuality of movement."
+    ],
+    "video": "active-motion-street-dance.mp4",
+    "poster": "active-motion-street-dance-poster.webp",
+    "duration": 18.792,
+    "width": 1280,
+    "height": 720,
+    "moments": [
+      {
+        "at": 2.4,
+        "start": 0.6,
+        "end": 4.5,
+        "label": [
+          "腕と足の表現",
+          "Arms and feet"
+        ],
+        "detail": [
+          "カメラが全身を捉え、腕の大きな動きと足の位置の違いが見える。",
+          "The full-body view shows flowing arm gestures and changing foot positions."
+        ]
+      },
+      {
+        "at": 6.3,
+        "start": 5.6,
+        "end": 7.3,
+        "label": [
+          "空中のアクセント",
+          "A movement accent"
+        ],
+        "detail": [
+          "一瞬、ダンサーの身体が空中を大きく移動する。動画ならではの見せ場。",
+          "For a brief moment the dancer moves through the air, a dynamic accent best seen in motion."
+        ]
+      },
+      {
+        "at": 14.9,
+        "start": 12.0,
+        "end": 17.7,
+        "label": [
+          "二人で踊る",
+          "Dancing together"
+        ],
+        "detail": [
+          "表情や身体の向きが互いに変わる。技の速度だけでなく仲間との交流も魅力。",
+          "Expressions and body orientation change together; dancing is a social activity too."
+        ]
+      }
+    ],
+    "note": [
+      "別々の撮影映像を無音で編集。映像に音楽を重ねたり、曲との同期を推定したりしていません。高度なジャンプ等は観戦対象。",
+      "Two scenes edited without audio; no music added and no beat synchronisation claimed. Observe advanced jumps rather than copying them."
+    ],
+    "active": true
+  },
+  "skateboarding": {
+    "source": "https://www.pexels.com/video/people-skateboarding-at-the-skatepark-7334619/",
+    "author": "RDNE Stock project",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "sources": [
+      {
+        "source": "https://www.pexels.com/video/people-skateboarding-at-the-skatepark-7334619/",
+        "author": "RDNE Stock project",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "source": "https://www.pexels.com/video/a-skateboarder-is-riding-down-a-ramp-at-a-skate-park-20315565/",
+        "author": "Kogi Kok",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ],
+    "title": [
+      "コンクリートの曲線を眺める。",
+      "Follow a concrete curve in motion."
+    ],
+    "intro": [
+      "二つのスケートパーク映像で、板と体の位置がどう変わるかを眺めよう。形を知ると、街の風景が違って見える。",
+      "Watch two skatepark scenes and observe the changing relationships between board, body and concrete."
+    ],
+    "video": "active-motion-skateboarding.mp4",
+    "poster": "active-motion-skateboarding-poster.webp",
+    "duration": 12.708,
+    "width": 1280,
+    "height": 720,
+    "moments": [
+      {
+        "at": 1.5,
+        "start": 0.4,
+        "end": 3.2,
+        "label": [
+          "曲面を共有する",
+          "Shared terrain"
+        ],
+        "detail": [
+          "複数のスケーターが広いコースの曲面を使っている。",
+          "Several skaters share the curved park terrain."
+        ]
+      },
+      {
+        "at": 4.0,
+        "start": 2.7,
+        "end": 5.3,
+        "label": [
+          "曲線と影",
+          "Curves and shadows"
+        ],
+        "detail": [
+          "コースの盛り上がった曲線に沿って影が伸び、板の進む景色を描く。",
+          "Shadows stretch across the curved terrain as the riders move."
+        ]
+      },
+      {
+        "at": 10.8,
+        "start": 9.9,
+        "end": 11.7,
+        "label": [
+          "浮かぶ一瞬",
+          "A moment above the ground"
+        ],
+        "detail": [
+          "熟練者が板とともにコンクリートの上へ浮かぶ瞬間を観察する。",
+          "Observe the instant an experienced skater rises above the concrete."
+        ]
+      }
+    ],
+    "note": [
+      "異なる撮影者によるスケートパーク実写を編集・無音化。技を習得する教材ではありません。専用施設の入門枠で防護具を着用してください。",
+      "Two edited silent skatepark scenes, not a tutorial. Use protective gear in a supervised beginner setting."
+    ],
+    "active": true
+  },
+  "snowboarding": {
+    "source": "https://www.pexels.com/video/winter-snowboarding-in-the-mountains-6-20659487/",
+    "author": "Alex Voloskov",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "sources": [
+      {
+        "source": "https://www.pexels.com/video/winter-snowboarding-in-the-mountains-6-20659487/",
+        "author": "Alex Voloskov",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "source": "https://www.pexels.com/video/a-person-is-snowboarding-down-a-snowy-slope-20179606/",
+        "author": "Ahmed ؜",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ],
+    "title": [
+      "雪景色の中に、曲線が描かれる。",
+      "A curve drawn against the snow."
+    ],
+    "intro": [
+      "白い冬の森を背景に、二つの斜面を滑る人。板の方向と雪面の変化を観察する映像。",
+      "Two riders descend against snowy woodland. Observe changing board direction and snow."
+    ],
+    "video": "active-motion-snowboarding.mp4",
+    "poster": "active-motion-snowboarding-poster.webp",
+    "duration": 16.5,
+    "width": 1280,
+    "height": 720,
+    "moments": [
+      {
+        "at": 2.0,
+        "start": 0.6,
+        "end": 4.5,
+        "label": [
+          "板と斜面",
+          "Board and slope"
+        ],
+        "detail": [
+          "青い服のスノーボーダーが斜面を横切り、板と身体の向きが画面に現れる。",
+          "A blue-clad rider crosses the slope, revealing changing board and body direction."
+        ]
+      },
+      {
+        "at": 6.5,
+        "start": 4.8,
+        "end": 8.8,
+        "label": [
+          "白い風景への奥行き",
+          "Depth of winter scenery"
+        ],
+        "detail": [
+          "滑走者が遠ざかるほど、雪山と樹林の広さを感じる。",
+          "As the rider gets smaller the scale of the snowy forest becomes striking."
+        ]
+      },
+      {
+        "at": 13.2,
+        "start": 10.0,
+        "end": 15.8,
+        "label": [
+          "別の斜面の曲線",
+          "A different slope"
+        ],
+        "detail": [
+          "森を背景に別の人物が滑走する。その軌跡と身体の向きにも注目。",
+          "A second rider moves across a wooded slope; watch the path and changing orientation."
+        ]
+      }
+    ],
+    "note": [
+      "異なる撮影者の映像を編集・無音化。斜面や技の推奨ではありません。初回は管理された初心者用コースとスクールを利用。",
+      "Two silent excerpts, not recommendations of slope or technique. Begin on a supervised designated beginner run."
+    ],
+    "active": true
   }
 }

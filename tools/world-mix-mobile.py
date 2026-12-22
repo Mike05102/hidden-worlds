@@ -6,8 +6,8 @@ async def test(browser,l):
  p=await c.new_page()
  await p.goto(base+('/en/' if l=='en' else '/'),wait_until='domcontentloaded')
  await p.locator('.world-portal').last.wait_for()
- assert await p.locator('.world-portal').count()==7
- assert await p.locator('#grid [data-card]:not([hidden])').count()==124
+ assert await p.locator('.world-portal').count()==8
+ assert await p.locator('#grid [data-card]:not([hidden])').count()==132
  if l=='ja':
   await p.locator('.mix-hero').screenshot(path='/tmp/hw-mix-hero-mobile.png')
   await p.locator('.world-portals').screenshot(path='/tmp/hw-mix-worlds-mobile.png')
@@ -16,11 +16,13 @@ async def test(browser,l):
  assert not await p.locator('.world-guide-details').evaluate('e=>e.open')
  await p.locator('[data-filter=body]').tap()
  assert await p.locator('[data-goal=all]').get_attribute('aria-pressed')=='true'
- assert await p.locator('#grid [data-card]:not([hidden])').count()==10
+ assert await p.locator('#grid [data-card]:not([hidden])').count()==12
+ await p.locator('[data-filter=adventure]').tap()
+ assert await p.locator('#grid [data-card]:not([hidden])').count()==6
  await p.locator('[data-filter=culture]').tap()
  assert await p.locator('#grid [data-card]:not([hidden])').count()==6
  await p.locator('[data-filter=all]').tap()
- assert await p.locator('#grid [data-card]:not([hidden])').count()==124
+ assert await p.locator('#grid [data-card]:not([hidden])').count()==132
  v=p.locator('[data-mix-video]')
  assert await v.evaluate('e=>e.paused&&e.currentTime==0&&e.src.endsWith("world-people-rock.mp4")')
  assert await p.locator('[data-mix-choice=real]').get_attribute('aria-pressed')=='true'
@@ -39,7 +41,7 @@ async def test(browser,l):
  await p.wait_for_function('!document.querySelector("[data-mix-video]").paused && document.querySelector("[data-mix-video]").currentTime<2')
  assert await p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
  await p.goto(base+('/en/' if l=='en' else '/')+'start/')
- assert await p.locator('.start-world').count()==7
+ assert await p.locator('.start-world').count()==8
  assert await p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
  await c.close();return l
 async def main():

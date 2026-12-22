@@ -7773,5 +7773,2907 @@
       "<section data-hwm2=\"soroban\" lang=\"en\"><h2>Make a carry visible</h2><figure class=\"context-lab-photo\"><img src=\"/assets/soro-wood.webp\" alt=\"Japanese soroban with wooden frame\" loading=\"lazy\" decoding=\"async\"></figure><p>Tap the beads freely, or step through 28 + 3. The upper bead is worth five and the four lower beads are worth one each.</p><div class=\"hm-abacus\" data-beads></div><strong style=\"display:block;text-align:center;font-variant-numeric:tabular-nums;font-size:2rem\">0</strong><div class=\"hm-action\"><button type=\"button\" data-carry>Step through 28 + 3</button><button type=\"button\" data-clear>Clear</button></div><p data-out aria-live=\"polite\"></p><noscript>Enable JavaScript to use the exhibit.</noscript></section>"
     ],
     "labGroup": "mind2"
+  },
+  {
+    "slug": "trail-running",
+    "name": [
+      "トレイルランニング",
+      "Trail Running"
+    ],
+    "intro": [
+      "地面が変わるたび、身体と景色が変わる。山の朝を、自分の足で迎えにいこう。",
+      "Every change of surface changes the rhythm. Meet the mountain morning on your own two feet."
+    ],
+    "story": [
+      "休日の朝、友人と森の入口で待ち合わせる。平らな公園で走っていた頃には気づかなかった木の根、落ち葉、登りの先の風。最初の体験会では短い整備路を歩き交えて進み、休憩地点で初めての景色を写真に残す。帰宅して、次の週末に行きたい場所が一つ増える。",
+      "On a free morning you meet a friend at the forest gate. Roots, leaves and wind beyond the rise were invisible to you on flat pavement. At an introductory outing you alternate walking and easy running on maintained trails, photographing a new view at the rest point. Back home you already have somewhere you want to go next weekend."
+    ],
+    "history": [
+      "舗装道路と違い、自然地形の変化を競技やレクリエーションに取り入れる。山岳走とトレイル走は国際大会でも扱われ、距離や標高差、路面環境で経験は大きく異なる。",
+      "Unlike road running, mountain and trail running incorporate natural terrain. Both feature international competition, with experiences shaped by distance, elevation change and surface."
+    ],
+    "category": "adventure",
+    "types": [
+      {
+        "name": [
+          "森のジョグ",
+          "Woodland run"
+        ],
+        "description": [
+          "整備された林道を景色とともに楽しむ。初めてなら短く見通しのよい場所のガイド付き体験から。",
+          "Enjoy a maintained woodland path; a short guided outing is a good first encounter."
+        ],
+        "image": "active-trail-running-32025145.webp"
+      },
+      {
+        "name": [
+          "丘・山の縦走",
+          "Hill and mountain trail"
+        ],
+        "description": [
+          "高低差が大きく、距離だけでは難しさが分からない。経験者の活動を観察し、登山道利用規則を確認する。",
+          "Elevation changes the character of a route. Observe experienced runners and check trail access."
+        ],
+        "image": "active-trail-running-32798743.webp"
+      },
+      {
+        "name": [
+          "トレイルレース",
+          "Trail race"
+        ],
+        "description": [
+          "大会で地形と向き合い、同じルートを走る人々と出会う。大会ごとに参加条件や携行品が異なる。",
+          "Meet other runners on a marked race course; entry conditions and compulsory equipment differ by event."
+        ],
+        "image": "active-trail-running-33679618.webp"
+      }
+    ],
+    "gear": [
+      {
+        "name": [
+          "トレイルランニングシューズ",
+          "Trail running shoes"
+        ],
+        "description": [
+          "路面に適したソール、足幅、サイズを店頭試着で確認。",
+          "Try the fit, foot width and sole for the intended surface."
+        ],
+        "keyword": "トレイルランニング シューズ 初心者"
+      },
+      {
+        "name": [
+          "ランニングベスト",
+          "Hydration running vest"
+        ],
+        "description": [
+          "背負った時の揺れや擦れ、給水ボトルとの適合を見る。",
+          "Check fit, movement and bottle compatibility."
+        ],
+        "keyword": "トレイルランニング ベスト ハイドレーション"
+      },
+      {
+        "name": [
+          "ソフトフラスク",
+          "Soft hydration flask"
+        ],
+        "description": [
+          "容量と口径、洗浄のしやすさ、ベストへの固定方法を比較。",
+          "Compare volume, opening, cleaning and fit in the vest."
+        ],
+        "keyword": "トレラン ソフトフラスク 500ml"
+      },
+      {
+        "name": [
+          "GPSスポーツウォッチ",
+          "GPS sports watch"
+        ],
+        "description": [
+          "防水性、電池持ち、ルート記録機能を確認する。地図と現地判断の代替にはしない。",
+          "Compare battery life, water resistance and route recording; not a substitute for navigation or judgment."
+        ],
+        "keyword": "GPS ランニングウォッチ トレイルラン"
+      },
+      {
+        "name": [
+          "携帯レインウェア",
+          "Packable rain shell"
+        ],
+        "description": [
+          "透湿性、フード、収納サイズを確認。必要な携行品は主催者やガイドの指示を優先。",
+          "Compare packed size, breathability and hood; follow local organiser or guide equipment requirements."
+        ],
+        "keyword": "トレイルラン レインウェア 防水 透湿"
+      }
+    ],
+    "images": [
+      {
+        "file": "active-trail-running-34423108.webp",
+        "alt": [
+          "ケープタウンの山道を走るグループ",
+          "Trail runners together near Cape Town"
+        ],
+        "author": "Callum Stegmann",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/energetic-trail-runners-in-cape-town-s-scenic-landscape-34423108/"
+      },
+      {
+        "file": "active-trail-running-33679618.webp",
+        "alt": [
+          "森の砂埃を上げながら走る大会参加者",
+          "A trail racer running through a plume of dust"
+        ],
+        "author": "Ozan Yavuz",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/trail-runner-in-action-through-dusty-forest-path-33679618/"
+      },
+      {
+        "file": "active-trail-running-32798743.webp",
+        "alt": [
+          "夏の林道を登るトレイルランナー",
+          "A runner ascending a summer woodland path"
+        ],
+        "author": "Alin Serban",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/trail-runner-ascending-a-forest-path-in-summer-32798743/"
+      },
+      {
+        "file": "active-trail-running-4055570.webp",
+        "alt": [
+          "森林を走る大会参加者",
+          "A runner on a woodland race course"
+        ],
+        "author": "Ogy Kovachev",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/photo-of-man-running-in-the-forest-4055570/"
+      },
+      {
+        "file": "active-trail-running-35844186.webp",
+        "alt": [
+          "コロンビアの緑豊かな大会コースを走る人物",
+          "Runner on a verdant Colombian race course"
+        ],
+        "author": "CRISTIAN CAMILO ESTRADA",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/trail-runner-mid-race-through-lush-colombian-forest-35844186/"
+      },
+      {
+        "file": "active-trail-running-32025145.webp",
+        "alt": [
+          "木々に囲まれた道を進むランナー",
+          "A runner on a broad woodland trail"
+        ],
+        "author": "Alin Serban",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/runner-enjoying-a-scenic-forest-trail-run-32025145/"
+      },
+      {
+        "file": "active-trail-running-35599354.webp",
+        "alt": [
+          "大会で笑顔を見せるランナー",
+          "Smiling runner during a race"
+        ],
+        "author": "RUN 4 FFWPU",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/trail-runner-giving-thumbs-up-during-race-35599354/"
+      }
+    ],
+    "guides": [
+      {
+        "slug": "terrain-and-distance",
+        "title": [
+          "トレイルランはなぜ舗装路より距離で比較しにくい？",
+          "Why does distance alone tell you less on a trail?"
+        ],
+        "intro": [
+          "同じ5kmでも地面と標高が違えば、別の体験になる。",
+          "Five kilometres can feel very different when terrain and elevation change."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "距離と標高差",
+              "Distance and climb"
+            ],
+            "body": [
+              "登りが多いルートと平らなルートは、同じ水平距離でも身体の仕事や所要時間が異なる。ルート紹介では累積標高にも注目。",
+              "A route with substantial climbing differs from a flat one in time and effort; read elevation as well as distance."
+            ]
+          },
+          {
+            "heading": [
+              "路面の変化",
+              "Changing surfaces"
+            ],
+            "body": [
+              "根や砂利、泥など舗装路には少ない変化を観察する。滑りやすい地面を速く走る競争と誤解せず、条件で進み方が変わると知る。",
+              "Observe roots, gravel and mud. It is not a contest to run quickly through slippery ground: the conditions change how you travel."
+            ]
+          },
+          {
+            "heading": [
+              "距離の記録より景色",
+              "Views before records"
+            ],
+            "body": [
+              "短い安全な整備路で体験を重ね、変化のある景色と観察を楽しむ選択もある。",
+              "Short maintained trails can reward observation and enjoyment, without chasing records."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "World Athletics — Mountain running",
+            "url": "https://www.worldathletics.org/en/disciplines/mountain-running/mountain-running"
+          },
+          {
+            "name": "International Trail Running Association — 2019 safety recommendations",
+            "url": "https://itra.run/Files/News/PressReleases/2019/DP-ITRA-2019-EN.pdf#page=15"
+          }
+        ]
+      },
+      {
+        "slug": "trail-race-history",
+        "title": [
+          "山岳走とトレイル走：大会の世界を知る",
+          "Mountain and trail running: the culture of races"
+        ],
+        "intro": [
+          "国際大会には地形を生かすさまざまな走り方がある。",
+          "International competition showcases multiple styles of running in natural terrain."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "山岳走",
+              "Mountain running"
+            ],
+            "body": [
+              "高低差を含む山のルートに向き合う競技。短い登りに集中する大会もある。",
+              "Mountain racing embraces elevation; some events focus on a relatively short ascent."
+            ]
+          },
+          {
+            "heading": [
+              "トレイル走",
+              "Trail running"
+            ],
+            "body": [
+              "自然の地形を使い、距離やルートの性格によって異なる種目が設けられる。",
+              "Trail events use outdoor terrain and vary in distance and course character."
+            ]
+          },
+          {
+            "heading": [
+              "大会以外の楽しみ",
+              "Beyond competition"
+            ],
+            "body": [
+              "地元の走るグループや体験会なら、道のマナーや場所の知識を他の人と共有できる。",
+              "Local groups and introductory outings offer shared trail knowledge and etiquette."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "World Athletics — Mountain running",
+            "url": "https://www.worldathletics.org/en/disciplines/mountain-running/mountain-running"
+          },
+          {
+            "name": "International Trail Running Association — 2019 safety recommendations",
+            "url": "https://itra.run/Files/News/PressReleases/2019/DP-ITRA-2019-EN.pdf#page=15"
+          }
+        ]
+      },
+      {
+        "slug": "first-trail-gear",
+        "title": [
+          "初めてのトレイルラン：シューズと装備の選び方",
+          "First trail outing: choosing shoes and equipment"
+        ],
+        "intro": [
+          "最初から大会用の装備を全部買う必要はない。",
+          "There is no need to buy a race kit before your first outing."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "足元から",
+              "Start with footwear"
+            ],
+            "body": [
+              "靴は足の幅と路面に合うものを試す。使用場所を決めてからソールを比較。",
+              "Try shoes for your foot width and surface; compare soles once the venue is known."
+            ]
+          },
+          {
+            "heading": [
+              "携行品",
+              "What to carry"
+            ],
+            "body": [
+              "水や天候に合う衣類、連絡手段などをガイドや参加要項に沿って用意する。",
+              "Prepare water, suitable clothing and communication as specified by the local guide or organiser."
+            ]
+          },
+          {
+            "heading": [
+              "初回の計画",
+              "Plan the first outing"
+            ],
+            "body": [
+              "主催者の参加条件を確認し、初回は短いガイド入門を選ぶ。天候や道の状況によって延期する判断も経験の一部。",
+              "Check the organiser's requirements; choose a short guided introduction and be ready to postpone for poor conditions."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "World Athletics — Mountain running",
+            "url": "https://www.worldathletics.org/en/disciplines/mountain-running/mountain-running"
+          },
+          {
+            "name": "International Trail Running Association — 2019 safety recommendations",
+            "url": "https://itra.run/Files/News/PressReleases/2019/DP-ITRA-2019-EN.pdf#page=15"
+          }
+        ]
+      }
+    ],
+    "lab": [
+      "同じ距離の林道と山岳路を比べる標高プロファイル。実写映像は木の根、登り、木漏れ日の瞬間を見つけるタイムライン。",
+      "Compare profile shapes at equal distance; use a real-footage timeline to spot roots, rises and light in the forest."
+    ],
+    "labGroup": "active"
+  },
+  {
+    "slug": "mountain-biking",
+    "name": [
+      "マウンテンバイク（MTB）",
+      "Mountain Biking"
+    ],
+    "intro": [
+      "木漏れ日のカーブ、土の香り、車輪のリズム。森の中に、週末の新しい道が広がる。",
+      "Sunlit bends, the smell of earth, the rhythm of wheels. A new weekend opens among the trees."
+    ],
+    "story": [
+      "舗装路しか知らなかった自転車で、専用の森のコースを案内してもらう。タイヤの太さやサスペンションには理由があると初めて実感する。コース脇で友人と休み、次の休日にはまた別の道の景色を見に行こうと話す。速さを競わず、地形と機材を読む目を育てる遊びにもなる。",
+      "You have only ridden pavement, so you join an introduction on a designated forest trail. Wide tyres and suspension suddenly make sense. Pausing with a friend, you plan a different trail for next weekend. This can be a hobby of terrain and mechanical understanding, not just speed."
+    ],
+    "history": [
+      "自然の地形を走るために発展したマウンテンバイクには、起伏を含むクロスカントリー、下りの競技、複数の計測区間を持つエンデューロなどがある。",
+      "Mountain biking developed around natural terrain, with disciplines including cross-country, downhill and multi-stage enduro."
+    ],
+    "category": "adventure",
+    "types": [
+      {
+        "name": [
+          "トレイルライド",
+          "Trail riding"
+        ],
+        "description": [
+          "走行が認められた林道や専用ルートで、風景と仲間との時間を味わう。",
+          "Explore authorised trails at a comfortable pace with companions."
+        ],
+        "image": "active-mountain-biking-33723004.webp"
+      },
+      {
+        "name": [
+          "クロスカントリー",
+          "Cross-country racing"
+        ],
+        "description": [
+          "登り・下りを含むルートで持久力と操作を競う。レースを観戦すると路面ごとの車体の動きが見える。",
+          "Riders race across varied terrain; watching reveals how bicycles respond to the ground."
+        ],
+        "image": "active-mountain-biking-30925315.webp"
+      },
+      {
+        "name": [
+          "ダウンヒル",
+          "Downhill racing"
+        ],
+        "description": [
+          "専用コースの下りを使う専門競技。写真のジャンプは熟練者の競技場面であり、初心者の練習例ではない。",
+          "Specialist downhill competition; the photographed jump is an expert race scene, not a beginner exercise."
+        ],
+        "image": "active-mountain-biking-12777886.webp"
+      }
+    ],
+    "gear": [
+      {
+        "name": [
+          "MTB用ヘルメット",
+          "Mountain bike helmet"
+        ],
+        "description": [
+          "走行用途に合う安全規格、適切なサイズ、使用期限や交換条件を確認する。",
+          "Check activity-specific certification, fit and replacement guidance."
+        ],
+        "keyword": "マウンテンバイク ヘルメット MTB"
+      },
+      {
+        "name": [
+          "MTBグローブ",
+          "Cycling gloves"
+        ],
+        "description": [
+          "手のサイズ、パッド、グリップの感触を確認する。",
+          "Check sizing, padding and grip feel."
+        ],
+        "keyword": "MTB グローブ フルフィンガー"
+      },
+      {
+        "name": [
+          "自転車用アイウェア",
+          "Cycling eyewear"
+        ],
+        "description": [
+          "視野、レンズの明るさとフィット、用途表示を比較。",
+          "Compare field of view, lens light transmission and fit."
+        ],
+        "keyword": "MTB サイクリング アイウェア"
+      },
+      {
+        "name": [
+          "携帯マルチツール",
+          "Bike multitool"
+        ],
+        "description": [
+          "使用車体の部品と対応する工具規格を確認。整備の方法はメーカーや店舗に相談する。",
+          "Match tools to the bike components; consult manufacturer or shop for service."
+        ],
+        "keyword": "自転車 MTB 携帯工具 マルチツール"
+      },
+      {
+        "name": [
+          "MTB本体",
+          "Mountain bike"
+        ],
+        "description": [
+          "まずレンタルで乗車姿勢や体格への適合を体験。舗装路用の自転車とは区別し、利用予定コースに合う仕様を専門店に相談。",
+          "Try a rental first; ask a shop about fit and specifications for your intended terrain."
+        ],
+        "keyword": "マウンテンバイク トレイル ハードテイル"
+      }
+    ],
+    "images": [
+      {
+        "file": "active-mountain-biking-hero-90454.webp",
+        "alt": [
+          "土煙を上げながら森のトレイルを走るマウンテンバイカー",
+          "Mountain biker kicking up dust on a woodland trail"
+        ],
+        "author": "Irene Lasus",
+        "sourceUrl": "https://www.pexels.com/photo/man-in-black-and-orange-bicycle-riding-jacket-with-green-off-road-bike-90454/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "file": "active-mountain-biking-33723004.webp",
+        "alt": [
+          "林道を走る二人のMTBライダー",
+          "Two mountain bikers on a forest track"
+        ],
+        "author": "Masood Aslami",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/mountain-biking-adventure-through-forest-trail-33723004/"
+      },
+      {
+        "file": "active-mountain-biking-12777886.webp",
+        "alt": [
+          "森林の専用コースでジャンプする競技者",
+          "Expert competitor jumping on a wooded course"
+        ],
+        "author": "Thomas K",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/man-riding-a-mountain-bike-in-the-forest-12777886/"
+      },
+      {
+        "file": "active-mountain-biking-32480466.webp",
+        "alt": [
+          "草地に沿う道を走るMTB",
+          "Mountain bike moving on a grassy trail"
+        ],
+        "author": "Martijn Stoof",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/mountain-biker-riding-through-forest-trail-32480466/"
+      },
+      {
+        "file": "active-mountain-biking-29382118.webp",
+        "alt": [
+          "森に停めた黄色いMTB",
+          "Yellow mountain bike parked on a woodland track"
+        ],
+        "author": "roy musttang",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/mountain-bike-on-forest-trail-29382118/"
+      },
+      {
+        "file": "active-mountain-biking-30238930.webp",
+        "alt": [
+          "木々の間を走るMTBライダー",
+          "Mountain biker riding between trees"
+        ],
+        "author": "Allan Carvalho",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/mountain-biker-riding-through-forest-path-30238930/"
+      },
+      {
+        "file": "active-mountain-biking-30925315.webp",
+        "alt": [
+          "大会用ゼッケンを付けたMTB選手",
+          "Mountain bike racer wearing a competition number"
+        ],
+        "author": "Sleeba Thomas",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/mountain-biker-racing-through-forest-trail-30925315/"
+      }
+    ],
+    "guides": [
+      {
+        "slug": "bike-terrain",
+        "title": [
+          "MTBはなぜ太いタイヤとサスペンションを使う？",
+          "Why do mountain bikes have wide tyres and suspension?"
+        ],
+        "intro": [
+          "凹凸を通過する場面から、車体の仕組みを眺めてみよう。",
+          "Observe how a mountain bike interacts with rough terrain."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "タイヤの役割",
+              "Tyres"
+            ],
+            "body": [
+              "自然路では路面との接点が変化する。溝や幅には地形に応じた選択があり、用途ごとに確認したい。",
+              "Natural surfaces vary at the contact patch; tyre width and tread are selected for intended conditions."
+            ]
+          },
+          {
+            "heading": [
+              "サスペンション",
+              "Suspension"
+            ],
+            "body": [
+              "凹凸の衝撃に対応する車体構造。前輪側のみと前後に装備する車体があり、重量や整備条件も異なる。",
+              "Suspension responds to irregular terrain. Front-only and full-suspension designs also differ in weight and maintenance."
+            ]
+          },
+          {
+            "heading": [
+              "見比べる",
+              "Compare the movement"
+            ],
+            "body": [
+              "映像で車輪の動きと人の姿勢を見比べる。数値や実演は購入済み車体の設定指示ではなく仕組みを観察するもの。",
+              "Compare wheel motion and body position in footage; the exhibit is observational, not a setup instruction."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "UCI — Mountain bike downhill",
+            "url": "https://www.uci.org/article/what-is-mountain-bike-downhill/5f2uwAYz9gO6vIQsx5p2US"
+          },
+          {
+            "name": "UCI — Mountain bike regulations",
+            "url": "https://assets.ctfassets.net/761l7gh5x5an/6qYIYIddcAPjN248n7tVDI/952938d168fc58dff91242d076230446/4-MTB-20260101-E.pdf"
+          },
+          {
+            "name": "IMBA — Rules of the Trail",
+            "url": "https://www.imba.com/sites/default/files/Team_IMBA/RulesOfTheTrail.pdf"
+          }
+        ]
+      },
+      {
+        "slug": "mtb-disciplines",
+        "title": [
+          "MTBの種類：クロスカントリー、ダウンヒル、エンデューロ",
+          "MTB disciplines: cross-country, downhill and enduro"
+        ],
+        "intro": [
+          "同じ自転車でも大会によって勝負の条件は変わる。",
+          "The conditions of competition differ even within mountain biking."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "XC",
+              "Cross-country"
+            ],
+            "body": [
+              "起伏のあるルートを走る競技。持久力と地形への対応の両方を見る。",
+              "Races on varied terrain reward endurance and adaptation."
+            ]
+          },
+          {
+            "heading": [
+              "DH",
+              "Downhill"
+            ],
+            "body": [
+              "下りの専用コースで時間を競う。専門装備やコースの管理が前提となる場面を観戦で楽しめる。",
+              "Time is measured on specialist descending courses; observe the equipment and managed venue."
+            ]
+          },
+          {
+            "heading": [
+              "Enduro",
+              "Enduro"
+            ],
+            "body": [
+              "複数の計測区間を含む形式。大会と日常のトレイルライドは別として考える。",
+              "Events include multiple timed stages; distinguish competition from recreational riding."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "UCI — Mountain bike downhill",
+            "url": "https://www.uci.org/article/what-is-mountain-bike-downhill/5f2uwAYz9gO6vIQsx5p2US"
+          },
+          {
+            "name": "UCI — Mountain bike regulations",
+            "url": "https://assets.ctfassets.net/761l7gh5x5an/6qYIYIddcAPjN248n7tVDI/952938d168fc58dff91242d076230446/4-MTB-20260101-E.pdf"
+          },
+          {
+            "name": "IMBA — Rules of the Trail",
+            "url": "https://www.imba.com/sites/default/files/Team_IMBA/RulesOfTheTrail.pdf"
+          }
+        ]
+      },
+      {
+        "slug": "first-mtb-gear",
+        "title": [
+          "初めてのMTB：レンタルと道具選び",
+          "Your first MTB ride: rentals and gear"
+        ],
+        "intro": [
+          "購入より先に、どこでどう乗るかを決める。",
+          "Identify where and how you will ride before buying."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "許可された場所",
+              "Authorised locations"
+            ],
+            "body": [
+              "自転車走行可能なコースを管理者に確認。閉鎖や通行制限は守り、他の利用者を優先する。",
+              "Check bike access with land managers, respect closures and yield to other users."
+            ]
+          },
+          {
+            "heading": [
+              "体格と車体",
+              "Fit and bike"
+            ],
+            "body": [
+              "専門店やレンタルで体格に合うサイズや操作感を確認する。自分で部品設定を変える前に指導を受ける。",
+              "Try suitable frame sizes through a shop or rental and seek guidance before adjustments."
+            ]
+          },
+          {
+            "heading": [
+              "装備をそろえる",
+              "Choose gear"
+            ],
+            "body": [
+              "用途別ヘルメットと防護具を最優先にし、走行場所に合う携行用品をスタッフと確認。",
+              "Prioritise activity-appropriate protective gear; check what to carry with the operator."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "UCI — Mountain bike downhill",
+            "url": "https://www.uci.org/article/what-is-mountain-bike-downhill/5f2uwAYz9gO6vIQsx5p2US"
+          },
+          {
+            "name": "UCI — Mountain bike regulations",
+            "url": "https://assets.ctfassets.net/761l7gh5x5an/6qYIYIddcAPjN248n7tVDI/952938d168fc58dff91242d076230446/4-MTB-20260101-E.pdf"
+          },
+          {
+            "name": "IMBA — Rules of the Trail",
+            "url": "https://www.imba.com/sites/default/files/Team_IMBA/RulesOfTheTrail.pdf"
+          }
+        ]
+      }
+    ],
+    "lab": [
+      "実写映像をコマ送りし、車輪→車体→後続ライダーの動きを観察。同じ段差で車輪が上下する模式模型を補助にする。",
+      "Scrub real footage to see wheels, bike and following riders move; a simplified wheel motion model supplements the viewing."
+    ],
+    "labGroup": "active"
+  },
+  {
+    "slug": "surfing",
+    "name": [
+      "サーフィン",
+      "Surfing"
+    ],
+    "intro": [
+      "海が動く。自分も動く。いつもの水平線が、まだ知らない遊び場になる。",
+      "The ocean moves; you move with it. The familiar horizon becomes a playground you have never known."
+    ],
+    "story": [
+      "朝の海岸でボードを抱えた人を見て、波はただ寄せて返すだけではないと気づく。スクールで海のルールを聞き、最初は穏やかな条件に合わせた水辺の体験をする。帰り道、気象の話が友人との新しい会話になる。いつか自分で海に行く休日が暮らしの楽しみになるかもしれない。",
+      "At dawn you see surfers carrying boards and realise each wave has a story. An introductory school explains local rules and selects sheltered conditions. On the way home the weather becomes a new conversation with friends. A day by the sea may become a weekend ritual."
+    ],
+    "history": [
+      "波を利用して進む文化は太平洋各地に深い歴史を持つ。現代ではロングボード、ショートボードなどさまざまな形で国際競技やレクリエーションを楽しむ。",
+      "Wave riding has deep cultural histories across the Pacific. Today, different boards and surf disciplines support recreation and international competition."
+    ],
+    "category": "adventure",
+    "types": [
+      {
+        "name": [
+          "スクール・入門",
+          "Surf school"
+        ],
+        "description": [
+          "まずは海況と道具、ルールを専門家から知る。体験に合うボードはスクールが選ぶ。",
+          "Begin by learning local conditions, equipment and rules from instructors."
+        ],
+        "image": "active-surfing-30468695.webp"
+      },
+      {
+        "name": [
+          "ロングボード系",
+          "Longboard riding"
+        ],
+        "description": [
+          "大きな輪郭のボードと動きの違いを眺める。写真はボード形状に注目したもので競技区分の断定ではない。",
+          "Notice how larger board shapes influence the scene; the photo illustrates form rather than certifying a competitive discipline."
+        ],
+        "image": "active-surfing-14793483.webp"
+      },
+      {
+        "name": [
+          "波の技術・観戦",
+          "Advanced surfing and spectatorship"
+        ],
+        "description": [
+          "経験者の波との一体感は驚きに満ちている。大きな波は観戦で楽しみ、初回はスクールの判断に従う。",
+          "Watch advanced riders with awe; leave large waves to experts and trust the school for your first experience."
+        ],
+        "image": "active-surfing-1654485.webp"
+      }
+    ],
+    "gear": [
+      {
+        "name": [
+          "ソフトサーフボード",
+          "Soft-top surfboard"
+        ],
+        "description": [
+          "スクールのレンタルでサイズと浮力の合うボードを体験してから、市販品を比較する。",
+          "Try school rental sizes before choosing volume and length."
+        ],
+        "keyword": "サーフィン 初心者 ソフトボード"
+      },
+      {
+        "name": [
+          "リーシュコード",
+          "Surf leash"
+        ],
+        "description": [
+          "ボードや用途に合う長さと接続方式を専門店で確認し、説明書を読む。",
+          "Check compatibility with board and conditions through a shop and manual."
+        ],
+        "keyword": "サーフィン リーシュコード"
+      },
+      {
+        "name": [
+          "ウェットスーツ",
+          "Wetsuit"
+        ],
+        "description": [
+          "水温・季節・サイズに応じた種類をスクールと相談。試着できる製品を優先。",
+          "Ask the school about type, water temperature and fit; prioritise try-ons."
+        ],
+        "keyword": "サーフィン ウェットスーツ フルスーツ"
+      },
+      {
+        "name": [
+          "ボードバッグ",
+          "Surfboard bag"
+        ],
+        "description": [
+          "ボードの長さと厚みに適合し、運搬・保管に合うものを選ぶ。",
+          "Match dimensions and protection to your board and transport."
+        ],
+        "keyword": "サーフボード ケース ボードバッグ"
+      },
+      {
+        "name": [
+          "サーフワックス",
+          "Surf wax"
+        ],
+        "description": [
+          "ボード素材と使用条件で必要性が変わるので、対応品を確認。",
+          "Check board material and conditions for compatibility."
+        ],
+        "keyword": "サーフィン ワックス 水温"
+      }
+    ],
+    "images": [
+      {
+        "file": "active-surfing-33944536.webp",
+        "alt": [
+          "波の面を滑走するサーファー",
+          "Surfer riding the face of a wave"
+        ],
+        "author": "Kyle Miller",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/dynamic-action-shot-of-surfer-on-cresting-wave-33944536/"
+      },
+      {
+        "file": "active-surfing-14824617.webp",
+        "alt": [
+          "崩れる波とボードの近くにいるサーファー",
+          "A surfer and board beside a breaking wave"
+        ],
+        "author": "Serg Alesenko",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/a-surfer-riding-the-waves-with-a-surfboard-14824617/"
+      },
+      {
+        "file": "active-surfing-14793483.webp",
+        "alt": [
+          "黄色いボードを使うサーファー",
+          "Surfer with a yellow board in whitewater"
+        ],
+        "author": "Serg Alesenko",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/photograph-of-a-man-surfing-with-a-yellow-surfboard-14793483/"
+      },
+      {
+        "file": "active-surfing-30468695.webp",
+        "alt": [
+          "ウェットスーツとボードを持って海岸に立つ人物",
+          "Surfer standing on a beach with a board and wetsuit"
+        ],
+        "author": "Javier Balseiro",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/surfer-in-wetsuit-with-surfboard-on-beach-30468695/"
+      },
+      {
+        "file": "active-surfing-421788.webp",
+        "alt": [
+          "モルディブの波を空から捉えた写真",
+          "Aerial view of a wave in the Maldives"
+        ],
+        "author": "Ishan",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/man-on-surfboard-surfing-on-wave-421788/"
+      },
+      {
+        "file": "active-surfing-15170318.webp",
+        "alt": [
+          "海に向かってボードを運ぶ人",
+          "A person carrying a board toward the ocean"
+        ],
+        "author": "Palu Malerba",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/man-with-a-surfboard-running-on-a-beach-15170318/"
+      },
+      {
+        "file": "active-surfing-5231795.webp",
+        "alt": [
+          "白波と青いボードの空撮",
+          "Aerial view of blue board amid ocean foam"
+        ],
+        "author": "Jess Loiterton",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/surfer-with-board-surfing-on-ocean-waves-5231795/"
+      },
+      {
+        "file": "active-surfing-1654485.webp",
+        "alt": [
+          "大きな波の面を走る経験者",
+          "Experienced surfer riding a powerful wave"
+        ],
+        "author": "Guy Kawasaki",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/surfer-about-to-ride-a-wave-barrel-1654485/"
+      }
+    ],
+    "guides": [
+      {
+        "slug": "wave-reading",
+        "title": [
+          "波の形からサーフィンが面白くなる理由",
+          "Reading waves: what makes surfing fascinating?"
+        ],
+        "intro": [
+          "同じ海岸でも波の現れ方や崩れ方は変化する。",
+          "Wave shape and breaking pattern change even at the same beach."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "うねりと砕ける波",
+              "Swell and breaking waves"
+            ],
+            "body": [
+              "沖から来る波が浅い場所へ近づくと形が変わる。映像で白い泡とまだ崩れていない面の違いを眺める。",
+              "Waves approaching shallower water change shape; observe foam beside the unbroken face."
+            ]
+          },
+          {
+            "heading": [
+              "ボードと海面",
+              "Board and water"
+            ],
+            "body": [
+              "ボードを操る人物の輪郭に加え、周囲の波が刻々と変わる様子を見る。",
+              "Watch the evolving water as well as the rider."
+            ]
+          },
+          {
+            "heading": [
+              "予報を知る",
+              "Learn about conditions"
+            ],
+            "body": [
+              "風・潮汐・波は安全にも関わる。初めての海では現地のインストラクターの判断に従い、動画をそのまままねしない。",
+              "Wind, tide and swell affect safety; follow local instructors rather than copying a video."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "International Surfing Association — About",
+            "url": "https://isasurf.org/about-isa/"
+          },
+          {
+            "name": "RNLI — Surfing safety",
+            "url": "https://rnli.org/water-safety/choose-your-activity/surfing"
+          }
+        ]
+      },
+      {
+        "slug": "surfing-world",
+        "title": [
+          "サーフィンの種類と文化：ロングボード・ショートボード",
+          "Surfing culture: longboards and shortboards"
+        ],
+        "intro": [
+          "ボードの長さだけでなく、競技や楽しみ方も変わる。",
+          "Board shapes accompany different experiences and sporting formats."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "太平洋各地の文化",
+              "Pacific cultures"
+            ],
+            "body": [
+              "波に乗る営みは太平洋の多様な文化と結び付いてきた。現代の競技と古い文化を混同しない。",
+              "Wave riding belongs to varied Pacific cultures; distinguish historical practices from modern sport."
+            ]
+          },
+          {
+            "heading": [
+              "ボードの形",
+              "Board shapes"
+            ],
+            "body": [
+              "一般にボードは長さ・幅・厚み・形状の組み合わせで違いが生まれる。入門用はスクールのレンタルで比較。",
+              "Boards differ in length, width, thickness and shape; compare school rentals when new."
+            ]
+          },
+          {
+            "heading": [
+              "国際競技",
+              "International sport"
+            ],
+            "body": [
+              "ISAの大会や競技情報を通じ、プロや各国選手の活動を観戦できる。",
+              "ISA events offer a way to watch athletes from around the world."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "International Surfing Association — About",
+            "url": "https://isasurf.org/about-isa/"
+          },
+          {
+            "name": "RNLI — Surfing safety",
+            "url": "https://rnli.org/water-safety/choose-your-activity/surfing"
+          }
+        ]
+      },
+      {
+        "slug": "surf-lesson-equipment",
+        "title": [
+          "初めてのサーフィン：スクールと持ち物",
+          "First surf lesson: school and equipment"
+        ],
+        "intro": [
+          "最初の体験は海況を知る時間から始まる。",
+          "A first experience begins by learning conditions."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "海況と場所",
+              "Conditions and venue"
+            ],
+            "body": [
+              "スクールの開催条件、監視員の案内、現地ルールを確認。単独や高波での挑戦は避ける。",
+              "Check the school's conditions and lifeguard guidance; avoid solo outings and big surf."
+            ]
+          },
+          {
+            "heading": [
+              "適切な道具",
+              "Suitable gear"
+            ],
+            "body": [
+              "ボードとウェットスーツをレンタルで試し、リーシュが用途に合うかスタッフに確認。",
+              "Try a rental board and appropriate wetsuit, asking staff about leash compatibility."
+            ]
+          },
+          {
+            "heading": [
+              "砂浜を大切に",
+              "Respect the beach"
+            ],
+            "body": [
+              "他の利用者と安全な間隔を取り、海岸や生き物を傷めないことも趣味の一部。",
+              "Respect other beach users and avoid damage to dunes, reefs and wildlife."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "International Surfing Association — About",
+            "url": "https://isasurf.org/about-isa/"
+          },
+          {
+            "name": "RNLI — Surfing safety",
+            "url": "https://rnli.org/water-safety/choose-your-activity/surfing"
+          }
+        ]
+      }
+    ],
+    "lab": [
+      "波の動画を３点の時刻で停止し、波頭・泡・ライダー位置の変化を読み取るシネマ観察。",
+      "Stop the same real wave at three points and read crest, foam and rider position."
+    ],
+    "labGroup": "active"
+  },
+  {
+    "slug": "stand-up-paddleboarding",
+    "name": [
+      "SUP（スタンドアップパドル）",
+      "Stand-up Paddleboarding"
+    ],
+    "intro": [
+      "立った視点で、水面を歩くように進む。岸からは見えなかった景色に会いにいく。",
+      "Glide across water from a standing viewpoint. Discover the view that the shore never offered."
+    ],
+    "story": [
+      "湖畔のスクールでボードを借り、救命胴衣を合わせて仲間と出発する。水面の光とパドルの波紋を眺めるうち、陸から見慣れた風景が別の世界になる。友人と記念写真を見返して、次は別の湖で体験してみたいと思う。",
+      "At a lakeside school you rent a board, fit a buoyancy aid and set out with others. Light and paddle ripples make the familiar shoreline look completely new. Reviewing the photos with friends, you imagine trying another lake."
+    ],
+    "history": [
+      "SUPは一枚のボード上に立ち、パドルで進む水上活動。レクリエーションだけでなく距離・技術などを競う競技にも発展した。",
+      "Stand-up paddling uses a paddle from a board and has grown into both recreation and several competitive formats."
+    ],
+    "category": "adventure",
+    "types": [
+      {
+        "name": [
+          "湖のSUP",
+          "Flatwater recreation"
+        ],
+        "description": [
+          "管理された穏やかな水面で、景色とボードの感覚を楽しむ。",
+          "Explore a managed flatwater venue with instruction."
+        ],
+        "image": "active-stand-up-paddleboarding-38928868.webp"
+      },
+      {
+        "name": [
+          "仲間との水上散歩",
+          "Group paddling"
+        ],
+        "description": [
+          "複数人で同じ景色を楽しむツアー型。行程や安全装備は主催者に確認。",
+          "Enjoy organised tours together and check the itinerary and safety equipment."
+        ],
+        "image": "active-stand-up-paddleboarding-32919399.webp"
+      },
+      {
+        "name": [
+          "ツーリング型",
+          "Touring-style paddling"
+        ],
+        "description": [
+          "移動する距離や風の影響に関心が広がる。初めては許可された入門コースに従う。",
+          "Notice distance and wind during touring; beginners should follow an approved introduction."
+        ],
+        "image": "active-stand-up-paddleboarding-10821831.webp"
+      }
+    ],
+    "gear": [
+      {
+        "name": [
+          "インフレータブルSUP",
+          "Inflatable SUP board"
+        ],
+        "description": [
+          "収納寸法、対象体重、用途を確認。初めては施設のレンタルで試す。",
+          "Check packed size, intended load and use after trying a rental."
+        ],
+        "keyword": "SUP インフレータブル ボード 初心者"
+      },
+      {
+        "name": [
+          "SUPパドル",
+          "SUP paddle"
+        ],
+        "description": [
+          "長さ調節、重量、ボードと用途への適合を比較する。",
+          "Compare adjustment, weight and intended use."
+        ],
+        "keyword": "SUP パドル 長さ調整"
+      },
+      {
+        "name": [
+          "浮力体・ライフジャケット",
+          "Personal flotation device"
+        ],
+        "description": [
+          "水域に適する製品の種類、体格、認証をスクールと確認。",
+          "Ask a qualified operator about appropriate type, fit and certification."
+        ],
+        "keyword": "SUP ライフジャケット 浮力体"
+      },
+      {
+        "name": [
+          "防水バッグ",
+          "Dry bag"
+        ],
+        "description": [
+          "閉じ方や防水等級を確認し、収納容量を選ぶ。救命用具の代わりにはならない。",
+          "Check closure and water-resistance rating; not flotation equipment."
+        ],
+        "keyword": "SUP 防水 ドライバッグ"
+      },
+      {
+        "name": [
+          "SUP用リーシュ",
+          "Activity-appropriate SUP leash"
+        ],
+        "description": [
+          "水域によって適するリーシュ方式は異なる。流水では絡まりの危険があるため、購入前に指導者に相談。",
+          "Leash type depends on water conditions; entanglement can be serious in moving water, so ask an instructor."
+        ],
+        "keyword": "SUP リーシュ 水域 用途"
+      }
+    ],
+    "images": [
+      {
+        "file": "active-stand-up-paddleboarding-4823478.webp",
+        "alt": [
+          "夕暮れの湖でSUPを楽しむ人物",
+          "Paddleboarder on a lake at dusk"
+        ],
+        "author": "Maksim Goncharenok",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/a-man-doing-standup-paddleboarding-4823478/"
+      },
+      {
+        "file": "active-stand-up-paddleboarding-36911677.webp",
+        "alt": [
+          "湖上を進む二人のパドルボード",
+          "Two paddleboarders on a lake"
+        ],
+        "author": "Mike Art",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/stand-up-paddleboarding-on-calm-lake-in-zamora-36911677/"
+      },
+      {
+        "file": "active-stand-up-paddleboarding-8361970.webp",
+        "alt": [
+          "水面とSUPの先端",
+          "The bow of a SUP board on water"
+        ],
+        "author": "Мария Шандрук",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/close-up-of-sup-in-water-8361970/"
+      },
+      {
+        "file": "active-stand-up-paddleboarding-36962434.webp",
+        "alt": [
+          "石灰岩の崖を背景にしたSUP",
+          "Paddleboarder beside limestone cliffs"
+        ],
+        "author": "Margo Evardson",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/stand-up-paddleboarding-in-krabi-thailand-s-blue-waters-36962434/"
+      },
+      {
+        "file": "active-stand-up-paddleboarding-29359988.webp",
+        "alt": [
+          "モルディブの透明な海で漕ぐ人",
+          "Paddleboarder in clear Maldivian water"
+        ],
+        "author": "Asad Photo Maldives",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/man-paddleboarding-in-maldives-crystal-waters-29359988/"
+      },
+      {
+        "file": "active-stand-up-paddleboarding-7426191.webp",
+        "alt": [
+          "青い海とパドルボードの空撮",
+          "Aerial view of a paddleboard on blue water"
+        ],
+        "author": "Kindel Media",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/a-man-riding-a-sap-board-7426191/"
+      },
+      {
+        "file": "active-stand-up-paddleboarding-10821831.webp",
+        "alt": [
+          "救命胴衣を着て川でSUPをする人物",
+          "Paddleboarder wearing a buoyancy aid on a river"
+        ],
+        "author": "ZinaW Photography",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/a-man-paddleboarding-on-a-river-10821831/"
+      },
+      {
+        "file": "active-stand-up-paddleboarding-32919399.webp",
+        "alt": [
+          "浮力体を着けて海上を進む二人",
+          "Two paddleboarders wearing flotation devices"
+        ],
+        "author": "quang vinh",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/two-people-paddleboarding-in-open-sea-32919399/"
+      },
+      {
+        "file": "active-stand-up-paddleboarding-38928868.webp",
+        "alt": [
+          "救命胴衣を着て湖でSUPをする女性",
+          "Woman paddleboarding on a lake in a buoyancy aid"
+        ],
+        "author": "zeynep uluç",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/woman-paddleboarding-on-calm-lake-in-summer-38928868/"
+      }
+    ],
+    "guides": [
+      {
+        "slug": "board-and-water",
+        "title": [
+          "SUPはなぜボードの形が違う？",
+          "Why are SUP boards shaped differently?"
+        ],
+        "intro": [
+          "広いボード、細長いボードの意味を見比べる。",
+          "Compare wider and narrower board designs."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "水面との関係",
+              "Board and surface"
+            ],
+            "body": [
+              "ボードの形状は浮力、安定感、進み方に関係する。数値だけで初心者向けとは決められない。",
+              "Shape contributes to flotation, stability and glide; dimensions alone cannot determine suitability."
+            ]
+          },
+          {
+            "heading": [
+              "用途の違い",
+              "Different uses"
+            ],
+            "body": [
+              "遊覧、ツーリング、レースなど用途で設計が異なる。競技向けの細身の製品が全員に適するわけではない。",
+              "Recreational, touring and race designs differ; narrow race boards are not for everyone."
+            ]
+          },
+          {
+            "heading": [
+              "体験して比較",
+              "Try before deciding"
+            ],
+            "body": [
+              "施設のレンタルなら自分で収納・運搬を考える前に水面での体験ができる。",
+              "A supervised rental experience can precede transport and storage decisions."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "ICF — Stand up paddling",
+            "url": "https://www.canoeicf.com/discipline/stand-up-paddling"
+          },
+          {
+            "name": "ICF — SUP Safety Guideline",
+            "url": "https://www.canoeicf.com/disciplines/stand-up-paddling/icf-sup-safety-guideline"
+          }
+        ]
+      },
+      {
+        "slug": "sup-culture",
+        "title": [
+          "SUPの楽しみ方：水上散歩と競技の違い",
+          "SUP recreation and competition"
+        ],
+        "intro": [
+          "一枚のボードから、見える世界も参加の形も広がる。",
+          "One board opens many ways of participating."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "穏やかな水面",
+              "Flatwater recreation"
+            ],
+            "body": [
+              "湖や管理された水域で陸から見えない景色を楽しむ。初心者は監督付きの場所で。",
+              "Enjoy new perspectives in managed flatwater under supervision."
+            ]
+          },
+          {
+            "heading": [
+              "仲間との体験",
+              "Group experience"
+            ],
+            "body": [
+              "ツアーやスクールなら経験や景色を共有できる。ルート選択は施設の判断を優先。",
+              "A tour or lesson shares scenery and experience; leave route choice to operators."
+            ]
+          },
+          {
+            "heading": [
+              "競技の世界",
+              "Competition"
+            ],
+            "body": [
+              "ICFはSUPの競技を開催している。競技選手の動きから道具・水面への対応を観戦で知る。",
+              "ICF events let you observe athletes' equipment and interactions with the water."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "ICF — Stand up paddling",
+            "url": "https://www.canoeicf.com/discipline/stand-up-paddling"
+          },
+          {
+            "name": "ICF — SUP Safety Guideline",
+            "url": "https://www.canoeicf.com/disciplines/stand-up-paddling/icf-sup-safety-guideline"
+          }
+        ]
+      },
+      {
+        "slug": "sup-gear-safety",
+        "title": [
+          "SUP初心者の道具：PFD・リーシュ・レンタル",
+          "Beginner SUP equipment: flotation, leash and rental"
+        ],
+        "intro": [
+          "水域に合う装備は、購入前にスクールで相談しよう。",
+          "Ask a school what equipment suits your intended water."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "浮力体",
+              "Flotation"
+            ],
+            "body": [
+              "体格と用途に適した救命装備を選び、着用方法を確認する。",
+              "Select properly fitting activity-appropriate flotation and learn its use."
+            ]
+          },
+          {
+            "heading": [
+              "リーシュ",
+              "Leash choice"
+            ],
+            "body": [
+              "流れや水域によってはリーシュ自体が危険となる場合がある。現地指導を受けて適した方式を確認。",
+              "A leash may create entanglement risks in moving water; obtain local guidance."
+            ]
+          },
+          {
+            "heading": [
+              "天候と初回",
+              "Conditions and first outing"
+            ],
+            "body": [
+              "風や流れを把握する専門家と、安全に中止できる体験を選ぶ。単独で始めない。",
+              "Choose a supervised outing where cancellation is safe; never begin alone."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "ICF — Stand up paddling",
+            "url": "https://www.canoeicf.com/discipline/stand-up-paddling"
+          },
+          {
+            "name": "ICF — SUP Safety Guideline",
+            "url": "https://www.canoeicf.com/disciplines/stand-up-paddling/icf-sup-safety-guideline"
+          }
+        ]
+      }
+    ],
+    "lab": [
+      "映像でパドルが水面に触れる前後を止めて波紋とボードの移動を比べる。",
+      "Freeze before and after paddle contact to compare ripples and movement."
+    ],
+    "labGroup": "active"
+  },
+  {
+    "slug": "kayaking",
+    "name": [
+      "カヤック",
+      "Kayaking"
+    ],
+    "intro": [
+      "水面すれすれの席から、地上とは違う旅に出る。",
+      "Begin a different journey from a seat just above the water."
+    ],
+    "story": [
+      "カヤックに腰を下ろすと、湖岸が目線の高さで流れていく。仲間が隣の艇から声をかけ、普段なら眺めるだけの景色を自分で進んで訪ねる。初回は管理された穏やかな水域のガイド付き。漕いだ時間よりも、静かな水の色と旅の会話を覚えて帰る。",
+      "From a kayak the shoreline passes at eye level. A companion calls from the next boat, and instead of simply watching the view you travel inside it. Start in managed calm water with a guide, and remember the colour of the lake and conversation more than the time paddled."
+    ],
+    "history": [
+      "カヤックは座って両端にブレードのあるパドルを使う艇として広く知られ、レクリエーションから競技まで用途がある。艇や競技は地域・水域で大きく異なる。",
+      "Kayaks are commonly paddled seated with a double-bladed paddle. Boats and disciplines vary widely across waters and regions."
+    ],
+    "category": "adventure",
+    "types": [
+      {
+        "name": [
+          "湖・穏やかな水",
+          "Flatwater kayaking"
+        ],
+        "description": [
+          "静かな水域をゆったり進む。管理された施設でガイドと始める。",
+          "Begin with a guide on managed flatwater."
+        ],
+        "image": "active-kayaking-12646745.webp"
+      },
+      {
+        "name": [
+          "ツアー・探索",
+          "Guided touring"
+        ],
+        "description": [
+          "水の上から渓谷などの景色を観察する。初めてはルートを主催施設に任せる。",
+          "See new scenery from the water with a tour operator."
+        ],
+        "image": "active-kayaking-20181288.webp"
+      },
+      {
+        "name": [
+          "ホワイトウォーター競技",
+          "Whitewater sport"
+        ],
+        "description": [
+          "流れのある水域で専門の技術を競う。写真は専門家の競技シーンであり入門方法ではない。",
+          "Specialist sport on moving water; this image is an expert event, not an introductory exercise."
+        ],
+        "image": "active-kayaking-33879055.webp"
+      }
+    ],
+    "gear": [
+      {
+        "name": [
+          "ライフジャケット",
+          "Paddling flotation device"
+        ],
+        "description": [
+          "艇の用途に合う認証とサイズを指導者に確認。",
+          "Ask an instructor about correct certification, type and fit."
+        ],
+        "keyword": "カヤック ライフジャケット パドルスポーツ"
+      },
+      {
+        "name": [
+          "カヤックパドル",
+          "Kayak paddle"
+        ],
+        "description": [
+          "握り・長さ・ブレード形状を試し、艇や用途に合うものを相談する。",
+          "Try grips, length and blade design with qualified advice."
+        ],
+        "keyword": "カヤック パドル ダブルブレード"
+      },
+      {
+        "name": [
+          "ドライバッグ",
+          "Dry bag"
+        ],
+        "description": [
+          "収納量と閉じ方の違いを確認。携帯品の防水には製品説明書を参照。",
+          "Compare capacity and closures; follow manufacturer instructions."
+        ],
+        "keyword": "カヤック ドライバッグ 防水"
+      },
+      {
+        "name": [
+          "ウォーターシューズ",
+          "Water shoes"
+        ],
+        "description": [
+          "濡れた足に合うフィット感・着脱・用途を確認する。",
+          "Check fit, ease of removal and intended use."
+        ],
+        "keyword": "カヤック ウォーターシューズ"
+      },
+      {
+        "name": [
+          "カヤック本体",
+          "Kayak"
+        ],
+        "description": [
+          "カヤックの種類と利用場所、収納・車載方法を決めてから購入を検討する。初回はレンタル。",
+          "Decide use, storage and transport after trying a rental."
+        ],
+        "keyword": "レクリエーション カヤック 初心者"
+      }
+    ],
+    "images": [
+      {
+        "file": "active-kayaking-hero-2250521.webp",
+        "alt": [
+          "ヘルメットを着け、白波の中でパドルを操るカヤッカー",
+          "Helmeted kayaker paddling in whitewater"
+        ],
+        "author": "Brett Sayles",
+        "sourceUrl": "https://www.pexels.com/photo/photo-of-man-paddling-kayak-in-raging-river-2250521/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "file": "active-kayaking-20181288.webp",
+        "alt": [
+          "緑と岩壁に囲まれた峡谷を漕ぐ人々",
+          "People kayaking in a green canyon"
+        ],
+        "author": "Alejandro Aznar",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/kayaking-on-river-in-canyon-20181288/"
+      },
+      {
+        "file": "active-kayaking-11948141.webp",
+        "alt": [
+          "川で二艇が進む空撮",
+          "Two kayaks seen from above"
+        ],
+        "author": "Mykhailo Volkov",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/men-kayaking-on-river-11948141/"
+      },
+      {
+        "file": "active-kayaking-13422169.webp",
+        "alt": [
+          "湖で集まるカヤックの一団",
+          "Group kayaking on a calm lake"
+        ],
+        "author": "Axxel Hernandez",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/people-paddling-a-kayak-on-a-river-13422169/"
+      },
+      {
+        "file": "active-kayaking-12646745.webp",
+        "alt": [
+          "黄色いカヤックの舳先から見た湖の景色",
+          "Lake view from the bow of a yellow kayak"
+        ],
+        "author": "Sarah",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/kayak-trip-on-the-clear-waters-of-a-calm-river-12646745/"
+      },
+      {
+        "file": "active-kayaking-10563918.webp",
+        "alt": [
+          "険しい岩場の間を流れる急流のカヤッカー",
+          "Expert kayaker in a rocky rapid"
+        ],
+        "author": "Wendy Maxwell",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/person-kayaking-on-rough-water-10563918/"
+      },
+      {
+        "file": "active-kayaking-33879055.webp",
+        "alt": [
+          "救命装備の競技者が急流の中を進む",
+          "Whitewater competitor with protective equipment"
+        ],
+        "author": "Oliver Wagenblatt",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/thrilling-whitewater-kayaking-adventure-33879055/"
+      }
+    ],
+    "guides": [
+      {
+        "slug": "kayak-canoe",
+        "title": [
+          "カヤックとカヌーは何が違う？",
+          "What is the difference between a kayak and a canoe?"
+        ],
+        "intro": [
+          "名称よりも、乗る姿勢とパドルに注目する。",
+          "Look at seating and paddles before labels."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "パドル",
+              "Paddles"
+            ],
+            "body": [
+              "一般的なカヤックでは両端にブレードがあるパドルを用いる。艇の用途や競技で細部は異なる。",
+              "A typical kayak uses a double blade; details vary by boat and activity."
+            ]
+          },
+          {
+            "heading": [
+              "艇の違い",
+              "Boat designs"
+            ],
+            "body": [
+              "開放的なもの、デッキを持つものなどがあり、水域と使用者に合わせて選ばれる。",
+              "Open and decked boats differ, selected for venue and paddler."
+            ]
+          },
+          {
+            "heading": [
+              "水面の目線",
+              "View from the water"
+            ],
+            "body": [
+              "同じ湖岸でも空撮と艇上から見た風景は全く違う。実写で比較すると水上旅を想像しやすい。",
+              "Aerial and onboard views of the same kind of shoreline show the appeal of water travel."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "ICF — Canoe disciplines",
+            "url": "https://www.canoeicf.com/disciplines"
+          },
+          {
+            "name": "ACA — Types of courses",
+            "url": "https://americancanoe.org/education/types-of-paddling-classes-and-courses/"
+          }
+        ]
+      },
+      {
+        "slug": "paddling-world",
+        "title": [
+          "カヤックの種類：ツーリングと競技",
+          "Types of kayaking: touring and sport"
+        ],
+        "intro": [
+          "場所によって求められる専門性が大きく違う。",
+          "Different waters demand different expertise."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "レクリエーション",
+              "Recreation"
+            ],
+            "body": [
+              "管理された穏やかな水域で景色を楽しむ体験から入れる。",
+              "Organised flatwater recreation offers an introduction."
+            ]
+          },
+          {
+            "heading": [
+              "ツーリング",
+              "Touring"
+            ],
+            "body": [
+              "長い行程では天候や水域の判断も重要なため、経験を積む場面として区別する。",
+              "Longer outings require greater knowledge of weather and water."
+            ]
+          },
+          {
+            "heading": [
+              "競技",
+              "Sport"
+            ],
+            "body": [
+              "ICFが管理するスラローム、スプリントなどの種目を観戦し、艇やコース設計の違いを読む。",
+              "Watch ICF disciplines such as slalom and sprint to compare boats and courses."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "ICF — Canoe disciplines",
+            "url": "https://www.canoeicf.com/disciplines"
+          },
+          {
+            "name": "ACA — Types of courses",
+            "url": "https://americancanoe.org/education/types-of-paddling-classes-and-courses/"
+          }
+        ]
+      },
+      {
+        "slug": "kayak-first-day",
+        "title": [
+          "初めてのカヤック：レンタルと持ち物",
+          "Your first kayaking session: rental and equipment"
+        ],
+        "intro": [
+          "初心者はガイドと適切な水域を選ぶ。",
+          "Choose a guide and suitable water as a beginner."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "施設の選び方",
+              "Choose a venue"
+            ],
+            "body": [
+              "資格を持つ指導者のいる施設に開催条件や装備の貸出を確認。",
+              "Ask a qualified operator about conditions and included equipment."
+            ]
+          },
+          {
+            "heading": [
+              "救命装備",
+              "Flotation"
+            ],
+            "body": [
+              "体格と利用水域に適する救命装備を着用する。購入は専門家の説明を聞いた後で。",
+              "Use correctly fitted flotation and obtain specialist advice before purchase."
+            ]
+          },
+          {
+            "heading": [
+              "中止する判断",
+              "When not to go"
+            ],
+            "body": [
+              "風や流れ、気温などの条件が変わるため、主催者が中止する判断も尊重する。",
+              "Respect operator cancellation when wind, current or temperature changes."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "ICF — Canoe disciplines",
+            "url": "https://www.canoeicf.com/disciplines"
+          },
+          {
+            "name": "ACA — Types of courses",
+            "url": "https://americancanoe.org/education/types-of-paddling-classes-and-courses/"
+          }
+        ]
+      }
+    ],
+    "lab": [
+      "空撮映像で二つの艇の軌跡とパドルの左右の水紋を見比べ、艇の向きと進む方向を読み取る。",
+      "Compare two actual kayak tracks and left/right ripples in aerial footage."
+    ],
+    "labGroup": "active"
+  },
+  {
+    "slug": "street-dance",
+    "name": [
+      "ストリートダンス",
+      "Street Dance"
+    ],
+    "intro": [
+      "音が鳴ると、街が舞台になる。自分の動きで音楽に返事をしてみよう。",
+      "Music turns the city into a stage. Answer a rhythm with movement of your own."
+    ],
+    "story": [
+      "駅前のイベントで、音が変わる瞬間に観客が歓声を上げる。ダンサーには振付を覚えるだけでなく、自分の好きな音を身体で表す楽しさがあると知る。初心者向けの教室に行くと、最初は難しい技ではなくリズムから。仲間と振付を合わせた数秒の動画が、次の練習を楽しみにさせる。",
+      "At a street event the crowd cheers when the music shifts. Dance is not only memorising steps but expressing your own favourite sounds. A beginner class starts with rhythm, not acrobatics. A few seconds of footage dancing with new friends makes the next practice something to look forward to."
+    ],
+    "history": [
+      "ストリートダンスには多様な地域・時代の文化がある。ブレイキンは1970年代のニューヨークのヒップホップ文化から発展したとされ、バトルや舞台を通じ世界へ広がった。",
+      "Street dance encompasses many cultural lineages. Breaking developed in 1970s New York hip-hop culture and spread through battles and performance."
+    ],
+    "category": "body",
+    "types": [
+      {
+        "name": [
+          "ソロ・フリースタイル",
+          "Solo freestyle"
+        ],
+        "description": [
+          "音楽とのやり取りから自分らしい動きを生み出す。身体の動きの流れに注目。",
+          "Personal expression unfolds in conversation with music."
+        ],
+        "image": "active-street-dance-5368937.webp"
+      },
+      {
+        "name": [
+          "グループ・振付",
+          "Group choreography"
+        ],
+        "description": [
+          "動きやタイミングを仲間と揃える。最初は初心者向けのレッスンが入り口。",
+          "Shared choreography creates a new kind of connection."
+        ],
+        "image": "active-street-dance-7502205.webp"
+      },
+      {
+        "name": [
+          "ブレイキン・バトル観戦",
+          "Breaking battles"
+        ],
+        "description": [
+          "観客の輪で競い合う文化。高度なアクロバットは観戦の対象として、練習は専門クラスで。",
+          "A cypher and battle culture; observe high-level acrobatics rather than copying them."
+        ],
+        "image": "active-street-dance-2820896.webp"
+      }
+    ],
+    "gear": [
+      {
+        "name": [
+          "ダンススニーカー",
+          "Dance sneakers"
+        ],
+        "description": [
+          "床材やジャンルに合うソール、足幅、サイズを教室の指導者と確認。",
+          "Check shoe sole, fit and suitability with the studio."
+        ],
+        "keyword": "ヒップホップ ダンス スニーカー"
+      },
+      {
+        "name": [
+          "ダンスウェア",
+          "Dancewear"
+        ],
+        "description": [
+          "動きやすさと好みのシルエット、洗濯への対応を見る。",
+          "Choose freedom of movement and a look you enjoy."
+        ],
+        "keyword": "ストリートダンス ウェア"
+      },
+      {
+        "name": [
+          "動画練習用スマホ三脚",
+          "Phone tripod"
+        ],
+        "description": [
+          "スマホ幅と安定性を確認し、撮影可能な場所で他人の映り込みに配慮する。",
+          "Check phone compatibility and stability; respect filming permissions."
+        ],
+        "keyword": "スマホ 三脚 ダンス 撮影"
+      },
+      {
+        "name": [
+          "ワイヤレススピーカー",
+          "Portable speaker"
+        ],
+        "description": [
+          "教室や公園のルールを守り、音量調整と持ち運びやすさを比較。",
+          "Compare adjustable volume and portability; follow venue sound rules."
+        ],
+        "keyword": "Bluetooth スピーカー ダンス 練習"
+      },
+      {
+        "name": [
+          "ダンス入門書",
+          "Introductory dance book"
+        ],
+        "description": [
+          "文化や音楽の背景が分かる本を選ぶ。体の動かし方は講師と学ぶ。",
+          "Choose a book on culture and music; learn movement with a teacher."
+        ],
+        "keyword": "ストリートダンス ヒップホップ 入門 本"
+      }
+    ],
+    "images": [
+      {
+        "file": "active-street-dance-37838593.webp",
+        "alt": [
+          "セビリアの通りで踊るグループ",
+          "Street dancers performing in Seville"
+        ],
+        "author": "JOSE BARON",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/street-dancers-performing-in-seville-spain-37838593/"
+      },
+      {
+        "file": "active-street-dance-5368937.webp",
+        "alt": [
+          "ストリートで踊る男性の姿",
+          "Man dancing on an urban sidewalk"
+        ],
+        "author": "Allan Mas",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/energetic-asian-man-dancing-street-dance-on-sidewalk-5368937/"
+      },
+      {
+        "file": "active-street-dance-7502205.webp",
+        "alt": [
+          "そろって踊るストリートウェアの女性たち",
+          "Women dancing together outdoors"
+        ],
+        "author": "RDNE Stock project",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/people-in-stylish-streetwear-dancing-7502205/"
+      },
+      {
+        "file": "active-street-dance-1839062.webp",
+        "alt": [
+          "屋外で踊る男性グループ",
+          "Group street dance performance"
+        ],
+        "author": "Muffin Creatives",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/male-dance-group-performing-1839062/"
+      },
+      {
+        "file": "active-street-dance-2820896.webp",
+        "alt": [
+          "観客の輪で行われるブレイキン",
+          "A breaking performance in a crowd"
+        ],
+        "author": "Wallace Chuck",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/man-performing-hip-hop-dance-2820896/"
+      },
+      {
+        "file": "active-street-dance-11677280.webp",
+        "alt": [
+          "街頭パフォーマンスを囲む人々",
+          "Onlookers gathered around a street performer"
+        ],
+        "author": "Connor Scott McManus",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/people-watching-a-man-dancing-on-the-street-11677280/"
+      }
+    ],
+    "guides": [
+      {
+        "slug": "listening-to-rhythm",
+        "title": [
+          "ストリートダンスはなぜ音楽と一体に見える？",
+          "Why does street dance seem one with the music?"
+        ],
+        "intro": [
+          "音楽の一区切りと身体の見せ場を観察する。",
+          "Observe musical phrases and physical accents."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "音のアクセント",
+              "Musical accents"
+            ],
+            "body": [
+              "同じ動作でも音の強調や休止に合わせると印象が変わる。音と動きの対話を観戦から楽しむ。",
+              "An accent or pause changes the effect of a gesture; observe the conversation between music and motion."
+            ]
+          },
+          {
+            "heading": [
+              "空間と関係",
+              "Space and connection"
+            ],
+            "body": [
+              "グループでは互いの位置とタイミングも表現になる。一人の技だけでなく全体の構図を見る。",
+              "Group timing and spacing become part of expression."
+            ]
+          },
+          {
+            "heading": [
+              "見比べる",
+              "Compare styles"
+            ],
+            "body": [
+              "ジャンルごとに音の解釈は違う。競技や動画で、その人の個性に耳と目を向けたい。",
+              "Different styles interpret sound differently; notice individuality."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "WDSF — DanceSport Disciplines",
+            "url": "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+          },
+          {
+            "name": "WDSF — Breaking movement and history",
+            "url": "https://www.worlddancesport.org/News/breaking-olympic-debut-paris-2024-3459"
+          }
+        ]
+      },
+      {
+        "slug": "breaking-culture",
+        "title": [
+          "ブレイキンとストリートダンスの文化・歴史",
+          "Breaking and street dance culture"
+        ],
+        "intro": [
+          "ブレイキンはストリートダンスのすべてではない。",
+          "Breaking is one part of a larger dance vocabulary."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "場所と歴史",
+              "Culture and history"
+            ],
+            "body": [
+              "1970年代のブロンクスで発展したブレイキンはヒップホップ文化の一部。地域ごとに別のスタイルも育った。",
+              "Breaking developed in the Bronx as part of hip-hop; other styles have their own histories."
+            ]
+          },
+          {
+            "heading": [
+              "観戦で知る四要素",
+              "Four elements to watch"
+            ],
+            "body": [
+              "立って踊るトップロック、床のフットワーク、回転を含むパワームーブ、静止するフリーズという見どころがある。",
+              "Observe top rock, footwork, power moves and freezes as distinct components."
+            ]
+          },
+          {
+            "heading": [
+              "バトルの文化",
+              "Battle culture"
+            ],
+            "body": [
+              "対戦形式では音楽性・個性・技術などが重要になる。勝敗だけでなく創造性の違いを楽しむ。",
+              "Battles value expression, musicality and technique; enjoy the different creative choices."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "WDSF — DanceSport Disciplines",
+            "url": "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+          },
+          {
+            "name": "WDSF — Breaking movement and history",
+            "url": "https://www.worlddancesport.org/News/breaking-olympic-debut-paris-2024-3459"
+          }
+        ]
+      },
+      {
+        "slug": "dance-first-class",
+        "title": [
+          "ダンス初心者：教室と靴、動画撮影",
+          "First dance class: shoes and filming"
+        ],
+        "intro": [
+          "まず音楽と踊る楽しさを見つける。",
+          "Begin by finding the joy of moving with music."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "教室の選び方",
+              "Choose a class"
+            ],
+            "body": [
+              "入門レベルとジャンル、見学・体験の有無を確認する。高度な技を初回から行う必要はない。",
+              "Check genre, beginner level and trial availability; advanced tricks are unnecessary."
+            ]
+          },
+          {
+            "heading": [
+              "靴と服",
+              "Shoes and clothing"
+            ],
+            "body": [
+              "教室の床やルールに合う靴と動きやすい服を用意する。",
+              "Choose studio-appropriate shoes and comfortable clothing."
+            ]
+          },
+          {
+            "heading": [
+              "記録を残す",
+              "Record your experience"
+            ],
+            "body": [
+              "撮影を許可された場所で、自分の短い振付を記録する。映り込む他人の許可を取り、無断公開しない。",
+              "Film only where permitted; respect others' privacy and consent."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "WDSF — DanceSport Disciplines",
+            "url": "https://www.worlddancesport.org/About/Dance-Styles/DanceSport-Disciplines"
+          },
+          {
+            "name": "WDSF — Breaking movement and history",
+            "url": "https://www.worlddancesport.org/News/breaking-olympic-debut-paris-2024-3459"
+          }
+        ]
+      }
+    ],
+    "lab": [
+      "実際のダンサー二人の映像を止め、腕、足、互いの位置がどう変わるかを動きの節目で読む。",
+      "Freeze a real duet at movement accents to compare arms, feet and spacing."
+    ],
+    "labGroup": "active"
+  },
+  {
+    "slug": "skateboarding",
+    "name": [
+      "スケートボード",
+      "Skateboarding"
+    ],
+    "intro": [
+      "コンクリートの曲線、車輪の音、仲間の歓声。いつもの街の見え方が変わる。",
+      "Curves of concrete, rolling wheels, cheering friends. The city looks different."
+    ],
+    "story": [
+      "初めて専用パークの入口に立つと、段差や曲面を楽しむ人の姿に思わず目を奪われる。基礎クラスで安全装備とボードを試し、少し慣れたら自分の好みのデッキの絵柄にも興味が湧く。休日の集合場所がカフェだけでなく、ちょっとした交流の舞台になる。",
+      "At the skatepark gate, people flowing through curves and levels catch your eye. You try protective gear and a board in an introductory class. Soon you find yourself choosing a favourite deck design. A weekend meeting place becomes more than just a cafe: a new social scene."
+    ],
+    "history": [
+      "スケートボードは路上文化とスポーツの両側面を持つ。現代の国際競技にはストリートとパークがあり、コース設計や演技の見せ場が異なる。",
+      "Skateboarding combines street culture and sport. International street and park competition use different course designs and performances."
+    ],
+    "category": "body",
+    "types": [
+      {
+        "name": [
+          "専用広場のクルージング",
+          "Recreation at a designated park"
+        ],
+        "description": [
+          "まずは許可された場所で、ボードを扱う基本を指導者と体験。",
+          "Experience board basics in an authorised area with guidance."
+        ],
+        "image": "active-skateboarding-17980044.webp"
+      },
+      {
+        "name": [
+          "パーク",
+          "Park skating"
+        ],
+        "description": [
+          "曲面や立体形状を持つコースの演技を眺める。写真は上級者の演技。",
+          "Observe skilled performances on purpose-built curved terrain."
+        ],
+        "image": "active-skateboarding-9523601.webp"
+      },
+      {
+        "name": [
+          "ストリート型の観戦",
+          "Street-style skating"
+        ],
+        "description": [
+          "段差、レールなどを模した設備での技術を観戦する。公道で実演する必要はない。",
+          "Watch techniques on rails and obstacles within designated facilities, not public traffic."
+        ],
+        "image": "active-skateboarding-20237380.webp"
+      }
+    ],
+    "gear": [
+      {
+        "name": [
+          "スケートボード コンプリート",
+          "Complete skateboard"
+        ],
+        "description": [
+          "デッキ幅と体格、利用目的を専門店で相談し、初めは組み立て済みの適合する製品を試す。",
+          "Consult a shop about size and intended use; try a suitable complete board."
+        ],
+        "keyword": "スケートボード コンプリート 初心者"
+      },
+      {
+        "name": [
+          "スケート用ヘルメット",
+          "Skate helmet"
+        ],
+        "description": [
+          "スケートボード用途に適した安全規格とサイズを確認する。",
+          "Check skate-specific certification and fit."
+        ],
+        "keyword": "スケートボード ヘルメット"
+      },
+      {
+        "name": [
+          "プロテクターセット",
+          "Protective pad set"
+        ],
+        "description": [
+          "膝・肘・手首の適合サイズと装着方法を確認。",
+          "Check appropriate knee, elbow and wrist protection."
+        ],
+        "keyword": "スケボー プロテクター 膝 肘 手首"
+      },
+      {
+        "name": [
+          "スケートシューズ",
+          "Skate shoes"
+        ],
+        "description": [
+          "靴のサイズ、ソール、耐久性や用途を比較する。",
+          "Compare fit, sole, intended use and durability."
+        ],
+        "keyword": "スケートボード シューズ"
+      },
+      {
+        "name": [
+          "スケートツール",
+          "Skate tool"
+        ],
+        "description": [
+          "デッキやトラックの仕様に合う工具を専門店で確認。部品調整の練習は指導を受ける。",
+          "Check tool compatibility and get guidance before adjusting components."
+        ],
+        "keyword": "スケートボード Tツール"
+      }
+    ],
+    "images": [
+      {
+        "file": "active-skateboarding-hero-24377381.webp",
+        "alt": [
+          "夕日の逆光で空中のスケートボードを下から捉えた写真",
+          "Low-angle photo of a skateboard in the air against the sun"
+        ],
+        "author": "Alari Tammsalu",
+        "sourceUrl": "https://www.pexels.com/photo/low-angle-shot-of-person-skateboarding-at-sunset-24377381/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "file": "active-skateboarding-17980044.webp",
+        "alt": [
+          "夕暮れのスケートパークで板を扱う人",
+          "Skater at a park in golden evening light"
+        ],
+        "author": "Rodrigo Chablé",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/a-man-skateboarding-in-the-skatepark-at-sunset-17980044/"
+      },
+      {
+        "file": "active-skateboarding-20237380.webp",
+        "alt": [
+          "青い曲面のあるパークで技を行う人物",
+          "Skater performing on a blue ramp"
+        ],
+        "author": "Nairod Reyes",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/man-skateboarding-at-skatepark-20237380/"
+      },
+      {
+        "file": "active-skateboarding-3773656.webp",
+        "alt": [
+          "スケートパークに置かれた板",
+          "A skateboard resting on park concrete"
+        ],
+        "author": "Arnie Watkins",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/black-and-white-skateboard-on-skate-park-3773656/"
+      },
+      {
+        "file": "active-skateboarding-11280563.webp",
+        "alt": [
+          "夜の照明が当たるスケートパーク",
+          "A lit skatepark at night"
+        ],
+        "author": "Michael Brennan",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/a-skateboarder-skateboarding-in-a-skatepark-at-night-11280563/"
+      },
+      {
+        "file": "active-skateboarding-9523601.webp",
+        "alt": [
+          "立体的なスケートパークで演技する人",
+          "Skater at a concrete skatepark"
+        ],
+        "author": "Leif Bergerson",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/a-man-skateboarding-on-the-concrete-skate-park-9523601/"
+      },
+      {
+        "file": "active-skateboarding-8415159.webp",
+        "alt": [
+          "ボードとともに公園で笑顔を見せる友人たち",
+          "Smiling friends with skateboards at a park"
+        ],
+        "author": "SHVETS production",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/smiling-friends-sitting-with-skateboards-in-park-8415159/"
+      }
+    ],
+    "guides": [
+      {
+        "slug": "skateboard-parts",
+        "title": [
+          "スケートボードの構造：デッキ・トラック・ウィール",
+          "Skateboard anatomy: deck, trucks and wheels"
+        ],
+        "intro": [
+          "シンプルな見た目に、用途ごとの違いが詰まっている。",
+          "A simple-looking object contains many design choices."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "デッキ",
+              "Deck"
+            ],
+            "body": [
+              "板の幅や形が製品ごとに異なり、体格や用途を基準に選ぶ。グラフィックは自己表現にもなる。",
+              "Deck width and shape differ by user and purpose; graphics offer self-expression."
+            ]
+          },
+          {
+            "heading": [
+              "トラック",
+              "Trucks"
+            ],
+            "body": [
+              "車輪を支える部品で、板と組み合わせて使われる。互換性の確認は専門店へ。",
+              "Trucks hold the wheels and must match the deck; consult a shop about compatibility."
+            ]
+          },
+          {
+            "heading": [
+              "ウィール",
+              "Wheels"
+            ],
+            "body": [
+              "材質・直径などで特性が違う。目的の会場を決め、用途に合う製品を相談する。",
+              "Material and diameter vary; discuss intended venue with a specialist."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "World Skate — Skateboarding street and park competition rules",
+            "url": "https://www.worldskate.org/skateboarding/about/regulations.html?download=6675%3Askateboarding-street-and-park-competition-rules"
+          },
+          {
+            "name": "US CPSC — Skateboarding Safety",
+            "url": "https://www.cpsc.gov/s3fs-public/093.pdf"
+          }
+        ]
+      },
+      {
+        "slug": "street-and-park",
+        "title": [
+          "スケートボードのストリートとパークの違い",
+          "Street versus park skateboarding"
+        ],
+        "intro": [
+          "競技会場の造形に注目しよう。",
+          "Notice the architecture of competitive venues."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "ストリート",
+              "Street"
+            ],
+            "body": [
+              "都市部の段差や手すりなどを模した設備で演技する形式。公道で行うこととは区別する。",
+              "Competition uses urban-inspired obstacles in controlled venues, not road traffic."
+            ]
+          },
+          {
+            "heading": [
+              "パーク",
+              "Park"
+            ],
+            "body": [
+              "曲面を組み合わせた会場でスピードと流れを生かす競技。",
+              "Curved terrain rewards rhythm and flow."
+            ]
+          },
+          {
+            "heading": [
+              "交流の文化",
+              "Community"
+            ],
+            "body": [
+              "観客と選手が同じ空間で楽しみ、デザインや音楽も文化を形づくっている。",
+              "Viewers and riders share spaces, with design and music part of the culture."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "World Skate — Skateboarding street and park competition rules",
+            "url": "https://www.worldskate.org/skateboarding/about/regulations.html?download=6675%3Askateboarding-street-and-park-competition-rules"
+          },
+          {
+            "name": "US CPSC — Skateboarding Safety",
+            "url": "https://www.cpsc.gov/s3fs-public/093.pdf"
+          }
+        ]
+      },
+      {
+        "slug": "first-skateboard",
+        "title": [
+          "スケートボード初心者：専用パーク・道具",
+          "Beginner skateboarding: venue and equipment"
+        ],
+        "intro": [
+          "初回は技ではなく、安全な体験を選ぶ。",
+          "Choose a safe first encounter, not a trick challenge."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "場所",
+              "Venue"
+            ],
+            "body": [
+              "専用施設の入門枠や利用規則を確認し、車両のいる場所を避ける。",
+              "Check facility rules and beginner slots; avoid traffic."
+            ]
+          },
+          {
+            "heading": [
+              "ヘルメットと防護具",
+              "Protection"
+            ],
+            "body": [
+              "用途に対応したフィットするヘルメットと膝・肘・手首の防護具を着用。",
+              "Use a fitted skate-specific helmet and knee, elbow and wrist protection."
+            ]
+          },
+          {
+            "heading": [
+              "板の購入前",
+              "Before buying"
+            ],
+            "body": [
+              "レンタルまたは専門店で体格に合う完成品を試してから選ぶ。高難度技は独学で挑戦しない。",
+              "Try a suitable complete board through a class or shop before buying; do not attempt advanced tricks alone."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "World Skate — Skateboarding street and park competition rules",
+            "url": "https://www.worldskate.org/skateboarding/about/regulations.html?download=6675%3Askateboarding-street-and-park-competition-rules"
+          },
+          {
+            "name": "US CPSC — Skateboarding Safety",
+            "url": "https://www.cpsc.gov/s3fs-public/093.pdf"
+          }
+        ]
+      }
+    ],
+    "lab": [
+      "動画の曲面全体を見ながらタイムスタンプで姿勢とボードの位置の変化を比較し、動きの連続性を鑑賞する。",
+      "Observe the entire park curve and scrub real skating footage to compare board and body positions."
+    ],
+    "labGroup": "active"
+  },
+  {
+    "slug": "snowboarding",
+    "name": [
+      "スノーボード",
+      "Snowboarding"
+    ],
+    "intro": [
+      "真っ白な斜面に、自分だけの曲線が残る。冬の休日が冒険になる。",
+      "A line of your own on a white slope. Winter weekends become an adventure."
+    ],
+    "story": [
+      "雪の朝、リフトから斜面を眺めると、白い世界に曲線が描かれている。スクールでは道具を合わせ、管理された初心者用の場所から始める。帰りの休憩所で仲間とその日の景色を語り、次の冬が待ち遠しくなる。雪の音や光の変化を知ると、寒い季節に新しい楽しみが生まれる。",
+      "On a snowy morning, you see curves drawn on the slope from the lift. At ski school you fit rental equipment and begin on a managed beginner area. Later, talking with friends over a warm drink, you look forward to winter in a new way."
+    ],
+    "history": [
+      "スノーボードは一枚の板で斜面を滑るウィンタースポーツ。フリースタイルやレースなどの競技があり、冬のレジャーとしても広く親しまれている。",
+      "Snowboarding is a winter sport using a single board on snow. It encompasses recreation and competitive freestyle and racing."
+    ],
+    "category": "adventure",
+    "types": [
+      {
+        "name": [
+          "ゲレンデ・クルージング",
+          "Resort riding"
+        ],
+        "description": [
+          "索道や整備斜面のある施設で雪景色を楽しむ。入門クラスと指定斜面を選ぶ。",
+          "Begin with a class on a designated resort slope."
+        ],
+        "image": "active-snowboarding-30599375.webp"
+      },
+      {
+        "name": [
+          "滑走のラインを眺める",
+          "Carving and turns"
+        ],
+        "description": [
+          "雪面に残る曲線や板の動きの美しさに注目する。写真をまねる滑走の指示ではない。",
+          "Observe the beauty of lines in the snow rather than copying an expert."
+        ],
+        "image": "active-snowboarding-11256041.webp"
+      },
+      {
+        "name": [
+          "パーク・フリースタイル観戦",
+          "Freestyle park spectatorship"
+        ],
+        "description": [
+          "専門のジャンプ競技がある。上級者の演技として鑑賞し、初回は飛び技を行わない。",
+          "Specialist jumping disciplines can be watched; first-timers should not attempt jumps."
+        ],
+        "image": "active-snowboarding-1635087.webp"
+      }
+    ],
+    "gear": [
+      {
+        "name": [
+          "スノーボード用ブーツ",
+          "Snowboard boots"
+        ],
+        "description": [
+          "サイズ、足幅、締め付け方をレンタルや専門店で試す。",
+          "Try the fit, width and closure at a rental or specialist shop."
+        ],
+        "keyword": "スノーボード ブーツ 初心者"
+      },
+      {
+        "name": [
+          "スノーボード ゴーグル",
+          "Snow goggles"
+        ],
+        "description": [
+          "視野・天候に適したレンズ・ヘルメットとの相性を確認。",
+          "Compare field of view, lens type and helmet compatibility."
+        ],
+        "keyword": "スノーボード ゴーグル"
+      },
+      {
+        "name": [
+          "スノースポーツ用ヘルメット",
+          "Snow-sport helmet"
+        ],
+        "description": [
+          "対象用途の安全規格と適切なフィットを確認する。",
+          "Use correctly fitted snow-sport certified head protection."
+        ],
+        "keyword": "スノーボード ヘルメット"
+      },
+      {
+        "name": [
+          "防水スノーグローブ",
+          "Water-resistant snow gloves"
+        ],
+        "description": [
+          "防水性、保温性、指の動きやすさを比較する。",
+          "Compare water resistance, warmth and dexterity."
+        ],
+        "keyword": "スノーボード グローブ 防水"
+      },
+      {
+        "name": [
+          "スノーボード板・ビンディング",
+          "Snowboard and bindings"
+        ],
+        "description": [
+          "体格とブーツの相性、用途を専門店と確認。一式の購入前に施設レンタルで体験。",
+          "Discuss fit, boot compatibility and use with a shop; rent first."
+        ],
+        "keyword": "スノーボード 板 ビンディング セット 初心者"
+      }
+    ],
+    "images": [
+      {
+        "file": "active-snowboarding-hero-11012426.webp",
+        "alt": [
+          "オレンジ色のウェアを着て雪面を滑るスノーボーダー",
+          "Snowboarder in orange outerwear carving a snowy slope"
+        ],
+        "author": "Valentine Kulikov",
+        "sourceUrl": "https://www.pexels.com/photo/a-person-man-in-winter-jacket-snowboarding-on-snow-covered-mountain-11012426/",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "file": "active-snowboarding-31676525.webp",
+        "alt": [
+          "雪の積もった日本の森林を滑走する経験者",
+          "An experienced snowboarder in a snowy Japanese forest"
+        ],
+        "author": "Shashank Brahmavar",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/snowboarder-navigating-japanese-powder-forest-in-winter-31676525/"
+      },
+      {
+        "file": "active-snowboarding-30599375.webp",
+        "alt": [
+          "広い雪面を滑走するスノーボーダー",
+          "Snowboarder on an open snowy slope"
+        ],
+        "author": "Alex Moliski",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/snowboarder-descending-snowy-mountain-slope-30599375/"
+      },
+      {
+        "file": "active-snowboarding-35909918.webp",
+        "alt": [
+          "雪しぶきを上げる人物",
+          "Snowboarder with a spray of powder"
+        ],
+        "author": "Mike Norris",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/snowboarder-in-action-at-sainte-foy-tarentaise-35909918/"
+      },
+      {
+        "file": "active-snowboarding-1635087.webp",
+        "alt": [
+          "雪のパークでジャンプする競技者",
+          "Expert snowboarder airborne above a snow feature"
+        ],
+        "author": "Tyler Tornberg",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/person-snowboarding-on-snow-mountain-1635087/"
+      },
+      {
+        "file": "active-snowboarding-11346601.webp",
+        "alt": [
+          "雪山に板を持って立つ人物",
+          "Snowboarder standing with board on a mountain"
+        ],
+        "author": "Nikita Grishin",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/a-person-holding-snowboard-while-standing-on-a-snow-covered-mountain-11346601/"
+      },
+      {
+        "file": "active-snowboarding-11256041.webp",
+        "alt": [
+          "白い斜面に刻まれる滑走ライン",
+          "A lone snowboarder drawing a line across snow"
+        ],
+        "author": "Valentine Kulikov",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "sourceUrl": "https://www.pexels.com/photo/peron-snowboarding-down-the-mountain-11256041/"
+      }
+    ],
+    "guides": [
+      {
+        "slug": "snowboard-edge",
+        "title": [
+          "雪に曲線が残るのはなぜ？ スノーボードの板と雪面",
+          "Why do snowboards leave curved lines in the snow?"
+        ],
+        "intro": [
+          "板の形と雪面を観察して滑走の美しさを知る。",
+          "Discover the visual beauty of the board and snow."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "板とエッジ",
+              "Board and edges"
+            ],
+            "body": [
+              "スノーボードの輪郭やエッジは製品ごとに異なり、雪面との関係を形づくる。",
+              "Board outline and edge design differ and influence interaction with snow."
+            ]
+          },
+          {
+            "heading": [
+              "雪面の痕跡",
+              "Marks in the snow"
+            ],
+            "body": [
+              "曲線が続く跡と雪が舞う跡を映像や写真から比較し、滑走の結果を観察する。",
+              "Compare curved tracks and sprays of snow as visual evidence of motion."
+            ]
+          },
+          {
+            "heading": [
+              "条件の違い",
+              "Conditions vary"
+            ],
+            "body": [
+              "雪質や斜度が違えば体験は変わる。図から滑り方を決めず、現地の指導者に従う。",
+              "Snow and slope change the experience; follow qualified instruction rather than a diagram."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "FIS — The Organization",
+            "url": "https://www.fis-ski.com/inside-fis/about-fis/the-organization"
+          },
+          {
+            "name": "FIS — Code of Conduct for Skiers and Snowboarders",
+            "url": "https://assets.fis-ski.com/f/252177/49280306c8/fis-code-of-conduct-for-skiers-and-snowboarders-en.pdf"
+          },
+          {
+            "name": "FIS — Snowpark code of conduct",
+            "url": "https://assets.fis-ski.com/f/252177/8ed87a90c1/guidelines-snowpark-code-of-conduct.pdf"
+          }
+        ]
+      },
+      {
+        "slug": "snowboard-disciplines",
+        "title": [
+          "スノーボード競技の種類：フリースタイル・レース",
+          "Snowboarding disciplines: freestyle and racing"
+        ],
+        "intro": [
+          "雪上には多彩な競技がある。",
+          "Snow hosts many competition formats."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "フリースタイル",
+              "Freestyle"
+            ],
+            "body": [
+              "ジャンプやコースの造形を用いて演技する専門競技。高度な技は観戦から知る。",
+              "Specialist judged performances use jumps and course features."
+            ]
+          },
+          {
+            "heading": [
+              "レース",
+              "Racing"
+            ],
+            "body": [
+              "コース上で時間や順位を競う競技。管理された競技会場と日常の滑走は別のもの。",
+              "Timed or position-based events are different from recreational riding."
+            ]
+          },
+          {
+            "heading": [
+              "冬のレジャー",
+              "Recreation"
+            ],
+            "body": [
+              "初心者向けスクールや管理斜面で、雪そのものを楽しむ人々の文化もある。",
+              "Snow schools and managed resort slopes offer recreational entry points."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "FIS — The Organization",
+            "url": "https://www.fis-ski.com/inside-fis/about-fis/the-organization"
+          },
+          {
+            "name": "FIS — Code of Conduct for Skiers and Snowboarders",
+            "url": "https://assets.fis-ski.com/f/252177/49280306c8/fis-code-of-conduct-for-skiers-and-snowboarders-en.pdf"
+          },
+          {
+            "name": "FIS — Snowpark code of conduct",
+            "url": "https://assets.fis-ski.com/f/252177/8ed87a90c1/guidelines-snowpark-code-of-conduct.pdf"
+          }
+        ]
+      },
+      {
+        "slug": "first-snowboard-trip",
+        "title": [
+          "初めてのスノーボード：装備とゲレンデの選び方",
+          "First snowboard trip: equipment and resort choice"
+        ],
+        "intro": [
+          "買い物より先に、利用施設の入門環境を確認。",
+          "Check the venue's beginner setting before buying equipment."
+        ],
+        "sections": [
+          {
+            "heading": [
+              "スクール",
+              "Book an introduction"
+            ],
+            "body": [
+              "初心者向け斜面、指導、レンタルの対応を施設に確認する。",
+              "Confirm beginner terrain, instruction and rental availability."
+            ]
+          },
+          {
+            "heading": [
+              "道具",
+              "Equipment"
+            ],
+            "body": [
+              "ブーツやビンディング、板をスタッフと合わせ、防護具と視界に適した装備を使う。",
+              "Fit boots, bindings and board with staff; use appropriate head protection and eyewear."
+            ]
+          },
+          {
+            "heading": [
+              "利用ルール",
+              "Resort rules"
+            ],
+            "body": [
+              "標識・閉鎖・優先関係を守り、天候や混雑に応じて活動を中止する判断も大切。",
+              "Respect signs, closures and right of way; adjust or stop for weather and crowd conditions."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "FIS — The Organization",
+            "url": "https://www.fis-ski.com/inside-fis/about-fis/the-organization"
+          },
+          {
+            "name": "FIS — Code of Conduct for Skiers and Snowboarders",
+            "url": "https://assets.fis-ski.com/f/252177/49280306c8/fis-code-of-conduct-for-skiers-and-snowboarders-en.pdf"
+          },
+          {
+            "name": "FIS — Snowpark code of conduct",
+            "url": "https://assets.fis-ski.com/f/252177/8ed87a90c1/guidelines-snowpark-code-of-conduct.pdf"
+          }
+        ]
+      }
+    ],
+    "lab": [
+      "斜面の映像で板の向きと雪しぶきが変化する瞬間を時刻指定して比較する。",
+      "Scrub actual resort footage to spot changing board direction and snow spray."
+    ],
+    "labGroup": "active"
   }
 ]

@@ -135,6 +135,8 @@ document.querySelectorAll('[data-real-motion]').forEach(root=>{
  const video=root.querySelector('video'),slider=root.querySelector('[data-motion-scrub]'),clock=root.querySelector('[data-motion-clock]'),play=root.querySelector('[data-motion-play]'),slow=root.querySelector('[data-motion-slow]'),moments=[...root.querySelectorAll('[data-motion-at]')],result=root.querySelector('[data-motion-result]'),en=root.lang==='en';
  if(!video||!slider||!play)return;
  let pending=null,preparing=null,blobUrl=null,rate=1;
+ const loopButton=root.querySelector('[data-motion-loop]'); let loop=null,selectedMoment=moments[0];
+ function endLoop(){loop=null;if(loopButton)loopButton.setAttribute('aria-pressed','false');}
  const original=video.getAttribute('src');
  const update=()=>{if(Number.isFinite(video.duration)&&video.duration>0)slider.max=video.duration;const t=pending??video.currentTime;slider.value=t;clock.value=Number(t).toFixed(1)+' s';};
  const canSeek=t=>video.readyState>0&&Array.from({length:video.seekable.length},(_,i)=>t>=video.seekable.start(i)-.03&&t<=video.seekable.end(i)+.03).some(Boolean);
@@ -154,13 +156,21 @@ document.querySelectorAll('[data-real-motion]').forEach(root=>{
   try{await ensureSeekable(pending);if(pending===null)return;const target=pending;pending=null;video.currentTime=target;update();}
   catch(e){pending=null;root.removeAttribute('aria-busy');result.textContent=en?'The clip is still loading. Use Play or select the moment again.':'映像を読み込めませんでした。再生するか、もう一度場面を選んでください。';update();}
  };
- video.addEventListener('loadedmetadata',update);video.addEventListener('timeupdate',update);video.addEventListener('seeked',update);
+ video.addEventListener('loadedmetadata',update);video.addEventListener('timeupdate',()=>{update();if(loop&&!video.paused&&video.currentTime>=loop.end)video.currentTime=loop.start;});video.addEventListener('seeked',update);
  const sync=()=>{play.textContent=video.paused?(en?'Play ▶':'再生 ▶'):(en?'Pause Ⅱ':'一時停止 Ⅱ');};
  ['play','pause','ended'].forEach(x=>video.addEventListener(x,sync));
  play.addEventListener('click',async()=>{if(video.paused){try{if(preparing)await preparing;if(video.ended)video.currentTime=0;video.playbackRate=rate;await video.play();}catch(e){result.textContent=en?'Use the native video controls to play.':'映像の再生ボタンから操作してください。';}}else video.pause();});
  slow.addEventListener('click',()=>{rate=rate===1?.5:1;video.playbackRate=rate;slow.setAttribute('aria-pressed',String(rate===.5));});
- slider.addEventListener('input',()=>{moments.forEach(b=>b.setAttribute('aria-pressed','false'));seek(slider.value);});
- moments.forEach(b=>b.addEventListener('click',()=>{moments.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));result.textContent=b.dataset.motionDetail;seek(b.dataset.motionAt);}));
+ slider.addEventListener('input',()=>{endLoop();moments.forEach(b=>b.setAttribute('aria-pressed','false'));seek(slider.value);});
+ moments.forEach(b=>b.addEventListener('click',()=>{endLoop();selectedMoment=b;moments.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));result.textContent=b.dataset.motionDetail;seek(b.dataset.motionAt);}));
+ if(loopButton)loopButton.addEventListener('click',async()=>{
+  if(loop){endLoop();video.pause();return;}
+  const begin=Number(selectedMoment.dataset.motionStart),end=Number(selectedMoment.dataset.motionEnd);
+  if(!Number.isFinite(begin)||!Number.isFinite(end)||end<=begin)return;
+  try{await ensureSeekable(begin);video.currentTime=begin;loop={start:begin,end};loopButton.setAttribute('aria-pressed','true');video.playbackRate=rate;await video.play();}
+  catch(e){endLoop();result.textContent=en?'The selected loop could not play; try the native controls.':'繰り返し再生を開始できませんでした。通常再生をお試しください。';}
+ });
+ video.addEventListener('ended',()=>{if(loop){video.currentTime=loop.start;video.play().catch(endLoop);}});
  window.addEventListener('pagehide',event=>{if(!event.persisted&&blobUrl)URL.revokeObjectURL(blobUrl);});
 });
 (()=>{
@@ -374,3 +384,36 @@ for(const a of document.querySelectorAll('[data-lab-photo]'))a.addEventListener(
  const myth=target.closest('[data-panel]');if(myth){root.querySelector('[data-myth="'+myth.dataset.panel+'"]')?.click();}
  e.preventDefault();requestAnimationFrame(()=>{target.scrollIntoView({block:'center',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});target.classList.add('photo-focus-pulse');setTimeout(()=>target.classList.remove('photo-focus-pulse'),1400);});
 });
+
+// Discover a future-self story and a starting route. Both choices change
+// meaningful content. No tracking, inference about identity or network request.
+for(const root of document.querySelectorAll('[data-future]')){
+ const choices=[...root.querySelectorAll('[data-future-choice]')],modes=[...root.querySelectorAll('[data-future-mode]')],scenes=[...root.querySelectorAll('[data-future-scene]')];
+ let future=choices[0].dataset.futureChoice,mode=modes[0].dataset.futureMode;
+ const params=new URLSearchParams(location.search),from=params.get('self'),fromMode=params.get('start');
+ if(choices.some(b=>b.dataset.futureChoice===from))future=from;
+ if(modes.some(b=>b.dataset.futureMode===fromMode))mode=fromMode;
+ const share=root.querySelector('[data-future-share]'),status=root.querySelector('[data-future-share-status]'),shareLink=root.querySelector('[data-future-share-link]'),ja=document.documentElement.lang==='ja';
+
+ function render(){
+  for(const b of choices)b.setAttribute('aria-pressed',String(b.dataset.futureChoice===future));
+  for(const b of modes)b.setAttribute('aria-pressed',String(b.dataset.futureMode===mode));
+  for(const scene of scenes){
+   scene.hidden=scene.dataset.futureScene!==future;
+   for(const r of scene.querySelectorAll('[data-future-route]'))r.hidden=r.dataset.futureRoute!==mode&&r.dataset.futureRoute!=='surprise';
+  }
+ }
+ for(const b of choices)b.addEventListener('click',()=>{future=b.dataset.futureChoice;render();});
+ for(const b of modes)b.addEventListener('click',()=>{mode=b.dataset.futureMode;render();});
+ share?.addEventListener('click',async()=>{
+  const u=new URL(location.pathname,location.origin);u.searchParams.set('self',future);u.searchParams.set('start',mode);u.hash='future';
+  const scene=scenes.find(s=>s.dataset.futureScene===future),label=scene.querySelector('h3').textContent;
+  try{
+   if(navigator.share){await navigator.share({title:'HIDDEN WORLDS',text:label,url:u.href});return;}
+   if(navigator.clipboard){await navigator.clipboard.writeText(u.href);status.textContent=ja?'共有リンクをコピーしました。':'Link copied.';return;}
+  }catch(e){if(e.name==='AbortError')return;}
+  shareLink.value=u.href;shareLink.hidden=false;shareLink.select();status.textContent=ja?'リンクをコピーして共有できます。':'Copy this link to share.';
+ });
+ render();
+
+}

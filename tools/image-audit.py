@@ -71,5 +71,5 @@ print('language mismatches',mismatches,'cross near',cross_near)
 known={'fluorescent-minerals','kintsugi'}
 unexpected=[slug for slug in within if slug not in known]
 summary={'baseline':{'themes':124,'imagePlacements':755,'uniqueAssets':557,'themesWithRepeats':61,'repeatedPlacements':198},'current':{'themes':len(pages),'englishThemes':len(en),'imagePlacements':sum(len(x) for x in pages.values()),'uniqueAssets':len(allfiles),'repeatedPlacements':sum(sum(len(v)-1 for v in x) for x in within.values()),'unexpectedRepeatThemes':unexpected,'languageMismatches':mismatches,'exactAcross':cross,'nearAcross':cross_near},'intentionalRepeats':{'fluorescent-minerals':'Three aligned fluorescence overlays within one controlled comparison','kintsugi':'One magnifying lens over the actual photograph','insect-macro-photography':'Three deliberately related focus-depth images'},'themes':{slug:{'placements':len(rows),'uniqueFiles':len(set(r['file'] for r in rows)),'files':[r['file'] for r in rows]} for slug,rows in pages.items()},'exactWithin':within,'similarWithin':similar}
-Path('docs/image-audit-124.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n')
-assert len(pages)==len(en)==124 and not mismatches and not unexpected and not cross
+Path('docs/image-audit-'+str(len(pages))+'.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n')
+assert len(pages)==len(en) and len(pages)>=124 and not mismatches and not unexpected and not cross
