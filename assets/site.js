@@ -1,12 +1,20 @@
-(()=>{'use strict';const controls=document.querySelector('[data-controls]'); if(!controls)return;
-const input=document.getElementById('find'), easy=document.getElementById('easy'), empty=document.getElementById('empty'), results=document.getElementById('results');
-const cards=[...document.querySelectorAll('#grid [data-card]')], buttons=[...controls.querySelectorAll('[data-filter]')], ja=document.documentElement.lang==='ja';
-let active='all', simpler=false;
+(()=>{'use strict';const controls=document.querySelector('[data-controls]');if(!controls)return;
+const input=document.getElementById('find'),easy=document.getElementById('easy'),empty=document.getElementById('empty'),results=document.getElementById('results'),finder=document.querySelector('[data-goal-finder]'),feedback=document.querySelector('[data-goal-feedback]');
+const cards=[...document.querySelectorAll('#grid [data-card]')],buttons=[...controls.querySelectorAll('[data-filter]')],goalButtons=[...document.querySelectorAll('[data-goal-finder] [data-goal]')],ja=document.documentElement.lang==='ja';
+let active='all',simpler=false,goal='all';
 const norm=s=>s.normalize('NFKC').toLocaleLowerCase().replace(/[ぁ-ゖ]/g,ch=>String.fromCharCode(ch.charCodeAt(0)+96));
-const run=()=>{let count=0;const words=norm(input.value).trim().split(/\s+/).filter(Boolean); for(const c of cards){const match=(active==='all'||(active==='new'?c.hasAttribute('data-fresh'):active==='craft'?['paper','textile','object'].includes(c.dataset.category):active===c.dataset.category))&&(!simpler||c.dataset.level==='1')&&words.every(w=>norm(c.dataset.search).includes(w)); c.hidden=!match; if(match)count++;}empty.hidden=count>0;results.textContent=ja?count+'件の展示':count+' '+(count===1?'exhibit':'exhibits');};
+const run=()=>{let count=0;const words=norm(input.value).trim().split(/\s+/).filter(Boolean);for(const c of cards){
+ const goalMatch=goal==='all'||(c.dataset.goals||'').split(' ').includes(goal);
+ const categoryMatch=active==='all'||(active==='new'?c.hasAttribute('data-fresh'):active==='craft'?['paper','textile','object'].includes(c.dataset.category):active===c.dataset.category);
+ const match=goalMatch&&categoryMatch&&(!simpler||c.dataset.level==='1')&&words.every(w=>norm(c.dataset.search).includes(w));c.hidden=!match;if(match)count++;
+ const why=c.querySelector('[data-path-reason]');if(why)why.hidden=goal==='all'||!match;
+ }empty.hidden=count>0;results.textContent=ja?count+'件の展示':count+' '+(count===1?'exhibit':'exhibits');
+ if(feedback){const selected=goalButtons.find(b=>b.dataset.goal===goal);feedback.textContent=goal==='all'?(ja?'すべての世界から探せます。':'Explore every world.'):(selected.dataset.goalDesc+' '+(ja?count+'件の世界が見つかりました。':count+' matching worlds found.'));}
+};
 for(const b of buttons)b.addEventListener('click',()=>{active=b.dataset.filter;for(const x of buttons)x.setAttribute('aria-pressed',String(x===b));run();});
-easy.addEventListener('click',()=>{simpler=!simpler;easy.setAttribute('aria-pressed',String(simpler));run();});
-input.addEventListener('input',run);controls.hidden=false;run();})();
+for(const b of goalButtons)b.addEventListener('click',()=>{goal=b.dataset.goal;for(const x of goalButtons)x.setAttribute('aria-pressed',String(x===b));run();});
+if(easy)easy.addEventListener('click',()=>{simpler=!simpler;easy.setAttribute('aria-pressed',String(simpler));run();});
+input.addEventListener('input',run);controls.hidden=false;if(finder)finder.hidden=false;run();})();
 
 // Compare two versions of one interior with a swipe, a mouse, or native controls.
 for(const room of document.querySelectorAll('[data-moss-room]')){
@@ -178,3 +186,148 @@ document.querySelectorAll('[data-real-motion]').forEach(root=>{
  }
 })();
 document.querySelectorAll('[data-obscura]').forEach(r=>{const turn=r.querySelector('[data-obscura-rotate]'),zoom=r.querySelector('[data-obscura-zoom]'),note=r.querySelector('[data-obscura-note]'),en=r.lang==='en';const draw=()=>{let a=r.classList.contains('is-rotated'),b=r.classList.contains('is-zoomed');turn.setAttribute('aria-pressed',String(a));zoom.setAttribute('aria-pressed',String(b));note.textContent=a?(en?'Now the street is upright, but the real bed and air conditioner are upside down: the projected image was inverted!':'街並みは正しい向きになった。でも本物のベッドとエアコンが逆さまに。投影された景色は反転していたのです。'):b?(en?'Inspect the windows and the dark tree canopy projected across the wall.':'壁に映った窓や、木の葉の影に注目。'):(en?'The air conditioner belongs to the room. The house and trees are projected from outside.':'エアコンは本物の部屋。白い家と木は外から映った景色。');};turn.addEventListener('click',()=>{r.classList.toggle('is-rotated');draw();});zoom.addEventListener('click',()=>{r.classList.toggle('is-zoomed');draw();});});
+
+// Four instruments built from source photographs and recorded pixels, not drawn proxies.
+for(const root of document.querySelectorAll('[data-depth-exhibit]')){
+ const mode=root.dataset.depthExhibit,en=root.lang==='en',t=(a,b)=>en?b:a;
+ const canvas=root.querySelector('[data-depth-canvas]'),ctx=canvas?.getContext('2d',{willReadFrequently:mode==='stereo'||mode==='clouds'}),fallback=root.querySelector('[data-depth-fallback]'),controls=root.querySelector('[data-depth-controls]'),result=root.querySelector('[data-depth-result]'),slider=root.querySelector('[data-depth-range]'),score=root.querySelector('[data-depth-score]');
+ if((!canvas||!ctx)&&mode!=='watch'||!controls)continue;
+ const w=canvas?.width||0,h=canvas?.height||0;
+ const buttons=[...root.querySelectorAll('[data-depth-action]')];
+ const say=(a,b)=>result.textContent=t(a,b);
+ const setActive=name=>buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.depthAction===name)));
+ const load=src=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src;});
+ const activate=()=>{canvas.hidden=false;if(fallback)fallback.hidden=true;controls.hidden=false;};
+ const surface=()=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c.getContext('2d',{willReadFrequently:true});};
+ const point=(event)=>{const box=canvas.getBoundingClientRect();return [Math.max(0,Math.min(w,(event.clientX-box.left)*w/box.width)),Math.max(0,Math.min(h,(event.clientY-box.top)*h/box.height))];};
+ const listen=(name,fn)=>buttons.find(b=>b.dataset.depthAction===name)?.addEventListener('click',fn);
+ if(mode==='birds'){
+  const scenes=[
+    {x:.524,y:.433,ja:'細い枝が交差する場所。白っぽい腹と濃い背の境目に注目。',en:'Look at crossing branches; notice the pale belly against the darker back.',found:['見つけた！ 枝の細さと鳥の体の小ささが比較できます。','You found it! Compare the narrow branch with the bird’s small body.']},
+    {x:.59,y:.43,ja:'斜めの幹の近く。葉の色とは違う橙色の部分が見えます。',en:'Look near the diagonal trunk for an orange patch distinct from the leaves.',found:['見つけた！ 橙色と白い羽の境目を、周囲の植物と見比べてください。','You found it! Compare the orange and white plumage with the surrounding plants.']},
+    {x:.365,y:.455,ja:'緑の枝が何本も交差する場所。茶色い翼と細長い尾を探して。',en:'Find the brown wing and long tail among crossing green branches.',found:['見つけた！ 尾と翼の向きが枝とは異なることも識別の手がかりです。','You found it! The direction of the tail and wing differs from the branches, another visual clue.']}
+  ];
+  let index=0,img=null,x=w*.18,y=h*.2,zoom=2.5,found=false,solved=new Set(),drag=null,request=0;
+  const radius=Math.min(w,h)*.235;
+  function draw(){
+    if(!img)return;
+    ctx.drawImage(img,0,0,w,h);
+    ctx.fillStyle='rgba(5,15,11,.22)';ctx.fillRect(0,0,w,h);
+    ctx.save();ctx.beginPath();ctx.arc(x,y,radius,0,Math.PI*2);ctx.clip();
+    ctx.drawImage(img,x*(1-zoom),y*(1-zoom),w*zoom,h*zoom);
+    ctx.restore();ctx.lineWidth=5;ctx.strokeStyle=found?'#e6c477':'#f8f3dd';ctx.beginPath();ctx.arc(x,y,radius,0,Math.PI*2);ctx.stroke();
+    ctx.strokeStyle='rgba(252,243,209,.65)';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(x-16,y);ctx.lineTo(x+16,y);ctx.moveTo(x,y-16);ctx.lineTo(x,y+16);ctx.stroke();
+  }
+  async function scene(i){
+    const id=++request;index=(i+3)%3;root.setAttribute('aria-busy','true');
+    try{const next=await load('/assets/depth-bird-'+(index+1)+'.webp');if(id!==request)return;img=next;x=w*.18;y=h*.2;found=false;score.textContent=(index+1)+'/3 · '+solved.size+'/3';say('枝の間を拡大して鳥を探そう。','Magnify between the branches to find the bird.');activate();draw();}catch{}finally{if(id===request)root.removeAttribute('aria-busy');}
+  }
+  const foundCheck=()=>{
+    if(!img)return;
+    const s=scenes[index],distance=Math.hypot(x-s.x*w,y-s.y*h);
+    if(distance<radius/zoom+22){found=true;solved.add(index);x=s.x*w;y=s.y*h;draw();score.textContent=(index+1)+'/3 · '+solved.size+'/3';result.textContent=s.found[en?1:0]+(solved.size===3?t(' 3つの景色すべてを発見しました。',' You found all three birds.'):'');}
+    else say('まだ見つかっていません。鳥が拡大窓の中心に入ったところで押してみてください。','Not quite. Move the magnified circle over the bird and try again.');
+  };
+  const move=event=>{[x,y]=point(event);found=false;draw();};
+  canvas.addEventListener('pointerdown',event=>{drag=event.pointerId;canvas.setPointerCapture?.(drag);move(event);});
+  canvas.addEventListener('pointermove',event=>{if(event.pointerId===drag)move(event);});
+  for(const ev of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(ev,()=>{drag=null;});
+  canvas.addEventListener('keydown',event=>{const d={ArrowLeft:[-24,0],ArrowRight:[24,0],ArrowUp:[0,-24],ArrowDown:[0,24]}[event.key];if(!d)return;event.preventDefault();x=Math.max(0,Math.min(w,x+d[0]));y=Math.max(0,Math.min(h,y+d[1]));found=false;draw();});
+  slider.addEventListener('input',()=>{zoom=Number(slider.value);draw();});
+  listen('check',foundCheck);listen('hint',()=>{let s=scenes[index];result.textContent=en?s.en:s.ja;});listen('next',()=>scene(index+1));scene(0);
+ }else if(mode==='stereo'){
+  let left,right,view='natural',shift=0,vertical=-12;
+  const lc=surface(),rc=surface();let scheduled=false;
+  const render=()=>{
+   if(!left||!right)return;
+   if(view==='natural'){ctx.drawImage(left,0,0,w,h);return;}
+   if(view==='pair'){ctx.fillStyle='#151c16';ctx.fillRect(0,0,w,h);ctx.drawImage(left,0,h/4,w/2,h/2);ctx.drawImage(right,w/2,h/4,w/2,h/2);return;}
+   lc.clearRect(0,0,w,h);rc.clearRect(0,0,w,h);lc.drawImage(left,0,0,w,h);rc.drawImage(right,shift,vertical,w,h);
+   const l=lc.getImageData(0,0,w,h),r=rc.getImageData(0,0,w,h),out=ctx.createImageData(w,h);
+   for(let k=0;k<out.data.length;k+=4){const a=.299*l.data[k]+.587*l.data[k+1]+.114*l.data[k+2],b=r.data[k+3]?( .299*r.data[k]+.587*r.data[k+1]+.114*r.data[k+2]):a;out.data[k]=a;out.data[k+1]=b;out.data[k+2]=b;out.data[k+3]=255;}
+   ctx.putImageData(out,0,0);
+  };
+  const queue=()=>{if(!scheduled){scheduled=true;requestAnimationFrame(()=>{scheduled=false;render();});}};
+  const pick=(value)=>{view=value;setActive(value);queue();};
+  listen('natural',()=>{pick('natural');say('実際の左側の写真。次は左右の写真の位置の差を比べてみましょう。','The actual left photograph. Next, compare the positions in both views.');});
+  listen('pair',()=>{pick('pair');say('左眼と右眼の位置から記録された、わずかに異なる二枚です。','Two slightly different views recorded from the left and right positions.');});
+  listen('anaglyph',()=>{pick('anaglyph');say('赤とシアンのずれは、同じ物が左右の画像で異なる位置に見える証拠です。','The red and cyan fringes show that the same object occupies different positions in the two images.');});
+  function focus(x,y,key){shift=x;vertical=y;slider.value=x;pick('anaglyph');setActive(key);if(key==='far')say('遠くの滝が重なるようにします。手前の馬や木の色ずれが残ることを比べてみてください。','The alignment favours the far waterfall. Compare the remaining colour fringes at the horses and trees.');else say('手前の馬が重なる位置に動かしました。滝の位置との差が現れます。','The alignment favours the nearer horses; observe how it differs at the waterfall.');}
+  listen('far',()=>focus(-6,-12,'far'));listen('near',()=>focus(0,-15,'near'));
+  slider.addEventListener('input',()=>{shift=Number(slider.value);pick('anaglyph');});
+  Promise.all([load('/assets/depth-yosemite-left.webp'),load('/assets/depth-yosemite-right.webp')]).then(([a,b])=>{left=a;right=b;activate();pick('natural');}).catch(()=>{});
+ }else if(mode==='clouds'){
+  const frames=new Map(),left=surface(),right=surface();let selected=0,baseline=0,compare=false,seq=0;
+  async function fetchFrame(n){if(!frames.has(n))frames.set(n,load('/assets/depth-cloud-'+String(n+1).padStart(2,'0')+'.webp'));return frames.get(n);}
+  async function render(){
+   const mine=++seq,selectedFrame=selected,reference=baseline,changing=compare;
+   root.setAttribute('aria-busy','true');try{
+    const [now,then]=await Promise.all([fetchFrame(selectedFrame),changing?fetchFrame(reference):Promise.resolve(null)]);
+    if(mine!==seq)return;
+    ctx.drawImage(now,0,0,w,h);
+    if(then){left.drawImage(then,0,0,w,h);right.drawImage(now,0,0,w,h);const a=left.getImageData(0,0,w,h),b=right.getImageData(0,0,w,h);let changed=0;
+     for(let k=0;k<b.data.length;k+=4){const d=Math.abs(a.data[k]-b.data[k])+Math.abs(a.data[k+1]-b.data[k+1])+Math.abs(a.data[k+2]-b.data[k+2]);if(d>150){changed++;b.data[k]=Math.round(b.data[k]*.62+255*.38);b.data[k+1]=Math.round(b.data[k+1]*.62+197*.38);b.data[k+2]=Math.round(b.data[k+2]*.62+69*.38);}}
+     ctx.putImageData(b,0,0);const pct=Math.round(100*changed/(w*h));result.textContent=t('記録した '+(reference+1)+' コマと現在の写真を比較。明暗・色の差が大きい画素：'+pct+'%（雲量ではありません）。','Compared with saved frame '+(reference+1)+': '+pct+'% of image pixels show a substantial colour/brightness change (not a measurement of cloud cover).');
+    }activate();score.textContent=String(selectedFrame+1).padStart(2,'0')+' / 12'+(changing?' · '+t('比較','COMPARE'):'');
+   }catch{}finally{if(mine===seq)root.removeAttribute('aria-busy');}
+  }
+  slider.addEventListener('input',()=>{selected=Number(slider.value);render();});
+  listen('save',()=>{baseline=selected;compare=false;setActive('save');say('第'+(baseline+1)+'コマを記録しました。スライダーを動かして別の空へ。','Saved frame '+(baseline+1)+'. Move the slider to another moment.');render();});
+  listen('change',()=>{compare=true;setActive('change');render();});listen('reset',()=>{compare=false;setActive('reset');say('現在の空の写真をそのまま表示しています。','Showing the recorded photograph without an overlay.');render();});
+  render();
+ }else if(mode==='watch'){
+  const v=root.querySelector('[data-depth-video]'),map=root.querySelector('[data-watch-map]'),marker=root.querySelector('[data-watch-target]'),playButton=buttons.find(b=>b.dataset.depthAction==='play');let x=.5,y=.5,zoom=1;
+  const draw=()=>{let tx=Math.max(100-zoom*100,Math.min(0,50-x*zoom*100)),ty=Math.max(100-zoom*100,Math.min(0,50-y*zoom*100));v.style.transformOrigin='0 0';v.style.transform='translate('+tx+'%, '+ty+'%) scale('+zoom+')';v.controls=zoom===1;marker.style.left=(x*100)+'%';marker.style.top=(y*100)+'%';marker.hidden=zoom===1;slider.value=zoom;};
+  const select=(a,b,k,jp,ep)=>{x=a;y=b;zoom=Math.max(2.5,zoom);setActive(k);say(jp,ep);draw();};
+  const sync=()=>{playButton.textContent=v.paused?t('映像を再生','Play the footage'):t('一時停止','Pause the footage');};
+  ['play','pause','ended'].forEach(ev=>v.addEventListener(ev,sync));
+  listen('play',()=>{if(v.paused)v.play().catch(()=>say('全体に戻ると動画の標準再生ボタンも使えます。','Return to the overview to use native video controls.'));else v.pause();});
+  listen('overview',()=>{x=y=.5;zoom=1;draw();setActive('overview');say('機構全体の映像です。気になる部品を選びましょう。','See the whole movement and choose a feature.');});
+  listen('wheel',()=>select(.23,.68,'wheel','金色の輪の往復運動に注目。拡大した映像でも動きが続きます。','Watch the golden wheel oscillate. The magnified footage continues to move.'));
+  listen('teeth',()=>select(.58,.68,'teeth','歯の一つひとつと隣り合う部品の位置を見比べます。','Compare individual gear teeth and the position of neighbouring parts.'));
+  listen('jewel',()=>select(.26,.57,'jewel','赤い石と金属の境目を拡大して、質感を観察します。','Magnify the boundary between the red jewel and metal.'));
+  slider.addEventListener('input',()=>{zoom=Number(slider.value);draw();});
+  map.addEventListener('click',event=>{const box=map.getBoundingClientRect();x=Math.max(0,Math.min(1,(event.clientX-box.left)/box.width));y=Math.max(0,Math.min(1,(event.clientY-box.top)/box.height));zoom=Math.max(2.5,zoom);setActive('');draw();});
+  controls.hidden=false;draw();
+
+ }
+}
+
+// An actual editable artboard: original public-domain artwork fragments are layered,
+// transformed by the user, and exported as a local PNG (no upload or account).
+for(const root of document.querySelectorAll('[data-depth-exhibit="collage"]')){
+ const en=root.lang==='en',t=(a,b)=>en?b:a,canvas=root.querySelector('canvas'),ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height,controls=root.querySelector('[data-depth-controls]'),range=root.querySelector('[data-depth-range]'),title=root.querySelector('[data-collage-title]'),message=root.querySelector('[data-depth-result]');
+ const ids=['56943','436528','39664','37305'],images=new Map(),items=[];
+ let selected=null,drag=null,saveUrl=null;
+ const load=id=>new Promise((ok,no)=>{const img=new Image();img.onload=()=>{images.set(id,img);ok();};img.onerror=no;img.src='/assets/depth-collage-'+id+'.webp';});
+ const font=()=>en?'bold 42px Georgia, serif':'bold 40px serif';
+ const bounds=o=>{const img=images.get(o.id),iw=w*o.size/100,ih=iw*img.height/img.width;return [iw,ih];};
+ function draw(edit=true){
+  ctx.fillStyle='#efe5ce';ctx.fillRect(0,0,w,h);
+  // A muted, fine paper grain drawn procedurally; the actual art fragments retain source colours.
+  ctx.fillStyle='rgba(87,72,42,.08)';for(let i=0;i<4200;i++){const x=(i*719)%w,y=(i*461)%h;ctx.fillRect(x,y,1+(i%2),1);}
+  ctx.fillStyle='#263c30';ctx.fillRect(42,42,w-84,16);ctx.fillStyle='#9c7b43';ctx.fillRect(42,h-132,w-84,2);
+  for(const o of items){
+   const [iw,ih]=bounds(o);ctx.save();ctx.translate(o.x,o.y);ctx.rotate(o.angle*Math.PI/180);ctx.shadowColor='rgba(31,25,15,.32)';ctx.shadowBlur=13;ctx.shadowOffsetX=4;ctx.shadowOffsetY=8;ctx.fillStyle='#fbf4e4';ctx.fillRect(-iw/2-8,-ih/2-8,iw+16,ih+16);ctx.shadowColor='transparent';ctx.drawImage(images.get(o.id),-iw/2,-ih/2,iw,ih);if(edit&&o===selected){ctx.lineWidth=3;ctx.strokeStyle='#c59843';ctx.strokeRect(-iw/2-10,-ih/2-10,iw+20,ih+20);}ctx.restore();
+  }
+  ctx.fillStyle='#eae0c7';ctx.fillRect(35,h-130,w-70,106);ctx.fillStyle='#273a2d';ctx.textAlign='center';ctx.font=font();
+  const text=title.value.trim()||t('無題','Untitled');ctx.fillText(text,w/2,h-78,w-106);ctx.font='20px Georgia';ctx.fillStyle='#746447';ctx.fillText('HIDDEN WORLDS  ·  ART FROM THE MET · CC0',w/2,h-43,w-100);
+ }
+ const select=o=>{selected=o;if(o)range.value=o.size;draw();};
+ function add(id){if(!images.has(id))return;if(items.length>=12){message.textContent=t('素材は12枚まで。いらないものを選んで外してから追加してください。','Up to 12 fragments. Remove a selected fragment before adding more.');return;}
+ const offset=items.length;let o={id,x:w*(.46+(offset%3-1)*.12),y:h*(.40+((offset%4)-1)*.07),size:42,angle:(offset%3-1)*6};items.push(o);select(o);}
+ function reset(){items.splice(0);items.push({id:'39664',x:w*.50,y:h*.26,size:77,angle:-5},{id:'436528',x:w*.53,y:h*.57,size:64,angle:5},{id:'56943',x:w*.24,y:h*.46,size:22,angle:-10});title.value=t('花のある世界','A world of flowers');select(items[2]);message.textContent=t('素材を選んで指で動かすと、構図が変わります。','Choose a fragment and drag it to change the composition.');}
+ const pt=event=>{const r=canvas.getBoundingClientRect();return [(event.clientX-r.left)*w/r.width,(event.clientY-r.top)*h/r.height];};
+ const hit=(x,y)=>[...items].reverse().find(o=>{const [iw,ih]=bounds(o),dx=x-o.x,dy=y-o.y,a=-o.angle*Math.PI/180,rx=dx*Math.cos(a)-dy*Math.sin(a),ry=dx*Math.sin(a)+dy*Math.cos(a);return Math.abs(rx)<iw/2+8&&Math.abs(ry)<ih/2+8;});
+ canvas.addEventListener('pointerdown',ev=>{const [x,y]=pt(ev),o=hit(x,y);if(!o)return;select(o);drag={id:ev.pointerId,dx:o.x-x,dy:o.y-y};canvas.setPointerCapture?.(ev.pointerId);});
+ canvas.addEventListener('pointermove',ev=>{if(!drag||ev.pointerId!==drag.id||!selected)return;const [x,y]=pt(ev);selected.x=Math.max(0,Math.min(w,x+drag.dx));selected.y=Math.max(40,Math.min(h-135,y+drag.dy));draw();});
+ for(const ev of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(ev,()=>drag=null);
+ canvas.addEventListener('keydown',ev=>{const v={ArrowLeft:[-15,0],ArrowRight:[15,0],ArrowUp:[0,-15],ArrowDown:[0,15]}[ev.key];if(!v||!selected)return;ev.preventDefault();selected.x+=v[0];selected.y+=v[1];draw();});
+ for(const b of root.querySelectorAll('[data-collage-add]'))b.addEventListener('click',()=>add(b.dataset.collageAdd));
+ const bind=(key,fn)=>root.querySelector('[data-depth-action="'+key+'"]').addEventListener('click',fn);
+ bind('rotate-left',()=>{if(selected){selected.angle-=10;draw();}});bind('rotate-right',()=>{if(selected){selected.angle+=10;draw();}});bind('front',()=>{if(selected){items.splice(items.indexOf(selected),1);items.push(selected);draw();}});
+ bind('delete',()=>{if(selected){items.splice(items.indexOf(selected),1);select(items.at(-1)||null);}});bind('reset',reset);range.addEventListener('input',()=>{if(selected){selected.size=Number(range.value);draw();}});title.addEventListener('input',()=>draw());
+ bind('save',()=>{draw(false);canvas.toBlob(blob=>{draw(true);if(!blob){message.textContent=t('画像を保存できませんでした。','The artwork could not be saved.');return;}if(saveUrl)URL.revokeObjectURL(saveUrl);saveUrl=URL.createObjectURL(blob);const a=document.createElement('a');a.href=saveUrl;a.download='hidden-worlds-collage.png';a.click();message.textContent=t('作品のPNGを作成しました。','Your PNG artwork is ready.');},'image/png');});
+ Promise.all(ids.map(load)).then(()=>{controls.hidden=false;reset();}).catch(()=>{message.textContent=t('作品素材の読み込みに失敗しました。','The art fragments could not be loaded.');});
+ window.addEventListener('pagehide',()=>{if(saveUrl)URL.revokeObjectURL(saveUrl);});
+}

@@ -84,7 +84,8 @@
         "keyword": "苔テラリウム 専用土 小容量",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "kokedama": {
     "verdict": "replace-core",
@@ -171,7 +172,8 @@
         "keyword": "苔玉 固定糸 緑 綿糸",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "leaf-printing": {
     "verdict": "replace-core",
@@ -258,7 +260,8 @@
         "keyword": "ゴム版画 ローラー 6cm",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "pressed-flower": {
     "verdict": "replace-core",
@@ -345,7 +348,8 @@
         "keyword": "押し花 ピンセット 先細 先丸",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "botanical-drawing": {
     "verdict": "replace-core",
@@ -432,7 +436,8 @@
         "keyword": "練り消し デッサン 小型",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "miniature-landscape": {
     "verdict": "replace-core",
@@ -519,7 +524,8 @@
         "keyword": "ジオラマ 樹木 1/150 1/220 ミックス",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "cyanotype": {
     "verdict": "preserve-guide-replace-core",
@@ -606,7 +612,8 @@
         "keyword": "写真 現像 バット A5 浅型 水洗い",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "suminagashi": {
     "verdict": "preserve",
@@ -693,7 +700,8 @@
         "keyword": "墨流し 水盤 浅型",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "marbling": {
     "verdict": "replace-core",
@@ -780,7 +788,8 @@
         "keyword": "マーブリング スポイト 目盛り 小型 複数",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "bookbinding": {
     "verdict": "replace-core",
@@ -867,7 +876,8 @@
         "keyword": "骨へら 紙折り 製本 ヘラ",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "paper-cutting": {
     "verdict": "replace-core",
@@ -954,7 +964,8 @@
         "keyword": "切り絵 額 はがき バックライト用",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "quilling": {
     "verdict": "replace-core",
@@ -1041,7 +1052,8 @@
         "keyword": "クイリング 土台 厚紙 ポストカード",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "origami-tessellation": {
     "verdict": "replace-core",
@@ -1128,7 +1140,8 @@
         "keyword": "折り紙 トレーシングペーパー 正方形",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "sashiko": {
     "verdict": "preserve-guide-replace-core",
@@ -1215,7 +1228,8 @@
         "keyword": "刺し子 指ぬき 皿付き",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "visible-mending": {
     "verdict": "replace-core",
@@ -1302,7 +1316,8 @@
         "keyword": "繕い針 ダーニング 針セット",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "nalbinding": {
     "verdict": "replace-core",
@@ -1389,7 +1404,8 @@
         "keyword": "裁縫 メジャー 柔らかい 150cm",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "loom-weaving": {
     "verdict": "replace-core",
@@ -1476,7 +1492,8 @@
         "keyword": "手織り 毛糸 緯糸 小巻",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "kumihimo": {
     "verdict": "replace-core",
@@ -1563,7 +1580,8 @@
         "keyword": "組紐 重り 後付け 小型 クリップ",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "temari": {
     "verdict": "replace-core",
@@ -1650,7 +1668,8 @@
         "keyword": "手まり 芯 土台 巻き済み 初心者",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "dorset-button": {
     "verdict": "replace-core",
@@ -1737,7 +1756,8 @@
         "keyword": "ボタン付け糸 ポリエステル 少量",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "insect-macro-photography": {
     "verdict": "upgrade",
@@ -1824,7 +1844,8 @@
         "keyword": "ミニ三脚 低位置 カメラ",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "kusamono": {
     "verdict": "upgrade",
@@ -1911,7 +1932,8 @@
         "keyword": "盆栽 水差し 細口",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "landscape-nature-journaling": {
     "verdict": "upgrade",
@@ -1998,7 +2020,8 @@
         "keyword": "ネイチャージャーナル スケッチブック A6",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "mushroom-photography": {
     "verdict": "upgrade",
@@ -2085,7 +2108,8 @@
         "keyword": "カメラ ミニ三脚 ローポジション",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "orchid-display": {
     "verdict": "upgrade",
@@ -2172,7 +2196,8 @@
         "keyword": "胡蝶蘭 透明鉢 スリット",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "rock-gardening": {
     "verdict": "upgrade",
@@ -2259,7 +2284,8 @@
         "keyword": "ロックガーデン 軽石 小粒",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "succulent-arranging": {
     "verdict": "upgrade",
@@ -2346,7 +2372,8 @@
         "keyword": "多肉植物 水はけ 用土",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "tide-pooling": {
     "verdict": "upgrade",
@@ -2433,7 +2460,8 @@
         "keyword": "スマホ 防水ケース ストラップ",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "asemic-writing": {
     "verdict": "replace",
@@ -2520,7 +2548,8 @@
         "keyword": "インク 裏抜けしにくい 紙",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "calligraphy-brush": {
     "verdict": "upgrade",
@@ -2607,7 +2636,8 @@
         "keyword": "書道 半紙 にじみ 少ない 練習",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "collage-art": {
     "verdict": "upgrade",
@@ -2672,7 +2702,7 @@
         ]
       }
     ],
-    "implemented": "review-only",
+    "implemented": "interactive-evidence",
     "currentGear": [
       {
         "keyword": "色紙 コラージュ アソート",
@@ -2694,7 +2724,9 @@
         "keyword": "コラージュ 素材紙 無地 詰め合わせ",
         "tracked": false
       }
-    ]
+    ],
+    "implementationDetail": "Four rights-verified Met CC0 artworks. Actual draggable, resizable, rotatable collage composition and client-side PNG export.",
+    "discoveryProfile": true
   },
   "flipbook-animation": {
     "verdict": "keep-extend",
@@ -2781,7 +2813,8 @@
         "keyword": "ライトボックス A5 トレース",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "paper-making": {
     "verdict": "upgrade",
@@ -2868,7 +2901,8 @@
         "keyword": "紙すき プレス ローラー 手動",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "paper-model-making": {
     "verdict": "upgrade",
@@ -2955,7 +2989,8 @@
         "keyword": "カッターマット A4 紙模型",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "pastel-drawing": {
     "verdict": "upgrade",
@@ -3042,7 +3077,8 @@
         "keyword": "ソフトパステル 入門 12色",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "pop-up-paper": {
     "verdict": "upgrade",
@@ -3129,7 +3165,8 @@
         "keyword": "紙工作 スティックのり 速乾",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "relief-linocut": {
     "verdict": "upgrade",
@@ -3216,7 +3253,8 @@
         "keyword": "版画 用紙 リノカット 手刷り",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "urban-sketching": {
     "verdict": "upgrade",
@@ -3303,7 +3341,8 @@
         "keyword": "スケッチブック ページクリップ 屋外",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "watercolor-sketchbook": {
     "verdict": "upgrade",
@@ -3390,7 +3429,8 @@
         "keyword": "水彩 パレット 小型 白",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "woodblock-printing": {
     "verdict": "upgrade",
@@ -3477,7 +3517,8 @@
         "keyword": "木版画 和紙 試し刷り",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "mosaic-art": {
     "verdict": "preserve",
@@ -3561,7 +3602,8 @@
         "keyword": "モザイクタイル 工作 目地材 少量",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "stained-glass": {
     "verdict": "replace",
@@ -3645,7 +3687,8 @@
         "keyword": "ステンドグラス サンキャッチャー ガラス 完成品",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "terracotta-figurines": {
     "verdict": "replace",
@@ -3729,7 +3772,8 @@
         "keyword": "粘土 テラコッタ色 自然乾燥 造形",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "watch-collecting": {
     "verdict": "replace",
@@ -3791,7 +3835,7 @@
         ]
       }
     ],
-    "implemented": "review-only",
+    "implemented": "interactive-evidence",
     "currentGear": [
       {
         "keyword": "機械式 腕時計 自動巻き",
@@ -3813,7 +3857,9 @@
         "keyword": "腕時計 ベルト 交換 革 バネ棒 ラグ幅",
         "tracked": false
       }
-    ]
+    ],
+    "implementationDetail": "Licensed real moving watch footage. Live zoom on the same video at selected mechanism positions, whole view and play/pause controls.",
+    "discoveryProfile": true
   },
   "wheel-pottery": {
     "verdict": "replace",
@@ -3897,7 +3943,8 @@
         "keyword": "陶芸 ろくろ トンボ 測り",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "wooden-marquetry": {
     "verdict": "preserve",
@@ -3981,7 +4028,8 @@
         "keyword": "木工用 接着剤 突板 水性",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "woodturning": {
     "verdict": "replace",
@@ -4065,7 +4113,8 @@
         "keyword": "木工旋盤用 木材 ブランク 乾燥",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "analog-film-photography": {
     "verdict": "preserve",
@@ -4149,7 +4198,8 @@
         "keyword": "35mm レンズ付きフィルム フラッシュ",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "coin-collecting": {
     "verdict": "preserve",
@@ -4233,7 +4283,8 @@
         "keyword": "コイン ルーペ 5倍 LED",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "fountain-pen-ink-swatches": {
     "verdict": "replace",
@@ -4317,7 +4368,8 @@
         "keyword": "万年筆 コンバーター メーカー 対応",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "kaleidoscope-collecting": {
     "verdict": "preserve",
@@ -4401,7 +4453,8 @@
         "keyword": "万華鏡 オイル ワンド 完成品",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "lunar-observing": {
     "verdict": "replace",
@@ -4485,7 +4538,8 @@
         "keyword": "双眼鏡 三脚 アダプター 取付 対応",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "sundial-observation": {
     "verdict": "preserve",
@@ -4569,7 +4623,8 @@
         "keyword": "防水 野帳 フィールドノート 方眼",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "urban-night-photography": {
     "verdict": "preserve",
@@ -4653,7 +4708,8 @@
         "keyword": "カメラ バッテリー 純正 対応機種",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "bicycle-trials": {
     "verdict": "replace",
@@ -4737,7 +4793,8 @@
         "keyword": "バイクトライアル 自転車 20インチ 完成車",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "disc-golf": {
     "verdict": "replace",
@@ -4821,7 +4878,8 @@
         "keyword": "ディスクゴルフ ミッドレンジ 初心者",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "fingerboarding": {
     "verdict": "replace",
@@ -4905,7 +4963,8 @@
         "keyword": "フィンガーボード ベアリング ウィール 対応",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "indoor-rc-drift": {
     "verdict": "replace",
@@ -4989,7 +5048,8 @@
         "keyword": "RC ドリフト 1/28 タイヤ カーペット 路面",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "kite-flying": {
     "verdict": "replace",
@@ -5073,7 +5133,8 @@
         "keyword": "カイト リール 糸付き 一本糸",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "yo-yo-tricks": {
     "verdict": "replace",
@@ -5157,7 +5218,8 @@
         "keyword": "ヨーヨー ベアリング オイル レスポンシブ",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "calisthenics": {
     "verdict": "replace",
@@ -5244,7 +5306,8 @@
         "keyword": "自重トレーニング 記録ノート",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "kettlebell-sport": {
     "verdict": "replace",
@@ -5331,7 +5394,8 @@
         "keyword": "スポーツ スマートウォッチ GPS 心拍",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "indian-clubs": {
     "verdict": "replace",
@@ -5418,7 +5482,8 @@
         "keyword": "トレーニングウェア 袖 ストレッチ",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "grip-sport": {
     "verdict": "replace",
@@ -5505,7 +5570,8 @@
         "keyword": "トレーニング記録ノート 握力",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "hand-balancing": {
     "verdict": "replace",
@@ -5592,7 +5658,8 @@
         "keyword": "スポーツ スマートウォッチ GPS 心拍",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "parkour": {
     "verdict": "replace",
@@ -5679,7 +5746,8 @@
         "keyword": "トレーニング マット 滑り止め",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "gymnastics-rings": {
     "verdict": "replace",
@@ -5766,7 +5834,8 @@
         "keyword": "体操 つり輪 観戦 ルール 本",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "slacklining": {
     "verdict": "replace",
@@ -5853,7 +5922,8 @@
         "keyword": "アウトドア スポーツタオル 速乾",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "bouldering": {
     "verdict": "preserve mechanics; replace visual",
@@ -5940,7 +6010,8 @@
         "keyword": "ボルダリング テーピング 指",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "stone-lifting": {
     "verdict": "replace",
@@ -6027,7 +6098,8 @@
         "keyword": "日本 民俗 博物館 ガイド",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "ninja-history": {
     "verdict": "preserve framing; replace visual",
@@ -6114,7 +6186,8 @@
         "keyword": "日本の城 図鑑 伊賀上野城",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "iaido": {
     "verdict": "preserve framing; replace visual",
@@ -6201,7 +6274,8 @@
         "keyword": "日本武道館 建築 図録",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "capoeira": {
     "verdict": "replace",
@@ -6288,7 +6362,8 @@
         "keyword": "カシシ ブラジル 打楽器",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "silat": {
     "verdict": "replace",
@@ -6375,7 +6450,8 @@
         "keyword": "東南アジア 博物館 図録",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "hema-history": {
     "verdict": "replace",
@@ -6462,7 +6538,8 @@
         "keyword": "西洋 甲冑 美術史 図録",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "tai-chi": {
     "verdict": "replace",
@@ -6549,7 +6626,8 @@
         "keyword": "スポーツウェア 羽織り 軽量",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "memory-palace": {
     "verdict": "preserve mechanics; replace presentation",
@@ -6636,7 +6714,8 @@
         "keyword": "デジタルタイマー 学習 置き型",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "perfumery": {
     "verdict": "replace",
@@ -6723,7 +6802,8 @@
         "keyword": "香水 歴史 香水瓶 図鑑",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "chess": {
     "verdict": "preserve playable puzzle; replace visual framing",
@@ -6810,7 +6890,8 @@
         "keyword": "チェス 棋譜 ノート",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "classical-ciphers": {
     "verdict": "rename or source-correct, then replace visual",
@@ -6897,7 +6978,8 @@
         "keyword": "古代 世界史 地図 図鑑",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "world-mythology": {
     "verdict": "preserve comparison; replace map emphasis",
@@ -6984,7 +7066,8 @@
         "keyword": "美術鑑賞 双眼鏡 美術館",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "table-magic": {
     "verdict": "replace visual; preserve attention concept",
@@ -7071,7 +7154,8 @@
         "keyword": "卓上 ミラー スタンド 練習",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "speedcubing": {
     "verdict": "preserve real engine; upgrade framing",
@@ -7158,7 +7242,8 @@
         "keyword": "4x4 スピードキューブ 初心者",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "soroban": {
     "verdict": "preserve real controls; upgrade framing",
@@ -7245,7 +7330,8 @@
         "keyword": "そろばん ケース 13桁",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "stamp-carving": {
     "verdict": "upgrade",
@@ -7329,7 +7415,8 @@
         "keyword": "消しゴムはんこ トレーシングペーパー",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "letterpress": {
     "verdict": "upgrade",
@@ -7413,7 +7500,8 @@
         "keyword": "活版印刷 活字 金属 アルファベット",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "kintsugi": {
     "verdict": "upgrade",
@@ -7497,7 +7585,8 @@
         "keyword": "金継ぎ 漆 ニトリル手袋",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "paper-clay-miniatures": {
     "verdict": "replace",
@@ -7581,7 +7670,8 @@
         "keyword": "ミニチュア 粘土 カッティングマット",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "wire-sculpture": {
     "verdict": "upgrade",
@@ -7665,7 +7755,8 @@
         "keyword": "ラジオペンチ 先細 ワイヤー 工作",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "intaglio-drypoint": {
     "verdict": "replace",
@@ -7749,7 +7840,8 @@
         "keyword": "凹版 版画 拭き取り 紗",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "stereoscopy": {
     "verdict": "upgrade",
@@ -7811,7 +7903,7 @@
         ]
       }
     ],
-    "implemented": "review-only",
+    "implemented": "interactive-evidence",
     "currentGear": [
       {
         "keyword": "ステレオスコープ ビューア 写真",
@@ -7833,7 +7925,9 @@
         "keyword": "スマートフォン 三脚 固定 ホルダー",
         "tracked": false
       }
-    ]
+    ],
+    "implementationDetail": "Genuine 1871–1878 LOC Watkins stereo photographs; alignment of distant waterfall and foreground horses; actual grayscale channel composite and paired views.",
+    "discoveryProfile": true
   },
   "dip-pen-lettering": {
     "verdict": "upgrade",
@@ -7917,7 +8011,8 @@
         "keyword": "つけペン ペン軸 平ペン用",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "pinhole-camera": {
     "verdict": "replace",
@@ -8001,7 +8096,8 @@
         "keyword": "ピンホール 穴あき 真鍮板",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "tangram-design": {
     "verdict": "preserve",
@@ -8085,7 +8181,8 @@
         "keyword": "タングラム マグネット 7ピース",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "book-nook": {
     "verdict": "replace",
@@ -8169,7 +8266,8 @@
         "keyword": "ミニチュア LED 電池式 暖色",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "rc-crawling": {
     "verdict": "preserve",
@@ -8253,7 +8351,8 @@
         "keyword": "RCクローラー タイヤ インナー 1.0インチ",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "fluorescent-minerals": {
     "verdict": "preserve",
@@ -8337,7 +8436,8 @@
         "keyword": "鉱物標本 ケース 黒 ベース",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "motorcycle-gymkhana": {
     "verdict": "upgrade",
@@ -8421,7 +8521,8 @@
         "keyword": "バイク プロテクター 胸部 CE",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "bismuth-crystals": {
     "verdict": "preserve",
@@ -8505,7 +8606,8 @@
         "keyword": "鉱物保管 UVカット コレクションケース",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "alpine-plant-growing": {
     "verdict": "replace",
@@ -8589,7 +8691,8 @@
         "keyword": "山野草 土 小粒 軽石",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "birdwatching": {
     "verdict": "upgrade",
@@ -8651,7 +8754,7 @@
         ]
       }
     ],
-    "implemented": "review-only",
+    "implemented": "interactive-evidence",
     "currentGear": [
       {
         "keyword": "双眼鏡 8x32 バードウォッチング",
@@ -8673,7 +8776,9 @@
         "keyword": "双眼鏡 ハーネス フィールド",
         "tracked": false
       }
-    ]
+    ],
+    "implementationDetail": "Three high-resolution Pexels real scenes; touch-operated binocular magnification of the same photograph, search-and-discover target checking, zoom, field notes.",
+    "discoveryProfile": true
   },
   "bonsai": {
     "verdict": "upgrade",
@@ -8757,7 +8862,8 @@
         "keyword": "盆栽 回転台 手回し",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "cloud-spotting": {
     "verdict": "replace",
@@ -8819,7 +8925,7 @@
         ]
       }
     ],
-    "implemented": "review-only",
+    "implemented": "interactive-evidence",
     "currentGear": [
       {
         "keyword": "雲観察 図鑑 フィールドノート",
@@ -8841,7 +8947,9 @@
         "keyword": "観察ノート 耐水 野外",
         "tracked": false
       }
-    ]
+    ],
+    "implementationDetail": "Twelve sequential frames from one verified real Pexels time lapse; save a comparison moment, scrub, overlay substantial pixel colour/brightness changes. Not a cloud-cover measure.",
+    "discoveryProfile": true
   },
   "ikebana": {
     "verdict": "upgrade",
@@ -8925,7 +9033,8 @@
         "keyword": "いけばな 水盤 浅型",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "zine-making": {
     "verdict": "preserve",
@@ -9009,7 +9118,8 @@
         "keyword": "A4 色上質紙 中厚口",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "basket-weaving": {
     "verdict": "replace",
@@ -9093,7 +9203,8 @@
         "keyword": "かご編み 籐 丸芯 2mm",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "block-print-textile": {
     "verdict": "preserve",
@@ -9177,7 +9288,8 @@
         "keyword": "布用 スタンプ パッド 無地",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "bobbin-lace": {
     "verdict": "replace",
@@ -9261,7 +9373,8 @@
         "keyword": "ボビンレース 図案 初心者 本",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "crochet-amigurumi": {
     "verdict": "replace",
@@ -9345,7 +9458,8 @@
         "keyword": "毛糸 とじ針 先丸",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "cross-stitch": {
     "verdict": "preserve",
@@ -9429,7 +9543,8 @@
         "keyword": "クロスステッチ アイーダ 14カウント",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "macrame": {
     "verdict": "replace",
@@ -9513,7 +9628,8 @@
         "keyword": "マクラメ キット コースター",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "natural-indigo": {
     "verdict": "replace",
@@ -9597,7 +9713,8 @@
         "keyword": "染色用 保護エプロン 防水",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "needle-felting": {
     "verdict": "replace",
@@ -9681,7 +9798,8 @@
         "keyword": "羊毛フェルト 芯材 ベース羊毛",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "quilting": {
     "verdict": "preserve",
@@ -9765,7 +9883,8 @@
         "keyword": "パッチワーク ロータリーカッター マット セット",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "shibori": {
     "verdict": "replace",
@@ -9849,7 +9968,8 @@
         "keyword": "絞り染め 綿 ハンカチ 無地",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "tablet-weaving": {
     "verdict": "preserve",
@@ -9933,7 +10053,8 @@
         "keyword": "カード織り 四つ穴 カード",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "tapestry-weaving": {
     "verdict": "preserve",
@@ -10017,7 +10138,8 @@
         "keyword": "タペストリー 織り 針 先丸",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "tatting": {
     "verdict": "replace",
@@ -10101,7 +10223,8 @@
         "keyword": "タティングレース ピコゲージ",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "ceramics-handbuilding": {
     "verdict": "replace",
@@ -10185,7 +10308,8 @@
         "keyword": "陶芸 キャンバス 粘土 作業 マット",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "fountain-pen-collecting": {
     "verdict": "preserve",
@@ -10269,7 +10393,8 @@
         "keyword": "万年筆 カートリッジ メーカー 対応",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "mechanical-keyboards": {
     "verdict": "preserve",
@@ -10353,7 +10478,8 @@
         "keyword": "メカニカルキーボード スイッチ 3ピン 5ピン",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "miniature-dollhouse": {
     "verdict": "preserve",
@@ -10437,7 +10563,8 @@
         "keyword": "ドールハウス 壁紙 1:12",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "model-railways": {
     "verdict": "preserve",
@@ -10521,7 +10648,8 @@
         "keyword": "Nゲージ リレーラー",
         "tracked": true
       }
-    ]
+    ],
+    "discoveryProfile": true
   },
   "model-sailing-ships": {
     "verdict": "replace",
@@ -10605,6 +10733,7 @@
         "keyword": "木製 模型 クランプ 小型",
         "tracked": false
       }
-    ]
+    ],
+    "discoveryProfile": true
   }
 }

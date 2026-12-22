@@ -1,1 +1,14 @@
-{"name":"hidden-worlds","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node src/build.mjs","preview":"PREVIEW=1 node src/build.mjs","test":"node test/check.mjs && node test/bismuth-check.mjs && node test/decision-check.mjs && node test/journey-check.mjs && node test/studio-check.mjs"},"engines":{"node":">=20"}}
+{
+  "name": "hidden-worlds",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "preview": "PREVIEW=1 node src/build.mjs",
+    "test": "node test/check.mjs && node test/bismuth-check.mjs && node test/decision-check.mjs && node test/journey-check.mjs && node test/studio-check.mjs && node test/discovery-check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
