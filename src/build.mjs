@@ -237,7 +237,12 @@ for(const l of langs){
 fs.rmSync(dist,{force:true,recursive:true});fs.mkdirSync(dist,{recursive:true});fs.cpSync(path.join(root,'assets'),path.join(dist,'assets'),{recursive:true});
 // Batch-delivered binary media is reconstructed byte-for-byte at build time.
 // It is not served as base64 or fetched at runtime.
-const packedMedia=JSON.parse(fs.readFileSync(path.join(root,'src/media-release-20261222.json'),'utf8'));
+const packedMedia={};
+for(const f of fs.readdirSync(path.join(root,'src')).filter(n=>/^media-release-[0-9]{8}[a-z]?\.json$/.test(n)).sort()){
+ for(const [name,record] of Object.entries(JSON.parse(fs.readFileSync(path.join(root,'src',f),'utf8')))){
+  if(Object.hasOwn(packedMedia,name))throw Error('Duplicate packed media '+name);packedMedia[name]=record;
+ }
+}
 for(const [name,record] of Object.entries(packedMedia)){
  if(!/^[a-z0-9-]+\.(mp3|mp4|webp)$/.test(name))throw Error('Invalid media path: '+name);
  const bytes=Buffer.from(record.base64,'base64');

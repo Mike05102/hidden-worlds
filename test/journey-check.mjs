@@ -68,3 +68,18 @@ assert.ok(Math.abs(poleShadow(35.68,23.44,720).meters-.217)<.005);
 assert.ok(Math.abs(poleShadow(35.68,-23.44,720).meters-1.67)<.01);
 assert.ok(poleShadow(0,0,720).meters<1e-8&&poleShadow(0,0,360)===null);
 console.log('PASS: four bilingual experiment entry points, licensed bird audio and solar-shadow calculation.');
+for(const lang of ['', 'en/'])for(const [slug,id,script] of [
+ ['calligraphy-brush','brush-lab','brush-lab-v1.mjs'],
+ ['flipbook-animation','flipbook-lab','flipbook-lab-v1.mjs'],
+ ['mosaic-art','mosaic-lab','mosaic-lab-v1.mjs'],
+ ['analog-film-photography','negative-lab','negative-lab-v1.mjs'],
+ ['coin-collecting','coin-lab','coin-lab-v1.mjs'],
+ ['mechanical-keyboards','keyboard-lab','keyboard-lab-v1.mjs']]){
+ const html=readFileSync(new URL('../dist/'+lang+'hobbies/'+slug+'/index.html',import.meta.url),'utf8');
+ assert.ok(html.includes('href="#'+id+'"')&&html.includes('id="'+id+'"')&&html.includes('/assets/'+script));
+ if(slug==='mechanical-keyboards')assert.equal((html.match(/<audio controls preload="none"/g)||[]).length,2);
+ if(slug==='coin-collecting'){assert.equal((html.match(/data-coin-case/g)||[]).length,2);assert.ok(html.includes('Lost Dutchman Rare Coins'));}
+ if(slug==='analog-film-photography')assert.ok(html.includes('Lozère')&&html.includes('negative-lab-reference.webp'));
+ if(slug==='flipbook-animation')assert.ok(html.includes('Muybridge')&&html.includes('max="10"'));
+}
+console.log('PASS: six additional bilingual hands-on exhibits with original source credits and mobile interaction entry points.');

@@ -1,3 +1,9 @@
+import {keyboardLab} from './keyboard-lab.mjs';
+import {negativeLab} from './negative-lab.mjs';
+import {coinLab} from './coin-lab.mjs';
+import {flipbookLab} from './flipbook-lab.mjs';
+import {brushLab} from './brush-lab.mjs';
+import {mosaicLab} from './mosaic-lab.mjs';
 import {birdLab} from './bird-lab.mjs';
 import {turningBand} from './turning-band.mjs';
 import {sundialLab} from './sundial-lab.mjs';
@@ -16,6 +22,12 @@ export function newExhibitLayout(l,r,{ordinal,group,guide,home,item,labGear,allR
   'kaleidoscope-collecting':['mirror-lab',t('自分で模様をつくる','Make your own patterns'),mirrorLab],
   'tablet-weaving':['turning-band',t('模様を自分で織る','Weave a pattern yourself'),turningBand],
   'birdwatching':['bird-lab',t('耳で野鳥を見つける','Identify birds by ear'),birdLab],
+  'flipbook-animation':['flipbook-lab',t('写真をめくって動かす','Turn the photos into motion'),flipbookLab],
+  'calligraphy-brush':['brush-lab',t('指で毛筆を試す','Try a brush stroke'),brushLab],
+  'mosaic-art':['mosaic-lab',t('自分でモザイクを作る','Make a mosaic'),mosaicLab],
+  'analog-film-photography':['negative-lab',t('ネガから写真を現す','Reveal a photo from its negative'),negativeLab],
+  'coin-collecting':['coin-lab',t('硬貨に刻まれた謎を読む','Read a coin’s clues'),coinLab],
+  'mechanical-keyboards':['keyboard-lab',t('打鍵音を聞き比べる','Compare real keystroke sounds'),keyboardLab],
   'sundial-observation':['sundial-lab',t('影が消える場所を探す','Find where shadows vanish'),sundialLab]
  })[r.slug];
  const opening=atlasOpening(l,{row:{plates:[{asset:hero.file.slice(0,-5),alt:hero.alt}],intro:r.intro,deck:r.story},name:n,definition:r.definition?j(r.definition):null,ordinal,family:group[1].toUpperCase(),group:r.group,origin:home,trail:[guide,E(j(group))],action:'<div class="atlas-jumps"><a href="'+(experiment?'#'+experiment[0]:'#try-it')+'">'+(experiment?experiment[1]:journey?.label||t('写真で見どころへ','See what to look for'))+' ↓</a><a href="#gear">'+t('最初の一歩','Find a first step')+' ↓</a></div>',subject:r.slug,portrait:hero.width/hero.height<1.12});
