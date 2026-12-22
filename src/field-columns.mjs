@@ -33,3 +33,15 @@ addColumns(textileColumns);
 
 import {objectColumns} from "./field-notes/objects-and-optics.mjs";
 addColumns(objectColumns);
+
+import {potential} from './potential.mjs';
+for(const t of potential){
+ const articles=Object.fromEntries(t.guides.map((g,i)=>[g.slug,{
+ title:g.title,heading:g.title,link:g.title,lead:g.intro,
+ photo:t.images[(i+1)%t.images.length].file.replace(/\.webp$/,''),
+ alt:t.images[(i+1)%t.images.length].alt,
+ sections:g.sections.map(s=>[s.heading,s.body]),sources:g.sources.map(s=>[s.name,s.url]),
+ cta:['展示を見る・道具を選ぶ','See the exhibit and choose tools','#gear']
+ }]));
+ columnTopics[t.slug]={label:t.slug.toUpperCase().replaceAll('-',' '),anchor:t.slug+'-reading',short:['関連コラム','Field notes'],articles};
+}

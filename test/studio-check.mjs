@@ -1,3 +1,4 @@
+import {potentialBySlug} from '../src/potential.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -6,7 +7,7 @@ import {catalog} from '../src/collections.mjs';
 const read=file=>readFileSync(file,'utf8');
 const plates=JSON.parse(read('src/field-plates.json'));
 const rows=[...read('docs/exhibits.md').matchAll(/^\| (\d+) \| ([\w-]+) \| (改修|維持) \| (.+) \|$/gm)];
-assert.deepEqual(rows.map(r=>r[2]),Object.keys(catalog));
+assert.deepEqual(rows.map(r=>r[2]),Object.keys(catalog).filter(x=>!potentialBySlug[x]));
 assert.equal(rows.length,100);
 assert.equal(rows.filter(r=>r[3]==='改修').length,84);
 assert.equal(Object.keys(plates).length,9);

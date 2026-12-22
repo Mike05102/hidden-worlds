@@ -67,3 +67,11 @@ export const custom=[
 
 checkExpansion(groups,Object.keys(catalog));
 for(const r of newExhibits){catalog[r.slug]=[r.group,r.difficulty,0];custom.push([r.slug,r.name,r.intro,r.story,r.variants,r.steps,r.gear,r.safety||null]);}
+
+import {potential,potentialGroups} from './potential.mjs';
+for(const r of potential){
+ if(Object.hasOwn(catalog,r.slug))throw Error('Duplicate potential exhibit '+r.slug);
+ groups[r.category]=potentialGroups[r.category];
+ catalog[r.slug]=[r.category,2,0];
+ custom.push([r.slug,r.name,r.intro,r.history,r.types.map(x=>x.name),[],r.gear.map(x=>[x.keyword,x.name[1]]),null]);
+}

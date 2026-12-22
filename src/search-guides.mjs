@@ -44,3 +44,9 @@ export const guideData={
  optical:{title:pair('蛍光鉱物・結晶・光で遊ぶ趣味','Fluorescent Minerals, Crystals and Optical Hobbies'),desc:pair('蛍光鉱物の暗所展示、ビスマス結晶の段差、ピンホールカメラの上下が逆の像。肉眼では見過ごす違いを観察する趣味。','Explore glowing mineral displays, stair-step bismuth crystals and the inverted view of a pinhole camera. Find a hobby that changes what you notice.'),lead:pair('色が光で変わって見える標本なら蛍光鉱物、角度で表情が変わる標本ならビスマス結晶。自分で光の道筋を確かめたいなら、明るい窓辺を映すピンホール箱から。','Visit a fluorescent mineral display to see colors under different illumination, look at bismuth from an angle for its steps, or make a simple pinhole projection box to follow the path of light.'),order:['fluorescent-minerals','bismuth-crystals','pinhole-camera']},
  motion:{title:pair('操る趣味｜RCクローラーとバイクジムカーナ','Hobbies in Motion: RC Crawling and Motorcycle Gymkhana'),desc:pair('RCクローラーの岩越えとバイクジムカーナの小回り。速さより進む線を読む楽しさを、体験と観戦の入り口から紹介。','Compare RC rock crawling with precision motorcycle riding. Both reward reading a line, but you can start with a tabletop obstacle or a supervised event.'),lead:pair('机ほどの広さでルートを作りたいならRCクローラー。パイロンを回る選手のラインを見比べたいならバイクジムカーナの観戦から。後者の実技は閉鎖コースでの講習を選びます。','Choose RC crawling to build a small course you can control on a tabletop. To watch what a rider does between cones, try a gymkhana spectator session; any riding belongs in a supervised closed-course setting.'),order:['rc-crawling','motorcycle-gymkhana']}
 };
+
+import {potential,potentialGroupData} from './potential.mjs';
+for(const [group,d] of Object.entries(potentialGroupData)){
+ const entries=potential.filter(x=>x.category===group);
+ if(entries.length)guideData[group]={...d,order:entries.slice(0,3).map(x=>x.slug)};
+}

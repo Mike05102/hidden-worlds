@@ -1,3 +1,4 @@
+import {potential,potentialBySlug,potentialLabGroups} from './potential.mjs';
 import {studio as studioa} from './studio-a.mjs';
 import {studio as studiob} from './studio-b.mjs';
 import {studio as studioc} from './studio-c.mjs';
@@ -31,11 +32,19 @@ import { groups, catalog, custom, featured } from './collections.mjs'; import {p
 import {notes} from './exhibit-notes.mjs'; import {galleries,variantAlts} from './exhibit-visuals.mjs';
 import {openings} from './exhibit-stories.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url)), dist=path.join(root,'dist');
+const packedMedia={};
+for(const f of fs.readdirSync(path.join(root,'src')).filter(n=>/^media-release-[0-9]{8}[a-z]?\.json$/.test(n)).sort()){
+ for(const [name,record] of Object.entries(JSON.parse(fs.readFileSync(path.join(root,'src',f),'utf8')))){
+  if(Object.hasOwn(packedMedia,name))throw Error('Duplicate packed media '+name);packedMedia[name]=record;
+ }
+}
+
 const preview=process.env.PREVIEW==='1';
 const bundleName=(file)=>{const ext=path.extname(file), digest=createHash('sha256').update(fs.readFileSync(path.join(root,'assets',file))).digest('hex').slice(0,12);return file.slice(0,-ext.length)+'.'+digest+ext;};
 const cssName=bundleName('style.css'), jsName=bundleName('site.js'), rcName=bundleName('rc-rock.mjs'),tryName=bundleName('study-view.mjs'),inkName=bundleName('study-ink.mjs');
 const studios={a:studioa,b:studiob,c:studioc,d:studiod,e:studioe,f:studiof,g:studiog};
 const labFiles={
+ ...Object.fromEntries([...new Set(potential.map(x=>x.labGroup))].map(k=>['potential-'+k,['potential.css','potential-'+k+'.css','potential-'+k+'.js']])),
  ...Object.fromEntries(Object.keys(studios).map(key=>['studio-'+key,
    ['css','mjs'].map(ext=>'studio-'+key+'.'+ext)
  ])),
@@ -59,26 +68,26 @@ const items=new Map([...custom,...additional].map(row=>[row[0],row]));
 const all=Object.keys(catalog);
 const studies=Object.assign({}, ...['study-crafts.json','study-objects.json'].map(file=>JSON.parse(fs.readFileSync(path.join(root,'src',file),'utf8'))));
 const pairOk=v=>Array.isArray(v)&&v.length===2&&v.every(x=>typeof x==='string'&&x.trim().length>0);
-for(const slug of all.filter(x=>!newBySlug[x]&&!['bismuth-crystals','kintsugi','letterpress'].includes(x))){
+for(const slug of all.filter(x=>!newBySlug[x]&&!potentialBySlug[x]&&!['bismuth-crystals','kintsugi','letterpress'].includes(x))){
  const o=observations[slug];if(!o||![o.title,o.result].every(pairOk)||o.tests.length<2||!o.tests.every(x=>[x.name,x.evidence].every(pairOk)))throw Error('Missing checked observation notes: '+slug);
 }
 const discovery=['moss-terrarium','rc-crawling','fluorescent-minerals','book-nook','motorcycle-gymkhana','bismuth-crystals'];
 const expansionSlugs=new Set(discovery.slice(1));
 const homeOrder=[...new Set([...discovery.filter(s=>all.includes(s)),...all])];
-if(items.size!==all.length||all.some(s=>!items.has(s)||(!newBySlug[s]&&(notes[s]?.length!==4||!openings[s]?.length))))throw Error('Editorial rows must cover every catalog slug exactly once');
+if(items.size!==all.length||all.some(s=>!items.has(s)||(!newBySlug[s]&&!potentialBySlug[s]&&(notes[s]?.length!==4||!openings[s]?.length))))throw Error('Editorial rows must cover every catalog slug exactly once');
 if(gsc&&!/^[a-zA-Z0-9_-]+$/.test(gsc))throw Error('Invalid Google verification token');
 const affiliateConfigured=!preview&&affiliate.siteVerified===origin&&Object.values(affiliate.links).some(v=>Object.keys(v).length);
 const pages=new Map(), langs=['ja','en']; const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const j=(a,l)=>a?.[l==='ja'?0:1]??''; const t=(l,a,b)=>l==='ja'?a:b;
 const url=(l,p='')=>(l==='en'?'/en/':'/')+p;
-const artExt=(slug,size)=>fs.existsSync(path.join(root,'assets',slug+'-'+size+'.webp'));
+const artExt=(slug,size)=>Object.hasOwn(packedMedia,slug+'-'+size+'.webp')||fs.existsSync(path.join(root,'assets',slug+'-'+size+'.webp'));
 const picture=(slug,l,cls='',eager=false)=>{
- const fresh=newBySlug[slug];
- const alt=fresh?j(fresh.photos[0].alt,l):slug==='hero'?t(l,'ガラスの瓶の中の苔と小さなシダを接写した展示イメージ','A close-up editorial image of moss and small ferns inside a glass jar'):j(items.get(slug)?.[1],l)+t(l,'の展示イメージ',' editorial illustration');
+ const fresh=newBySlug[slug], pot=potentialBySlug[slug];
+ const alt=pot?j(pot.images[0].alt,l):fresh?j(fresh.photos[0].alt,l):slug==='hero'?t(l,'ガラスの瓶の中の苔と小さなシダを接写した展示イメージ','A close-up editorial image of moss and small ferns inside a glass jar'):j(items.get(slug)?.[1],l)+t(l,'の展示イメージ',' editorial illustration');
  const source=artExt(slug,'large')?slug:slug==='hero'?'moss-terrarium':slug;
  if(!artExt(source,'large'))return '<div class="art-missing" aria-hidden="true"><span>'+E(groups[catalog[slug]?.[0]||'nature'][5])+'</span></div>';
- const hero=source==='hero'; const widths=fresh?[fresh.photos[0].thumbWidth||480,fresh.photos[0].width]:hero?[640,1280]:discovery.includes(source)&&source!=='moss-terrarium'?[360,960]:[360,720];
- return '<img class="'+cls+'" src="/assets/'+source+'-large.webp" srcset="/assets/'+source+'-small.webp '+widths[0]+'w, /assets/'+source+'-large.webp '+widths[1]+'w" sizes="'+(hero?'(max-width: 750px) 100vw, 80vw':cls==='detail-image'?'(max-width: 750px) 100vw, 50vw':'(max-width: 650px) 94vw, (max-width: 960px) 48vw, 32vw')+'" alt="'+E(alt)+'" width="'+widths[1]+'" height="'+(fresh?fresh.photos[0].height:Math.round(widths[1]*2/3))+'" '+(eager?'fetchpriority="high"':'loading="lazy" decoding="async"')+'>';
+ const hero=source==='hero'; const widths=pot?[480,1280]:fresh?[fresh.photos[0].thumbWidth||480,fresh.photos[0].width]:hero?[640,1280]:discovery.includes(source)&&source!=='moss-terrarium'?[360,960]:[360,720];
+ return '<img class="'+cls+'" src="/assets/'+source+'-large.webp" srcset="/assets/'+source+'-small.webp '+widths[0]+'w, /assets/'+source+'-large.webp '+widths[1]+'w" sizes="'+(hero?'(max-width: 750px) 100vw, 80vw':cls==='detail-image'?'(max-width: 750px) 100vw, 50vw':'(max-width: 650px) 94vw, (max-width: 960px) 48vw, 32vw')+'" alt="'+E(alt)+'" width="'+widths[1]+'" height="'+(pot?Math.round(widths[1]*2/3):fresh?fresh.photos[0].height:Math.round(widths[1]*2/3))+'" '+(eager?'fetchpriority="high"':'loading="lazy" decoding="async"')+'>';
 };
 const aliases={"moss-terrarium":"こけ 苔 モス テラリウム moss jar","kokedama":"こけ 苔 コケ玉 moss ball","cyanotype":"サイアノタイプ 青写真 せいしゃしん 日光写真 cyanotype sun print blueprint","suminagashi":"すみながし 墨ながし 墨流し ink marbling","sashiko":"さしこ 刺しこ 刺子","kintsugi":"きんつぎ 金つぎ 金継","temari":"てまり 手毬","letterpress":"かっぱん 活版","nalbinding":"ノールビンディング ノールバインディング ナルビンディング nalbinding","loom-weaving":"ており 手織り","book-nook":"ブックヌック 本棚ジオラマ book nook","rc-crawling":"RC ラジコン ロッククローラー crawler","fluorescent-minerals":"蛍光鉱物 蛍光石 ultraviolet fluorescent mineral","motorcycle-gymkhana":"二輪 ジムカーナ バイク motorcycle gymkhana","bismuth-crystals":"ビスマス 虹色 階段結晶 bismuth hopper crystal"};
 const groupColor=s=>groups[catalog[s][0]][4];
@@ -87,7 +96,7 @@ const itemUrl=(l,s)=>url(l,'hobbies/'+s+'/');
 const guideUrl=(l,k)=>url(l,'collections/'+k+'/');
 const brand=(l)=>'<a class="brand" href="'+url(l)+'"><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="16"/><circle cx="20" cy="20" r="11"/><path d="M20 5v30M5 20h30M11 29L29 11"/><circle cx="25" cy="15" r="2" fill="currentColor"/></svg></span><span><b>HIDDEN WORLDS</b><small>'+t(l,'世界の知られざる趣味図鑑','THE FIELD GUIDE TO OBSCURE HOBBIES')+'</small></span></a>';
 const homeTitle=l=>t(l,'珍しい趣味'+all.length+'選・始め方｜HIDDEN WORLDS 趣味図鑑',all.length+' Unusual Hobbies to Try | HIDDEN WORLDS Field Guide');
-const descr=l=>t(l,'瓶の中の森、暗闇に光る鉱物、バイクジムカーナ。見て面白く、試す入口もある'+all.length+'の趣味を日英で。','A bilingual field guide to '+all.length+' unusual hobbies, from forests in jars and rocks that glow to precision motorcycle riding. See what each looks like and find your first step.');
+const descr=l=>t(l,'小さな森をつくる、身体を自在に操る、知性と教養を磨く。見て面白く、試す入口もある'+all.length+'の趣味を日英で。','A bilingual field guide to '+all.length+' unusual hobbies, from forests in jars and glowing minerals to movement and intellectual discovery. See what each looks like and find your first step.');
 function shell(l,p,title,desc,body,{image='hero',noindex=false,schema=null,lab=null}={}){
  const next=l==='ja'?'en':'ja', canonical=origin+url(l,p), alt=origin+url(next,p), img=origin+'/assets/'+image+'-large.webp';
  const robot=preview||noindex?'noindex,nofollow':'index,follow,max-image-preview:large';
@@ -96,7 +105,7 @@ function shell(l,p,title,desc,body,{image='hero',noindex=false,schema=null,lab=n
 }
 function card(l,s,i){
  const row=items.get(s), [g,level]=catalog[s]; const title=E(j(row[1],l));
- return '<article class="card" style="--room:'+groupColor(s)+'" data-card'+(newBySlug[s]?' data-fresh':'')+' data-category="'+g+'" data-level="'+level+'" data-search="'+E(row[1].join(' ')+' '+row[2].join(' ')+' '+row[4].flat().join(' ')+' '+groups[g].slice(0,2).join(' ')+' '+(aliases[s]||''))+'"><a href="'+itemUrl(l,s)+'" class="card-link"><div class="card-media">'+picture(s,l)+'<span class="accession">N° '+String(i+1).padStart(2,'0')+'</span></div><div class="card-copy"><div class="catalog-meta"><span>'+tag(s,l)+'</span></div><h3>'+title+'</h3><p>'+E(j(row[2],l))+'</p><span class="read">'+t(l,'展示を見る','View exhibit')+' <span aria-hidden="true">↗</span></span></div></a></article>';
+ return '<article class="card" style="--room:'+groupColor(s)+'" data-card'+(potential.length?potentialBySlug[s]?' data-fresh':'':newBySlug[s]?' data-fresh':'')+' data-category="'+g+'" data-level="'+level+'" data-search="'+E(row[1].join(' ')+' '+row[2].join(' ')+' '+row[4].flat().join(' ')+' '+groups[g].slice(0,2).join(' ')+' '+(aliases[s]||''))+'"><a href="'+itemUrl(l,s)+'" class="card-link"><div class="card-media">'+picture(s,l)+'<span class="accession">N° '+String(i+1).padStart(2,'0')+'</span></div><div class="card-copy"><div class="catalog-meta"><span>'+tag(s,l)+'</span></div><h3>'+title+'</h3><p>'+E(j(row[2],l))+'</p><span class="read">'+t(l,'展示を見る','View exhibit')+' <span aria-hidden="true">↗</span></span></div></a></article>';
 }
 function guideLinks(l){
  return '<nav class="guide-links" aria-label="'+t(l,'分野別の趣味ガイド','Hobby guides by subject')+'">'+Object.keys(guideData).map(k=>'<a href="'+guideUrl(l,k)+'">'+E(j(guideData[k].title,l))+'</a>').join('')+'</nav>';
@@ -152,8 +161,9 @@ function essayPage(l){
  return shell(l,essayPath,title+' | HIDDEN WORLDS',desc,body,{image:'book-nook',schema});
 }
 function home(l){
- const tags=(newExhibits.length?'<button type="button" class="chip" data-filter="new" aria-pressed="false">'+t(l,'新着 '+newExhibits.length,'New · '+newExhibits.length)+'</button>':'')+Object.entries(groups).map(([k,a])=>'<button type="button" class="chip" data-filter="'+k+'" aria-pressed="false"><span aria-hidden="true">'+a[5]+'</span> '+E(j(a,l))+'</button>').join('');
- return shell(l,'',homeTitle(l),descr(l),'<section class="hero"><div class="hero-media">'+picture('hero',l,'hero-photo',true)+'</div><div class="hero-content"><div class="hero-kicker"><span></span> FIELD GUIDE FOR THE CURIOUS <span>01</span></div><h1>'+t(l,'まだ知らない趣味が、<br>待っている。','There are worlds<br>you haven’t tried.')+'</h1><p>'+t(l,'自分でつくったものを飾る。誰かに見せる。<br>いつもの暮らしに、小さな楽しみをひとつ。','Make something to live with. Make something to share.<br>Find a small pleasure that fits your everyday life.')+'</p><a class="primary" href="#index">'+t(l,all.length+'の展示を巡る','Explore '+all.length+' exhibits')+' <span aria-hidden="true">↗</span></a></div><div class="hero-caption"><span>FIG. 01</span>'+t(l,'ガラスの中の苔の風景','A world under glass')+'</div></section><div class="museum-strip"><span><strong>'+all.length+'</strong> '+t(l,'の展示','EXHIBITS')+'</span><span><strong>'+String(Object.keys(groups).length).padStart(2,'0')+'</strong> '+t(l,'の展示室','COLLECTIONS')+'</span><span><strong>JA / EN</strong> '+t(l,'日英で読める','BILINGUAL')+'</span></div>'+homeEssay(l)+'<section class="section index" id="index" aria-labelledby="directory"><div class="section-heading"><span class="eyebrow">01 / THE COLLECTION</span><h2 id="directory">'+t(l,all.length+'の趣味を巡る','The collection of '+all.length)+'</h2><p>'+t(l,'岩場を四駆で登る。暗闇で石が光る。棚の隙間に街をつくる。知らなかった世界から、ひとつ選んでみてください。','Crawl a tiny truck up a rock, see a mineral glow, or build a street between two books. Pick a world you haven’t tried.')+'</p></div>'+guideLinks(l)+'<div class="filter-box" data-controls hidden><label for="find" class="sr">'+t(l,'趣味を検索','Search hobbies')+'</label><div class="find-box"><span aria-hidden="true">⌕</span><input id="find" type="search" placeholder="'+t(l,'苔、刺し子、青写真…','Moss, weaving, cyanotype…')+'"></div><div class="filters"><button type="button" class="chip" data-filter="all" aria-pressed="true">'+t(l,'すべて','All')+'</button>'+tags+'<button type="button" class="chip easy" id="easy" aria-pressed="false">'+t(l,'気軽に始める','Easy first projects')+'</button></div><p id="results" aria-live="polite"></p></div><div class="grid" id="grid">'+homeOrder.map(s=>card(l,s,all.indexOf(s))).join('')+'</div><p id="empty" hidden>'+t(l,'該当する展示がありません。別の言葉で検索してみてください。','No matches. Try a different search or clear your filters.')+'</p></section><section class="section closing"><span class="eyebrow">THE FIRST PROJECT</span><h2>'+t(l,'最初の作品は、ひとつでいい。','One small project is enough.')+'</h2><p>'+t(l,'買うものを増やす前に、どんな作業が楽しいかを知る。','Find out which part feels good before you buy more gear.')+'</p><a href="'+url(l,'start/')+'" class="text-link">'+t(l,'3つの入り口を比較する','Compare three easy starts')+' ↗</a></section>');
+ const newest=potential.length||newExhibits.length;
+ const tags=(potential.length?'<button type="button" class="chip" data-filter="craft" aria-pressed="false">'+t(l,'手仕事・創作','Craft & making')+'</button>':'')+(newest?'<button type="button" class="chip" data-filter="new" aria-pressed="false">'+t(l,'新着 '+newest,'New · '+newest)+'</button>':'')+Object.entries(groups).map(([k,a])=>'<button type="button" class="chip" data-filter="'+k+'" aria-pressed="false"><span aria-hidden="true">'+a[5]+'</span> '+E(j(a,l))+'</button>').join('');
+ return shell(l,'',homeTitle(l),descr(l),'<section class="hero"><div class="hero-media">'+picture('hero',l,'hero-photo',true)+'</div><div class="hero-content"><div class="hero-kicker"><span></span> FIELD GUIDE FOR THE CURIOUS <span>01</span></div><h1>'+t(l,'まだ知らない趣味が、<br>待っている。','There are worlds<br>you haven’t tried.')+'</h1><p>'+t(l,'身体を磨く。新しい技を身につける。<br>まだ知らない世界が、日常を広げる。','Move with purpose. Discover a new skill.<br>Find the world you want to bring into everyday life.')+'</p><a class="primary" href="#index">'+t(l,all.length+'の展示を巡る','Explore '+all.length+' exhibits')+' <span aria-hidden="true">↗</span></a></div><div class="hero-caption"><span>FIG. 01</span>'+t(l,'ガラスの中の苔の風景','A world under glass')+'</div></section><div class="museum-strip"><span><strong>'+all.length+'</strong> '+t(l,'の展示','EXHIBITS')+'</span><span><strong>'+String(Object.keys(groups).length).padStart(2,'0')+'</strong> '+t(l,'の展示室','COLLECTIONS')+'</span><span><strong>JA / EN</strong> '+t(l,'日英で読める','BILINGUAL')+'</span></div>'+homeEssay(l)+'<section class="section index" id="index" aria-labelledby="directory"><div class="section-heading"><span class="eyebrow">01 / THE COLLECTION</span><h2 id="directory">'+t(l,all.length+'の趣味を巡る','The collection of '+all.length)+'</h2><p>'+t(l,'岩場を四駆で登る。暗闇で石が光る。棚の隙間に街をつくる。知らなかった世界から、ひとつ選んでみてください。','Crawl a tiny truck up a rock, see a mineral glow, or build a street between two books. Pick a world you haven’t tried.')+'</p></div>'+guideLinks(l)+'<div class="filter-box" data-controls hidden><label for="find" class="sr">'+t(l,'趣味を検索','Search hobbies')+'</label><div class="find-box"><span aria-hidden="true">⌕</span><input id="find" type="search" placeholder="'+t(l,'苔、筋トレ、忍者、記憶術…','Moss, calisthenics, ninja, memory…')+'"></div><div class="filters"><button type="button" class="chip" data-filter="all" aria-pressed="true">'+t(l,'すべて','All')+'</button>'+tags+'<button type="button" class="chip easy" id="easy" aria-pressed="false">'+t(l,'気軽に始める','Easy first projects')+'</button></div><p id="results" aria-live="polite"></p></div><div class="grid" id="grid">'+homeOrder.map(s=>card(l,s,all.indexOf(s))).join('')+'</div><p id="empty" hidden>'+t(l,'該当する展示がありません。別の言葉で検索してみてください。','No matches. Try a different search or clear your filters.')+'</p></section><section class="section closing"><span class="eyebrow">THE FIRST PROJECT</span><h2>'+t(l,'最初の作品は、ひとつでいい。','One small project is enough.')+'</h2><p>'+t(l,'買うものを増やす前に、どんな作業が楽しいかを知る。','Find out which part feels good before you buy more gear.')+'</p><a href="'+url(l,'start/')+'" class="text-link">'+t(l,'3つの入り口を比較する','Compare three easy starts')+' ↗</a></section>');
 }
 function productList(l,s,row){
  const paid=[], ordinary=[];
@@ -212,7 +222,29 @@ function workshop(slug,lang){
   lab:'studio-'+key
  };
 }
+function potentialDetail(l,x){
+ const s=x.slug, g=x.category, p='hobbies/'+s+'/', name=j(x.name,l), desc=j(x.intro,l), title=name+t(l,'の魅力と始め方｜新しい趣味',' : What It Is & How to Begin')+' | HIDDEN WORLDS';
+ const caption=im=>'<small class="potential-credit"><a href="'+E(im.sourceUrl)+'">'+E(im.author)+'</a> · '+(im.licenseUrl?'<a href="'+E(im.licenseUrl)+'">'+E(im.license)+'</a>':E(im.license))+' · '+t(l,'縮小・WebP変換','Resized / WebP')+'</small>';
+ const plate=(im,hero=false)=>'<figure class="potential-plate"><a class="variant-photo" href="/assets/'+E(im.file)+'"><img src="/assets/'+E(im.file)+'" alt="'+E(j(im.alt,l))+'" '+(hero?'fetchpriority="high"':'loading="lazy"')+' decoding="async"></a>'+caption(im)+'</figure>';
+ const guide=guideUrl(l,g);
+ const related=all.filter(y=>y!==s&&catalog[y][0]===g).slice(0,3);
+ const gear=x.gear.map((v,i)=>{
+  const link=affiliateConfigured?affiliate.links[s]?.[i]:null;
+  if(link){const u=new URL(link);if(u.hostname!=='hb.afl.rakuten.co.jp'||u.protocol!=='https:')throw Error('Unverified affiliate link '+s);}
+  const destination=link||'https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(v.keyword)+'/';
+  return '<li class="kit-with-advice"><span class="kit-number">'+String(i+1).padStart(2,'0')+'</span><strong>'+E(j(v.name,l))+'</strong><span class="kit-advice">'+E(j(v.description,l))+'</span><a href="'+E(destination)+'" target="_blank" rel="'+(link?'sponsored ':'')+'noopener noreferrer">'+(link?t(l,'楽天市場','Rakuten Japan'):t(l,'楽天市場で検索','Search Rakuten Japan'))+' ↗</a></li>';
+ }).join('');
+ const hero='<section class="section potential-opening" data-atlas-opening="'+s+'"><nav class="crumb"><a href="'+url(l)+'#index">'+t(l,'趣味図鑑','Collection')+'</a> / <a href="'+guide+'">'+tag(s,l)+'</a></nav><div class="potential-mast"><div><span class="eyebrow">N° '+String(all.indexOf(s)+1).padStart(3,'0')+' / '+E(groups[g][1].toUpperCase())+'</span><h1>'+E(name)+'</h1><p class="exhibit-definition">'+E(desc)+'</p><div class="atlas-jumps"><a href="#hands-on">'+t(l,'実際に体験する','Try it yourself')+' ↓</a><a href="#story">'+t(l,'魅力を知る','Discover its appeal')+' ↓</a></div></div>'+plate(x.images[0],true)+'</div></section>';
+ const stories='<section id="story" class="section potential-story"><span class="eyebrow">01 / THE STORY</span><h2>'+t(l,'始めたら、世界がどう変わる？','How might your world change?')+'</h2><p class="intro">'+E(j(x.story,l))+'</p><div class="potential-photo-grid">'+x.images.slice(1).map(im=>plate(im)).join('')+'</div><h3>'+t(l,'歴史と背景','History & context')+'</h3><p>'+E(j(x.history,l))+'</p></section>';
+ const styles='<section id="styles" class="section potential-varieties"><span class="eyebrow">02 / THE VARIATIONS</span><h2>'+t(l,'どんな種類がある？','Ways to explore')+'</h2><div class="potential-type-grid">'+x.types.map(v=>'<article><img src="/assets/'+E(v.image)+'" alt="'+E(j(v.name,l))+'" loading="lazy" decoding="async"><h3>'+E(j(v.name,l))+'</h3><p>'+E(j(v.description,l))+'</p></article>').join('')+'</div></section>';
+ const toolkit='<section class="section potential-toolkit" id="gear"><span class="eyebrow">03 / TOOLKIT</span><h2>'+t(l,'はじめ方・道具の選び方','Getting started & choosing tools')+'</h2><p>'+t(l,'初めてなら見学や入門講座から。道具は目的と使用条件に合わせて選びましょう。価格・仕様・送料は販売ページで確認してください。','Begin with observation or an introductory class where appropriate. Choose tools for the activity and check the seller’s specifications, price and shipping.')+'</p>'+(l==='en'&&Object.keys(affiliate.links[s]||{}).length?'<p class="paid-links-note">Paid links · Overseas shipping is not verified.</p>':'')+'<ul class="kit-list">'+gear+'</ul></section>';
+ const reading='<div class="section potential-reading"><a class="text-link" href="#'+s+'-reading">'+t(l,'関連コラムを読む','Read related field notes')+' ↓</a>'+columnLinks(l,s)+'</div>';
+ const body=hero+'<div id="hands-on" class="section potential-experience">'+j(x.lab,l)+'</div>'+stories+styles+toolkit+reading+'<section class="section related"><h2>'+t(l,'この世界から、もうひとつ','Explore another world')+'</h2><div class="grid">'+related.map(y=>card(l,y,all.indexOf(y))).join('')+'</div></section>';
+ const canonical=origin+url(l,p), schema={'@context':'https://schema.org','@graph':[{'@type':'Article',headline:title,description:desc,image:x.images.map(im=>origin+'/assets/'+im.file),inLanguage:l,mainEntityOfPage:canonical,author:{'@type':'Organization',name:'HIDDEN WORLDS'}},{'@type':'BreadcrumbList',itemListElement:[[t(l,'趣味図鑑','Collection'),url(l)],[j(groups[g],l),guide],[name,url(l,p)]].map(([name,href],i)=>({'@type':'ListItem',position:i+1,name,item:origin+href}))}]};
+ return shell(l,p,title,desc,body,{image:s,schema,lab:'potential-'+x.labGroup});
+}
 function detail(l,s){
+ if(potentialBySlug[s])return potentialDetail(l,potentialBySlug[s]);
  const work=workshop(s,l);
  const r=items.get(s), [g]=catalog[s], name=j(r[1],l), desc=newBySlug[s]?j(r[2],l)+' '+j(newBySlug[s].watch,l):j(r[2],l), ttl=(searchTitles[s]||seo[s]?j(searchTitles[s]||seo[s],l):name+t(l,'の魅力と始め方',': A Beginner’s Guide'))+' | HIDDEN WORLDS';
  const p='hobbies/'+s+'/', ordinal=String(all.indexOf(s)+1).padStart(2,'0');
@@ -272,12 +304,6 @@ for(const l of langs){
 fs.rmSync(dist,{force:true,recursive:true});fs.mkdirSync(dist,{recursive:true});fs.cpSync(path.join(root,'assets'),path.join(dist,'assets'),{recursive:true});
 // Batch-delivered binary media is reconstructed byte-for-byte at build time.
 // It is not served as base64 or fetched at runtime.
-const packedMedia={};
-for(const f of fs.readdirSync(path.join(root,'src')).filter(n=>/^media-release-[0-9]{8}[a-z]?\.json$/.test(n)).sort()){
- for(const [name,record] of Object.entries(JSON.parse(fs.readFileSync(path.join(root,'src',f),'utf8')))){
-  if(Object.hasOwn(packedMedia,name))throw Error('Duplicate packed media '+name);packedMedia[name]=record;
- }
-}
 for(const [name,record] of Object.entries(packedMedia)){
  if(!/^[a-z0-9-]+\.(mp3|mp4|webp)$/.test(name))throw Error('Invalid media path: '+name);
  const bytes=Buffer.from(record.base64,'base64');

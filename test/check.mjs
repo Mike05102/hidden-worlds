@@ -1,3 +1,4 @@
+import {potential,potentialBySlug} from '../src/potential.mjs';
 import {newBySlug,newExhibits} from '../src/expansion.mjs';
 import {observations} from '../src/photo-proof.mjs';
 import {atlasPlates,chooseAtlas} from '../src/exhibit-atlas.mjs';
@@ -21,8 +22,8 @@ function walk(dir){
 }
 walk(root);
 assert.equal(maps.size,Object.keys(catalog).length*2+8+Object.keys(guideData).length*2+Object.values(columnTopics).reduce((n,x)=>n+Object.keys(x.articles).length*2,0));
-assert.equal(Object.keys(intros).length+newExhibits.length,Object.keys(catalog).length);
-assert.equal(Object.keys(benefits).length+newExhibits.length,Object.keys(catalog).length);
+assert.equal(Object.keys(intros).length+newExhibits.length+potential.length,Object.keys(catalog).length);
+assert.equal(Object.keys(benefits).length+newExhibits.length+potential.length,Object.keys(catalog).length);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 const canonical=new Map(), titles=new Set, alt=(s,l)=>s.match(new RegExp('hreflang="'+l+'" href="([^"]+)"'))?.[1];
 for(const [p,s] of maps){
@@ -57,6 +58,14 @@ for(const [p,s] of maps){
    for(const end of [0,100])assert.ok(s.includes('data-room-end="'+end+'"'));
   }
   const slug=p.split('/').at(-2), gallery=featured.includes(slug), selected=allRows.get(slug)[4];
+  if(potentialBySlug[slug]){
+   const x=potentialBySlug[slug]; assert.ok(s.includes('data-atlas-opening="'+slug+'"'));
+   for(const id of ["hands-on","story","styles","gear"])assert.ok(s.includes('id="'+id+'"'),slug+" "+id);
+   for(const im of x.images){assert.ok(s.includes("/assets/"+im.file)&&s.includes(esc(im.license))&&s.includes(esc(im.sourceUrl)),slug+" image rights"); assert.ok(fs.statSync(path.join(root,"assets",im.file)).size<525000);}
+   for(const v of x.types)assert.ok(s.includes(esc(v.name[isEN?1:0]))&&s.includes("/assets/"+v.image));
+   for(const guide of x.guides)assert.ok(s.includes("guides/"+slug+"/"+guide.slug+"/"));
+   assert.ok(s.includes("href=\""+(isEN?"/en":"")+"/collections/"+x.category+"/\"")); continue;
+  }
   if(newBySlug[slug]){
    const e=newBySlug[slug];
    assert.ok(s.includes('data-atlas-opening="'+slug+'"'));
@@ -152,7 +161,7 @@ for(const lang of ['','en/']){
   for(const [slug, [g]] of Object.entries(catalog))if(g===group)assert.ok(archive.includes('href="/'+lang+'hobbies/'+slug+'/"'));
  }
 }
-assert.deepEqual(Object.keys(atlasPlates).sort(),Object.keys(catalog).filter(x=>!newBySlug[x]).sort(),'All original exhibits need art direction');
+assert.deepEqual(Object.keys(atlasPlates).sort(),Object.keys(catalog).filter(x=>!newBySlug[x]&&!potentialBySlug[x]).sort(),'All original exhibits need art direction');
 assert.deepEqual(Object.keys(columnTopics).sort(),Object.keys(catalog).filter(x=>!newBySlug[x]).sort(),'All original exhibit topics must have columns');
 for(const [subject,meta] of Object.entries(columnTopics)){
  assert.equal(Object.keys(meta.articles).length,3,subject+' needs three distinct guides');
@@ -203,11 +212,13 @@ for(const file of ['style.css','site.js']){
 
 console.log('PASS: '+maps.size+' HTML routes, '+Object.keys(catalog).length+' entries × 2 languages; anchors and local assets; reciprocal hreflang, unique SEO metadata, robots/sitemap, cover WebP size checks, shopping disclosure/link separation, one home catalog per language, bilingual close-looking notes, toolkit migration, story openings, unlabelled galleries, variant fallbacks, no diagrams, and localized ad disclosures.');
 const affiliateConfig=JSON.parse(fs.readFileSync('src/affiliate.json','utf8'));
-assert.equal(Object.keys(affiliateConfig.links).length,Object.keys(catalog).length);
+const draft=process.env.POTENTIAL_PENDING_AFFILIATE==="1";
+assert.equal(Object.keys(affiliateConfig.links).filter(s=>!potentialBySlug[s]).length,Object.keys(catalog).length-potential.length);
+if(!draft)assert.equal(Object.keys(affiliateConfig.links).length,Object.keys(catalog).length);
 let tracked=0;
 for(const slug of Object.keys(catalog)){
  const gear=newBySlug[slug]?.gear||allRows.get(slug)?.[6];
- const links=affiliateConfig.links[slug];assert.equal(Object.keys(links).length,gear.length,slug);
+ const links=affiliateConfig.links[slug];if(draft&&potentialBySlug[slug]&&!links)continue; assert.equal(Object.keys(links).length,gear.length,slug);
  for(const [i,[query]] of gear.entries()){
   const u=new URL(links[i]);assert.equal(u.hostname,'hb.afl.rakuten.co.jp');assert.ok(u.pathname.endsWith('_RTLink169759'));
   const destination=new URL(u.searchParams.get('pc'));assert.equal(destination.hostname,'search.rakuten.co.jp');

@@ -1,6 +1,6 @@
 # HIDDEN WORLDS｜世界の知られざる趣味図鑑
 
-100の趣味を日本語・英語で紹介する静的図鑑。個別展示200ページを含む430 URL。会員登録・データベース・有料API・ランタイム課金なし。
+124の趣味を日本語・英語で紹介する静的図鑑。個別展示248ページを含む628 URL。会員登録・データベース・有料API・ランタイム課金なし。
 
 [全100テーマの展示監査](docs/exhibits.md) に各体験の内容と改修判定を記載。ビルド後に `python tools/mobile-check.py` で日英の全展示をスマホ相当の表示で検証できる。この追加検証のみ Python の Playwright と Chromium が必要。個別に調べる場合はスラッグを引数に渡す。
 
@@ -62,3 +62,7 @@
 
 ### Exhibit expansion
 The 65 additions live in src/expansion/exhibits.json. Each exhibit ships with two locally served photographs, original-image and reuse links, a separate card thumbnail, a bilingual viewing note and first steps. The build refuses duplicate slugs, repeated source photos or absent rights data; test/check.mjs verifies original routes and expansion-specific image budgets, bilingual links, canonical URLs and discovery links. Per-photo credits identify the source and transformations; share-alike applies to the adapted photos.
+
+## 身体・文化・知性の24テーマ追加
+
+既存サイトにカテゴリー3件と総合手仕事タグを追加。新規24テーマの日英展示、各テーマ3本（計72本の日英144ページ）の独立したコラム、写真・実資料について出典、商用利用可能な条件を各ページに記載。テーマ固有の操作を用意し、数値や模型を実技指導や実測として扱いません。素材・編集データは src/potential/topics.json、専用アセットは assets/potential-* で管理。楽天リンクの既存202件を保ち、新規50件を公式生成・計測IDと実際のリンク先を確認して追加しました。npm run build / npm test に加えて tools/potential-mobile.py が48の新規日英展示を390pxのタッチ対応Chromiumで確認する。実機Safariは別途検証が必要。
