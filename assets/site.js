@@ -340,9 +340,9 @@ for(const root of document.querySelectorAll('[data-depth-exhibit="collage"]')){
 for(const player of document.querySelectorAll('[data-mix-player]')){
  const v=player.querySelector('[data-mix-video]'),launch=player.querySelector('[data-mix-play]'), sound=player.querySelector('[data-mix-sound]'),chapter=player.querySelector('[data-mix-chapter]'),corner=player.querySelector('[data-mix-corner]'),progress=player.querySelector('[data-mix-progress]'),choices=[...player.querySelectorAll('[data-mix-choice]')],ja=document.documentElement.lang==='ja';
  let kind='anime',ticket=0;
- const chapters=[[0,'創る。','CREATE.'],[2,'手の先に、世界が生まれる。','MAKE.'],[4,'小さな世界に、驚く。','MARVEL.'],[6,'重力と遊ぶ。','MOVE.'],[8,'自分を超える。','GROW.'],[10,'文化を、身体で知る。','CONNECT.'],[12,'仕組みを、見つける。','DISCOVER.'],[14,'世界は、もっと面白い。','A WORLD OF WONDER.']];
- const titles={anime:[ja?'音とアニメで、世界へ飛び込む':'Jump into the world',ja?'17秒 · 音が出ます':'17 sec · sound on','WORLD JUMP / 00:17',ja?'17秒のオリジナルCGアニメーション':'17-second original CG animation'],real:[ja?'音と映像で世界を開く':'Open the world in sound & motion',ja?'16秒 · 音が出ます':'16 sec · sound on','WORLD MIX / 00:16',ja?'16秒のオリジナル実写映像':'16-second original live-action film']};
- const update=()=>{if(kind==='real'){const f=chapters.filter(c=>v.currentTime>=c[0]).at(-1);chapter.textContent=f[ja?1:2];}progress.style.width=(Math.min(1,(v.currentTime||0)/(Number.isFinite(v.duration)?v.duration:kind==='anime'?16.67:16))*100)+'%';};
+ const chapters=[[0,'集中する。','FOCUS.'],[1.67,'美を、手で生む。','CREATE.'],[3.33,'小さな森を育てる。','NURTURE.'],[6.67,'日常の、その先へ。','EXPLORE.'],[10,'自分を超える。','MOVE.'],[13.33,'仲間と、世界を広げる。','CONNECT.'],[16.67,'技を磨く。','GROW.'],[21.67,'知らない自分へ。','A NEW SIDE OF YOU.']];
+ const titles={anime:[ja?'音とアニメで、世界へ飛び込む':'Jump into the world',ja?'17秒 · 音が出ます':'17 sec · sound on','WORLD JUMP / 00:17',ja?'17秒のオリジナルCGアニメーション':'17-second original CG animation'],real:[ja?'音と映像で世界を開く':'Open the world in sound & motion',ja?'23秒 · 音が出ます':'23 sec · sound on','WORLD MIX / 00:23',ja?'23秒の実写ミックス':'23-second live-action mix']};
+ const update=()=>{if(kind==='real'){const f=chapters.filter(c=>v.currentTime>=c[0]).at(-1);chapter.textContent=f[ja?1:2];}progress.style.width=(Math.min(1,(v.currentTime||0)/(Number.isFinite(v.duration)?v.duration:kind==='anime'?16.67:23.33))*100)+'%';};
  const soundState=()=>{sound.textContent=v.muted?(ja?'音を出す':'Unmute'):(ja?'音を消す':'Mute');};
  function resetBanner(){const a=titles[kind];launch.querySelector('b').textContent=a[0];launch.querySelector('small').textContent=a[1];corner.textContent=a[2];v.setAttribute('aria-label',a[3]);}
  v.controls=false;
@@ -352,4 +352,13 @@ for(const player of document.querySelectorAll('[data-mix-player]')){
  v.addEventListener('timeupdate',update);
  v.addEventListener('volumechange',soundState);sound.addEventListener('click',()=>{v.muted=!v.muted;});
  v.addEventListener('ended',()=>{player.dataset.playing='false';launch.hidden=false;launch.querySelector('b').textContent=ja?'もう一度見る':'Watch again';});
+}
+
+// An explicit touch-friendly play control supplements native media controls.
+for(const root of document.querySelectorAll('[data-people-world]')){
+ const v=root.querySelector('video'),button=root.querySelector('[data-people-play]'),ja=document.documentElement.lang==='ja';
+ if(!v||!button)continue;button.hidden=false;
+ const state=()=>{button.textContent=v.paused?(v.ended?(ja?'▶ もう一度見る':'▶ Replay'):(ja?'▶ 映像を再生':'▶ Play footage')):(ja?'Ⅱ 一時停止':'Ⅱ Pause');};
+ button.addEventListener('click',()=>{if(v.paused){if(v.ended)v.currentTime=0;v.play().catch(()=>{});}else v.pause();});
+ for(const e of ['play','pause','ended'])v.addEventListener(e,state);
 }

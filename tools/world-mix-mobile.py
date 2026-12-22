@@ -22,7 +22,7 @@ async def test(browser,l):
  await p.locator('[data-filter=all]').tap()
  assert await p.locator('#grid [data-card]:not([hidden])').count()==124
  v=p.locator('[data-mix-video]')
- assert await v.evaluate('e=>e.paused&&e.currentTime==0&&e.src.endsWith("world-anime.mp4")')
+ assert await v.evaluate('e=>e.paused&&e.currentTime==0&&e.src.endsWith("world-anime-characters.mp4")')
  assert await p.locator('[data-mix-choice=anime]').get_attribute('aria-pressed')=='true'
  await p.locator('[data-mix-play]').tap()
  await p.wait_for_function('document.querySelector("[data-mix-video]").currentTime>.6 && !document.querySelector("[data-mix-video]").paused',timeout=12000)
@@ -30,14 +30,14 @@ async def test(browser,l):
  await p.locator('[data-mix-sound]').tap();assert await v.evaluate('e=>e.muted')
  await p.locator('[data-mix-sound]').tap();assert await v.evaluate('e=>!e.muted')
  await p.locator('[data-mix-choice=real]').tap()
- assert await v.evaluate('e=>e.paused&&e.currentTime==0&&e.src.endsWith("world-mix.mp4")')
+ assert await v.evaluate('e=>e.paused&&e.currentTime==0&&e.src.endsWith("world-people.mp4")')
  assert await p.locator('[data-mix-choice=real]').get_attribute('aria-pressed')=='true'
  assert await p.locator('[data-mix-play]').is_visible()
  await p.locator('[data-mix-play]').tap()
  await p.wait_for_function('document.querySelector("[data-mix-video]").currentTime>.6 && !document.querySelector("[data-mix-video]").paused',timeout=12000)
  assert await v.evaluate('e=>e.videoWidth===1280 && !e.muted')
  await p.locator('[data-mix-choice=anime]').tap()
- assert await v.evaluate('e=>e.paused&&e.currentTime==0&&e.src.endsWith("world-anime.mp4")')
+ assert await v.evaluate('e=>e.paused&&e.currentTime==0&&e.src.endsWith("world-anime-characters.mp4")')
  await p.locator('[data-mix-play]').tap()
  await p.wait_for_function('document.querySelector("[data-mix-video]").currentTime>.6 && !document.querySelector("[data-mix-video]").paused',timeout=12000)
  # Play to the end rather than seeking: lightweight local HTTP servers may not support Range.
