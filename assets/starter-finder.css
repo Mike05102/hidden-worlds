@@ -36,3 +36,19 @@
 @media(max-width:540px){.starter-finder{padding:13px;border-radius:7px}.starter-option{padding:9px;gap:10px;grid-template-columns:86px minmax(0,1fr)}.starter-filter{gap:8px}.starter-filter select{font-size:16px;min-height:48px;padding:8px 4px}.starter-option h3{font-size:1rem}.starter-attributes li{font-size:.66rem}.starter-how{grid-template-columns:1fr}.starter-directory ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .starter-jump{margin:0 0 8px}.starter-method-details summary{cursor:pointer;min-height:44px;padding:9px 0;color:#28523b;font-weight:750}.starter-method-details .starter-how{margin:7px 0 15px}
+
+/* Compare up to three real first experiences, without needing a new page or account. */
+.starter-compare-bar{position:sticky;top:82px;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:8px;background:#1d4638;color:#fff;padding:8px 12px;border-radius:7px;box-shadow:0 4px 14px #243f3524;margin:12px 0}
+.starter-compare-bar span{font-weight:750;font-size:.88rem}
+.starter-compare-bar button,.starter-compare-actions button,.starter-compare-item>button,.starter-compare-toggle{min-height:44px;padding:7px 12px;font:inherit;font-size:.84rem;font-weight:700;border:1px solid #5d8b72;border-radius:6px;background:#fffaf0;color:#244b3c;cursor:pointer}
+.starter-compare-toggle{display:block;width:100%;margin:4px 0}.starter-compare-toggle[aria-pressed=true]{background:#dcebd7;color:#174e3a;border-color:#287453}
+.starter-compare-bar button:disabled,.starter-compare-toggle:disabled{opacity:.55;cursor:not-allowed}
+.starter-comparison{padding:16px;background:#e5eddf;border-radius:9px;margin:12px 0 18px;border:1px solid #9cb39d;scroll-margin-top:138px}
+.starter-comparison h3{font-size:1.35rem;color:#214f3f;margin:0 0 8px}
+.starter-comparison>p{font-size:.88rem;line-height:1.5;margin:8px 0}
+.starter-compare-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.starter-compare-item{padding:12px;border:1px solid #c7d4bd;border-radius:7px;background:#fffdf6;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.starter-compare-item .starter-photo{width:100%;aspect-ratio:3/2;margin-bottom:9px}.starter-compare-item h3{font-size:1.05rem;margin:.3rem 0}.starter-compare-item h3 a{color:#214f3f;text-decoration:underline}.starter-compare-item>button{margin-top:auto;width:100%}
+.starter-compare-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.starter-comparison label{font-weight:700;font-size:.84rem}.starter-comparison label input{width:100%;min-height:44px;padding:6px;margin-top:5px;font-size:16px}
+@media(max-width:680px){.starter-compare-cards{grid-template-columns:1fr}.starter-compare-item{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:start;gap:5px 10px}.starter-compare-item .starter-photo{grid-row:1/3;aspect-ratio:1;margin:0}.starter-compare-item h3,.starter-compare-item .starter-attributes{grid-column:2}.starter-compare-item>.starter-first,.starter-compare-item>.starter-check,.starter-compare-item>.starter-gear,.starter-compare-item>button{grid-column:1/-1}.starter-compare-item .starter-first,.starter-compare-item .starter-check{margin:.35em 0}.starter-compare-bar{top:64px}}
