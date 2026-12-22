@@ -1,0 +1,13 @@
+.paperpress:not([hidden]){display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:5%;align-items:center}
+.paperpress h2{font-size:clamp(26px,3.2vw,46px);margin:14px 0 20px}
+.paperpress .press-story{padding-top:1rem;border-top:1px solid var(--line);margin-top:1.4rem;color:var(--muted);font-size:.94rem}
+.press-bench canvas{width:100%;height:auto;display:block;border-radius:3px}
+.press-bench canvas.press-ink{touch-action:none;cursor:crosshair}
+.press-tray{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.press-tray label{display:flex;gap:.8em;align-items:center;flex:1 0 100%;min-width:0;font-size:.94rem}
+.press-tray input{accent-color:var(--forest);flex:1;width:0;min-width:0;min-height:44px}
+.press-tray input[type=text]{background:var(--white);border:1px solid var(--line);font-size:16px;padding:6px}
+.press-tray button{color:var(--forest);border:1px solid var(--forest);background:transparent;padding:7px 14px;min-height:44px;border-radius:2px;font-size:.9rem}
+.press-tray button[aria-pressed=true]{background:var(--forest);color:var(--white)}
+.press-bench small{display:block;color:var(--muted);margin-top:1em}
+@media(max-width:780px){.paperpress:not([hidden]){display:flex;flex-direction:column;align-items:stretch;gap:18px}.paperpress header{display:contents}.paperpress h2,.paperpress .press-story{margin:0}.paperpress .press-story{order:3}}

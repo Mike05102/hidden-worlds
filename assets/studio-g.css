@@ -1,0 +1,14 @@
+.sg{width:min(94%,1080px);margin:2rem auto 4rem;display:grid;gap:1.3rem 4%;grid-template-columns:54% 42%;align-items:center}
+.sg-stage{grid-row:1/4;grid-column:1;overflow:hidden;background:#102627;color:#fffbed;border-radius:8px;box-shadow:0 15px 38px #142f2721}
+.sg canvas{display:block;width:100%;height:auto}
+.sg output{display:block;padding:14px 18px;font-size:.96rem;font-variant-numeric:tabular-nums;min-height:4em;border-top:1px solid #ffffff29}
+.sg h2{font-size:clamp(1.5rem,3vw,2.3rem);margin:.5rem 0}
+.sg p{line-height:1.8;font-size:.97rem}
+.sg small{display:block;color:#566050;margin-top:1rem}
+.sg-tools{border-block:1px solid var(--line);padding:1rem 0 .5rem}
+.sg label{display:block;font-size:.93rem;font-weight:600}
+.sg b{float:right;font:600 1rem/1.6 var(--sans);font-variant-numeric:tabular-nums}
+.sg input{margin:0;width:100%;height:44px;accent-color:#306857;display:block}
+.sg button{background:#214838;color:white;border:none;min-height:46px;padding:8px 22px;border-radius:4px;margin:6px 0;width:100%}
+.sg[data-event=fountain-pen-ink-swatches] canvas{touch-action:none;cursor:crosshair}
+@media(max-width:800px){.sg{display:flex;flex-direction:column;align-items:stretch;width:min(91%,570px);gap:14px}.sg-tools{border-top:0;padding-top:0}.sg output{font-size:.88rem;padding:9px 14px;min-height:0}}
