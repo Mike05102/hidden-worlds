@@ -933,3 +933,48 @@ details summary:focus-visible,a:focus-visible,button:focus-visible,input:focus-v
  [data-world-backdrop] .atlas-lead-shot{min-height:220px}
  [data-world-backdrop] .potential-mast>.potential-plate{padding:7px}
 }
+
+/* A single, persistent viewport wallpaper. A fixed element works on iOS Safari;
+   CSS background-attachment:fixed is intentionally not used. */
+body.has-fixed-world{isolation:isolate;background:#142b3b}
+body.has-fixed-world .fixed-world-backdrop{display:block;position:fixed;inset:0;z-index:-1;width:100%;height:100%;overflow:hidden;pointer-events:none;user-select:none}
+body.has-fixed-world .fixed-world-backdrop img{display:block;width:100%;height:100%;object-fit:cover;object-position:60% center;max-width:none;max-height:none}
+body.has-fixed-world .fixed-world-backdrop::after{content:"";position:absolute;inset:0;pointer-events:none;background:rgba(9,28,44,.06)}
+body.has-fixed-world main{background:transparent}
+body.has-fixed-world .mix-hero--immersive,
+body.has-fixed-world .mix-hero--immersive .mix-inner{background:none}
+body.has-fixed-world .mix-hero--immersive .mix-stage{isolation:isolate;background:none}
+body.has-fixed-world .mix-hero--immersive .mix-stage::after{background:linear-gradient(90deg,rgba(4,17,35,.73),rgba(4,17,35,.28) 43%,transparent 75%),linear-gradient(0deg,rgba(4,17,35,.85),transparent 58%)}
+body.has-fixed-world .mix-screen{margin-top:14px;margin-bottom:18px}
+body.has-fixed-world main>.section,
+body.has-fixed-world main>.future-discovery,
+body.has-fixed-world main>.world-jump,
+body.has-fixed-world main>.home-entry,
+body.has-fixed-world main>.museum-strip,
+body.has-fixed-world main>.closing,
+body.has-fixed-world main>.article-wrap,
+body.has-fixed-world main>.potential-photo-credits,
+body.has-fixed-world main>.mix-credits{max-width:1300px;width:calc(100% - 32px);box-sizing:border-box;margin:18px auto;background:rgba(255,253,246,.91);border-radius:10px}
+body.has-fixed-world main>.future-discovery{color:#17376a}
+body.has-fixed-world main>.section[data-world-backdrop]{background:rgba(255,253,246,.90);padding:14px}
+body.has-fixed-world [data-world-backdrop] .atlas-lead,
+body.has-fixed-world [data-world-backdrop] .potential-mast{background:transparent}
+body.has-fixed-world [data-world-backdrop] .atlas-lead-text,
+body.has-fixed-world [data-world-backdrop] .potential-mast>div:first-child{background:linear-gradient(0deg,rgba(4,17,35,.82),rgba(4,17,35,.28) 37%,transparent 90%);color:#fff}
+body.has-fixed-world main>.section[data-world-backdrop]{background:transparent}
+body.has-fixed-world [data-world-backdrop] .crumb,
+body.has-fixed-world [data-world-backdrop] .atlas-before{background:rgba(255,253,246,.92);border-radius:6px;padding:10px}
+body.has-fixed-world [data-world-backdrop] .atlas-lead-shot{background:#102c3a}
+body.has-fixed-world [data-world-backdrop] .atlas-lead h1,
+body.has-fixed-world [data-world-backdrop] .potential-mast h1{text-wrap:balance}
+@media(max-width:780px){
+ body.has-fixed-world .fixed-world-backdrop img{object-position:62% center}
+ body.has-fixed-world .mix-hero--immersive .mix-stage::after{background:linear-gradient(0deg,rgba(4,17,35,.95),rgba(4,17,35,.73) 20%,rgba(4,17,35,.16) 40%,transparent 65%)}
+ body.has-fixed-world main>.section,body.has-fixed-world main>.future-discovery,body.has-fixed-world main>.world-jump,body.has-fixed-world main>.home-entry,body.has-fixed-world main>.museum-strip,body.has-fixed-world main>.closing,body.has-fixed-world main>.article-wrap,body.has-fixed-world main>.potential-photo-credits,body.has-fixed-world main>.mix-credits{width:calc(100% - 20px);margin:13px auto;border-radius:9px}
+ body.has-fixed-world main>.section[data-world-backdrop]{padding:0;background:transparent}
+ body.has-fixed-world [data-world-backdrop] .atlas-lead-text,body.has-fixed-world [data-world-backdrop] .potential-mast>div:first-child{min-height:300px;padding:20px 15px;background:linear-gradient(0deg,rgba(4,17,35,.9),rgba(4,17,35,.4) 32%,transparent 85%)}
+ body.has-fixed-world [data-world-backdrop] .atlas-lead h1,body.has-fixed-world [data-world-backdrop] .potential-mast h1{font-size:clamp(1.5rem,6vw,2.15rem);text-wrap:balance}
+}
+/* Let the fixed world remain recognizable through the content without sacrificing text contrast. */
+body.has-fixed-world main>.section:not([data-world-backdrop]),body.has-fixed-world main>.future-discovery,body.has-fixed-world main>.world-jump,body.has-fixed-world main>.home-entry,body.has-fixed-world main>.museum-strip,body.has-fixed-world main>.closing,body.has-fixed-world main>.article-wrap,body.has-fixed-world main>.potential-photo-credits,body.has-fixed-world main>.mix-credits{background-color:rgba(255,253,246,.84)}
+@media(max-width:780px){body.has-fixed-world .mix-hero--immersive .mix-stage{min-height:clamp(560px,76svh,670px)}}
