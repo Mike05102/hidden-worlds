@@ -33,7 +33,7 @@ for(const prefix of ['', 'en/']){
  assert.match(html,/<video data-mix-video playsinline preload="none" controls poster="\/assets\/world-people-rock-poster.webp" src="\/assets\/world-people-rock.mp4"/);
  assert.doesNotMatch(html,/<video[^>]*autoplay/);
  assert.match(html,/href="\/assets\/world-mix.mp4"/);assert.doesNotMatch(html,/href="\/assets\/world-anime.mp4"/);
- assert.doesNotMatch(html,/data-mix-choice="anime"/);assert.match(html,/Exhilarate — Kevin MacLeod/);assert.match(html,/licenses\/by\/4.0/);assert.match(html,/data-mix-choice="real" data-src="\/assets\/world-people-rock.mp4"/);
+ assert.doesNotMatch(html,/data-mix-choice="anime"|world-anime(?:-characters)?\.mp4/);assert.equal((html.match(/<video data-mix-video/g)||[]).length,1);assert.match(html,/data-mix-choice="cel" data-src="\/assets\/world-cel-film.mp4" data-poster="\/assets\/world-cel-film-poster.webp" aria-pressed="false"/);assert.match(html,/data-mix-kind="real"/);const hero=html.match(/<section class="mix-hero"[\s\S]*?<\/section>/)[0];assert.match(hero,/WORLD MIX/);assert.match(hero,/WORLD JUMP/);assert.doesNotMatch(hero,/実写|AI生成|セルアニメ|Live action|Cel animation|Real footage/i);assert.match(html,/data-mix-sound type="button" aria-pressed="false"/);assert.match(html,/Exhilarate — Kevin MacLeod/);assert.match(html,/licenses\/by\/4.0/);assert.match(html,/data-mix-choice="real" data-src="\/assets\/world-people-rock.mp4"/);
  assert.equal((readFileSync('dist/'+prefix+'start/index.html','utf8').match(/class="start-world"/g)||[]).length,worlds.length);
 }
 console.log('PASS: eight distinct main categories, no body/martial themes in creation purpose, independent goal filtering, original opt-in opening film and eight starter paths.');

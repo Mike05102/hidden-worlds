@@ -1,0 +1,6 @@
+# WORLD JUMP — original animated opening film
+A thirty-second original 2D cel-style adventure, no prior CGI/model/shots used. Artwork generated specifically for HIDDEN WORLDS: original explorer, brush artist, athlete, 12 distinct drawings of each; four independently painted fantasy environments and four drawn cafe action keyframes. Character drawings, original painted environments, camera staging, scene timing and ink/particle accents are composited into 720 frames at 24fps. The sequence includes a fantastic leap and fictional crystal landscape; it is an imaginative film, not a practical sporting tutorial or scientific microscope image.
+
+Music: “Exhilarate” — Kevin MacLeod (incompetech.com), [official source](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300028), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Edited and tempo-adjusted to 144 BPM, rearrangement from the authorized 40-second mix into 30 seconds. No music or visual assets from any existing commercial reused.
+
+Timeline: cafe opening 0–3.333 s, forest running 3.333–6.667, sweeping brush 6.667–10, athletic leap 10–13.333, crystal run 13.333–16.667, close-up reprise 16.667–20, paired run 20–23.333, three parallel fantasy worlds 23.333–26.667, finale 26.667–28.333, end title 28.333–30.000.

@@ -358,18 +358,19 @@ for(const root of document.querySelectorAll('[data-depth-exhibit="collage"]')){
 // the old film, so they cannot overlap. Audio only begins on a deliberate tap.
 for(const player of document.querySelectorAll('[data-mix-player]')){
  const v=player.querySelector('[data-mix-video]'),launch=player.querySelector('[data-mix-play]'), sound=player.querySelector('[data-mix-sound]'),chapter=player.querySelector('[data-mix-chapter]'),corner=player.querySelector('[data-mix-corner]'),progress=player.querySelector('[data-mix-progress]'),choices=[...player.querySelectorAll('[data-mix-choice]')],ja=document.documentElement.lang==='ja';
- let kind=player.dataset.mixKind||'real',ticket=0;
+ let kind=player.dataset.mixKind||'real',ticket=0,hasPlayed=false;
  const chapters=[[0,'集中する。','FOCUS.'],[1.67,'伝統を、知る。','TRADITION.'],[3.33,'小さな森を育てる。','NURTURE.'],[6.67,'日常の、その先へ。','EXPLORE.'],[10,'自分を超える。','MOVE.'],[13.33,'仲間と、世界を広げる。','CONNECT.'],[16.67,'技を磨く。','GROW.'],[21.67,'知らない自分へ。','A NEW SIDE OF YOU.']];
- const titles={anime:[ja?'音とアニメで、世界へ飛び込む':'Jump into the world',ja?'17秒 · 音が出ます':'17 sec · sound on','WORLD JUMP / 00:17',ja?'17秒のオリジナルCGアニメーション':'17-second original CG animation'],real:[ja?'音と映像で世界を開く':'Open the world in sound & motion',ja?'23秒 · ロック音楽が流れます':'23 sec · rock music','WORLD ROCK / 00:23',ja?'23秒の実写ロックミックス':'23-second live-action rock mix']};
- const update=()=>{if(kind==='real'){const f=chapters.filter(c=>v.currentTime>=c[0]).at(-1);chapter.textContent=f[ja?1:2];}progress.style.width=(Math.min(1,(v.currentTime||0)/(Number.isFinite(v.duration)?v.duration:kind==='anime'?16.67:23.33))*100)+'%';};
- const soundState=()=>{sound.textContent=v.muted?(ja?'音を出す':'Unmute'):(ja?'音を消す':'Mute');};
+ const titles={cel:[ja?'飛び込め、まだ知らない世界へ。':'Jump into the unknown.',ja?'30秒 · ロック音楽が流れます':'30 sec · rock music','WORLD JUMP / 00:30','WORLD JUMP'],real:[ja?'音と映像で世界を開く':'Open the world in sound & motion',ja?'23秒 · ロック音楽が流れます':'23 sec · rock music','WORLD MIX / 00:23','WORLD MIX']};
+ const update=()=>{if(kind==='real'){const f=chapters.filter(c=>v.currentTime>=c[0]).at(-1);chapter.textContent=f[ja?1:2];}progress.style.width=(Math.min(1,(v.currentTime||0)/(Number.isFinite(v.duration)?v.duration:kind==='cel'?30:23.33))*100)+'%';};
+ const soundState=()=>{sound.textContent=v.muted?(ja?'音を出す':'Unmute'):(ja?'音を消す':'Mute');sound.setAttribute('aria-pressed',String(v.muted));};
  function resetBanner(){const a=titles[kind];launch.querySelector('b').textContent=a[0];launch.querySelector('small').textContent=a[1];corner.textContent=a[2];v.setAttribute('aria-label',a[3]);}
  v.controls=false;
- for(const b of choices)b.addEventListener('click',()=>{if(b.dataset.mixChoice===kind)return;ticket++;v.pause();kind=b.dataset.mixChoice;player.dataset.mixKind=kind;player.dataset.playing='false';for(const x of choices)x.setAttribute('aria-pressed',String(x===b));v.controls=false;v.poster=b.dataset.poster;v.src=b.dataset.src;v.load();launch.hidden=false;sound.hidden=true;progress.style.width='0%';resetBanner();});
- launch.addEventListener('click',async()=>{const id=++ticket;if(v.ended)v.currentTime=0;v.muted=false;try{await v.play();}catch{if(id===ticket){v.controls=true;launch.hidden=true;}}});
- v.addEventListener('play',()=>{v.controls=true;launch.hidden=true;player.dataset.playing='true';sound.hidden=false;update();soundState();});
+ for(const b of choices)b.addEventListener('click',()=>{if(b.dataset.mixChoice===kind)return;ticket++;v.pause();kind=b.dataset.mixChoice;player.dataset.mixKind=kind;player.dataset.playing='false';for(const x of choices)x.setAttribute('aria-pressed',String(x===b));v.controls=false;v.poster=b.dataset.poster;v.src=b.dataset.src;v.load();chapter.textContent=ja?'世界は、もっと面白い。':'The world is more fascinating.';launch.hidden=false;sound.hidden=true;progress.style.width='0%';resetBanner();});
+ launch.addEventListener('click',async()=>{const id=++ticket;if(v.ended)v.currentTime=0;if(!hasPlayed)v.muted=false;try{await v.play();}catch{if(id===ticket){v.controls=true;launch.hidden=true;}}});
+ v.addEventListener('play',()=>{hasPlayed=true;v.controls=true;launch.hidden=true;player.dataset.playing='true';sound.hidden=false;update();soundState();});
  v.addEventListener('timeupdate',update);
  v.addEventListener('volumechange',soundState);sound.addEventListener('click',()=>{v.muted=!v.muted;});
+ v.addEventListener('pause',()=>{player.dataset.playing='false';});
  v.addEventListener('ended',()=>{player.dataset.playing='false';launch.hidden=false;launch.querySelector('b').textContent=ja?'もう一度見る':'Watch again';});
 }
 

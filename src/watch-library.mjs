@@ -4,7 +4,7 @@ const mossSources=['a-man-planting-in-the-glass-jar-5910452','hands-putting-sand
 const moss={
  active:true,uploadDate:'2026-12-22',video:'moss-terrarium-film.mp4',poster:'moss-terrarium-film-poster.webp',duration:44.958,width:1280,height:720,sources:mossSources,...mossSources[0],
  title:['ガラス瓶の中に森が生まれる45秒','45 seconds in a moss terrarium workshop'],
- intro:['土を器に入れる瞬間、苔を選ぶ指先、ピンセットで仕上げる景色。45秒の実写を通して、小さな森に手を入れる魅力を見てみましょう。','Watch the soil, the hands selecting moss, and the long tweezers arranging a miniature landscape in this 45-second workshop film.'],
+ intro:['土を器に入れる瞬間、苔を選ぶ指先、ピンセットで仕上げる景色。45秒で、小さな森が生まれる瞬間を見てみましょう。','Watch the soil, the hands selecting moss, and the long tweezers arranging a miniature landscape in this 45-second workshop film.'],
  moments:[
  {at:2,start:0,end:4.8,label:['瓶の中の森を整える','Tend a miniature forest'],detail:['手元のピンセットと透明な容器に注目。すでに植えた小さな景色を少しずつ整えています。','Notice the tweezers and the clear bottle as the maker tends a miniature landscape.']},
  {at:8,start:5,end:13.8,label:['土と器を準備する','Prepare the soil and container'],detail:['手で素材を扱い、器の底に土を入れる場面です。','Watch as the material is handled and added to the bottom of the container.']},
@@ -18,8 +18,8 @@ const moss={
 // A concise collection of substantial, intentional edits, not every short clip.
 export const watchFilms=Object.fromEntries([['moss-terrarium',moss],...active]);
 const translate=(l,p)=>p[l==='ja'?0:1];
-export function videoName(l,s,name){const v=watchFilms[s];return l==='ja'?name+'の実写動画｜'+translate(l,v.title):name+' in motion | '+translate(l,v.title);}
-export function videoDescription(l,s){const v=watchFilms[s];return translate(l,v.intro)+' '+(l==='ja'?'実写'+Math.round(v.duration)+'秒、場面選択とスロー再生で見る。':Math.round(v.duration)+' seconds of real footage with chapter selection and slow motion.');}
+export function videoName(l,s,name){const v=watchFilms[s];return l==='ja'?name+'の映像｜'+translate(l,v.title):name+' in motion | '+translate(l,v.title);}
+export function videoDescription(l,s){const v=watchFilms[s];return translate(l,v.intro)+' '+(l==='ja'?Math.round(v.duration)+'秒、場面選択とスロー再生で見る。':Math.round(v.duration)+' seconds with chapter selection and slow motion.');}
 export function videoSchema(l,s,name,canonical,origin,href){
  const v=watchFilms[s];
  return {'@context':'https://schema.org','@type':'VideoObject','@id':canonical+'#video',
