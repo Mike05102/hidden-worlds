@@ -81,3 +81,5 @@ The 65 additions live in src/expansion/exhibits.json. Each exhibit ships with tw
 
 ### WORLD MIX / seven discovery categories
 The bilingual landing and starter pages separate fitness/body skills, martial arts/movement culture, craft, nature, science, vehicles/control, and mind/culture. Desired outcomes remain an independent filter. Incompatible goals reset only when a user explicitly switches to a category with no matching exhibits. The opening is a 16-second on-demand original edit and score, with credits for each reused clip/photo. The 1280×720 MP4 and WebP poster are packed and verified at build, with no external media request or autoplay. The home page retains all 124 static exhibit links and canonical URLs. See `tools/world-mix-mobile.py` for touch, actual video playback, mute, replay and category validation.
+
+WORLD JUMP is an original CG fantasy animation and original score. The real-footage WORLD MIX remains selectable; the single inline player pauses the old source before changing it, and neither film automatically plays audio. See `tools/world-jump/` for reproducible source and `tools/world-mix-mobile.py` for both films' switching and replay tests.

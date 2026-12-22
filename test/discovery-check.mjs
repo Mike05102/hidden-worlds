@@ -30,8 +30,9 @@ for(const prefix of ['', 'en/']){
  const html=readFileSync('dist/'+prefix+'index.html','utf8');
  assert.equal((html.match(/class="world-portal"/g)||[]).length,7);
  assert.match(html,/data-filter="body"/);assert.match(html,/data-filter="culture"/);assert.match(html,/<details class="world-guide-details">/);
- assert.match(html,/<video data-mix-video playsinline preload="none" controls poster="\/assets\/world-mix-poster.webp" src="\/assets\/world-mix.mp4"/);
+ assert.match(html,/<video data-mix-video playsinline preload="none" controls poster="\/assets\/world-anime-poster.webp" src="\/assets\/world-anime.mp4"/);
  assert.doesNotMatch(html,/<video[^>]*autoplay/);
+ assert.match(html,/data-mix-choice="anime"/);assert.match(html,/data-mix-choice="real" data-src="\/assets\/world-mix.mp4"/);
  assert.equal((readFileSync('dist/'+prefix+'start/index.html','utf8').match(/class="start-world"/g)||[]).length,7);
 }
 console.log('PASS: seven distinct main categories, no body/martial themes in creation purpose, independent goal filtering, original opt-in opening film and seven starter paths.');

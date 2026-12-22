@@ -335,14 +335,19 @@ for(const root of document.querySelectorAll('[data-depth-exhibit="collage"]')){
 }
 
 
-// A deliberate tap starts original sound and motion; no unsolicited audio.
+// One player, two distinct films. Switching source explicitly pauses and resets
+// the old film, so they cannot overlap. Audio only begins on a deliberate tap.
 for(const player of document.querySelectorAll('[data-mix-player]')){
- const v=player.querySelector('[data-mix-video]'), launch=player.querySelector('[data-mix-play]'), sound=player.querySelector('[data-mix-sound]'), chapter=player.querySelector('[data-mix-chapter]'), progress=player.querySelector('[data-mix-progress]'), ja=document.documentElement.lang==='ja';
+ const v=player.querySelector('[data-mix-video]'),launch=player.querySelector('[data-mix-play]'), sound=player.querySelector('[data-mix-sound]'),chapter=player.querySelector('[data-mix-chapter]'),corner=player.querySelector('[data-mix-corner]'),progress=player.querySelector('[data-mix-progress]'),choices=[...player.querySelectorAll('[data-mix-choice]')],ja=document.documentElement.lang==='ja';
+ let kind='anime',ticket=0;
  const chapters=[[0,'創る。','CREATE.'],[2,'手の先に、世界が生まれる。','MAKE.'],[4,'小さな世界に、驚く。','MARVEL.'],[6,'重力と遊ぶ。','MOVE.'],[8,'自分を超える。','GROW.'],[10,'文化を、身体で知る。','CONNECT.'],[12,'仕組みを、見つける。','DISCOVER.'],[14,'世界は、もっと面白い。','A WORLD OF WONDER.']];
- const update=()=>{const f=chapters.filter(c=>v.currentTime>=c[0]).at(-1);chapter.textContent=f[ja?1:2];progress.style.width=(Math.min(1,v.currentTime/(v.duration||16))*100)+'%';};
- v.controls=false;
+ const titles={anime:[ja?'音とアニメで、世界へ飛び込む':'Jump into the world',ja?'17秒 · 音が出ます':'17 sec · sound on','WORLD JUMP / 00:17',ja?'17秒のオリジナルCGアニメーション':'17-second original CG animation'],real:[ja?'音と映像で世界を開く':'Open the world in sound & motion',ja?'16秒 · 音が出ます':'16 sec · sound on','WORLD MIX / 00:16',ja?'16秒のオリジナル実写映像':'16-second original live-action film']};
+ const update=()=>{if(kind==='real'){const f=chapters.filter(c=>v.currentTime>=c[0]).at(-1);chapter.textContent=f[ja?1:2];}progress.style.width=(Math.min(1,(v.currentTime||0)/(Number.isFinite(v.duration)?v.duration:kind==='anime'?16.67:16))*100)+'%';};
  const soundState=()=>{sound.textContent=v.muted?(ja?'音を出す':'Unmute'):(ja?'音を消す':'Mute');};
- launch.addEventListener('click',async()=>{if(v.ended)v.currentTime=0;v.muted=false;try{await v.play();}catch{v.controls=true;launch.hidden=true;}});
+ function resetBanner(){const a=titles[kind];launch.querySelector('b').textContent=a[0];launch.querySelector('small').textContent=a[1];corner.textContent=a[2];v.setAttribute('aria-label',a[3]);}
+ v.controls=false;
+ for(const b of choices)b.addEventListener('click',()=>{if(b.dataset.mixChoice===kind)return;ticket++;v.pause();kind=b.dataset.mixChoice;player.dataset.mixKind=kind;player.dataset.playing='false';for(const x of choices)x.setAttribute('aria-pressed',String(x===b));v.controls=false;v.poster=b.dataset.poster;v.src=b.dataset.src;v.load();launch.hidden=false;sound.hidden=true;progress.style.width='0%';resetBanner();});
+ launch.addEventListener('click',async()=>{const id=++ticket;if(v.ended)v.currentTime=0;v.muted=false;try{await v.play();}catch{if(id===ticket){v.controls=true;launch.hidden=true;}}});
  v.addEventListener('play',()=>{v.controls=true;launch.hidden=true;player.dataset.playing='true';sound.hidden=false;update();soundState();});
  v.addEventListener('timeupdate',update);
  v.addEventListener('volumechange',soundState);sound.addEventListener('click',()=>{v.muted=!v.muted;});

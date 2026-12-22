@@ -39,7 +39,7 @@ import {notes} from './exhibit-notes.mjs'; import {galleries,variantAlts} from '
 import {openings} from './exhibit-stories.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url)), dist=path.join(root,'dist');
 const packedMedia={};
-for(const f of fs.readdirSync(path.join(root,'src')).filter(n=>/^media-release-[0-9]{8}[a-z]?\.json$/.test(n)).sort()){
+for(const f of fs.readdirSync(path.join(root,'src')).filter(n=>/^media-release-[0-9]{8}[a-z]{0,2}\.json$/.test(n)).sort()){
  for(const [name,record] of Object.entries(JSON.parse(fs.readFileSync(path.join(root,'src',f),'utf8')))){
   if(Object.hasOwn(packedMedia,name))throw Error('Duplicate packed media '+name);packedMedia[name]=record;
  }
