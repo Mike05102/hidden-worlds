@@ -1,0 +1,138 @@
+[
+  {
+    "id": 35280940,
+    "file": "mushroom-camera-gills.webp",
+    "name": [
+      "黄金のひだ",
+      "Golden gills"
+    ],
+    "author": "Bejan Adrian",
+    "source": "https://www.pexels.com/photo/close-up-of-vibrant-orange-mushroom-gills-35280940/",
+    "sourceDimensions": [
+      6000,
+      4000
+    ],
+    "caption": [
+      "光を受けたひだから影を落とす谷まで、放射状に広がる線を追う。",
+      "Follow the radiating ridges from illuminated gills to their shadows."
+    ],
+    "hint": [
+      "ひだの先端と谷をそれぞれ拡大。中心とは違う細さや光の向きが見える。",
+      "Inspect a ridge tip and a valley separately; compare the line width and light direction."
+    ],
+    "camera": "Sony ILCE-7M3 · 90 mm · f/9 · 1/250 s · ISO 100",
+    "anchor": [
+      0.46,
+      0.48
+    ],
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "width": 4000,
+    "height": 2667,
+    "bytes": 560330,
+    "sha256": "99aef6ddb92e9a810aef47b646d17c89b3d265f5060c7d5ad499fe3484bfe249",
+    "adaptation": "Resized and converted to WebP; interactive crop/edge overlay"
+  },
+  {
+    "id": 39976807,
+    "file": "mushroom-camera-red.webp",
+    "name": [
+      "赤い小さな傘",
+      "Scarlet caps"
+    ],
+    "author": "Damir K",
+    "source": "https://www.pexels.com/photo/close-up-of-red-cap-mushrooms-in-forest-39976807/",
+    "sourceDimensions": [
+      6778,
+      4672
+    ],
+    "caption": [
+      "二つの赤い傘を、柔らかな前景と背景が包む。",
+      "Two scarlet caps emerge from a softly blurred foreground and background."
+    ],
+    "hint": [
+      "傘の縁とぼけた葉を比べる。画面の余白は主役を引き立てる。",
+      "Compare a cap edge with blurred foliage: open space can make the subject stand out."
+    ],
+    "camera": "",
+    "anchor": [
+      0.59,
+      0.42
+    ],
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "width": 4000,
+    "height": 2757,
+    "bytes": 464876,
+    "sha256": "549a5ca07434a0b3090e16266c6b9a7e80c8c6804dba12c146907ed5d0f55b1b",
+    "adaptation": "Resized and converted to WebP; interactive crop/edge overlay"
+  },
+  {
+    "id": 40108762,
+    "file": "mushroom-camera-moss.webp",
+    "name": [
+      "苔の小さな森",
+      "Mossy woodland"
+    ],
+    "author": "Irek Marcinkowski",
+    "source": "https://www.pexels.com/photo/macro-shot-of-mushrooms-on-mossy-log-in-forest-40108762/",
+    "sourceDimensions": [
+      7262,
+      4841
+    ],
+    "caption": [
+      "広い苔の斜面に、小さな白い傘が点在する。",
+      "Tiny white caps dot a broad green slope of moss."
+    ],
+    "hint": [
+      "苔の斜面に隠れた小さな白い傘を探し、周囲も入れて構図を作ろう。",
+      "Find the tiny pale caps on the slope, then frame them with their surroundings."
+    ],
+    "camera": "Nikon D850 · 120 mm · f/8 · 1 s · ISO 200",
+    "anchor": [
+      0.69,
+      0.58
+    ],
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "width": 4000,
+    "height": 2666,
+    "bytes": 590784,
+    "sha256": "f63809120e7a730d6d07a3686d8d0270bf4412d178a752c45d55a2ef443bcd96",
+    "adaptation": "Resized and converted to WebP; interactive crop/edge overlay"
+  },
+  {
+    "id": "stack",
+    "file": "mushroom-camera-frost.webp",
+    "name": [
+      "霜の結晶",
+      "Frost crystals"
+    ],
+    "author": "Ermell",
+    "source": "https://commons.wikimedia.org/wiki/File:Agaricales-20191229-RM-101505.jpg",
+    "sourceDimensions": [
+      5182,
+      3886
+    ],
+    "caption": [
+      "霜をまとった二つの傘と枯れ木。撮影者は焦点を変えた12枚を合成。",
+      "Two frost-covered caps on dead wood: the photographer combined 12 focus-shifted exposures."
+    ],
+    "hint": [
+      "傘の細かな霜と根元の霜を比べる。撮影者による焦点合成で離れた箇所にも細部が残る。",
+      "Compare frost on the caps and at the base. The photographer’s focus stack preserves detail across several regions."
+    ],
+    "camera": "Focus stack · 12 exposures",
+    "anchor": [
+      0.39,
+      0.37
+    ],
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 4000,
+    "height": 3000,
+    "bytes": 2694902,
+    "sha256": "f94e041f432accba79ac808cb167001b953bc397470a443743afe1260474385a",
+    "adaptation": "Resized and converted to WebP; interactive crop/edge overlay"
+  }
+]

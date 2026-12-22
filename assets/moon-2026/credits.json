@@ -1,0 +1,992 @@
+[
+  {
+    "index": 0,
+    "utc": "2026-01-17T12:00:00+00:00",
+    "frame": 397,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0397.jpg",
+    "time": "17 Jan 2026 12:00 UT",
+    "phase": 1.87,
+    "age": 28.428,
+    "diameter": 1794.2,
+    "distance": 399463,
+    "j2000": {
+      "ra": 18.8932,
+      "dec": -27.2115
+    },
+    "subsolar": {
+      "lon": -167.968,
+      "lat": -1.096
+    },
+    "subearth": {
+      "lon": -3.037,
+      "lat": 5.689
+    },
+    "posangle": 355.488,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 396,
+    "source_video_timestamp_seconds": 13.2,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      0.6331413023081254,
+      0.5956990054419216,
+      0.7980803152561456
+    ]
+  },
+  {
+    "index": 1,
+    "utc": "2026-01-18T12:00:00+00:00",
+    "frame": 421,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0421.jpg",
+    "time": "18 Jan 2026 12:00 UT",
+    "phase": 0.21,
+    "age": 29.428,
+    "diameter": 1807.8,
+    "distance": 396460,
+    "j2000": {
+      "ra": 19.7922,
+      "dec": -24.8349
+    },
+    "subsolar": {
+      "lon": 179.842,
+      "lat": -1.078
+    },
+    "subearth": {
+      "lon": -3.854,
+      "lat": 4.794
+    },
+    "posangle": 350.674,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 420,
+    "source_video_timestamp_seconds": 14.0,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      0.5909063614186526,
+      0.5528054043910677,
+      0.7467742540814412
+    ]
+  },
+  {
+    "index": 2,
+    "utc": "2026-01-19T12:00:00+00:00",
+    "frame": 445,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0445.jpg",
+    "time": "19 Jan 2026 12:00 UT",
+    "phase": 0.52,
+    "age": 0.672,
+    "diameter": 1822.7,
+    "distance": 393225,
+    "j2000": {
+      "ra": 20.6631,
+      "dec": -21.2356
+    },
+    "subsolar": {
+      "lon": 167.652,
+      "lat": -1.057
+    },
+    "subearth": {
+      "lon": -4.507,
+      "lat": 3.658
+    },
+    "posangle": 346.46,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 444,
+    "source_video_timestamp_seconds": 14.8,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      0.6233064364796397,
+      0.5837905798461249,
+      0.7836123100018765
+    ]
+  },
+  {
+    "index": 3,
+    "utc": "2026-01-20T12:00:00+00:00",
+    "frame": 469,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0469.jpg",
+    "time": "20 Jan 2026 12:00 UT",
+    "phase": 2.89,
+    "age": 1.672,
+    "diameter": 1838.2,
+    "distance": 389895,
+    "j2000": {
+      "ra": 21.5005,
+      "dec": -16.6014
+    },
+    "subsolar": {
+      "lon": 155.463,
+      "lat": -1.035
+    },
+    "subearth": {
+      "lon": -4.988,
+      "lat": 2.324
+    },
+    "posangle": 343.028,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 468,
+    "source_video_timestamp_seconds": 15.6,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      0.6964984049540252,
+      0.6540195158566335,
+      0.854655657721899
+    ]
+  },
+  {
+    "index": 4,
+    "utc": "2026-01-21T12:00:00+00:00",
+    "frame": 493,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0493.jpg",
+    "time": "21 Jan 2026 12:00 UT",
+    "phase": 7.34,
+    "age": 2.672,
+    "diameter": 1854.1,
+    "distance": 386560,
+    "j2000": {
+      "ra": 22.3081,
+      "dec": -11.1601
+    },
+    "subsolar": {
+      "lon": 143.276,
+      "lat": -1.012
+    },
+    "subearth": {
+      "lon": -5.292,
+      "lat": 0.851
+    },
+    "posangle": 340.459,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 492,
+    "source_video_timestamp_seconds": 16.4,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      0.8348170388440608,
+      0.7873972602739726,
+      0.9910227059485832
+    ]
+  },
+  {
+    "index": 5,
+    "utc": "2026-01-22T12:00:00+00:00",
+    "frame": 517,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0517.jpg",
+    "time": "22 Jan 2026 12:00 UT",
+    "phase": 13.75,
+    "age": 3.672,
+    "diameter": 1870.0,
+    "distance": 383266,
+    "j2000": {
+      "ra": 23.0967,
+      "dec": -5.156
+    },
+    "subsolar": {
+      "lon": 131.093,
+      "lat": -0.987
+    },
+    "subearth": {
+      "lon": -5.405,
+      "lat": -0.688
+    },
+    "posangle": 338.783,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 516,
+    "source_video_timestamp_seconds": 17.2,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      0.9713923813098142,
+      0.9142934884593732,
+      1.0822893601050854
+    ]
+  },
+  {
+    "index": 6,
+    "utc": "2026-01-23T12:00:00+00:00",
+    "frame": 541,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0541.jpg",
+    "time": "23 Jan 2026 12:00 UT",
+    "phase": 21.94,
+    "age": 4.672,
+    "diameter": 1885.9,
+    "distance": 380036,
+    "j2000": {
+      "ra": 23.8819,
+      "dec": 1.1585
+    },
+    "subsolar": {
+      "lon": 118.914,
+      "lat": -0.961
+    },
+    "subearth": {
+      "lon": -5.311,
+      "lat": -2.215
+    },
+    "posangle": 338.025,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 540,
+    "source_video_timestamp_seconds": 18.0,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.1086864327265904,
+      1.0348489397635579,
+      1.1959054231563144
+    ]
+  },
+  {
+    "index": 7,
+    "utc": "2026-01-24T12:00:00+00:00",
+    "frame": 565,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0565.jpg",
+    "time": "24 Jan 2026 12:00 UT",
+    "phase": 31.58,
+    "age": 5.672,
+    "diameter": 1901.7,
+    "distance": 376893,
+    "j2000": {
+      "ra": 0.6826,
+      "dec": 7.5183
+    },
+    "subsolar": {
+      "lon": 106.741,
+      "lat": -0.935
+    },
+    "subearth": {
+      "lon": -4.99,
+      "lat": -3.642
+    },
+    "posangle": 338.238,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 564,
+    "source_video_timestamp_seconds": 18.8,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.2320022518296116,
+      1.160551698254832,
+      1.3428429348845938
+    ]
+  },
+  {
+    "index": 8,
+    "utc": "2026-01-25T12:00:00+00:00",
+    "frame": 589,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0589.jpg",
+    "time": "25 Jan 2026 12:00 UT",
+    "phase": 42.28,
+    "age": 6.672,
+    "diameter": 1917.0,
+    "distance": 373884,
+    "j2000": {
+      "ra": 1.5192,
+      "dec": 13.6313
+    },
+    "subsolar": {
+      "lon": 94.574,
+      "lat": -0.908
+    },
+    "subearth": {
+      "lon": -4.423,
+      "lat": -4.884
+    },
+    "posangle": 339.519,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 588,
+    "source_video_timestamp_seconds": 19.6,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.4376318258585101,
+      1.3631919684743854,
+      1.5231844623756803
+    ]
+  },
+  {
+    "index": 9,
+    "utc": "2026-01-26T12:00:00+00:00",
+    "frame": 613,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0613.jpg",
+    "time": "26 Jan 2026 12:00 UT",
+    "phase": 53.53,
+    "age": 7.672,
+    "diameter": 1931.3,
+    "distance": 371108,
+    "j2000": {
+      "ra": 2.4111,
+      "dec": 19.1612
+    },
+    "subsolar": {
+      "lon": 82.414,
+      "lat": -0.88
+    },
+    "subearth": {
+      "lon": -3.602,
+      "lat": -5.857
+    },
+    "posangle": 341.992,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 612,
+    "source_video_timestamp_seconds": 20.4,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.5492268718333646,
+      1.4945599549634079,
+      1.6513792456370802
+    ]
+  },
+  {
+    "index": 10,
+    "utc": "2026-01-27T12:00:00+00:00",
+    "frame": 637,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0637.jpg",
+    "time": "27 Jan 2026 12:00 UT",
+    "phase": 64.77,
+    "age": 8.672,
+    "diameter": 1943.8,
+    "distance": 368723,
+    "j2000": {
+      "ra": 3.3726,
+      "dec": 23.7191
+    },
+    "subsolar": {
+      "lon": 70.261,
+      "lat": -0.852
+    },
+    "subearth": {
+      "lon": -2.541,
+      "lat": -6.486
+    },
+    "posangle": 345.747,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 636,
+    "source_video_timestamp_seconds": 21.2,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.6438487521110903,
+      1.5998292362544568,
+      1.7603602927378494
+    ]
+  },
+  {
+    "index": 11,
+    "utc": "2026-01-28T12:00:00+00:00",
+    "frame": 661,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0661.jpg",
+    "time": "28 Jan 2026 12:00 UT",
+    "phase": 75.36,
+    "age": 9.672,
+    "diameter": 1953.3,
+    "distance": 366938,
+    "j2000": {
+      "ra": 4.4051,
+      "dec": 26.888
+    },
+    "subsolar": {
+      "lon": 58.116,
+      "lat": -0.823
+    },
+    "subearth": {
+      "lon": -1.277,
+      "lat": -6.717
+    },
+    "posangle": 350.726,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 660,
+    "source_video_timestamp_seconds": 22.0,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.6989435166072433,
+      1.6657309063614187,
+      1.7937549258772754
+    ]
+  },
+  {
+    "index": 12,
+    "utc": "2026-01-29T12:00:00+00:00",
+    "frame": 685,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0685.jpg",
+    "time": "29 Jan 2026 12:00 UT",
+    "phase": 84.67,
+    "age": 10.672,
+    "diameter": 1958.3,
+    "distance": 365989,
+    "j2000": {
+      "ra": 5.4897,
+      "dec": 28.3
+    },
+    "subsolar": {
+      "lon": 45.976,
+      "lat": -0.793
+    },
+    "subearth": {
+      "lon": 0.121,
+      "lat": -6.519
+    },
+    "posangle": 356.606,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 684,
+    "source_video_timestamp_seconds": 22.8,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.78976168136611,
+      1.7465340589228748,
+      1.863327078251079
+    ]
+  },
+  {
+    "index": 13,
+    "utc": "2026-01-30T12:00:00+00:00",
+    "frame": 709,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0709.jpg",
+    "time": "30 Jan 2026 12:00 UT",
+    "phase": 92.11,
+    "age": 11.672,
+    "diameter": 1957.8,
+    "distance": 366095,
+    "j2000": {
+      "ra": 6.5876,
+      "dec": 27.7557
+    },
+    "subsolar": {
+      "lon": 33.841,
+      "lat": -0.763
+    },
+    "subearth": {
+      "lon": 1.555,
+      "lat": -5.898
+    },
+    "posangle": 2.79,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 708,
+    "source_video_timestamp_seconds": 23.6,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.8292362544567462,
+      1.7845205479452055,
+      1.8958566335147307
+    ]
+  },
+  {
+    "index": 14,
+    "utc": "2026-01-31T12:00:00+00:00",
+    "frame": 733,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0733.jpg",
+    "time": "31 Jan 2026 12:00 UT",
+    "phase": 97.21,
+    "age": 12.672,
+    "diameter": 1950.8,
+    "distance": 367405,
+    "j2000": {
+      "ra": 7.6538,
+      "dec": 25.3147
+    },
+    "subsolar": {
+      "lon": 21.71,
+      "lat": -0.732
+    },
+    "subearth": {
+      "lon": 2.914,
+      "lat": -4.897
+    },
+    "posangle": 8.592,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 732,
+    "source_video_timestamp_seconds": 24.4,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.850814411709514,
+      1.81473634828298,
+      1.9204559954963407
+    ]
+  },
+  {
+    "index": 15,
+    "utc": "2026-02-01T12:00:00+00:00",
+    "frame": 757,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0757.jpg",
+    "time": "01 Feb 2026 12:00 UT",
+    "phase": 99.71,
+    "age": 13.672,
+    "diameter": 1937.3,
+    "distance": 369955,
+    "j2000": {
+      "ra": 8.6554,
+      "dec": 21.2797
+    },
+    "subsolar": {
+      "lon": 9.58,
+      "lat": -0.701
+    },
+    "subearth": {
+      "lon": 4.087,
+      "lat": -3.594
+    },
+    "posangle": 13.491,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 756,
+    "source_video_timestamp_seconds": 25.2,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.8578607618690186,
+      1.8250609870519798,
+      1.9263501595045975
+    ]
+  },
+  {
+    "index": 16,
+    "utc": "2026-02-02T12:00:00+00:00",
+    "frame": 781,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0781.jpg",
+    "time": "02 Feb 2026 12:00 UT",
+    "phase": 99.55,
+    "age": 14.672,
+    "diameter": 1918.2,
+    "distance": 373640,
+    "j2000": {
+      "ra": 9.581,
+      "dec": 16.088
+    },
+    "subsolar": {
+      "lon": -2.549,
+      "lat": -0.67
+    },
+    "subearth": {
+      "lon": 4.98,
+      "lat": -2.091
+    },
+    "posangle": 17.254,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 780,
+    "source_video_timestamp_seconds": 26.0,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.8188121598799025,
+      1.7767761306061174,
+      1.8944379808594483
+    ]
+  },
+  {
+    "index": 17,
+    "utc": "2026-02-03T12:00:00+00:00",
+    "frame": 805,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0805.jpg",
+    "time": "03 Feb 2026 12:00 UT",
+    "phase": 96.92,
+    "age": 15.672,
+    "diameter": 1895.0,
+    "distance": 378221,
+    "j2000": {
+      "ra": 10.4367,
+      "dec": 10.1923
+    },
+    "subsolar": {
+      "lon": -14.68,
+      "lat": -0.64
+    },
+    "subearth": {
+      "lon": 5.529,
+      "lat": -0.495
+    },
+    "posangle": 19.869,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 804,
+    "source_video_timestamp_seconds": 26.8,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.801955338712704,
+      1.76715518859073,
+      1.886053668605742
+    ]
+  },
+  {
+    "index": 18,
+    "utc": "2026-02-04T12:00:00+00:00",
+    "frame": 829,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0829.jpg",
+    "time": "04 Feb 2026 12:00 UT",
+    "phase": 92.14,
+    "age": 16.672,
+    "diameter": 1869.6,
+    "distance": 383351,
+    "j2000": {
+      "ra": 11.2384,
+      "dec": 3.9887
+    },
+    "subsolar": {
+      "lon": -26.813,
+      "lat": -0.612
+    },
+    "subearth": {
+      "lon": 5.703,
+      "lat": 1.09
+    },
+    "posangle": 21.424,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 828,
+    "source_video_timestamp_seconds": 27.6,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.7301670106961906,
+      1.6954794520547944,
+      1.816584725089135
+    ]
+  },
+  {
+    "index": 19,
+    "utc": "2026-02-05T12:00:00+00:00",
+    "frame": 853,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0853.jpg",
+    "time": "05 Feb 2026 12:00 UT",
+    "phase": 85.63,
+    "age": 17.672,
+    "diameter": 1844.3,
+    "distance": 388626,
+    "j2000": {
+      "ra": 12.0052,
+      "dec": -2.2052
+    },
+    "subsolar": {
+      "lon": -38.951,
+      "lat": -0.585
+    },
+    "subearth": {
+      "lon": 5.506,
+      "lat": 2.576
+    },
+    "posangle": 22.013,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 852,
+    "source_video_timestamp_seconds": 28.4,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.6540270219553388,
+      1.6144267217113906,
+      1.7368080315256145
+    ]
+  },
+  {
+    "index": 20,
+    "utc": "2026-02-06T12:00:00+00:00",
+    "frame": 877,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0877.jpg",
+    "time": "06 Feb 2026 12:00 UT",
+    "phase": 77.81,
+    "age": 18.672,
+    "diameter": 1820.8,
+    "distance": 393629,
+    "j2000": {
+      "ra": 12.7562,
+      "dec": -8.1419
+    },
+    "subsolar": {
+      "lon": -51.094,
+      "lat": -0.56
+    },
+    "subearth": {
+      "lon": 4.969,
+      "lat": 3.898
+    },
+    "posangle": 21.702,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 876,
+    "source_video_timestamp_seconds": 29.2,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.5606492775379996,
+      1.524880840683055,
+      1.6503358979170577
+    ]
+  },
+  {
+    "index": 21,
+    "utc": "2026-02-07T12:00:00+00:00",
+    "frame": 901,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0901.jpg",
+    "time": "07 Feb 2026 12:00 UT",
+    "phase": 69.11,
+    "age": 19.672,
+    "diameter": 1800.9,
+    "distance": 397980,
+    "j2000": {
+      "ra": 13.509,
+      "dec": -13.6233
+    },
+    "subsolar": {
+      "lon": -63.243,
+      "lat": -0.537
+    },
+    "subearth": {
+      "lon": 4.144,
+      "lat": 5.007
+    },
+    "posangle": 20.517,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 900,
+    "source_video_timestamp_seconds": 30.0,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.4506155000938263,
+      1.4194895852880465,
+      1.534987802589604
+    ]
+  },
+  {
+    "index": 22,
+    "utc": "2026-02-08T12:00:00+00:00",
+    "frame": 925,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0925.jpg",
+    "time": "08 Feb 2026 12:00 UT",
+    "phase": 59.87,
+    "age": 20.672,
+    "diameter": 1785.7,
+    "distance": 401372,
+    "j2000": {
+      "ra": 14.2787,
+      "dec": -18.4779
+    },
+    "subsolar": {
+      "lon": -75.398,
+      "lat": -0.515
+    },
+    "subearth": {
+      "lon": 3.096,
+      "lat": 5.87
+    },
+    "posangle": 18.458,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 924,
+    "source_video_timestamp_seconds": 30.8,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.3350197035091012,
+      1.2956914993432163,
+      1.4240570463501594
+    ]
+  },
+  {
+    "index": 23,
+    "utc": "2026-02-09T12:00:00+00:00",
+    "frame": 949,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0949.jpg",
+    "time": "09 Feb 2026 12:00 UT",
+    "phase": 50.42,
+    "age": 21.672,
+    "diameter": 1775.9,
+    "distance": 403587,
+    "j2000": {
+      "ra": 15.0772,
+      "dec": -22.5426
+    },
+    "subsolar": {
+      "lon": -87.559,
+      "lat": -0.494
+    },
+    "subearth": {
+      "lon": 1.9,
+      "lat": 6.467
+    },
+    "posangle": 15.53,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 948,
+    "source_video_timestamp_seconds": 31.6,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.1853330831300433,
+      1.1505967348470632,
+      1.3071101519984987
+    ]
+  },
+  {
+    "index": 24,
+    "utc": "2026-02-10T12:00:00+00:00",
+    "frame": 973,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0973.jpg",
+    "time": "10 Feb 2026 12:00 UT",
+    "phase": 41.02,
+    "age": 22.672,
+    "diameter": 1771.8,
+    "distance": 404510,
+    "j2000": {
+      "ra": 15.9115,
+      "dec": -25.6536
+    },
+    "subsolar": {
+      "lon": -99.727,
+      "lat": -0.475
+    },
+    "subearth": {
+      "lon": 0.631,
+      "lat": 6.784
+    },
+    "posangle": 11.773,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 972,
+    "source_video_timestamp_seconds": 32.4,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      1.0542765997372865,
+      1.0143873146931883,
+      1.1825445674610622
+    ]
+  },
+  {
+    "index": 25,
+    "utc": "2026-02-11T12:00:00+00:00",
+    "frame": 997,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0997.jpg",
+    "time": "11 Feb 2026 12:00 UT",
+    "phase": 31.95,
+    "age": 23.672,
+    "diameter": 1773.5,
+    "distance": 404133,
+    "j2000": {
+      "ra": 16.7816,
+      "dec": -27.6501
+    },
+    "subsolar": {
+      "lon": -111.901,
+      "lat": -0.456
+    },
+    "subearth": {
+      "lon": -0.636,
+      "lat": 6.811
+    },
+    "posangle": 7.305,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 996,
+    "source_video_timestamp_seconds": 33.2,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      0.9670088196659786,
+      0.9158040908237943,
+      1.0886057421655095
+    ]
+  },
+  {
+    "index": 26,
+    "utc": "2026-02-12T12:00:00+00:00",
+    "frame": 1021,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.1021.jpg",
+    "time": "12 Feb 2026 12:00 UT",
+    "phase": 23.45,
+    "age": 24.672,
+    "diameter": 1780.5,
+    "distance": 402545,
+    "j2000": {
+      "ra": 17.6793,
+      "dec": -28.3924
+    },
+    "subsolar": {
+      "lon": -124.081,
+      "lat": -0.436
+    },
+    "subearth": {
+      "lon": -1.831,
+      "lat": 6.546
+    },
+    "posangle": 2.347,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 1020,
+    "source_video_timestamp_seconds": 34.0,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      0.8630718708951023,
+      0.8281553762431976,
+      0.9957590542315632
+    ]
+  },
+  {
+    "index": 27,
+    "utc": "2026-02-13T12:00:00+00:00",
+    "frame": 1045,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.1045.jpg",
+    "time": "13 Feb 2026 12:00 UT",
+    "phase": 15.81,
+    "age": 25.672,
+    "diameter": 1792.2,
+    "distance": 399924,
+    "j2000": {
+      "ra": 18.5895,
+      "dec": -27.7904
+    },
+    "subsolar": {
+      "lon": -136.267,
+      "lat": -0.416
+    },
+    "subearth": {
+      "lon": -2.896,
+      "lat": 5.989
+    },
+    "posangle": 357.213,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 1044,
+    "source_video_timestamp_seconds": 34.8,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      0.800018765246763,
+      0.7592550197035091,
+      0.9682754738224808
+    ]
+  },
+  {
+    "index": 28,
+    "utc": "2026-02-14T12:00:00+00:00",
+    "frame": 1069,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.1069.jpg",
+    "time": "14 Feb 2026 12:00 UT",
+    "phase": 9.34,
+    "age": 26.672,
+    "diameter": 1807.6,
+    "distance": 396515,
+    "j2000": {
+      "ra": 19.4944,
+      "dec": -25.8296
+    },
+    "subsolar": {
+      "lon": -148.457,
+      "lat": -0.395
+    },
+    "subearth": {
+      "lon": -3.778,
+      "lat": 5.152
+    },
+    "posangle": 352.258,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 1068,
+    "source_video_timestamp_seconds": 35.6,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      0.7543647963970727,
+      0.708979170576093,
+      0.93649089885532
+    ]
+  },
+  {
+    "index": 29,
+    "utc": "2026-02-15T12:00:00+00:00",
+    "frame": 1093,
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.1093.jpg",
+    "time": "15 Feb 2026 12:00 UT",
+    "phase": 4.34,
+    "age": 27.672,
+    "diameter": 1825.5,
+    "distance": 392608,
+    "j2000": {
+      "ra": 20.3788,
+      "dec": -22.5819
+    },
+    "subsolar": {
+      "lon": -160.652,
+      "lat": -0.373
+    },
+    "subearth": {
+      "lon": -4.442,
+      "lat": 4.057
+    },
+    "posangle": 347.798,
+    "source_4k_video": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+    "source_video_frame_zero_based": 1092,
+    "source_video_timestamp_seconds": 36.4,
+    "output_crop": "center square 2160x2160 from 3840x2160 encoded to 1800x1800 WebP",
+    "crosscheck_against_dialamoon_mean_channel_error": [
+      0.7145449427659973,
+      0.6766635391255394,
+      0.9051867142052918
+    ]
+  }
+]

@@ -12,3 +12,14 @@
 .sg button{background:#214838;color:white;border:none;min-height:46px;padding:8px 22px;border-radius:4px;margin:6px 0;width:100%}
 .sg[data-event=fountain-pen-ink-swatches] canvas{touch-action:none;cursor:crosshair}
 @media(max-width:800px){.sg{display:flex;flex-direction:column;align-items:stretch;width:min(91%,570px);gap:14px}.sg-tools{border-top:0;padding-top:0}.sg output{font-size:.88rem;padding:9px 14px;min-height:0}}
+
+.sg-moon .moon-stage{background:#030608}
+.sg-moon canvas{aspect-ratio:1;cursor:ew-resize;touch-action:pan-y}
+.sg-moon output{color:#f2e7c0;min-height:3.2em}
+.sg-moon button{padding:8px 10px}
+.sg-moon .moon-jumps,.sg-moon .moon-locations{display:grid;grid-template-columns:1fr 1fr;gap:4px 7px}
+.sg-moon .moon-locations button:first-child{grid-column:1/-1}
+.sg-moon .moon-jumps button,.sg-moon .moon-locations button{background:#edf0e8;color:#234538;margin:0;font-size:.88rem;font-weight:600}
+.sg-moon .moon-locations button[aria-pressed=true]{background:#214838;color:white}
+.sg-moon .moon-tools b{font-size:.86rem;float:none;display:block;margin:.3rem 0}
+.sg-moon [data-spot-note]{font-weight:600;color:#2c4d3b;min-height:3.1em}

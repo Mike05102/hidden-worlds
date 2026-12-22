@@ -24,7 +24,8 @@
     "preferredUpgrade": "安全な実写の指導者デモを常時再生・区間スロー。自宅危険動作を指南しない。",
     "earlierPageSpecificPlan": "許諾のある指導者の低い壁補助の同一クリップをスローと停止で見る。現行写真は作品写真のまま、手・肩・床の拡大比較でつなぐ。",
     "renderedMarkers": "",
-    "implementedInPatch": false
+    "implementedInPatch": true,
+    "actualImprovement": "Two licensed moving observations of experienced adults, floor and facility, real timeline/scrub/speed/chapter controls, no unsupervised advanced skill instructions."
   },
   {
     "slug": "indoor-rc-drift",
@@ -37,7 +38,8 @@
     "preferredUpgrade": "既存競技映像を実再生、スロー、車体方向と移動方向のフレーム計測、後に本物の物理モデル。",
     "earlierPageSpecificPlan": "カーソル模型を、同じコーナーを走るオンボードと俯瞰の同期映像へ。入口で修正の選択をしてから撮影済み走行例へ分岐し、出口位置で結果を比較。",
     "renderedMarkers": "data-event=\"indoor-rc-drift\"",
-    "implementedInPatch": false
+    "implementedInPatch": true,
+    "actualImprovement": "Real outdoor RC slide with image-space heading/path marked from observed frames; separately linked and opt-in embedded official indoor competition, no alleged indoor equivalence or fake physics."
   },
   {
     "slug": "kusamono",
@@ -64,7 +66,8 @@
     "preferredUpgrade": "NASAの同一月面の月相実録タイムシリーズを時系列・同一クレーターズーム。",
     "earlierPageSpecificPlan": "一枚をマスクする月齢体験を、NASA等の真正な位相連番に交換。ティコ地点をロックし、光条と影が別々の時期に目立つことを実写又は出典明示の科学可視化で比較。",
     "renderedMarkers": "data-event=\"lunar-observing\"",
-    "implementedInPatch": false
+    "implementedInPatch": true,
+    "actualImprovement": "NASA SVS 2026 month of scientific monthly phase frames, 30 high-resolution LRO-grounded views, time scrub, true data and tracked crater close-up."
   },
   {
     "slug": "model-sailing-ships",
@@ -91,7 +94,8 @@
     "preferredUpgrade": "同一キノコの実際の別露出/光の比較撮影データとピクセル比較。食用判定はしない。",
     "earlierPageSpecificPlan": "森の引き→地上3cmの同じキノコ→実写の白紙あり／なしの固定カット。戻り光で傘の裏がどう見えるか同じ画角で比較し、光の強さでなく角度を選ぶ。採取・同定・可食判定は扱わない。",
     "renderedMarkers": "data-nature=\"bounce\"",
-    "implementedInPatch": false
+    "implementedInPatch": true,
+    "actualImprovement": "Four independent commercial-use 4000px photographs, true source-pixel viewfinder, touch pinch/pan, composition and save/restore three crops; no fictitious focus pair."
   },
   {
     "slug": "terracotta-figurines",
@@ -240,7 +244,7 @@
   {
     "slug": "coin-collecting",
     "url": "https://hidden-worlds-91b.pages.dev/hobbies/coin-collecting/",
-    "priority": "P1",
+    "priority": "P0",
     "priorAudit": "review-only",
     "priorVerdict": "preserve",
     "module": "build.mjs / topic-specific",
@@ -248,7 +252,8 @@
     "preferredUpgrade": "現物資料・操作の有無を個別にブラウザ確認してから改修。",
     "earlierPageSpecificPlan": "拡大して刻印を見つける表裏クイズを維持。年代違いの同額面を並べ、表裏に加え縁の実写も回す。価値・真贋の保証ではない。",
     "renderedMarkers": "",
-    "implementedInPatch": false
+    "implementedInPatch": true,
+    "actualImprovement": "Six CC0 museum coins, both sides, touch-pan magnifier, personal collection shelf and authentic rotatable Roman coin scan; redundant non-interactive cards removed."
   },
   {
     "slug": "crochet-amigurumi",

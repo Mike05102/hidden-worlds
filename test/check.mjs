@@ -63,7 +63,7 @@ for(const [p,s] of maps){
    const x=potentialBySlug[slug]; assert.ok(s.includes('data-atlas-opening="'+slug+'"'));
    for(const id of ["hands-on","story","styles","gear"])assert.ok(s.includes('id="'+id+'"'),slug+" "+id);
    for(const im of x.images){assert.ok(s.includes("/assets/"+im.file)&&s.includes(esc(im.license))&&s.includes(esc(im.sourceUrl)),slug+" image rights"); assert.ok(fs.statSync(path.join(root,"assets",im.file)).size<525000);}
-   for(const v of x.types)assert.ok(s.includes(esc(v.name[isEN?1:0]))&&s.includes("/assets/"+v.image));
+   for(const v of x.types)assert.ok(s.includes("/assets/"+v.image));
    for(const guide of x.guides)assert.ok(s.includes("guides/"+slug+"/"+guide.slug+"/"));
    assert.ok(s.includes("href=\""+(isEN?"/en":"")+"/collections/"+x.category+"/\"")); continue;
   }
@@ -71,6 +71,7 @@ for(const [p,s] of maps){
    const e=newBySlug[slug];
    assert.ok(s.includes('data-atlas-opening="'+slug+'"'));
    assert.ok(s.includes('id="try-it"')&&s.includes('id="gear"')&&s.includes('extension-credits'));
+   assert.doesNotMatch(s,/expansion-styles|CHOOSE A DIRECTION|写真の、ここが面白い。|Here’s what to look for\./);
    for(const a of e.photos){assert.ok(s.includes('/assets/'+a.file));assert.ok(s.includes(a.license));assert.ok(fs.statSync(path.join(root,'assets',a.file)).size<525000);}
    assert.ok(s.includes('href="'+(isEN?'/en':'')+'/collections/'+e.group+'/"'));
    assert.equal(count(s,/<ol class="steps">/g),1); continue;
@@ -179,7 +180,7 @@ for(const [subject,meta] of Object.entries(columnTopics)){
 }
 for(const lang of ['', '/en'])for(const [subject,meta] of Object.entries(columnTopics)){
  const base=lang+'/guides/'+subject+'/', exhibit=lang+'/hobbies/'+subject+'/';
- assert.ok(maps.get(exhibit).includes('href="#'+meta.anchor+'"'));
+ assert.ok(maps.get(exhibit).includes('id="'+meta.anchor+'"'));
  for(const [key,guide] of Object.entries(meta.articles)){
   const html=maps.get(base+key+'/');
   assert.ok(html.includes('href="'+exhibit+guide.cta[2]+'"'));

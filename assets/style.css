@@ -515,3 +515,8 @@
 .guide-gear article p{font-size:14px;line-height:1.65;margin:0 0 13px}
 .guide-gear article a{display:inline-flex;align-items:center;min-height:44px;padding:8px 13px;background:#284b38;color:#fff6da;text-decoration:none;border-radius:3px;font-size:14px;font-weight:700}
 @media(max-width:540px){.guide-gear{padding:17px}.guide-gear>div{grid-template-columns:1fr}}
+
+/* Editorial simplification: actual links only look interactive. */
+.discovery-bridge.editorial-benefit{display:block;max-width:none;margin:clamp(18px,3vw,36px) 0;padding:0;border:0;border-radius:0;background:none;color:inherit}.editorial-benefit h2{font-size:clamp(1.4rem,2.8vw,2.15rem);margin:0 0 .45em;line-height:1.35}.editorial-benefit p{margin:0;line-height:1.8}.atlas-before:not(:has(.atlas-guide)){display:block}.atlas-guide{padding-top:.6rem}.extended-close-copy:empty{display:none}.extended-close-copy p{margin:0}.potential-type-grid article .variant-photo{display:block} .extension-article{min-width:0}.article-wrap:has(.extension-article){grid-template-columns:minmax(0,1fr)}
+
+@media(max-width:720px){.potential-type-grid article>.variant-photo{grid-row:span 2;align-self:start}}

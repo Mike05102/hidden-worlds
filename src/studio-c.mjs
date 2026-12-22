@@ -1,3 +1,4 @@
+import {mushroomCamera} from './mushroom-camera.mjs';
 import {newBySlug} from './expansion.mjs'
 import {journeyPhotos} from './photo-journeys.mjs'
 
@@ -102,6 +103,7 @@ const labs = {
 
 const escape = s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')
 export function studio(slug,l) {
+ if(slug==='mushroom-photography')return mushroomCamera(l);
  if (!labs[slug]) return ''
  const t=(j,e)=>l==='ja'?j:e
  const [key,indexes,j,e,ij,ie,sj,se,inputs]=labs[slug]

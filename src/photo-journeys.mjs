@@ -109,7 +109,7 @@ export function journeyContent(l,r){
  const j=p=>E(p[l==='ja'?0:1]), t=(a,b)=>l==='ja'?a:b;
  const all=d.scenes.map(s=>({...s,photo:typeof s.photo==='number'?r.photos[s.photo]:s.photo}));
  if(photosFor(r,d).some(p=>!p?.file||!existsSync(new URL('../assets/'+p.file,import.meta.url))))throw Error('Missing photo journey image '+r.slug);
- const labels=all.map(s=>'<a href="#'+s.id+'">'+j(s.label)+' ↓</a>').join('');
+ const labels=all.slice(1).map(s=>'<a href="#'+s.id+'">'+j(s.label)+' ↓</a>').join('');
  const frames=all.map((s,i)=>{
   const p=s.photo;
   const portrait=p.height>p.width;

@@ -18,7 +18,7 @@ for(const [,number,slug,decision] of rows){
   const page=read('dist/'+prefix+'hobbies/'+slug+'/index.html');
   const upgraded=decision==='改修';
   assert.equal(page.includes('id="hands-on"'),upgraded,slug);
-  assert.equal(page.includes('href="#hands-on"'),upgraded,slug);
+  assert.ok(!page.includes('class="studio-jump"'),slug+' unnecessary near-section jump');
   const bundles=[...page.matchAll(/\/assets\/(studio-[a-g])\.([\da-f]{12})\.(css|mjs)/g)];
   assert.equal(bundles.length,upgraded?2:0,slug);
   if(upgraded){

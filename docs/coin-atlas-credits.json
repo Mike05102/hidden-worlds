@@ -1,0 +1,286 @@
+{
+  "sources": [
+    {
+      "accession_number": "1941.296",
+      "title": "Tetradrachm: Head of Athena (obverse); Owl (reverse)",
+      "creation_date": "449–440 BCE",
+      "culture": [
+        "Greek, minted at Athens (Attica)"
+      ],
+      "technique": "silver",
+      "share_license_status": "CC0",
+      "creditline": "Gift of Dr. Jacob Hirsch",
+      "url": "https://clevelandart.org/art/1941.296",
+      "measurements": "Diameter: 2.3 cm (7/8 in.)"
+    },
+    {
+      "accession_number": "1969.158",
+      "title": "Aureus: Bust of Claudius I (obverse); Triumphal Arch with Equestrian Statue and Trophies (reverse)",
+      "creation_date": "47–48 CE",
+      "culture": [
+        "England, Roman, Claudius I (41–54 CE)"
+      ],
+      "technique": "gold",
+      "share_license_status": "CC0",
+      "creditline": "The Norweb Collection",
+      "url": "https://clevelandart.org/art/1969.158",
+      "measurements": "Diameter: 1.9 cm (3/4 in.)"
+    },
+    {
+      "accession_number": "1941.294",
+      "title": "Tetradrachm: Head of Young Herakles (obverse); Zeus (reverse)",
+      "creation_date": "336–323 BCE",
+      "culture": [
+        "Greek, Macedonian, minted at Amphipolis (Macedonia), reign of Alexander III [The Great]"
+      ],
+      "technique": "silver",
+      "share_license_status": "CC0",
+      "creditline": "Gift of Dr. Jacob Hirsch",
+      "url": "https://clevelandart.org/art/1941.294",
+      "measurements": "Diameter: 2.2 cm (7/8 in.)"
+    },
+    {
+      "accession_number": "2011.212",
+      "title": "Coin of Kushan King Vasudeva II",
+      "creation_date": "200s CE",
+      "culture": [
+        "India, Kushan, Vasudeva II (c. 275–300 CE)"
+      ],
+      "technique": "gold",
+      "share_license_status": "CC0",
+      "creditline": "Gift of Dr. Norman Zaworski",
+      "url": "https://clevelandart.org/art/2011.212",
+      "measurements": "Diameter: 2.4 x 0.1 cm (15/16 x 1/16 in.)"
+    },
+    {
+      "accession_number": "2004.93",
+      "title": "Provincial Coin: Head of Antoninus Pius (obverse); Apollo Sauroktonos (reverse)",
+      "creation_date": "138–161 CE",
+      "culture": [
+        "Roman, minted at Nicopolis ad Istrum (Moesia Inferior)"
+      ],
+      "technique": "bronze",
+      "share_license_status": "CC0",
+      "creditline": "John L. Severance Fund",
+      "url": "https://clevelandart.org/art/2004.93",
+      "measurements": "Diameter: 2 cm (13/16 in.)"
+    },
+    {
+      "accession_number": "1969.188",
+      "title": "Sovereign: James I (obverse); Crowned Shield (reverse)",
+      "creation_date": "1603–4",
+      "culture": [
+        "England, James I, 1603-1625"
+      ],
+      "technique": "gold",
+      "share_license_status": "CC0",
+      "creditline": "The Norweb Collection",
+      "url": "https://clevelandart.org/art/1969.188",
+      "measurements": "Diameter: 3.8 cm (1 1/2 in.)"
+    }
+  ],
+  "photos": [
+    {
+      "id": "owl",
+      "side": "a",
+      "accession": "1941.296.a",
+      "url": "https://openaccess-cdn.clevelandart.org/1941.296.a/1941.296.a_print.jpg",
+      "dimensions": [
+        1168,
+        1200
+      ]
+    },
+    {
+      "id": "owl",
+      "side": "b",
+      "accession": "1941.296.b",
+      "url": "https://openaccess-cdn.clevelandart.org/1941.296.b/1941.296.b_print.jpg",
+      "dimensions": [
+        1155,
+        1200
+      ]
+    },
+    {
+      "id": "gold",
+      "side": "a",
+      "accession": "1969.158.a",
+      "url": "https://openaccess-cdn.clevelandart.org/1969.158.a/1969.158.a_print.jpg",
+      "dimensions": [
+        1175,
+        1200
+      ]
+    },
+    {
+      "id": "gold",
+      "side": "b",
+      "accession": "1969.158.b",
+      "url": "https://openaccess-cdn.clevelandart.org/1969.158.b/1969.158.b_print.jpg",
+      "dimensions": [
+        1175,
+        1200
+      ]
+    },
+    {
+      "id": "rainbow",
+      "side": "a",
+      "accession": "1941.294.a",
+      "url": "https://openaccess-cdn.clevelandart.org/1941.294.a/1941.294.a_print.jpg",
+      "dimensions": [
+        1200,
+        1156
+      ]
+    },
+    {
+      "id": "rainbow",
+      "side": "b",
+      "accession": "1941.294.b",
+      "url": "https://openaccess-cdn.clevelandart.org/1941.294.b/1941.294.b_print.jpg",
+      "dimensions": [
+        1200,
+        1196
+      ]
+    },
+    {
+      "id": "india",
+      "side": "a",
+      "accession": "2011.212.a",
+      "url": "https://openaccess-cdn.clevelandart.org/2011.212.a/2011.212.a_print.jpg",
+      "dimensions": [
+        1200,
+        1050
+      ]
+    },
+    {
+      "id": "india",
+      "side": "b",
+      "accession": "2011.212.b",
+      "url": "https://openaccess-cdn.clevelandart.org/2011.212.b/2011.212.b_print.jpg",
+      "dimensions": [
+        1200,
+        1103
+      ]
+    },
+    {
+      "id": "bronze",
+      "side": "a",
+      "accession": "2004.93.a",
+      "url": "https://openaccess-cdn.clevelandart.org/2004.93.a/2004.93.a_print.jpg",
+      "dimensions": [
+        1200,
+        1102
+      ]
+    },
+    {
+      "id": "bronze",
+      "side": "b",
+      "accession": "2004.93.b",
+      "url": "https://openaccess-cdn.clevelandart.org/2004.93.b/2004.93.b_print.jpg",
+      "dimensions": [
+        1200,
+        1102
+      ]
+    },
+    {
+      "id": "england",
+      "side": "a",
+      "accession": "1969.188.a",
+      "url": "https://openaccess-cdn.clevelandart.org/1969.188.a/1969.188.a_print.jpg",
+      "dimensions": [
+        1200,
+        1144
+      ]
+    },
+    {
+      "id": "england",
+      "side": "b",
+      "accession": "1969.188.b",
+      "url": "https://openaccess-cdn.clevelandart.org/1969.188.b/1969.188.b_print.jpg",
+      "dimensions": [
+        1200,
+        1121
+      ]
+    }
+  ],
+  "model": {
+    "museum": "Cleveland Museum of Art",
+    "accession": "2004.93",
+    "source": "https://3d.clevelandart.org/2004.93/mobile/2004.93.glb",
+    "record": "https://www.clevelandart.org/art/2004.93",
+    "license": "CC0",
+    "license_reference": "https://sketchfab.com/clevelandart/collections/cma-cc0-objects-906ce25f39ba487ea11aa024f8123478",
+    "triangles": 170000,
+    "vertices": 98749,
+    "download_unmodified": true
+  },
+  "dependencies": "existing assets/vendor Three r170, GLTFLoader, DRACOLoader and Draco assets from terracotta deployment",
+  "files": {
+    "assets/coin-atlas/bronze-a.webp": {
+      "bytes": 185362,
+      "sha256": "364a8cb2bd3c5057ce8a993654c8e45539b3a2f4420d10096e5bf38af342a7d3"
+    },
+    "assets/coin-atlas/bronze-b.webp": {
+      "bytes": 195552,
+      "sha256": "cb6319759fea72d8895d267ec5badf2b3d48268550d8d5da681769414efd5ba6"
+    },
+    "assets/coin-atlas/england-a.webp": {
+      "bytes": 648380,
+      "sha256": "b05ae9c02a5b46004574bda5b02dd4f8aa65cc67f1e5e9dcdf0e54a400ce90d9"
+    },
+    "assets/coin-atlas/england-b.webp": {
+      "bytes": 630132,
+      "sha256": "12c81ea8ddbe64306e1511ad436251b1a067182581a61ae22a04b77ef9b3d86d"
+    },
+    "assets/coin-atlas/gold-a.webp": {
+      "bytes": 290760,
+      "sha256": "681059a5f83aad93083b15a0b9e6f6e6f2a0bec193784ec2b682490bdec5a965"
+    },
+    "assets/coin-atlas/gold-b.webp": {
+      "bytes": 357418,
+      "sha256": "53a13eeb9c4b171a77a947766e565e1d25d357c043b6114d05092755d9c67576"
+    },
+    "assets/coin-atlas/india-a.webp": {
+      "bytes": 150672,
+      "sha256": "7295750b3ee2bb62469b2bc60d8f8f445b8a862249cb873c61509f8fbb67255c"
+    },
+    "assets/coin-atlas/india-b.webp": {
+      "bytes": 196290,
+      "sha256": "5c6d05b32ee02e5cdfb25ea81a00bf21109b164031a736c98c4f088a30bc752f"
+    },
+    "assets/coin-atlas/owl-a.webp": {
+      "bytes": 417014,
+      "sha256": "3911932c6c51164c9d3cd41962a4df99cc48c94478dce3c26b26e39d68cf8be9"
+    },
+    "assets/coin-atlas/owl-b.webp": {
+      "bytes": 351732,
+      "sha256": "955be53df76e52329afe29bde3fc5a1f0bcb8850461f60962c903912c21d4ef2"
+    },
+    "assets/coin-atlas/rainbow-a.webp": {
+      "bytes": 372192,
+      "sha256": "d63c2fb8c23f53950aa09c8655a763d5d20e1674ec53d16d416f71aa054e3327"
+    },
+    "assets/coin-atlas/rainbow-b.webp": {
+      "bytes": 361078,
+      "sha256": "655145faf2007f9ad52d0292faad1685da826da7f2b367e8d8a41772dfc409ae"
+    },
+    "assets/coin-atlas/roman-bronze.glb": {
+      "bytes": 9796656,
+      "sha256": "29820a8102b90a00bb55bc331e584f901c052f790722ef0e045fbafbb39dbfd2"
+    },
+    "assets/coin-atlas.css": {
+      "bytes": 5270,
+      "sha256": "6c1b4ccc420c39d3432f906bc4db351790a0ce98c9c6cce0ffa1bbbb4675981e"
+    },
+    "assets/coin-lab-v1.mjs": {
+      "bytes": 6911,
+      "sha256": "2c5cdc3ec025e268dc381ceab8f7abb133113ac1a89759c755721f3033a41c6c"
+    },
+    "assets/coin-scan.mjs": {
+      "bytes": 3777,
+      "sha256": "df50d3be4d1622e62f9689d5e89905071dc25ad9f24decf2fcb6cbbdd34f7255"
+    },
+    "src/coin-lab.mjs": {
+      "bytes": 10290,
+      "sha256": "4409e100d1d98ab5b2b23cb3acce0cd0b00864b7d5e6b01913477a4a7392f91c"
+    }
+  }
+}

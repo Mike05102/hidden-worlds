@@ -11,6 +11,7 @@ for(const s of Object.keys(catalog)){
  for(const prefix of ['', 'en/']){
   const html=readFileSync('dist/'+prefix+'hobbies/'+s+'/index.html','utf8');
   assert.equal((html.match(/data-discovery-bridge/g)||[]).length,1,s);
+  assert.doesNotMatch(html,/この未来への最初の道具|Find the tools to get started|class="bridge-link"|class="type-in-lab"|data-lab-photo=/);
   assert.equal((html.match(/data-gear-index=/g)||[]).length,5,s);
   if(depthSlugs.includes(s))assert.equal((html.match(/data-depth-exhibit=/g)||[]).length,1,s);
  }
@@ -20,7 +21,7 @@ for(const prefix of ['', 'en/']){
  assert.equal((html.match(/data-goal=/g)||[]).length,Object.keys(goals).length+1);
  assert.equal((html.match(/data-goals=/g)||[]).length,Object.keys(catalog).length);
 }
-console.log('PASS: All discovery profiles fully covered, unique cross-collection connections, bilingual 5 experiential studios, 7 goal filters.');
+console.log('PASS: All discovery profiles fully covered, direct editorial context and clear navigation, bilingual 5 experiential studios, 7 goal filters.');
 
 import {worlds,worldCount,worldFor} from '../src/world-portals.mjs';
 assert.equal(worlds.length,8);assert.equal(worlds.reduce((sum,w)=>sum+worldCount(w),0),Object.keys(catalog).length);
@@ -33,7 +34,7 @@ for(const prefix of ['', 'en/']){
  assert.match(html,/<video data-mix-video playsinline preload="none" controls poster="\/assets\/world-people-rock-v2-poster.webp" src="\/assets\/world-people-rock-v2.mp4"/);
  assert.doesNotMatch(html,/<video[^>]*autoplay/);
  assert.match(html,/href="\/assets\/world-mix.mp4"/);assert.doesNotMatch(html,/href="\/assets\/world-anime.mp4"/);
- assert.doesNotMatch(html,/data-mix-choice="anime"|world-anime(?:-characters)?\.mp4/);assert.equal((html.match(/<video data-mix-video/g)||[]).length,1);assert.doesNotMatch(html,/world-cel-film(?:-poster)?\.(?:mp4|webp)/);assert.match(html,/data-mix-choice="cel" data-src="\/assets\/world-flow-film.mp4" data-poster="\/assets\/world-flow-film-poster.webp" aria-pressed="false"/);assert.match(html,/data-mix-kind="real"/);const hero=html.match(/<section class="mix-hero"[\s\S]*?<\/section>/)[0];assert.match(hero,/WORLD MIX/);assert.match(hero,/WORLD JUMP/);assert.doesNotMatch(hero,/実写|AI生成|セルアニメ|Live action|Cel animation|Real footage/i);assert.match(html,/data-mix-sound type="button" aria-pressed="false"/);assert.match(html,/Exhilarate — Kevin MacLeod/);assert.match(html,/licenses\/by\/4.0/);assert.match(html,/data-mix-choice="real" data-src="\/assets\/world-people-rock-v2.mp4"/);
+ assert.doesNotMatch(html,/data-mix-choice="anime"|world-anime(?:-characters)?\.mp4/);assert.equal((html.match(/<video data-mix-video/g)||[]).length,1);assert.doesNotMatch(html,/world-cel-film(?:-poster)?\.(?:mp4|webp)/);assert.doesNotMatch(html,/data-mix-choice="cel"|world-flow-film(?:-poster)?\.(?:mp4|webp)/);assert.match(html,/data-mix-kind="real"/);const hero=html.match(/<section class="mix-hero"[\s\S]*?<\/section>/)[0];assert.match(hero,/WORLD MIX/);assert.doesNotMatch(hero,/WORLD JUMP/);assert.doesNotMatch(hero,/実写|AI生成|セルアニメ|Live action|Cel animation|Real footage/i);assert.match(html,/data-mix-sound type="button" aria-pressed="false"/);assert.match(html,/Exhilarate — Kevin MacLeod/);assert.match(html,/licenses\/by\/4.0/);assert.match(html,/data-mix-choice="real" data-src="\/assets\/world-people-rock-v2.mp4"/);
  assert.equal((readFileSync('dist/'+prefix+'start/index.html','utf8').match(/class="start-world"/g)||[]).length,worlds.length);
 }
 console.log('PASS: eight distinct main categories, no body/martial themes in creation purpose, independent goal filtering, original opt-in opening film and eight starter paths.');

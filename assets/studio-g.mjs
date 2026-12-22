@@ -1,3 +1,6 @@
+if(!document.querySelector('.sg')){}else if(document.querySelector('.sg').dataset.event==='lunar-observing'){
+ await import('./moon-phase.mjs');
+}else{
 const root=document.querySelector('.sg'), canvas=root.querySelector('canvas'), c=canvas.getContext('2d')
 const controls=[...root.querySelectorAll('input')], button=root.querySelector('button')
 const t=(ja,en)=>document.documentElement.lang==='ja'?ja:en
@@ -266,3 +269,5 @@ if(draw===ink){
  canvas.onpointermove=e=>{if(e.isPrimary&&canvas.hasPointerCapture(e.pointerId))mark(e)}
 }
 render()
+
+}
