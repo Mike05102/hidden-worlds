@@ -1,4 +1,5 @@
 export const calculations={
+ starterBudget:(priceA,extraA,priceB,extraB,budget)=>{const a=priceA+extraA,b=priceB+extraB;return [a,b,budget-a,budget-b];},
  binocular:(a,b)=>{const [m1,d1]=a.split(',').map(Number),[m2,d2]=b.split(',').map(Number);return [d1/m1,d2/m2];},
  telescope:(f,a,b,afov)=>[f/a,f/b,afov/(f/a),afov/(f/b)],
  rail:(metres,cars,scale,shelf)=>{const model=metres*100/scale,train=model*cars;return [model,train,shelf-train];},
@@ -16,6 +17,7 @@ const lang=typeof document==='undefined'?'ja':document.documentElement.lang;
 const ja=lang==='ja',fmt=(n,d=2)=>Number(n.toFixed(d)).toLocaleString(ja?'ja-JP':'en-US',{maximumFractionDigits:d});
 export function getResults(kind,values,l='ja'){
  const j=l==='ja',n=(key)=>Number(values[key]),t=(a,b)=>j?a:b;let r;
+ if(kind==='starterBudget'){r=calculations.starterBudget(n('priceA'),n('extraA'),n('priceB'),n('extraB'),n('budget'));const yen=v=>fmt(v,0)+' '+t('円','JPY'),verdict=(v)=>v>=0?t('予算内：残り','within budget: ')+yen(v):t('予算超過：','over budget: ')+yen(-v);return [yen(r[0]),yen(r[1]),'A · '+verdict(r[2])+' / B · '+verdict(r[3])];}
  if(kind==='binocular'){r=calculations.binocular(values.a,values.b);return [fmt(r[0])+' mm',fmt(r[1])+' mm',t('射出瞳径の差：','Exit-pupil difference: ')+fmt(Math.abs(r[0]-r[1]))+' mm'];}
  if(kind==='telescope'){r=calculations.telescope(n('focal'),n('a'),n('b'),n('afov'));return [fmt(r[0],1)+'× · '+fmt(r[2])+'°',fmt(r[1],1)+'× · '+fmt(r[3])+'°',t('月全体を入れる目安は約0.5°より広い視野。','A field wider than about 0.5° can accommodate the Moon’s apparent diameter.')];}
  if(kind==='rail'){r=calculations.rail(n('metres'),n('cars'),n('scale'),n('shelf'));return [fmt(r[0],1)+' cm',fmt(r[1],1)+' cm',r[2]>=0?t('直線上の余裕：','Straight-line spare length: ')+fmt(r[2],1)+' cm':t('直線上の不足：','Straight-line shortfall: ')+fmt(-r[2],1)+' cm'];}

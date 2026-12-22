@@ -112,3 +112,30 @@ The coin exhibit now uses six individual CC0 collection objects, twelve high-res
 
 ### 2026-12-22: discovery and visitor measurement
 Free Cloudflare Web Analytics is configured specifically for the public Hidden Worlds domain (production only). No cookie or account registration is added to the site. The two-language homepage now has a descriptive hobby H1 and separate starter, video and learning links; the above-fold opening poster is prioritized without autoplay/loading the MP4. Four activity exhibitions use seven distinct licensed moving examples with measured or observed results, replay and topic-specific touch interactions (bouldering, kettlebell sport, rings and slackline). Five existing high-intent guides were substantially expanded with source-backed decisions for RC crawlers, kintsugi, trail running and bismuth. Canonical URL count remains 1,106; all 660 official gear links are unchanged. Search Console indexing and actual visitor and affiliate outcomes are measured separately.
+
+### Search discovery: maintaining the same-URL sitemap mirror
+
+The production `robots.txt` keeps the normal XML sitemap and image/video
+sitemap and also names `https://raw.githubusercontent.com/Mike05102/hidden-worlds/main/sitemaps/sitemap.xml`.
+This is a second source for the **same canonical production URLs**, not a new
+site, a redirect or a promise that a search engine will crawl or index the site.
+Google documents this cross-host arrangement when the target site's own
+robots.txt points to the sitemap:
+https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap#sitemap-cross-submission-with-robotstxt
+
+When routes are added, removed, reordered or otherwise change the primary
+sitemap bytes, run `npm run sitemap:sync`, then commit the updated
+`sitemaps/sitemap.xml` with those changes. The command regenerates the mirror
+from the same source as `dist/sitemap.xml` and builds the production site.
+Ordinary `npm run build` rejects a missing or stale mirror before rebuilding
+the output; `npm test` validates exact bytes and both primary sitemap sets.
+Content-only changes with the same URL list do not require mirror updates.
+Preview builds cannot update the mirror and do not advertise production
+sitemaps. The mirror contains only public canonical paths (no query parameters,
+credentials, analytics tokens or verification identities); after publication,
+check its stable raw-main URL returns HTTP 200 and compare its bytes/hash to
+production `sitemap.xml`. Keep both site-hosted sitemap URLs available; no further Search
+Console submission to another property's domain is required for robots-based discovery.
+
+### 2026-12-22: purchasing decisions and sitemap recovery
+Seven existing beginner guides (14 Japanese/English routes) and 35 gear explanations now compare purpose, compatibility, necessary items, optional upgrades and official manufacturer examples dated 2026-12-22, without changing any of the 660 existing official Rakuten destinations. Two interactive calculators compare complete starting costs for keyboard and RC drift equipment using user-entered prices. All 1,106 canonical routes remain; new mirror discovery is a redundant crawl hint, not evidence of search indexing.

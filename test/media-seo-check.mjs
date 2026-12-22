@@ -88,7 +88,7 @@ assert.deepEqual(calculations.ship(55,100,10,75),[55,65,10]);
 assert.deepEqual(calculations.mosaic(15,15,12,10),[169,186]);
 assert.deepEqual(calculations.flipbook(3,12,4),[36,40]);
 assert.deepEqual(calculations.zine(14,8),[4,32,2]);
-assert.equal(Object.keys(guideCalculators).length,12);
+assert.equal(Object.keys(guideCalculators).length,14);
 console.log('PASS: new seven craft and shopping calculators, arithmetic references.');
 
 const sweepAudit=JSON.parse(fs.readFileSync('docs/quality-audit-132.json','utf8'));

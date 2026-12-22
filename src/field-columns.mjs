@@ -58,3 +58,7 @@ for(const [slug,guides] of Object.entries(expansionGuideTopics)){
 // Enrich established purchase-intent and science guides without creating duplicate URLs.
 import {upgradeRevenueIntent} from './field-notes/revenue-intent.mjs';
 upgradeRevenueIntent(columnTopics);
+
+// Purchase decisions on established beginner guide URLs, with source-backed examples.
+import {upgradeBeginnerBuying} from './field-notes/beginner-buying.mjs';
+upgradeBeginnerBuying(columnTopics);

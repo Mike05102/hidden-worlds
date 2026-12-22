@@ -205,8 +205,9 @@ function home(l){
 // A small, relevant shortlist on purchase-intent guide articles. No new
 // tracking links: use only the exact same reviewed official link as the exhibit.
 const guideGearMap={
+ 'moss-terrarium':['containers',[0,1]],'book-nook':['kit-selection',[0,1]],
  'birdwatching':['binoculars-magnification',[0,1]],'wheel-pottery':['wheel-pottery-first-tools',[0,1]],'calligraphy-brush':['brush-first-set',[0,2]],
- 'analog-film-photography':['used-film-camera-choosing',[0,1]],'urban-night-photography':['night-camera-gear',[2,1]],'model-railways':['railway-starter-kit',[0,2]],
+ 'analog-film-photography':['used-film-camera-choosing',[0,1]],'urban-night-photography':['night-camera-gear',[1,3]],'model-railways':['railway-starter-kit',[0,2]],
  'mechanical-keyboards':['keyboard-beginner-buying',[0,1]],'indoor-rc-drift':['rc-drift-rtr-first',[0,1]],'bonsai':['bonsai-first-tree-gear',[0,1]],
  'lunar-observing':['moon-binoculars-telescope',[0,1]],'insect-macro-photography':['insect-macro-first-gear',[0,1]],'fountain-pen-collecting':['first-fountain-pen-set',[0,1]]
 };
@@ -428,6 +429,19 @@ for(const l of langs){
  for(const x of columnSubjects)for(const k of Object.keys(columnTopics[x].articles))pages.set(url(l,columnPath(x,k)),editorialColumn(l,x,k));
  for(const k of Object.keys(guideData))pages.set(guideUrl(l,k),collectionGuide(l,k));
 }
+// Secondary public sitemap: Google supports an external same-site URL list
+// referenced by this site's robots.txt. Never write this mirror from a preview,
+// and stop a production build if a URL change would leave the mirror stale.
+const xml=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',...[...pages.keys()].map(p=>'<url><loc>'+E(origin+p)+'</loc></url>'),'</urlset>'].join('\n');
+const mirrorPath=path.join(root,'sitemaps','sitemap.xml');
+const mirrorUrl='https://raw.githubusercontent.com/Mike05102/hidden-worlds/main/sitemaps/sitemap.xml';
+const syncMirror=process.argv.includes('--sync-sitemap');
+if(preview&&syncMirror)throw Error('A preview cannot sync the public sitemap mirror.');
+if(!preview){
+ const bytes=Buffer.from(xml,'utf8');
+ if(syncMirror){fs.mkdirSync(path.dirname(mirrorPath),{recursive:true});fs.writeFileSync(mirrorPath,bytes);}
+ if(!fs.existsSync(mirrorPath)||!fs.readFileSync(mirrorPath).equals(bytes))throw Error('Public sitemap mirror is missing or stale. Run npm run sitemap:sync, then commit sitemaps/sitemap.xml with the URL-list changes.');
+}
 fs.rmSync(dist,{force:true,recursive:true});fs.mkdirSync(dist,{recursive:true});fs.cpSync(path.join(root,'assets'),path.join(dist,'assets'),{recursive:true});
 // Batch-delivered binary media is reconstructed byte-for-byte at build time.
 // It is not served as base64 or fetched at runtime.
@@ -450,11 +464,10 @@ for(const [name,version] of [['style.css',cssName],['site.js',jsName],['rc-rock.
 for(const [p,html] of pages){const d=path.join(dist,p);fs.mkdirSync(d,{recursive:true});fs.writeFileSync(path.join(d,'index.html'),html);}
 for(const [lab,files] of Object.entries(labFiles))files.forEach((f,i)=>fs.copyFileSync(path.join(dist,'assets',f),path.join(dist,'assets',labBundles[lab][i])));
 fs.writeFileSync(path.join(dist,'404.html'),shell('ja','',t('ja','ページが見つかりません | HIDDEN WORLDS','Not found'),'', '<section class="section utility"><h1>展示が見つかりません</h1><p><a href="/">図鑑トップへ / Back to the collection</a></p></section>',{noindex:true}));
-const xml=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',...[...pages.keys()].map(p=>'<url><loc>'+E(origin+p)+'</loc></url>'),'</urlset>'].join('\n');
 fs.writeFileSync(path.join(dist,'sitemap.xml'),preview?'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>':xml);
 if(!preview){fs.writeFileSync(path.join(dist,'sitemap.txt'),[...pages.keys()].map(p=>origin+p).join('\n')+'\n');
 fs.writeFileSync(path.join(dist,'sitemap-media.xml'),mediaSitemap({pages,origin,watch:watchSchemas}));}
 
-fs.writeFileSync(path.join(dist,'robots.txt'),preview?'User-agent: *\nDisallow: /\n':'User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\nSitemap: '+origin+'/sitemap-media.xml\n');
+fs.writeFileSync(path.join(dist,'robots.txt'),preview?'User-agent: *\nDisallow: /\n':'User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\nSitemap: '+origin+'/sitemap-media.xml\nSitemap: '+mirrorUrl+'\n');
 fs.writeFileSync(path.join(dist,'_headers'),'/assets/*\n  Cache-Control: public, max-age=86400\n/sitemap.xml\n  Content-Type: application/xml; charset=UTF-8\n/sitemap-media.xml\n  Content-Type: application/xml; charset=UTF-8\n/sitemap.txt\n  Content-Type: text/plain; charset=UTF-8\n/robots.txt\n  Content-Type: text/plain; charset=UTF-8\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n'+(preview?'  X-Robots-Tag: noindex, nofollow\n':''));
 console.log(pages.size+' '+(preview?'private preview':'indexable')+' routes written');
