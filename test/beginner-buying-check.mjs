@@ -29,6 +29,30 @@ for(const [s,k] of buyingGuides){
  }
 }
 assert.equal(Object.values(gear).flat().length,660);
+// The repeated visual CTA keeps its compact appearance but every occurrence
+// has a distinct product-specific accessible name (including new-tab behavior).
+let labels=0,guides=0;
+const escapeLabel=x=>x.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll("'",'&#39;');
+for(const [slug,items] of Object.entries(gear))for(const [i,pre] of ['','en/'].entries()){
+ const html=read(pre+'hobbies/'+slug+'/');
+ for(const [n,item] of items.entries()){
+  const card=html.match(new RegExp('data-gear-index="'+n+'"[\\s\\S]*?</li>'))?.[0];assert.ok(card,slug+' '+n);
+  const label=(i?'View on Rakuten Japan: ':'楽天市場で見る：')+item.name[i]+(i?' (new tab)':'（新しいタブ）');
+  assert.ok(card.includes('aria-label="'+escapeLabel(label)+'"'),slug+' '+label);labels++;
+ }
+}
+for(const [slug,topic] of Object.entries(columnTopics))for(const k of Object.keys(topic.articles))for(const [i,pre] of ['','en/'].entries()){
+ const html=read(pre+'guides/'+slug+'/'+k+'/'),box=html.match(/<section class="guide-gear"[\s\S]*?<\/section>/)?.[0];
+ if(!box)continue;
+ for(const card of box.match(/<article>[\s\S]*?<\/article>/g)||[]){
+  const heading=card.match(/<h3>(.*?)<\/h3>/)?.[1];assert.ok(heading,slug);
+  const label=(i?'Compare on Rakuten Japan: ':'楽天市場で比較する：')+heading+(i?' (new tab)':'（新しいタブ）');
+  assert.ok(card.includes('aria-label="'+label+'"'),slug+' '+label);guides++;
+ }
+}
+assert.equal(labels,1320);assert.ok(guides>0);
+console.log('PASS: '+labels+' gear-card placements and '+guides+' guide comparison placements with product-specific accessible names.');
+
 assert.deepEqual(calculations.starterBudget(12000,4000,16000,500,16000),[16000,16500,0,-500]);
 assert.deepEqual(calculations.starterBudget(9000,0,8000,3000,10000),[9000,11000,1000,-1000]);
 for(const [lang,pre] of [['ja',''],['en','en/']])for(const [s,k] of [['indoor-rc-drift','rc-drift-rtr-first'],['mechanical-keyboards','keyboard-beginner-buying']]){

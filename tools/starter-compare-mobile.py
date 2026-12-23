@@ -29,6 +29,20 @@ with sync_playwright() as pw:
         for k,v in [('where','home'),('cost','owned'),('time','short'),('who','solo')]:
             selects[k].select_option(v);assert 0<len(filtered())<48
         root.locator('[data-starter-reset]').tap();assert len(filtered())==48
+        shortlist=page.locator('[data-starter-shortlist]')
+        assert shortlist.count()==4 and shortlist.locator('li').count()==12
+        shortlink=shortlist.first.locator('[data-shortlist-compare]')
+        shortlink.tap()
+        quickpanel=root.locator('[data-comparison]');quickpanel.wait_for(state='visible')
+        assert quickpanel.locator('[data-remove-compare]').evaluate_all('(arr)=>arr.map(x=>x.dataset.removeCompare)')==['memory-palace','chess','fountain-pen-collecting']
+        quickpanel.locator('[data-remove-compare="chess"]').tap()
+        assert quickpanel.locator('.starter-compare-item').count()==2
+        shortlink.tap() # The same hash must still restore all three.
+        assert quickpanel.locator('.starter-compare-item').count()==3
+        shortlist.nth(2).locator('[data-shortlist-compare]').tap()
+        assert quickpanel.locator('[data-remove-compare]').evaluate_all('(arr)=>arr.map(x=>x.dataset.removeCompare)')==['moss-terrarium','book-nook','sashiko']
+        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+        quickpanel.locator('[data-compare-clear]').tap()
         chosen=['moss-terrarium','lunar-observing','bouldering']
         for slug in chosen:
             option=root.locator(f'[data-starter-option="{slug}"]')
@@ -69,6 +83,7 @@ with sync_playwright() as pw:
     ctx=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844},has_touch=True,is_mobile=True)
     page=ctx.new_page();page.goto(BASE+'/start/')
     assert page.locator('[data-starter-option]:visible').count()==48
+    assert page.locator('[data-starter-shortlist] li a:visible').count()==24
     assert not page.locator('[data-compare-bar]').is_visible()
     print('PASS progressive enhancement: all 48 real experience articles readable without JS')
     ctx.close();browser.close()

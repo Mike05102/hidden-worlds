@@ -21,7 +21,8 @@ const setAttr=(tag,k,v)=>attrRx(k).test(tag)?tag.replace(attrRx(k),' '+k+'="'+v+
 const decodeEntities=s=>String(s).replace(/&(?:amp|quot|lt|gt|apos|#39|#x27);/g,m=>({'&amp;':'&','&quot;':'"','&lt;':'<','&gt;':'>','&apos;':"'",'&#39;':"'",'&#x27;':"'"}[m]));
 const meta=(p,v)=>'<meta property="'+p+'" content="'+e(v)+'">';
 export function enhancePageMedia({route,body,schema,origin,dimensions}){
- if(!/^(?:hobbies|guides|watch)\/.+\/$/.test(route))return {body,schema,meta:'',imageFile:null};
+ const intentHero=/^start\/(?:at-home|low-cost|with-others)\/$/.test(route);
+ if(!/^(?:hobbies|guides|watch)\/.+\/$/.test(route)&&!intentHero)return {body,schema,meta:'',imageFile:null};
  const primary=mainMedia('<main>'+body+'</main>')[0];
  if(!primary)return {body,schema,meta:'',imageFile:null};
  let first=true;
@@ -53,7 +54,7 @@ export function enhancePageMedia({route,body,schema,origin,dimensions}){
    tag=setAttr(setAttr(tag,'loading','eager'),'fetchpriority','high');
    // Responsive renditions derive from the exact source photograph. Retain
    // src, alt, dimensions, metadata and the full-resolution lightbox link.
-   if(/^hobbies\//.test(route)&&!a.has('srcset')&&responsiveHero[file]){
+   if((/^hobbies\//.test(route)||intentHero)&&!a.has('srcset')&&responsiveHero[file]){
     const choices=responsiveHero[file].filter(([f,n])=>dimensions(f)?.[0]===n);
     if(choices.length){
      const srcset=[...choices,[file,w]].sort((a,b)=>a[1]-b[1]).map(([f,n])=>'/assets/'+f+' '+n+'w').join(', ');

@@ -4,7 +4,7 @@ import {marbleAtelier} from './marble-atelier.mjs';
 import {imageRefs,uniquePlates,reserve,distinctLab} from './image-use.mjs';
 import {peopleInWorld} from './people-in-world.mjs';
 import {worlds,worldFor,worldCount} from './world-portals.mjs';
-import {starterRoutes,starterFinder,collectionIntents} from './starter-finder.mjs';
+import {starterRoutes,starterFinder,starterShortlistBlock,collectionIntents} from './starter-finder.mjs';
 import {intentGuides,intentBody,intentSchema,intentLinks} from './intent-guides.mjs';
 import {homeIntentGroups,homeIntentBody,homeIntentTitle,homeIntentDescription,homeIntentSchema,bodyIntentBlock} from './home-intent.mjs';
 import {starterDataBlock,starterDataSchema,writeStarterData,starterDataHeaders} from './starter-data.mjs';
@@ -233,7 +233,11 @@ function collectionGuide(l,k){
  const body='<section class="section utility collection-guide"><nav class="crumb" aria-label="'+t(l,'パンくず','Breadcrumb')+'"><a href="'+url(l)+'#index">'+name+'</a> / '+E(title)+'</nav><span class="eyebrow">THE FIELD GUIDE</span><h1>'+E(title)+'</h1><p class="intro">'+E(desc)+'</p><p>'+E(j(data.lead,l))+'</p>'+bodyExtras+'<h2>'+t(l,'最初に試すなら','Where to start')+'</h2><ul class="guide-first">'+sampleRows+'</ul><p><a class="text-link" href="'+url(l,'start/#hobby-finder')+'">'+t(l,'場所・費用・時間で自分に合う趣味を探す','Find a hobby by setting, budget and time')+' ↗</a></p><h2>'+t(l,'この展示室の趣味','Hobbies in this collection')+'</h2><div class="grid">'+order.map(s=>card(l,s,all.indexOf(s))).join('')+'</div>'+collectionColumns(l,k)+'<h2>'+t(l,'ほかの分野も見る','Explore another subject')+'</h2>'+guideLinks(l)+'</section>';
  return shell(l,key,title+' | HIDDEN WORLDS',desc,body,{image:data.order[0],schema,lab:k==='body'?'home-intent':null});
 }
-const exhibitPhoto=(l,name,alt,attrs='')=>'<img src="/assets/'+name+'.webp" alt="'+E(j(alt,l))+'" decoding="async" '+attrs+'>';
+const exhibitPhoto=(l,name,alt,attrs='')=>{
+ const file=name+'.webp', size=localMediaSize(file);
+ const geometry=size?' width="'+size[0]+'" height="'+size[1]+'"':'';
+ return '<img src="/assets/'+file+'" alt="'+E(j(alt,l))+'"'+geometry+' decoding="async" '+attrs+'>';
+};
 function homeEssay(l){
  const c=essay.chapters[1];
  const cards=essay.homeCards.map(([n,h,p,slug])=>'<article><span class="eyebrow">'+n+'</span><h3>'+E(j(h,l))+'</h3><p>'+E(j(p,l))+'</p><a href="'+itemUrl(l,slug)+'">'+E(j(items.get(slug)[1],l))+' ↗</a></article>').join('');
@@ -284,10 +288,11 @@ function guideGearSection(l,s,key){
  const mapped=guideGearMap[s]||(extraGuideGear[s]&&columnTopics[s]?[Object.keys(columnTopics[s].articles).at(-1),extraGuideGear[s]]:null);
  if(!mapped||mapped[0]!==key)return '';
  const list=mapped[1].map(i=>reviewedGear[s][i]);const cards=list.map(v=>{
+  const label=t(l,'楽天市場で比較する','Compare on Rakuten Japan'),name=j(v.name,l);
   const link=affiliateConfigured?v.href:null;
   let href='https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(v.keyword)+'/';
   if(link){const u=new URL(link),dest=new URL(u.searchParams.get('pc'));if(u.protocol!=='https:'||u.hostname!=='hb.afl.rakuten.co.jp'||!u.pathname.endsWith('_RTLink169759')||dest.hostname!=='search.rakuten.co.jp'||decodeURIComponent(dest.pathname.split('/').at(-2))!==v.keyword)throw Error('Unverified guide gear destination '+s);href=u.href;}
-  return '<article><h3>'+E(j(v.name,l))+'</h3><p>'+E(j(v.reason,l))+'</p><a href="'+E(href)+'" target="_blank" rel="'+(link?'sponsored ':'')+'noopener noreferrer">'+t(l,'楽天市場で比較する','Compare on Rakuten Japan')+' ↗</a></article>';
+  return '<article><h3>'+E(name)+'</h3><p>'+E(j(v.reason,l))+'</p><a href="'+E(href)+'" target="_blank" rel="'+(link?'sponsored ':'')+'noopener noreferrer" aria-label="'+E(label+t(l,'：',': ')+name+t(l,'（新しいタブ）',' (new tab)'))+'">'+label+' ↗</a></article>';
  }).join('');
  return '<section class="guide-gear" data-guide-gear="'+s+'"><span class="eyebrow">MAKE IT REAL</span><h2>'+t(l,'道具を選ぶときに見るポイント','What to look for in your gear')+'</h2><p>'+t(l,'使う場面に合う道具かを比較してみましょう。価格と仕様は販売ページで確認できます。','Compare the supplies against what you actually want to do. Check prices and specifications with the seller.')+'</p>'+(l==='en'&&affiliateConfigured&&list.some(v=>v.href)?'<p class="paid-links-note">Paid links · Overseas shipping is not verified.</p>':'')+'<div>'+cards+'</div></section>';
 }
@@ -298,8 +303,8 @@ function reviewedCards(l,s){
   const link=affiliateConfigured?v.href:null;
   let href='https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(v.keyword)+'/';
   if(link){const u=new URL(link), dest=new URL(u.searchParams.get('pc'));if(u.protocol!=='https:'||u.hostname!=='hb.afl.rakuten.co.jp'||!u.pathname.endsWith('_RTLink169759')||dest.hostname!=='search.rakuten.co.jp'||decodeURIComponent(dest.pathname.split('/').at(-2))!==v.keyword)throw Error('Unverified affiliate destination: '+s+' '+v.keyword);href=u.href;}
-  const reason=j(v.reason,l);
-  (link?paid:ordinary).push('<li class="kit-with-advice" data-gear-index="'+i+'"><span class="kit-number">'+String(i+1).padStart(2,'0')+'</span><strong>'+E(j(v.name,l))+'</strong>'+(reason?'<span class="kit-advice">'+E(reason)+'</span>':'')+'<a href="'+E(href)+'" target="_blank" rel="'+(link?'sponsored ':'')+'noopener noreferrer">'+t(l,'楽天市場で見る','View on Rakuten Japan')+' ↗</a></li>');
+  const reason=j(v.reason,l),label=t(l,'楽天市場で見る','View on Rakuten Japan'),name=j(v.name,l);
+  (link?paid:ordinary).push('<li class="kit-with-advice" data-gear-index="'+i+'"><span class="kit-number">'+String(i+1).padStart(2,'0')+'</span><strong>'+E(name)+'</strong>'+(reason?'<span class="kit-advice">'+E(reason)+'</span>':'')+'<a href="'+E(href)+'" target="_blank" rel="'+(link?'sponsored ':'')+'noopener noreferrer" aria-label="'+E(label+t(l,'：',': ')+name+t(l,'（新しいタブ）',' (new tab)'))+'">'+label+' ↗</a></li>');
  }
  return {paid,ordinary};
 }
@@ -473,11 +478,12 @@ function start(l){
  const portals=worlds.map(w=>'<article class="start-world"><a href="'+itemUrl(l,w.start)+'"><span class="start-world-photo">'+picture(w.photo,l)+'</span><div><span class="eyebrow">'+E(j(w.label,l))+'</span><h3>'+E(j(w.intro,l))+'</h3><p>'+t(l,'最初に知っておきたい世界：','A starting point: ')+E(j(items.get(w.start)[1],l))+'</p><span class="text-link">'+t(l,'展示へ','Explore')+' ↗</span></div></a></article>').join('');
  const method='<ol class="starter-how"><li><strong>'+t(l,'01｜興味のある動きを思い出す','01 | Recall what you enjoy')+'</strong>'+t(l,'集める、観察する、つくる、身体を動かす。好きだった動作があるなら、別の趣味にも見つかるかもしれません。','Collecting, observing, making or moving: a process you enjoyed before can become the starting point for a new hobby.')+'</li><li><strong>'+t(l,'02｜生活に合う条件から絞る','02 | Fit it to your life')+'</strong>'+t(l,'家でできるか、道具は借りられるか、時間を少しずつ取れるか。条件を二つほど選び、候補を絞ります。','Can you try it at home, borrow the equipment, or fit it into a small part of your day? Use a couple of constraints to narrow the list.')+'</li><li><strong>'+t(l,'03｜買う前に、最初の体験をする','03 | Try before committing')+'</strong>'+t(l,'一枚作る、一つ観察する、教室で試す。もう一度やりたくなる工程があれば、そこから道具や時間を足します。','Make one thing, observe one object or try one class. If you want to repeat that process, invest in the supplies or time you actually need.')+'</li></ol>';
  const finder=starterFinder(l,{name:s=>j(items.get(s)[1],l),url:p=>url(l,p),image:s=>picture(s,l,'starter-thumb'),guideExists:(s,k)=>Boolean(columnTopics[s]?.articles[k])});
+ const shortlists=starterShortlistBlock(l,{name:s=>j(items.get(s)[1],l),url:p=>url(l,p),guideExists:(s,k)=>Boolean(columnTopics[s]?.articles[k])});
  const directory=Object.entries(groups).map(([k,g])=>{
   const members=all.filter(s=>catalog[s][0]===k),intent=collectionIntents[k],heading=intent?j(intent.title,l):j(g,l);
   return '<details><summary>'+E(heading)+'（'+members.length+'）</summary><p><a href="'+guideUrl(l,k)+'">'+t(l,'この分野の始め方・比較ガイド','Compare and start in this subject')+' ↗</a></p><ul>'+members.map(s=>'<li><a data-starter-directory-link="'+s+'" href="'+itemUrl(l,s)+'">'+E(j(items.get(s)[1],l))+'</a></li>').join('')+'</ul></details>';
  }).join('');
- const body='<section class="section utility starter-hub"><span class="eyebrow">YOUR FIRST DISCOVERY</span><h1>'+t(l,'大人の趣味の見つけ方','Find a hobby that fits your life')+'</h1><p class="intro">'+t(l,'「趣味がない」「何か始めたいけど、何が合うかわからない」。そんなときは、身近な行動から探すのがおすすめです。いきなり道具を買わなくても、小さな体験から新しい世界が見つかります。','If you want to try something new but do not know what fits, begin with actions you already enjoy. A small experiment can reveal a new interest without buying a complete setup.')+'</p><p class="starter-jump"><a class="text-link" href="#all-hobbies">'+t(l,'全'+all.length+'テーマを一覧で見る','See all '+all.length+' hobbies')+' ↓</a> <a class="text-link" href="#starter-data">'+t(l,'比較表・無料データ','Comparison table and free data')+' ↓</a></p>'+intentLinks(l,p=>url(l,p))+'<div class="hi-entry"><a href="'+url(l,'collections/body/#first-active')+'">'+t(l,'大人の運動趣味を始める','Getting started with active hobbies')+' ↗</a></div><details class="starter-method-details"><summary>'+t(l,'趣味を見つける3つの手順','Three steps to find a hobby')+'</summary>'+method+'</details>'+finder+starterDataBlock(l,origin)+'<h2>'+t(l,'さらに8つの世界から探す','Explore eight worlds')+'</h2><p>'+t(l,'気になる分野が見つかったら、画像で魅力を見てから展覧室に進みましょう。','When a subject catches your interest, see what it looks like and explore its exhibits.')+'</p><div class="start-world-grid">'+portals+'</div><section id="all-hobbies" class="starter-directory"><h2>'+t(l,'大人の趣味一覧：全'+all.length+'テーマ','All '+all.length+' hobbies for adults')+'</h2><p>'+t(l,'定番から珍しい趣味まで。分野を開くと、すべての趣味の魅力・体験・道具へ進めます。','From familiar hobbies to unusual interests. Open each subject to find every exhibit, first experience and its gear.')+'</p>'+directory+'</section><section class="starter-related"><h2>'+t(l,'興味を持った世界をもっと深く知る','Explore an interest further')+'</h2>'+starterColumns.map(x=>columnLinks(l,x,starterRoutes.find(r=>r.slug===x)?.guide)).join('')+'</section></section>';
+ const body='<section class="section utility starter-hub"><span class="eyebrow">YOUR FIRST DISCOVERY</span><h1>'+t(l,'大人の趣味の見つけ方','Find a hobby that fits your life')+'</h1><p class="intro">'+t(l,'「趣味がない」「何か始めたいけど、何が合うかわからない」。そんなときは、身近な行動から探すのがおすすめです。いきなり道具を買わなくても、小さな体験から新しい世界が見つかります。','If you want to try something new but do not know what fits, begin with actions you already enjoy. A small experiment can reveal a new interest without buying a complete setup.')+'</p><p class="starter-jump"><a class="text-link" href="#all-hobbies">'+t(l,'全'+all.length+'テーマを一覧で見る','See all '+all.length+' hobbies')+' ↓</a> <a class="text-link" href="#starter-data">'+t(l,'比較表・無料データ','Comparison table and free data')+' ↓</a></p>'+intentLinks(l,p=>url(l,p))+'<div class="hi-entry"><a href="'+url(l,'collections/body/#first-active')+'">'+t(l,'大人の運動趣味を始める','Getting started with active hobbies')+' ↗</a></div><details class="starter-method-details"><summary>'+t(l,'趣味を見つける3つの手順','Three steps to find a hobby')+'</summary>'+method+'</details>'+shortlists+finder+starterDataBlock(l,origin)+'<h2>'+t(l,'さらに8つの世界から探す','Explore eight worlds')+'</h2><p>'+t(l,'気になる分野が見つかったら、画像で魅力を見てから展覧室に進みましょう。','When a subject catches your interest, see what it looks like and explore its exhibits.')+'</p><div class="start-world-grid">'+portals+'</div><section id="all-hobbies" class="starter-directory"><h2>'+t(l,'大人の趣味一覧：全'+all.length+'テーマ','All '+all.length+' hobbies for adults')+'</h2><p>'+t(l,'定番から珍しい趣味まで。分野を開くと、すべての趣味の魅力・体験・道具へ進めます。','From familiar hobbies to unusual interests. Open each subject to find every exhibit, first experience and its gear.')+'</p>'+directory+'</section><section class="starter-related"><h2>'+t(l,'興味を持った世界をもっと深く知る','Explore an interest further')+'</h2>'+starterColumns.map(x=>columnLinks(l,x,starterRoutes.find(r=>r.slug===x)?.guide)).join('')+'</section></section>';
  return shell(l,'start/',title+' | HIDDEN WORLDS',desc,body,{lab:'starter-finder',schema:starterDataSchema(l,origin,title,desc)});
 }
 function atHome(l){

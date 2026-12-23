@@ -6,9 +6,16 @@ const origin='https://hidden-worlds-91b.pages.dev';
 const xml=fs.readFileSync('sitemaps/sitemap.xml','utf8');
 const routes=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1]).pathname);
 const titleMap=new Map(),descMap=new Map();
+const icon=fs.readFileSync('dist/favicon.ico');
+assert.equal(icon.readUInt16LE(2),1,'valid ICO type');
+assert.equal(icon.readUInt16LE(4),1,'one icon image');
+assert.equal(icon[6],64,'favicon width');
+assert.equal(icon[7],64,'favicon height');
+
 const clean=s=>s.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
 for(const route of routes){
  const html=fs.readFileSync(path.join('dist',route,'index.html'),'utf8');
+ assert.ok(html.includes('href="/favicon.ico"'),route+' declares the valid raster favicon');
  const titles=[...html.matchAll(/<title>(.*?)<\/title>/gs)];
  const headings=[...html.matchAll(/<h1\b[^>]*>(.*?)<\/h1>/gs)];
  const descriptions=[...html.matchAll(/<meta\b[^>]*>/gi)].map(m=>htmlAttrs(m[0])).filter(a=>a.get('name')==='description');

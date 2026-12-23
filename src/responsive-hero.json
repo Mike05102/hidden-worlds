@@ -128,5 +128,81 @@
       "responsive-indoor-rc-drift-large-w1200.webp",
       1200
     ]
+  ],
+  "moss-terrarium-room.webp": [
+    [
+      "responsive-moss-terrarium-room-w800.webp",
+      800
+    ],
+    [
+      "responsive-moss-terrarium-room-w1200.webp",
+      1200
+    ]
+  ],
+  "guide-urban-sketching-37386154.webp": [
+    [
+      "responsive-guide-urban-sketching-37386154-w800.webp",
+      800
+    ],
+    [
+      "responsive-guide-urban-sketching-37386154-w1200.webp",
+      1200
+    ]
+  ],
+  "active-street-dance-2820896.webp": [
+    [
+      "responsive-active-street-dance-2820896-w800.webp",
+      800
+    ],
+    [
+      "responsive-active-street-dance-2820896-w1200.webp",
+      1200
+    ]
+  ],
+  "book-nook-shelf-atlas.webp": [
+    [
+      "responsive-book-nook-shelf-atlas-w800.webp",
+      800
+    ],
+    [
+      "responsive-book-nook-shelf-atlas-w1200.webp",
+      1200
+    ]
+  ],
+  "urban-night-photography-large.webp": [
+    [
+      "responsive-urban-night-photography-large-w800.webp",
+      800
+    ],
+    [
+      "responsive-urban-night-photography-large-w1200.webp",
+      1200
+    ]
+  ],
+  "rc-crawling-observation.webp": [
+    [
+      "responsive-rc-crawling-observation-w800.webp",
+      800
+    ],
+    [
+      "responsive-rc-crawling-observation-w1050.webp",
+      1050
+    ]
+  ],
+  "bismuth-crystals-shelf-extra.webp": [
+    [
+      "responsive-bismuth-crystals-shelf-extra-w800.webp",
+      800
+    ],
+    [
+      "responsive-bismuth-crystals-shelf-extra-w1050.webp",
+      1050
+    ]
+  ],
+  "active-surfing-33944536.webp": [
+    [
+      "responsive-active-surfing-33944536-w720.webp",
+      720
+    ]
   ]
 }

@@ -62,6 +62,22 @@ export const filterValues={
 const company={solo:p('一人向け','Solo'),either:p('一人でも人とでも','Solo or shared'),group:p('教室・仲間と','Class or companions')};
 const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const T=(l,pair)=>E(pair[l==='ja'?0:1]);
+// Short editorial starting routes for people who cannot name a hobby yet.
+// The choices link to the existing evidence-based comparator and real guides.
+export const starterShortlists=[
+ {id:'after-work',title:p('仕事帰りに、家で一人の時間を楽しみたい','After work: a small solo activity at home'),intro:p('道具を揃える前に、机の上で完結するものを。勝ち負けや完成度より、明日も触りたくなるかを見ます。','Start with an activity that fits on a desk. Judge whether you want to return to it tomorrow, not how accomplished you look.'),slugs:['memory-palace','chess','fountain-pen-collecting']},
+ {id:'nearby',title:p('休日に近所へ出かけて、いつもの景色を変えたい','At the weekend: see familiar surroundings differently'),intro:p('遠出や高価な道具は不要。身近な場所を歩きながら一つ発見する体験を選び、写真やメモに残してみます。','No elaborate trip or expensive setup is needed. Choose one discovery on a familiar walk and make a photo or a note.'),slugs:['cloud-spotting','birdwatching','urban-sketching']},
+ {id:'make',title:p('部屋で作品を作り、休日に達成感を味わいたい','Make something tangible in your room'),intro:p('一回で終える必要はありません。小さな材料や完成寸法を確認し、二回目の制作が楽しみになるものを選びます。','Do not rush to finish in one session. Compare the smallest materials or finished footprint and choose a project you want to revisit.'),slugs:['moss-terrarium','book-nook','sashiko']},
+ {id:'people',title:p('人と会ったり、身体を動かす趣味を始めたい','Meet people or move in a supervised setting'),intro:p('初心者歓迎の体験や貸出から。料金に含まれるもの、持ち物、参加条件と安全を先に確認します。','Begin with a beginner-friendly trial or rental. Check what the fee includes, what to bring, entry requirements and safety.'),slugs:['bouldering','wheel-pottery','tai-chi']}
+];
+export function starterShortlistBlock(l,{name,url,guideExists}){
+ const t=(ja,en)=>T(l,[ja,en]);
+ const cards=starterShortlists.map(group=>'<article class="starter-shortlist" data-starter-shortlist="'+group.id+'"><h3>'+T(l,group.title)+'</h3><p>'+T(l,group.intro)+'</p><ul>'+group.slugs.map(slug=>{
+  const r=starterRoutes.find(x=>x.slug===slug);if(!r||!r.guide||!guideExists(slug,r.guide))throw Error('Missing shortlist route or guide: '+slug);
+  return '<li><a href="'+url('hobbies/'+slug+'/')+'">'+E(name(slug))+'</a><p>'+T(l,r.first)+'</p><a class="starter-shortlist-guide" href="'+url('guides/'+slug+'/'+r.guide+'/')+'">'+t('始め方・必要なもの','First steps and what you need')+' </a></li>';
+ }).join('')+'</ul><a class="starter-shortlist-compare" data-shortlist-compare href="'+url('start/')+'#compare='+group.slugs.join(',')+'">'+t('この3つを比較する','Compare these three')+'</a></article>').join('');
+ return '<section class="starter-shortlists" id="hobby-ideas"><h2>'+t('趣味がない人へ：まず試したいのは、どんな時間？','No hobby yet? Choose the time you want to have')+'</h2><p>'+t('趣味の名前が思い浮かばなくても大丈夫。欲しい時間から4つの入口を選べます。これは人気ランキングや性格診断ではなく、実際の最初の体験から考える12の候補です。','You do not need to know the name of a hobby yet. Choose from four kinds of time. These are 12 concrete first experiences, not a popularity ranking or personality diagnosis.')+'</p><div class="starter-shortlist-grid">'+cards+'</div><p>'+t('迷ったら、一つだけ今週試してから、もう一度やりたいと思った時に道具を検討しましょう。','If uncertain, try one thing this week; consider equipment only when you want to do it again.')+'</p></section>';
+}
 export function starterFinder(l,{name,url,image,guideExists}){
  const t=(ja,en)=>T(l,[ja,en]),label=(kind,value)=>T(l,filterValues[kind][value]);
  const selects=Object.entries(filterValues).map(([k,opts])=>'<label>'+t(...({where:p('場所','Setting'),cost:p('初回の費用','Starting cost route'),time:p('時間の使い方','Time commitment'),who:p('一人・仲間','Company')}[k]))+'<select data-starter-filter="'+k+'">'+Object.keys(opts).map(v=>'<option value="'+v+'">'+label(k,v)+'</option>').join('')+'</select></label>').join('');

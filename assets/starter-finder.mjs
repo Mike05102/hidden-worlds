@@ -47,6 +47,13 @@ if(root){
  for(const card of cards)card.querySelector('[data-compare-toggle]').addEventListener('click',()=>setSlug(card.dataset.starterOption));
  holder.addEventListener('click',e=>{const b=e.target.closest('[data-remove-compare]');if(b)setSlug(b.dataset.removeCompare)});
  open.addEventListener('click',showPanel);
+ // Recommendations are real links and also work when already on the comparison page.
+ function selectFromURL(hash){const choices=decode(hash);if(!choices.length)return;selected.clear();for(const slug of choices)selected.add(slug);linkWrap.hidden=true;feedback.textContent='';draw();showPanel()}
+ for(const link of document.querySelectorAll('[data-shortlist-compare]'))link.addEventListener('click',e=>{
+  if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
+  if(!decode(link.hash).length)return;e.preventDefault();if(location.hash!==link.hash)history.pushState(null,'',link.href);selectFromURL(link.hash)
+ });
+ window.addEventListener('hashchange',()=>selectFromURL(location.hash));
  root.querySelector('[data-compare-clear]').addEventListener('click',()=>{selected.clear();feedback.textContent='';draw();open.focus()});
  share.addEventListener('click',async()=>{
   if(!selected.size)return;
