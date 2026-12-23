@@ -18,6 +18,13 @@ for(const [key,v] of Object.entries(intentGuides)){
   const path=pref+'start/'+key+'/',h=read(path),other=(pref?'':'en/')+'start/'+key+'/';
   assert.equal((h.match(/data-intent-choice="/g)||[]).length,expected);
   assert.equal((h.match(/class="hi-photo"/g)||[]).length,expected);
+  if(key==='low-cost'){
+   const primers=h.split('id="free-resources"')[1]?.split('</section>')[0]||'';
+   assert.equal((primers.match(/<h3>/g)||[]).length,5);
+   for(const href of ['data.jma.go.jp','wbsj.org','eco.mtk.nao.ac.jp','lichess.org/learn','metmuseum.org/hubs/open-access'])assert.ok(primers.includes(href),href);
+   for(const slug of ['cloud-spotting','birdwatching','lunar-observing','chess','collage-art'])assert.ok(primers.includes('href="/'+pref+'hobbies/'+slug+'/"'),slug);
+  }else assert.ok(!h.includes('id="free-resources"'));
+
   assert.ok(h.includes('rel="canonical" href="'+base+'/'+path+'"'));
   assert.ok(h.includes('hreflang="'+(pref?'ja':'en')+'" href="'+base+'/'+other+'"'));
   assert.ok(map.includes('<loc>'+base+'/'+path+'</loc>'));
