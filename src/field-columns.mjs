@@ -90,3 +90,7 @@ upgradeMakeAndLearn(columnTopics);
 // Existing observational comparisons and safe repeatable experiences.
 import {upgradeCompareObserve} from './field-notes/compare-and-observe.mjs';
 upgradeCompareObserve(columnTopics);
+
+// Existing sport observation, craft comparison and plant display guides.
+import {upgradeSeeChoose} from './field-notes/see-and-choose.mjs';
+upgradeSeeChoose(columnTopics);

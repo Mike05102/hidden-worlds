@@ -8,6 +8,7 @@ import {equipmentDecisionGuides} from '../src/field-notes/equipment-decisions.mj
 import {practicalChoiceGuides} from '../src/field-notes/practical-choice.mjs';
 import {makeAndLearnGuides} from '../src/field-notes/make-and-learn.mjs';
 import {compareObserveGuides} from '../src/field-notes/compare-and-observe.mjs';
+import {seeChooseGuides} from '../src/field-notes/see-and-choose.mjs';
 const specs=[
  ['rc-crawling','ready-to-run',['1/24','1/18','1/10','RTR'],['指定充電器','manufacturer directs']],
  ['kintsugi','studio-or-kit',['金継ぎ','本漆','Kintsugi'],['食品接触','food-use suitability']],
@@ -47,7 +48,8 @@ assert.equal(equipmentDecisionGuides.length,9);
 assert.equal(practicalChoiceGuides.length,8);
 assert.equal(makeAndLearnGuides.length,9);
 assert.equal(compareObserveGuides.length,10);
-for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides,...creativeFirstPurchaseGuides,...equipmentDecisionGuides,...practicalChoiceGuides,...makeAndLearnGuides,...compareObserveGuides]){
+assert.equal(seeChooseGuides.length,10);
+for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides,...creativeFirstPurchaseGuides,...equipmentDecisionGuides,...practicalChoiceGuides,...makeAndLearnGuides,...compareObserveGuides,...seeChooseGuides]){
  const a=columnTopics[slug].articles[key];
  assert.equal(a.sections.length,5);
  assert.ok(a.sections.every(([h,b])=>h.length===2&&b.length===2&&b[0].length>=70&&b[1].length>=120),slug);
@@ -59,10 +61,12 @@ for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides,..
   assert.ok(xml.includes('https://hidden-worlds-91b.pages.dev/'+route));
   assert.ok(e.includes('href="/'+route+'"')&&h.includes('href="/'+exhibit+a.cta[2]+'"'),slug);
   for(const [_,u] of a.sources)assert.ok(h.includes(esc(u)),slug+' '+u);
-  const gear=h.match(/<section class="guide-gear"[\s\S]*?<\/section>/)?.[0];assert.ok(gear,slug);
+  const gear=h.match(/<section class="guide-gear"[\s\S]*?<\/section>/)?.[0];
+  if(!picks.length){assert.ok(!gear&&!h.includes('href="#guide-gear"'),slug+' no irrelevant shopping');continue;}
+  assert.ok(gear,slug);
   assert.equal((gear.match(/<article>/g)||[]).length,2,slug);
   for(const i of picks){const item=reviewed[slug][i],href=preview?'https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(item.keyword)+'/':item.href;assert.ok(gear.includes('href="'+esc(href)+'"'),slug);}
   assert.equal((h.match(/href="#guide-gear"/g)||[]).length,1,slug);
  }
 }
-console.log('PASS: fifty-three active and practical guides, 106 bilingual routes, existing two equipment links each, source links and specific preparation criteria.');
+console.log('PASS: sixty-three active and practical guides, 126 bilingual routes, existing relevant equipment links, source links and specific preparation criteria.');
