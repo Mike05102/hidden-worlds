@@ -102,3 +102,7 @@ upgradeCompareDetails(columnTopics);
 // Practical failure diagnosis and observational techniques.
 import {upgradeFirstFixes} from './field-notes/first-fixes.mjs';
 upgradeFirstFixes(columnTopics);
+
+// Foundational comparisons and first-project material choices.
+import {upgradeCorePrinciples} from './field-notes/core-principles.mjs';
+upgradeCorePrinciples(columnTopics);

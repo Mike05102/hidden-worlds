@@ -355,7 +355,10 @@ const secondaryGuideGear={'suminagashi/paper-tested':[1,3],'letterpress/type-and
  'tangram-design/seven-pieces':[0,2],'stereoscopy/pair-alignment':[1,4],
  'pressed-flower/specimen-label':[3,4],'paper-cutting/portrait-profile':[0,1],'skateboarding/skateboard-parts':[0,1],
  'stamp-carving/patchy-prints':[1,2],'dip-pen-lettering/ink-flow':[1,3],'kayaking/kayak-canoe':[0,2],
- 'paper-clay-miniatures/cracks-and-detail':[0,1],'origami-tessellation/first-twist':[0,1],'speedcubing/speedcubing-piece-mechanics':[0,2]};
+ 'paper-clay-miniatures/cracks-and-detail':[0,1],'origami-tessellation/first-twist':[0,1],'speedcubing/speedcubing-piece-mechanics':[0,2],
+ 'paper-clay-miniatures/air-dry':[0,1],'wire-sculpture/wall-or-standing':[0,1],
+ 'pinhole-camera/upside-down-image':[0,1],'pinhole-camera/dim-or-blurry':[0,1],'pinhole-camera/viewer-or-film':[0,3],
+ 'world-mythology/mythology-first-book':[0,1],'soroban/soroban-carry-explained':[0,1],'stand-up-paddleboarding/board-and-water':[2,3],'stamp-carving/mirror-image':[1,4]};
 function guideGearSection(l,s,key){
  const secondary=secondaryGuideGear[s+'/'+key];
  const mapped=secondary?[key,secondary]:guideGearMap[s]||(extraGuideGear[s]&&columnTopics[s]?[Object.keys(columnTopics[s].articles).at(-1),extraGuideGear[s]]:null);
