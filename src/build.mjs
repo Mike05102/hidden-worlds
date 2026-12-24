@@ -290,7 +290,7 @@ function homeBuyingLinks(l){
  ['urban-night-photography','night-camera-gear',['夜景・長時間露光：カメラと三脚の選び方','Night photography: choose a camera and tripod']],
  ['calisthenics','first-equipment',['自重トレーニング：初心者に必要な道具','Calisthenics: choosing first equipment']]
  ];
- return '<section id="first-buying-guides"><h2>'+t(l,'始めたい趣味が決まったら、道具の選び方へ','Ready to begin? Choose the right first equipment')+'</h2><p>'+t(l,'初めての購入で困りやすい寸法・仕様・安全・予算を、具体的な5つの入門記事から確認できます。','Five practical buying guides cover the dimensions, compatibility, safety and costs that matter before your first purchase.')+'</p><div class="hi-entry">'+entries.map(([s,key,label])=>{if(!columnTopics[s]?.articles[key])throw Error('Missing home buying guide '+s+'/'+key);return '<a href="'+url(l,columnPath(s,key))+'">'+E(j(label,l))+' ↗</a>';}).join('')+'<a href="'+url(l,'start/#before-buying')+'">'+t(l,'最初の道具8趣味：買うもの・後回しを比較','Compare first purchases for 8 hobbies')+' ↗</a></div></section>';
+ return '<section id="first-buying-guides"><h2>'+t(l,'始めたい趣味が決まったら、道具の選び方へ','Ready to begin? Choose the right first equipment')+'</h2><p>'+t(l,'初めての購入で困りやすい寸法・仕様・安全・予算を、具体的な5つの入門記事から確認できます。','Five practical buying guides cover the dimensions, compatibility, safety and costs that matter before your first purchase.')+'</p><div class="hi-entry">'+entries.map(([s,key,label])=>{if(!columnTopics[s]?.articles[key])throw Error('Missing home buying guide '+s+'/'+key);return '<a href="'+url(l,columnPath(s,key))+'">'+E(j(label,l))+' ↗</a>';}).join('')+'<a href="'+url(l,'start/#before-buying')+'">'+t(l,'最初の道具14趣味：買うもの・後回しを比較','Compare first purchases for 14 hobbies')+' ↗</a></div></section>';
 }
 function home(l){
  const newest=potential.length||newExhibits.length;
