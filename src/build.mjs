@@ -306,8 +306,9 @@ const guideGearMap={
  'analog-film-photography':['used-film-camera-choosing',[0,1]],'urban-night-photography':['night-camera-gear',[1,3]],'model-railways':['railway-starter-kit',[0,2]],
  'mechanical-keyboards':['keyboard-beginner-buying',[0,1]],'indoor-rc-drift':['rc-drift-rtr-first',[0,1]],'bonsai':['bonsai-first-tree-gear',[0,1]],
  'lunar-observing':['moon-binoculars-telescope',[0,1]],'insect-macro-photography':['insect-macro-first-gear',[0,1]],'fountain-pen-collecting':['first-fountain-pen-set',[0,1]],
- 'visible-mending':['choose-material',[1,4]],'speedcubing':['speedcubing-buy-first-cube',[0,2]],'chess':['chess-choosing',[0,1]],
- 'calisthenics':['first-equipment',[0,3]],'street-dance':['dance-first-class',[0,1]],'bouldering':['first-gym-shoes',[0,1]],
+ 'visible-mending':['choose-material',[1,4]],'speedcubing':['speedcubing-buy-first-cube',[0,1]],'chess':['chess-choosing',[0,1]],
+ 'calisthenics':['first-equipment',[0,3]],'street-dance':['dance-first-class',[0,1]],'surfing':['surf-lesson-equipment',[0,2]],
+ 'botanical-drawing':['first-leaf',[0,1]],'suminagashi':['first-rings',[0,1]],'letterpress':['paper-choice',[0,1]],'bouldering':['first-gym-shoes',[0,1]],
  'kettlebell-sport':['choose-a-bell',[0,1]],'hand-balancing':['getting-started',[0,1]],'slacklining':['getting-started',[0,1]]
 };
 const extraGuideGear={

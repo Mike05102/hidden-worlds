@@ -66,3 +66,7 @@ upgradeBeginnerBuying(columnTopics);
 // First-session decisions for existing outdoor and active purchase guides.
 import {upgradeActiveBuying} from './field-notes/active-buying.mjs';
 upgradeActiveBuying(columnTopics);
+
+// Six source-backed first-experience decisions on existing guide routes.
+import {upgradeFirstExperience} from './field-notes/first-experience.mjs';
+upgradeFirstExperience(columnTopics);

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {columnTopics} from '../src/field-columns.mjs';
 import {activeBuyingGuides} from '../src/field-notes/active-buying.mjs';
+import {firstExperienceGuides} from '../src/field-notes/first-experience.mjs';
 const specs=[
  ['rc-crawling','ready-to-run',['1/24','1/18','1/10','RTR'],['指定充電器','manufacturer directs']],
  ['kintsugi','studio-or-kit',['金継ぎ','本漆','Kintsugi'],['食品接触','food-use suitability']],
@@ -35,7 +36,8 @@ const reviewed=JSON.parse(fs.readFileSync('src/gear-reviewed.json','utf8'));
 const esc=x=>x.replaceAll('&','&amp;').replaceAll('"','&quot;');
 const preview=fs.readFileSync('dist/robots.txt','utf8').includes('Disallow: /');
 assert.equal(activeBuyingGuides.length,5);
-for(const [slug,key,picks] of activeBuyingGuides){
+assert.equal(firstExperienceGuides.length,6);
+for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides]){
  const a=columnTopics[slug].articles[key];
  assert.equal(a.sections.length,5);
  assert.ok(a.sections.every(([h,b])=>h.length===2&&b.length===2&&b[0].length>=70&&b[1].length>=120),slug);
@@ -45,7 +47,7 @@ for(const [slug,key,picks] of activeBuyingGuides){
   const h=fs.readFileSync('dist/'+route+'index.html','utf8'),e=fs.readFileSync('dist/'+exhibit+'index.html','utf8');
   assert.ok(h.includes('rel="canonical" href="https://hidden-worlds-91b.pages.dev/'+route+'"'),slug);
   assert.ok(xml.includes('https://hidden-worlds-91b.pages.dev/'+route));
-  assert.ok(e.includes('href="/'+route+'"')&&h.includes('href="/'+exhibit+'#gear"'),slug);
+  assert.ok(e.includes('href="/'+route+'"')&&h.includes('href="/'+exhibit+a.cta[2]+'"'),slug);
   for(const [_,u] of a.sources)assert.ok(h.includes(esc(u)),slug+' '+u);
   const gear=h.match(/<section class="guide-gear"[\s\S]*?<\/section>/)?.[0];assert.ok(gear,slug);
   assert.equal((gear.match(/<article>/g)||[]).length,2,slug);
@@ -53,4 +55,4 @@ for(const [slug,key,picks] of activeBuyingGuides){
   assert.equal((h.match(/href="#guide-gear"/g)||[]).length,1,slug);
  }
 }
-console.log('PASS: five active first-session guides, 10 bilingual routes, existing two equipment links each, source links and specific preparation criteria.');
+console.log('PASS: eleven active and first-experience guides, 22 bilingual routes, existing two equipment links each, source links and specific preparation criteria.');
