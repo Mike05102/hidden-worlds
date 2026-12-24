@@ -215,6 +215,22 @@ function activeEntryPhoto(l,s){
  const a=activeEntryMedia[s];
  return '<img src="/assets/'+a.file+'" alt="'+E(j(a.alt,l))+'" loading="lazy" decoding="async">';
 }
+// Compare the kind of work, what a beginner kit must include and what can wait.
+// All detailed links are checked against existing registered column topics.
+function objectPurchaseBlock(l){
+ const rows=[
+  ['book-nook','kit-selection',['本棚に小さな街を作りたい','Build a tiny street on a bookshelf'],['完成外寸、部品加工済みか、照明・電池・接着剤・説明書の有無。棚板の高さと奥行きを実測してから選ぶ。','Check finished dimensions, pre-cut parts, lighting, batteries, glue and instructions. Measure the shelf height and depth first.'],['装飾用の追加パーツは、最初のキットを組み立ててから。','Wait until after the first kit before buying decorative add-ons.']],
+  ['paper-clay-miniatures','air-dry',['食べ物や小物の形を自分で作りたい','Shape miniature food and everyday objects'],['使う粘土の乾燥方式を確認。小さな形を作って、ひび割れ・乾燥・着色の相性を見てから大量の材料を買う。','Check how the clay dries. Make a small shape first and observe cracking, drying and colouring compatibility before buying in bulk.'],['専用モールドは、同じ形を繰り返し作りたい場合に。','A dedicated mould can wait until you want to repeat a particular shape.']],
+  ['kintsugi','studio-or-kit',['思い出の器に、新しい景色を残したい','Turn a cherished broken vessel into a new object'],['補修の種類、材料、本漆か簡易方式か、保護具、硬化条件を確認。最初は練習用の器や教室を選び、食器としての使用可否は製品の説明・講師に確認する。','Check the repair type, materials, lacquer or simplified method, protection and curing conditions. Start with a practice piece or class; verify food-contact suitability with product instructions and the instructor.'],['高価な金粉や大切な器の補修は、工程と安全を理解してから。','Reserve expensive powders and cherished objects until you understand the process and safety.']],
+  ['stamp-carving','first-tools',['自分だけの柄を紙に押したい','Print your own pattern on paper'],['彫る材料と刃物の種類、滑り止め・作業台、インクの適合を確認。初めは簡単な形と安全な彫り方から。','Check the carving material, tool type, secure work surface and compatible ink. Begin with a simple design and safe instruction.'],['複数種類の刃物・大きな材料は、彫りたい柄が決まってから。','More blades and larger materials can wait until your preferred pattern is clear.']],
+  ['wire-sculpture','wire-and-pliers',['細い線を立体にして飾りたい','Turn lines into a three-dimensional sculpture'],['線材の材質・太さとペンチの相性、保護具、切断端の処理を確認。手で扱える小さな作品から始める。','Match wire material and thickness to the pliers, and check protection and safe treatment of cut ends. Start with a small manageable piece.'],['太い線材や大型工具は、技術と作業場所が整ってから。','Thicker wire and larger tools can wait until you have suitable skills and workspace.']]
+ ];
+ const cards=rows.map(([s,key,why,check,later])=>{
+  if(!columnTopics[s]?.articles[key]||!items.has(s))throw Error('Missing object purchase guide '+s+'/'+key);
+  return '<li><a href="'+itemUrl(l,s)+'">'+E(j(items.get(s)[1],l))+'</a><span><b>'+E(j(why,l))+'</b><br>'+t(l,'キット・道具を選ぶとき：','Before choosing a kit or tools: ')+E(j(check,l))+'<br>'+t(l,'あとで足せるもの：','What can wait: ')+E(j(later,l))+'</span><a href="'+url(l,columnPath(s,key))+'">'+t(l,'購入前の選び方ガイド','Buying guide')+' ↗</a><a href="'+itemUrl(l,s)+'#gear">'+t(l,'道具・材料を見る','Explore tools and materials')+' ↗</a></li>';
+ }).join('');
+ return '<section id="craft-kit-compare"><h2>'+t(l,'大人の手作り趣味、初心者キットの選び方','Choosing a beginner craft kit as an adult')+'</h2><p>'+t(l,'完成写真がきれいなだけでは、自分に合うキットか判断できません。作りたいもの、必要な作業環境、セット外の道具を先に比べてみましょう。','A beautiful finished photograph does not tell you whether a kit suits you. Compare what you want to make, the workspace and the tools not supplied before buying.')+'</p><ul class="guide-first">'+cards+'</ul></section>';
+}
 function collectionGuide(l,k){
  const data=guideData[k],slugs=all.filter(s=>catalog[s][0]===k), intent=collectionIntents[k];
  const title=intent?t(l,j(intent.title,l)+slugs.length+'選｜初心者の始め方',slugs.length+' '+j(intent.title,l)+': Where to Start'):j(data.title,l);
@@ -230,7 +246,7 @@ function collectionGuide(l,k){
  const list=order.map((s,i)=>({'@type':'ListItem',position:i+1,url:origin+itemUrl(l,s),name:j(items.get(s)[1],l)}));
  const schema={'@context':'https://schema.org','@graph':[{'@type':'CollectionPage',name: title,description:desc,url:canonical,inLanguage:l,mainEntity:{'@type':'ItemList',itemListElement:list}},{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name,item:origin+url(l)},{'@type':'ListItem',position:2,name:title,item:canonical}]}]};
  const bodyExtras=k==='body'?bodyIntentBlock(l,{name:s=>j(items.get(s)[1],l),url:p=>url(l,p),guideExists:(s,key)=>Boolean(columnTopics[s]?.articles[key]),image:s=>activeEntryPhoto(l,s),credit:()=>photoSources(l,Object.values(activeEntryMedia))}):'';
- const body='<section class="section utility collection-guide"><nav class="crumb" aria-label="'+t(l,'パンくず','Breadcrumb')+'"><a href="'+url(l)+'#index">'+name+'</a> / '+E(title)+'</nav><span class="eyebrow">THE FIELD GUIDE</span><h1>'+E(title)+'</h1><p class="intro">'+E(desc)+'</p><p>'+E(j(data.lead,l))+'</p>'+bodyExtras+'<h2>'+t(l,'最初に試すなら','Where to start')+'</h2><ul class="guide-first">'+sampleRows+'</ul><p><a class="text-link" href="'+url(l,'start/#hobby-finder')+'">'+t(l,'場所・費用・時間で自分に合う趣味を探す','Find a hobby by setting, budget and time')+' ↗</a></p><h2>'+t(l,'この展示室の趣味','Hobbies in this collection')+'</h2><div class="grid">'+order.map(s=>card(l,s,all.indexOf(s))).join('')+'</div>'+collectionColumns(l,k)+'<h2>'+t(l,'ほかの分野も見る','Explore another subject')+'</h2>'+guideLinks(l)+'</section>';
+ const body='<section class="section utility collection-guide"><nav class="crumb" aria-label="'+t(l,'パンくず','Breadcrumb')+'"><a href="'+url(l)+'#index">'+name+'</a> / '+E(title)+'</nav><span class="eyebrow">THE FIELD GUIDE</span><h1>'+E(title)+'</h1><p class="intro">'+E(desc)+'</p><p>'+E(j(data.lead,l))+'</p>'+bodyExtras+(k==='object'?objectPurchaseBlock(l):'')+'<h2>'+t(l,'最初に試すなら','Where to start')+'</h2><ul class="guide-first">'+sampleRows+'</ul><p><a class="text-link" href="'+url(l,'start/#hobby-finder')+'">'+t(l,'場所・費用・時間で自分に合う趣味を探す','Find a hobby by setting, budget and time')+' ↗</a></p><h2>'+t(l,'この展示室の趣味','Hobbies in this collection')+'</h2><div class="grid">'+order.map(s=>card(l,s,all.indexOf(s))).join('')+'</div>'+collectionColumns(l,k)+'<h2>'+t(l,'ほかの分野も見る','Explore another subject')+'</h2>'+guideLinks(l)+'</section>';
  return shell(l,key,title+' | HIDDEN WORLDS',desc,body,{image:data.order[0],schema,lab:k==='body'?'home-intent':null});
 }
 const exhibitPhoto=(l,name,alt,attrs='')=>{
