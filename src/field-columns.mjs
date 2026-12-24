@@ -78,3 +78,7 @@ upgradeCreativeFirstPurchase(columnTopics);
 // Nine decision-focused equipment guides on canonical beginner URLs.
 import {upgradeEquipmentDecisions} from './field-notes/equipment-decisions.mjs';
 upgradeEquipmentDecisions(columnTopics);
+
+// Eight practical existing guides, including source-backed safety criteria.
+import {upgradePracticalChoice} from './field-notes/practical-choice.mjs';
+upgradePracticalChoice(columnTopics);

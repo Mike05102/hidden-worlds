@@ -311,6 +311,8 @@ const guideGearMap={
  'wire-sculpture':['wire-and-pliers',[0,3]],'stereoscopy':['viewer-and-cards',[0,2]],
  'intaglio-drypoint':['plate-choice',[0,1]],'soroban':['soroban-first-abacus-selection',[0,3]],
  'loom-weaving':['choose-first-loom',[0,1]],'kumihimo':['disk-or-stand',[0,1]],
+ 'table-magic':['table-magic-first-props',[0,1]],'dorset-button':['choose-ring-and-thread',[0,1]],
+ 'memory-palace':['memory-palace-choosing',[0,1]],'perfumery':['perfumery-choosing',[0,1]],
  'calisthenics':['first-equipment',[0,3]],'street-dance':['dance-first-class',[0,1]],'surfing':['surf-lesson-equipment',[0,2]],
  'botanical-drawing':['first-leaf',[0,1]],'suminagashi':['first-rings',[0,1]],'letterpress':['paper-choice',[0,1]],
  'marbling':['kit-check',[0,2]],'motorcycle-gymkhana':['novice-event',[0,1]],
@@ -334,8 +336,11 @@ const extraGuideGear={
  'wooden-marquetry':[3,4],'woodturning':[2,3],'fountain-pen-ink-swatches':[0,1],
  'kaleidoscope-collecting':[0,2],'sundial-observation':[0,1],'fingerboarding':[0,3],'yo-yo-tricks':[0,1]
 };
+// Extra established routes keep their existing companion guide shortlists intact.
+const secondaryGuideGear={'suminagashi/paper-tested':[1,3],'letterpress/type-and-plates':[1,3]};
 function guideGearSection(l,s,key){
- const mapped=guideGearMap[s]||(extraGuideGear[s]&&columnTopics[s]?[Object.keys(columnTopics[s].articles).at(-1),extraGuideGear[s]]:null);
+ const secondary=secondaryGuideGear[s+'/'+key];
+ const mapped=secondary?[key,secondary]:guideGearMap[s]||(extraGuideGear[s]&&columnTopics[s]?[Object.keys(columnTopics[s].articles).at(-1),extraGuideGear[s]]:null);
  if(!mapped||mapped[0]!==key)return '';
  const list=mapped[1].map(i=>reviewedGear[s][i]);const cards=list.map(v=>{
   const label=t(l,'楽天市場で比較する','Compare on Rakuten Japan'),name=j(v.name,l);
