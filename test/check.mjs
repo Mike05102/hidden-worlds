@@ -175,7 +175,7 @@ for(const [subject,meta] of Object.entries(columnTopics)){
   for(const f of ['title','heading','link','lead','alt'])assert.ok(pair(d[f]),subject+'/'+key+' '+f);
   assert.ok(d.sections.length>=2&&d.sections.every(x=>x.length===2&&x.every(pair)),subject+'/'+key+' sections');
   assert.ok(d.sources.length>0&&d.sources.every(([label,href])=>label&&new URL(href).protocol==='https:'),subject+'/'+key+' sources');
-  assert.ok(['#gear','#styles','#moss-room'].includes(d.cta[2]),subject+'/'+key+' CTA');
+  assert.ok(['#gear','#styles','#moss-room','#hands-on'].includes(d.cta[2]),subject+'/'+key+' CTA');
   assert.ok(fs.existsSync(path.join(root,'assets',d.photo+'.webp')),subject+'/'+key+' photo');
  }
 }

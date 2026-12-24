@@ -118,3 +118,7 @@ upgradeSelectCare(columnTopics);
 // Documented cultural observation and practical craft guides.
 import {upgradeReadingObjects} from './field-notes/reading-objects.mjs';
 upgradeReadingObjects(columnTopics);
+
+// Structural comparisons and documented cultural context.
+import {upgradeStructureCulture} from './field-notes/structure-and-culture.mjs';
+upgradeStructureCulture(columnTopics);
