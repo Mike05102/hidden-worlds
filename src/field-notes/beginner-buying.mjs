@@ -33,8 +33,8 @@ export const buyingGuides=[
 ];
 export function upgradeBeginnerBuying(topics){
  update(topics,'moss-terrarium','containers',
- p('苔テラリウム初心者のキットと容器選び｜ふた付き・広口・必要な道具','First Moss Terrarium: Choosing a Kit, Lidded Jar and Essential Tools'),
- p('机の端に小さな森をつくるなら、風景を入れる器の選択が最初の一歩。置き場所、手入れ方法、初めての道具を決めてから、キットの中身と費用を比べよう。','A tiny forest on a desk starts with the right vessel. Decide where it will live, how you will care for it, and what tools you already own before comparing kits and their complete costs.'),
+ p('苔テラリウムの瓶・容器の選び方｜初心者の広口・ふた・キット比較','How to Choose a Moss Terrarium Jar: Wide Mouth, Lid and Starter Kits'),
+ p('初めてなら、透明でふたを外せる広口の瓶が、湿り気を好む苔の入門候補です。手持ちの瓶も使えるか、口径・置き場所・換気を確認。キットと単品の税込総額を比べて、必要な材料だけ選びましょう。','For moisture-loving moss, start by considering a clear, wide-mouth jar with a removable lid. Check whether a jar you own fits your space, tools and ventilation needs. Compare the total cost of a kit and separate supplies before buying.'),
  [
  s('最初の一瓶は、手入れできる広口から','Start with a jar you can reach into','透明でふた付きの広口容器は、湿り気を好む苔を育てる入門候補。ふたは外せるものを選び、苔の種類、光、結露によって換気を調整します。細い口は景色が美しく見えても、植え付けや枯れた部分の除去に手間がかかります。','A transparent, wide-mouth lidded jar is a candidate for moisture-loving moss. A removable lid lets you adjust ventilation according to the moss, light and condensation. Narrow necks can frame a lovely scene but make planting and removing dead material harder.'),
  s('ふたなしボウルは、手入れする時間も楽しむ','An open bowl is a different kind of commitment','浅い風景を上から眺めたいならボウル型も候補ですが、ふたなしは水分が逃げやすいため、植物の適性と管理条件を確かめます。閉鎖容器向けの栽培苔を、そのまま乾燥する場所に置かないように。置き場所は強い直射日光を避け、棚から出して世話できることが重要です。','A bowl suits a landscape viewed from above, but an open container loses moisture faster. Confirm the species and care conditions before buying. Moss selected for a closed vessel should not simply be transferred to a dry spot. Avoid intense direct sun and leave enough room to remove and tend the vessel.'),
@@ -44,7 +44,7 @@ export function upgradeBeginnerBuying(topics){
  ],[ref.moss,ref.mossCare]);
  update(topics,'book-nook','kit-selection',
  p('ブックヌックキットの選び方｜初心者の部品数・棚の寸法・照明と予算','How to Choose a Book Nook Kit: Parts, Shelf Fit, Lighting and Budget'),
- p('帰宅するたび、本棚の隙間に灯る別世界。初めてなら、気に入った景色を決めると同時に、棚の実寸、細かい組立作業、照明の電源と付属品を比べると、最後まで作りやすいキットを選べます。','A glowing miniature world awaits between your books. To complete your first one, compare not just the scene but its real shelf dimensions, assembly demands, lighting power and included supplies.'),
+ p('初めてのブックヌックは、完成外寸が棚に収まり、部品数・組立工程・照明電源が自分に合うキットから。公式の110部品と472部品の例を比べ、接着剤・電池・工具・送料も含めて予算を決めましょう。','For your first book nook, choose a kit that fits the shelf and matches your assembly skills and lighting setup. Compare two official examples with 110 and 472 pieces, then allow for any glue, batteries, tools and shipping before ordering.'),
  [
  s('部品110個と472個では、作る楽しみが違う','110 versus 472 pieces: two different projects','Rolife公式ではTGB08 Romantic Veniceが110部品・難度3/5、TGB19 Wisdom Stationery Shopが472部品・難度4/5です。細部を一つずつ作りたいか、少ないパーツで景色を立ち上げたいかで選びましょう。素材の切り離しや接着など、説明書で実工程も確認します。部品数だけが難度ではありません。','Rolife lists Romantic Venice TGB08 at 110 pieces and difficulty 3/5, and Wisdom Stationery Shop TGB19 at 472 pieces and difficulty 4/5. Decide whether you enjoy developing details individually or prefer a scene that comes together from fewer parts. Check the instructions for actual assembly steps; piece count alone does not determine difficulty.'),
  s('棚の実寸は、完成品の外寸で測る','Use finished dimensions, not the box size','TGB19の完成外寸例は17.8×24.2×27.1cm。商品図面でどの辺が幅・奥行き・高さか確認し、棚板の前縁、設置後に開く扉、配線や電池交換の余裕も測ります。他の型番では完成寸法が異なるため、同じシリーズでも流用しません。難しければ先に紙で外寸の模型をつくり、置いてみます。','The TGB19 finished-dimension example is 17.8 × 24.2 × 27.1 cm. Confirm which dimension is width, depth and height using the product diagram, and allow for shelf lips, doors, wiring and battery access. Other models—even in the same range—may differ. A paper mock-up is a practical way to test the available space.'),
