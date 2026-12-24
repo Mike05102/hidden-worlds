@@ -352,7 +352,10 @@ const secondaryGuideGear={'suminagashi/paper-tested':[1,3],'letterpress/type-and
  'tangram-design/make-a-puzzle':[0,1],'dip-pen-lettering/pointed-vs-broad':[1,2],'kokedama/shelf-light':[2,3],
  'quilling/paper-edge-letter':[0,4],'pressed-flower/framing':[2,3],'mountain-biking/mtb-disciplines':[0,1],
  'paper-cutting/folded-symmetry':[0,1],'origami-tessellation/backlit-folds':[3,4],'marbling/ebru-and-stone':[0,4],
- 'tangram-design/seven-pieces':[0,2],'stereoscopy/pair-alignment':[1,4]};
+ 'tangram-design/seven-pieces':[0,2],'stereoscopy/pair-alignment':[1,4],
+ 'pressed-flower/specimen-label':[3,4],'paper-cutting/portrait-profile':[0,1],'skateboarding/skateboard-parts':[0,1],
+ 'stamp-carving/patchy-prints':[1,2],'dip-pen-lettering/ink-flow':[1,3],'kayaking/kayak-canoe':[0,2],
+ 'paper-clay-miniatures/cracks-and-detail':[0,1],'origami-tessellation/first-twist':[0,1],'speedcubing/speedcubing-piece-mechanics':[0,2]};
 function guideGearSection(l,s,key){
  const secondary=secondaryGuideGear[s+'/'+key];
  const mapped=secondary?[key,secondary]:guideGearMap[s]||(extraGuideGear[s]&&columnTopics[s]?[Object.keys(columnTopics[s].articles).at(-1),extraGuideGear[s]]:null);

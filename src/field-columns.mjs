@@ -98,3 +98,7 @@ upgradeSeeChoose(columnTopics);
 // Existing project and observation guides with source-backed comparisons.
 import {upgradeCompareDetails} from './field-notes/compare-details.mjs';
 upgradeCompareDetails(columnTopics);
+
+// Practical failure diagnosis and observational techniques.
+import {upgradeFirstFixes} from './field-notes/first-fixes.mjs';
+upgradeFirstFixes(columnTopics);
