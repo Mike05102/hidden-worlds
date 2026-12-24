@@ -86,3 +86,7 @@ upgradePracticalChoice(columnTopics);
 // Existing hands-on beginner project guides, without new URLs.
 import {upgradeMakeAndLearn} from './field-notes/make-and-learn.mjs';
 upgradeMakeAndLearn(columnTopics);
+
+// Existing observational comparisons and safe repeatable experiences.
+import {upgradeCompareObserve} from './field-notes/compare-and-observe.mjs';
+upgradeCompareObserve(columnTopics);

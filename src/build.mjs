@@ -317,6 +317,8 @@ const guideGearMap={
  'quilling':['coil-basics',[0,1]],'rc-crawling':['first-obstacle',[1,3]],
  'tangram-design':['read-outline',[0,2]],'pressed-flower':['first-press',[0,1]],
  'miniature-landscape':['texture-scale',[0,4]],
+ 'fluorescent-minerals':['museum-viewing',[0,4]],'kokedama':['watering-record',[1,2]],
+ 'paper-cutting':['layered-shadows',[1,4]],
  'calisthenics':['first-equipment',[0,3]],'street-dance':['dance-first-class',[0,1]],'surfing':['surf-lesson-equipment',[0,2]],
  'botanical-drawing':['first-leaf',[0,1]],'suminagashi':['first-rings',[0,1]],'letterpress':['paper-choice',[0,1]],
  'marbling':['kit-check',[0,2]],'motorcycle-gymkhana':['novice-event',[0,1]],
@@ -341,7 +343,10 @@ const extraGuideGear={
  'kaleidoscope-collecting':[0,2],'sundial-observation':[0,1],'fingerboarding':[0,3],'yo-yo-tricks':[0,1]
 };
 // Extra established routes keep their existing companion guide shortlists intact.
-const secondaryGuideGear={'suminagashi/paper-tested':[1,3],'letterpress/type-and-plates':[1,3],'bookbinding/accordion-layout':[3,4],'marbling/combed-patterns':[1,2]};
+const secondaryGuideGear={'suminagashi/paper-tested':[1,3],'letterpress/type-and-plates':[1,3],'bookbinding/accordion-layout':[3,4],'marbling/combed-patterns':[1,2],
+ 'leaf-printing/pick-leaves':[0,1],'leaf-printing/two-tone':[0,1],'rc-crawling/two-player':[1,3],
+ 'kayaking/paddling-world':[0,4],'botanical-drawing/two-leaves':[1,2],
+ 'suminagashi/drift-pattern':[1,4],'miniature-landscape/path-depth':[3,4]};
 function guideGearSection(l,s,key){
  const secondary=secondaryGuideGear[s+'/'+key];
  const mapped=secondary?[key,secondary]:guideGearMap[s]||(extraGuideGear[s]&&columnTopics[s]?[Object.keys(columnTopics[s].articles).at(-1),extraGuideGear[s]]:null);

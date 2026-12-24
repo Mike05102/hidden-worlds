@@ -7,6 +7,7 @@ import {creativeFirstPurchaseGuides} from '../src/field-notes/creative-first-pur
 import {equipmentDecisionGuides} from '../src/field-notes/equipment-decisions.mjs';
 import {practicalChoiceGuides} from '../src/field-notes/practical-choice.mjs';
 import {makeAndLearnGuides} from '../src/field-notes/make-and-learn.mjs';
+import {compareObserveGuides} from '../src/field-notes/compare-and-observe.mjs';
 const specs=[
  ['rc-crawling','ready-to-run',['1/24','1/18','1/10','RTR'],['指定充電器','manufacturer directs']],
  ['kintsugi','studio-or-kit',['金継ぎ','本漆','Kintsugi'],['食品接触','food-use suitability']],
@@ -45,7 +46,8 @@ assert.equal(creativeFirstPurchaseGuides.length,6);
 assert.equal(equipmentDecisionGuides.length,9);
 assert.equal(practicalChoiceGuides.length,8);
 assert.equal(makeAndLearnGuides.length,9);
-for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides,...creativeFirstPurchaseGuides,...equipmentDecisionGuides,...practicalChoiceGuides,...makeAndLearnGuides]){
+assert.equal(compareObserveGuides.length,10);
+for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides,...creativeFirstPurchaseGuides,...equipmentDecisionGuides,...practicalChoiceGuides,...makeAndLearnGuides,...compareObserveGuides]){
  const a=columnTopics[slug].articles[key];
  assert.equal(a.sections.length,5);
  assert.ok(a.sections.every(([h,b])=>h.length===2&&b.length===2&&b[0].length>=70&&b[1].length>=120),slug);
@@ -63,4 +65,4 @@ for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides,..
   assert.equal((h.match(/href="#guide-gear"/g)||[]).length,1,slug);
  }
 }
-console.log('PASS: forty-three active and first-experience guides, 86 bilingual routes, existing two equipment links each, source links and specific preparation criteria.');
+console.log('PASS: fifty-three active and practical guides, 106 bilingual routes, existing two equipment links each, source links and specific preparation criteria.');
