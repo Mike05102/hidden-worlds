@@ -58,7 +58,7 @@ for(const [key,d] of Object.entries(guideCalculators))for(const prefix of ['', '
  assert.ok(html.includes('data-guide-calc="'+d.kind+'"')&&html.includes('data-calc-out'));
  assert.match(html,/<script type="module" defer src="\/assets\/guide-calculators\.[a-f0-9]+\.mjs"/);
 }
-console.log('PASS: twelve useful bilingual guide calculators and reference-value math.');
+console.log('PASS: bilingual guide calculators and reference-value math.');
 import {expansionGuideTopics} from '../src/field-columns.mjs';
 assert.equal(Object.keys(expansionGuideTopics).length,65);
 assert.equal(Object.keys(columnTopics).length,Object.keys(catalog).length);
@@ -88,8 +88,8 @@ assert.deepEqual(calculations.ship(55,100,10,75),[55,65,10]);
 assert.deepEqual(calculations.mosaic(15,15,12,10),[169,186]);
 assert.deepEqual(calculations.flipbook(3,12,4),[36,40]);
 assert.deepEqual(calculations.zine(14,8),[4,32,2]);
-assert.equal(Object.keys(guideCalculators).length,14);
-console.log('PASS: new seven craft and shopping calculators, arithmetic references.');
+assert.equal(Object.keys(guideCalculators).length,18);
+console.log('PASS: new craft and shopping calculators, arithmetic references.');
 
 const sweepAudit=JSON.parse(fs.readFileSync('docs/quality-audit-132.json','utf8'));
 assert.deepEqual(sweepAudit.map(x=>x.slug).sort(),Object.keys(catalog).sort());

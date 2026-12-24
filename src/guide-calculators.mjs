@@ -17,6 +17,19 @@ const starterBudget={
 };
 guideCalculators['mechanical-keyboards/keyboard-beginner-buying']=starterBudget;
 guideCalculators['indoor-rc-drift/rc-drift-rtr-first']=starterBudget;
+// Topic-specific complete-budget comparisons. Figures are arithmetic examples,
+// not actual retail quotations; users replace them with verified seller totals.
+export const contextualBudgetGuides={
+ 'moss-terrarium/containers':{title:['キットか単品か、苔テラリウムの初期費用を比べる','Compare a moss kit with separate supplies'],intro:['キットと単品購入の二候補を比較。容器、栽培苔、土、必要な道具のうち未所有で別売のものだけを追加費用に入れます。送料と税込額を確認し、既に持つ適合容器は0円。','Compare a kit and separate supplies. Add only missing separately sold jars, cultivated moss, substrate and necessary tools. Check tax-inclusive prices and shipping; a suitable jar you own costs zero.'],defaults:{priceA:3000,extraA:1000,priceB:2500,extraB:2000,budget:4000}},
+ 'model-railways/railway-starter-kit':{title:['鉄道模型：スターターセットと別売の総額を比べる','Model railways: compare the full cost of starter sets'],intro:['候補ごとに線路・車両・電源の同梱と規格適合を確認。走行開始に不可欠な不足部品と送料、税込額を別売費用に足します。欲しい駅や追加車両は初回の必須費用と区別します。','Check included track, vehicles, controller and compatibility for each candidate. Add essential missing parts and delivery using tax-inclusive prices. Keep optional stations and additional trains separate from the first operating setup.'],defaults:{priceA:12000,extraA:2000,priceB:10000,extraB:5000,budget:14500}},
+ 'loom-weaving/choose-first-loom':{title:['卓上織機：本体と初回の材料費を比べる','Compare loom and first-sample material costs'],intro:['織機の候補ごとに織り幅、たて糸と付属工具の適合を先に確認。試し織りに必要で含まれない糸・工具と送料を加え、価格は税込に統一します。使える手持ち糸は0円。','First check weaving width, warp compatibility and supplied tools for each loom. Include only materials, tools and delivery required for a sample, using tax-inclusive prices. Count suitable yarn already owned as zero.'],defaults:{priceA:6000,extraA:1000,priceB:5000,extraB:2500,budget:7000}},
+ 'rc-crawling/first-obstacle':{title:['RCクローラー：完成車だけでなく初回の総額を比べる','RC crawlers: compare complete first-session costs'],intro:['貸出で体験してから購入を考える場合、完成車の送信機・電池・メーカー指定充電器の同梱、電波規則、走行場所を確認します。必要な適合用品と送料だけを追加し、改造用品は初回費用に含めません。すべて税込額で入力します。','After a rental or supervised trial, check the ready-to-run vehicle contents, compatible manufacturer-approved charging equipment, local radio rules and venue. Add only essential compatible supplies and delivery, excluding optional modifications. Use tax-inclusive prices.'],defaults:{priceA:14000,extraA:3000,priceB:16000,extraB:500,budget:17000}}
+};
+for(const [key,config] of Object.entries(contextualBudgetGuides)){
+ if(guideCalculators[key])throw Error('Duplicate budget calculator '+key);
+ guideCalculators[key]={...starterBudget,...config};
+}
+
 // Compare supplies using actual dimensions on the purchase-decision column.
 const extraCalculators={
  'cross-stitch':{kind:'cross',title:['図案が布に収まるか、先に試す','Will your pattern fit the fabric?'],intro:['図案の横・縦のマス数とアイーダ布のカウント、周囲に残したい余白を設定。布と刺しゅう枠を選ぶ前にサイズを比べよう。','Enter the pattern stitch counts, fabric count and desired edge margin before choosing fabric and a hoop.'],out:[['刺し上がり寸法','Stitched dimensions'],['余白込みの布寸法','Fabric cut dimensions']],note:['カウントは1インチあたりのマス数。アイーダの1マスを1クロスとして計算。布目が異なる場合は実際の刺し方を確認。','Count means grid squares per inch. The estimate assumes one cross per Aida square; confirm your stitching method on other fabrics.']},
@@ -35,7 +48,7 @@ export function calculatorSection(l,subject,key){
  const j=l==='ja',t=(a,b)=>j?a:b,field=(id,a,b,value,min,max,step='any')=>'<label>'+E(t(a,b))+'<input required name="'+id+'" type="number" inputmode="decimal" min="'+min+'" max="'+max+'" step="'+step+'" value="'+value+'"></label>';
  const select=(id,a,b,options,chosen)=>'<label>'+E(t(a,b))+'<select name="'+id+'">'+options.map(([v,lab])=>'<option value="'+E(v)+'"'+(v===chosen?' selected':'')+'>'+E(lab)+'</option>').join('')+'</select></label>';
  let form='',defaults={};
- if(d.kind==='starterBudget'){form=field('priceA','候補A 本体 円','Candidate A device JPY',12000,0,1000000,1)+field('extraA','A 必需品・送料 円','A essentials and delivery JPY',4000,0,1000000,1)+field('priceB','候補B 本体 円','Candidate B device JPY',16000,0,1000000,1)+field('extraB','B 必需品・送料 円','B essentials and delivery JPY',500,0,1000000,1)+field('budget','自分の予算 円','Your budget JPY',16000,0,2000000,1);defaults={priceA:12000,extraA:4000,priceB:16000,extraB:500,budget:16000};}
+ if(d.kind==='starterBudget'){defaults=d.defaults||{priceA:12000,extraA:4000,priceB:16000,extraB:500,budget:16000};form=field('priceA','候補A 本体 円','Candidate A device JPY',defaults.priceA,0,1000000,1)+field('extraA','A 必需品・送料 円','A essentials and delivery JPY',defaults.extraA,0,1000000,1)+field('priceB','候補B 本体 円','Candidate B device JPY',defaults.priceB,0,1000000,1)+field('extraB','B 必需品・送料 円','B essentials and delivery JPY',defaults.extraB,0,1000000,1)+field('budget','自分の予算 円','Your budget JPY',defaults.budget,0,2000000,1);}
  if(d.kind==='binocular'){const presets=[['8,32','8×32'],['8,42','8×42'],['10,42','10×42'],['10,50','10×50'],['7,35','7×35']];form=select('a','候補A','Model A',presets,'8,32')+select('b','候補B','Model B',presets,'8,42');defaults={a:'8,32',b:'8,42'};}
  if(d.kind==='telescope'){form=field('focal','望遠鏡焦点距離 mm','Telescope focal length mm',900,100,5000)+field('a','接眼レンズA mm','Eyepiece A mm',25,3,60)+field('b','接眼レンズB mm','Eyepiece B mm',10,3,60)+field('afov','見かけの視界 °（共通）','Apparent field ° (both)',50,30,120);defaults={focal:900,a:25,b:10,afov:50};}
  if(d.kind==='rail'){form=field('metres','実車1両の長さ m','Prototype car length m',20,1,50)+field('cars','車両数','Number of cars',6,1,100,1)+select('scale','縮尺','Scale',[['150','1:150'],['160','1:160'],['87.1','1:87.1']], '150')+field('shelf','棚の使える直線 cm','Available straight length cm',80,1,10000);defaults={metres:20,cars:6,scale:'150',shelf:80};}

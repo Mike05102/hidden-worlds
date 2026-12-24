@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {buyingGuides} from '../src/field-notes/beginner-buying.mjs';
 import {columnTopics} from '../src/field-columns.mjs';
+import {contextualBudgetGuides} from '../src/guide-calculators.mjs';
 import {calculations,getResults} from '../assets/guide-calculators.mjs';
 const gear=JSON.parse(fs.readFileSync('src/gear-reviewed.json','utf8'));
 const escrow={ 'moss-terrarium':[0,1], 'book-nook':[0,1], 'lunar-observing':[0,1], 'mechanical-keyboards':[0,1], 'indoor-rc-drift':[0,1], 'model-railways':[0,2], 'urban-night-photography':[1,3] };
@@ -67,3 +68,18 @@ for(const [lang,pre] of [['ja',''],['en','en/']])for(const [s,k] of [['indoor-rc
  assert.ok(getResults('starterBudget',{priceA:100,extraA:0,priceB:200,extraB:0,budget:100},lang)[2].includes(lang==='ja'?'予算超過':'over budget'));
 }
 console.log('PASS: 7 established buying guides × 2 languages, 35 contextual gear items, 14 original affiliate shortlists, source/date examples, 2 complete-cost comparison tools.');
+
+assert.equal(Object.keys(contextualBudgetGuides).length,4);
+for(const [key,c] of Object.entries(contextualBudgetGuides)){
+ for(const [l,pre] of [['ja',''],['en','en/']]){
+  const h=read(pre+'guides/'+key+'/'),i=l==='ja'?0:1;
+  assert.ok(h.includes(c.title[i])&&h.includes(c.intro[i]));
+  assert.equal((h.match(/id="calculate"/g)||[]).length,1);
+  assert.ok(h.includes('data-guide-calc="starterBudget"'));
+  for(const [field,v] of Object.entries(c.defaults))assert.match(h,new RegExp('name="'+field+'"[^>]*value="'+v+'"'));
+  const d=c.defaults,calc=calculations.starterBudget(d.priceA,d.extraA,d.priceB,d.extraB,d.budget);
+  assert.deepEqual(calc,[d.priceA+d.extraA,d.priceB+d.extraB,d.budget-d.priceA-d.extraA,d.budget-d.priceB-d.extraB]);
+  assert.equal((h.match(/rel="sponsored[^"]*"/g)||[]).length,2);
+ }
+}
+console.log('PASS: four additional context-specific total-cost comparisons in eight bilingual buyer guides; tax/delivery/compatibility and existing affiliate cards preserved.');
