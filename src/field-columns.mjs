@@ -110,3 +110,7 @@ upgradeCorePrinciples(columnTopics);
 // Practical craft adjustments and appropriate event choice.
 import {upgradeCraftAdjustments} from './field-notes/craft-adjustments.mjs';
 upgradeCraftAdjustments(columnTopics);
+
+// Established comparison and safety guides.
+import {upgradeSelectCare} from './field-notes/select-with-care.mjs';
+upgradeSelectCare(columnTopics);

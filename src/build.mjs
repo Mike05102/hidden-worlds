@@ -361,7 +361,10 @@ const secondaryGuideGear={'suminagashi/paper-tested':[1,3],'letterpress/type-and
  'world-mythology/mythology-first-book':[0,1],'soroban/soroban-carry-explained':[0,1],'stand-up-paddleboarding/board-and-water':[2,3],'stamp-carving/mirror-image':[1,4],
  'visible-mending/lifting-patch':[0,4],'kumihimo/uneven-braid':[1,2],'temari/fix-off-center-pattern':[2,4],
  'loom-weaving/edges-pull-in':[1,4],'dorset-button/off-center-spokes':[0,1],'letterpress/raised-type':[0,1],
- 'stereoscopy/depth-from-two-views':[0,2],'nalbinding/first-needle-yarn':[0,1],'nalbinding/tight-loops':[2,4]};
+ 'stereoscopy/depth-from-two-views':[0,2],'nalbinding/first-needle-yarn':[0,1],'nalbinding/tight-loops':[2,4],
+ 'visible-mending/patch-or-darn':[0,1],'loom-weaving/plain-weave-or-twill':[1,4],
+ 'temari/choose-base-thread':[0,1],'kumihimo/round-flat-square':[0,1],'sashiko/stitch-and-boro':[0,1],
+ 'intaglio-drypoint/velvety-line':[1,3]};
 function guideGearSection(l,s,key){
  const secondary=secondaryGuideGear[s+'/'+key];
  const mapped=secondary?[key,secondary]:guideGearMap[s]||(extraGuideGear[s]&&columnTopics[s]?[Object.keys(columnTopics[s].articles).at(-1),extraGuideGear[s]]:null);
