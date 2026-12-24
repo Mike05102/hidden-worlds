@@ -62,3 +62,7 @@ upgradeRevenueIntent(columnTopics);
 // Purchase decisions on established beginner guide URLs, with source-backed examples.
 import {upgradeBeginnerBuying} from './field-notes/beginner-buying.mjs';
 upgradeBeginnerBuying(columnTopics);
+
+// First-session decisions for existing outdoor and active purchase guides.
+import {upgradeActiveBuying} from './field-notes/active-buying.mjs';
+upgradeActiveBuying(columnTopics);

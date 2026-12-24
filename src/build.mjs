@@ -299,6 +299,9 @@ function home(l){
 // tracking links: use only the exact same reviewed official link as the exhibit.
 const guideGearMap={
  'moss-terrarium':['containers',[0,1]],'book-nook':['kit-selection',[0,1]],
+ 'mountain-biking':['first-mtb-gear',[0,1]],'kayaking':['kayak-first-day',[0,1]],
+ 'stand-up-paddleboarding':['sup-gear-safety',[2,4]],'snowboarding':['first-snowboard-trip',[0,2]],
+ 'skateboarding':['first-skateboard',[1,2]],
  'birdwatching':['binoculars-magnification',[0,1]],'wheel-pottery':['wheel-pottery-first-tools',[0,1]],'calligraphy-brush':['brush-first-set',[0,2]],
  'analog-film-photography':['used-film-camera-choosing',[0,1]],'urban-night-photography':['night-camera-gear',[1,3]],'model-railways':['railway-starter-kit',[0,2]],
  'mechanical-keyboards':['keyboard-beginner-buying',[0,1]],'indoor-rc-drift':['rc-drift-rtr-first',[0,1]],'bonsai':['bonsai-first-tree-gear',[0,1]],
