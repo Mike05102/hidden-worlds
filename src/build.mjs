@@ -358,7 +358,10 @@ const secondaryGuideGear={'suminagashi/paper-tested':[1,3],'letterpress/type-and
  'paper-clay-miniatures/cracks-and-detail':[0,1],'origami-tessellation/first-twist':[0,1],'speedcubing/speedcubing-piece-mechanics':[0,2],
  'paper-clay-miniatures/air-dry':[0,1],'wire-sculpture/wall-or-standing':[0,1],
  'pinhole-camera/upside-down-image':[0,1],'pinhole-camera/dim-or-blurry':[0,1],'pinhole-camera/viewer-or-film':[0,3],
- 'world-mythology/mythology-first-book':[0,1],'soroban/soroban-carry-explained':[0,1],'stand-up-paddleboarding/board-and-water':[2,3],'stamp-carving/mirror-image':[1,4]};
+ 'world-mythology/mythology-first-book':[0,1],'soroban/soroban-carry-explained':[0,1],'stand-up-paddleboarding/board-and-water':[2,3],'stamp-carving/mirror-image':[1,4],
+ 'visible-mending/lifting-patch':[0,4],'kumihimo/uneven-braid':[1,2],'temari/fix-off-center-pattern':[2,4],
+ 'loom-weaving/edges-pull-in':[1,4],'dorset-button/off-center-spokes':[0,1],'letterpress/raised-type':[0,1],
+ 'stereoscopy/depth-from-two-views':[0,2],'nalbinding/first-needle-yarn':[0,1],'nalbinding/tight-loops':[2,4]};
 function guideGearSection(l,s,key){
  const secondary=secondaryGuideGear[s+'/'+key];
  const mapped=secondary?[key,secondary]:guideGearMap[s]||(extraGuideGear[s]&&columnTopics[s]?[Object.keys(columnTopics[s].articles).at(-1),extraGuideGear[s]]:null);

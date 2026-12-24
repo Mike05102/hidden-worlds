@@ -106,3 +106,7 @@ upgradeFirstFixes(columnTopics);
 // Foundational comparisons and first-project material choices.
 import {upgradeCorePrinciples} from './field-notes/core-principles.mjs';
 upgradeCorePrinciples(columnTopics);
+
+// Practical craft adjustments and appropriate event choice.
+import {upgradeCraftAdjustments} from './field-notes/craft-adjustments.mjs';
+upgradeCraftAdjustments(columnTopics);
