@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 const p=(ja,en)=>[ja,en],r=(slug,key,picks,existing,check,first,defer)=>({slug,key,picks,existing,check,first,defer});
 export const purchaseRows=[
 r('moss-terrarium','containers',[0,1],p('手持ちの透明な広口容器・ふた','An owned clear wide-mouth vessel and lid'),p('容器の実寸、栽培苔と専用土の同梱、材料と容器の用途が合うか。','Vessel dimensions; whether suitable cultivated moss and substrate are included.'),p('適した容器があれば買い直さない。必要なら内容明記の入門キット。','Reuse a suitable vessel; if necessary, compare starter kits with stated contents.'),p('大型容器や大量の造園材料','Large jars and bulk landscaping supplies')),
@@ -15,9 +17,34 @@ const groups=[
 [p('自分に合う規格か、先に試せるか','Equipment: test compatibility before committing'),['speedcubing','mechanical-keyboards','birdwatching']]
 ];
 const E=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Same editorial data as the cards, plus blank fields for a reader's own shopping plan.
+const file=l=>'hobby-first-equipment-'+l+'.csv';
+const languageBase=l=>l==='ja'?'/':'/en/';
+const checklistColumns=[
+ ['hobby','趣味','Hobby'],['owned','手持ち品の確認','Check owned supplies'],
+ ['verify','注文前の確認','Verify before ordering'],['first','最初の選択','First choice'],
+ ['defer','後回しでよい','Can wait'],['myOwned','自分の手持ち品（記入欄）','What I already own (fill in)'],
+ ['myBuy','買うもの（記入欄）','What I will buy (fill in)'],['myBudget','予算（記入欄）','My budget (fill in)'],
+ ['guide','詳しい解説URL','Guide URL']
+];
+const cell=v=>'"'+String(v).replaceAll('"','""')+'"';
+export function firstBuyingCSV(l,{origin,name,guideExists}){
+ const i=l==='ja'?0:1;
+ const rows=purchaseRows.map(r=>{
+  if(!guideExists(r.slug,r.key))throw Error('Missing purchase guide '+r.slug);
+  return [name(r.slug),r.existing[i],r.check[i],r.first[i],r.defer[i],'','','',origin+languageBase(l)+'guides/'+r.slug+'/'+r.key+'/'];
+ });
+ return '\ufeff'+[checklistColumns.map(x=>x[i+1]),...rows].map(row=>row.map(cell).join(',')).join('\r\n')+'\r\n';
+}
+export function writeFirstBuyingCSV(dist,l,options){
+ fs.writeFileSync(path.join(dist,'assets',file(l)),firstBuyingCSV(l,options));
+}
+export function firstBuyingHeaders(origin){
+ return ['ja','en'].map(l=>'/assets/'+file(l)+'\n  Content-Type: text/csv; charset=UTF-8\n  Link: <'+origin+languageBase(l)+'start/>; rel="canonical"\n  X-Robots-Tag: noindex\n').join('');
+}
 export function firstBuyingMatrix(l,{name,url,guideExists}){
 const i=l==='ja'?0:1,L=(ja,en)=>E(i?en:ja),J=a=>E(a[i]);
-return '<section id="before-buying" class="starter-shortlists first-buying-matrix" aria-labelledby="buying-matrix-title"><span class="eyebrow">BEFORE THE FIRST PURCHASE</span><h2 id="buying-matrix-title">'+L('趣味を始める道具：本当に必要なものだけ選ぶ','First hobby equipment: choose only what you need')+'</h2><p>'+L('購入前に手持ち品、セットの同梱物、適合する規格を確認すると重複と買い直しを減らせます。8つの趣味を例に、今買うものと後回しにするものを比べましょう。','Check what you own, kit contents and compatibility before buying to avoid duplicates and replacements. Compare eight hobbies and separate first setups from later upgrades.')+'</p>'+groups.map(([heading,slugs],index)=>'<details class="buying-matrix-group"'+(index===0?' open':'')+'><summary>'+J(heading)+'</summary><div class="starter-shortlist-grid">'+slugs.map(slug=>{
+return '<section id="before-buying" class="starter-shortlists first-buying-matrix" aria-labelledby="buying-matrix-title"><span class="eyebrow">BEFORE THE FIRST PURCHASE</span><h2 id="buying-matrix-title">'+L('趣味を始める道具：本当に必要なものだけ選ぶ','First hobby equipment: choose only what you need')+'</h2><p>'+L('購入前に手持ち品、セットの同梱物、適合する規格を確認すると重複と買い直しを減らせます。8つの趣味を例に、今買うものと後回しにするものを比べましょう。','Check what you own, kit contents and compatibility before buying to avoid duplicates and replacements. Compare eight hobbies and separate first setups from later upgrades.')+'</p><p class="buying-matrix-download"><a href="/assets/'+file(l)+'" download>'+L('購入チェック表（CSV）を保存','Save the purchase checklist (CSV)')+' ↓</a><small>'+L('手持ち品・買うもの・予算の記入欄付き。表計算で編集できます。','Includes blank fields for owned supplies, planned purchases and budget. Edit in a spreadsheet.')+'</small></p>'+groups.map(([heading,slugs],index)=>'<details class="buying-matrix-group"'+(index===0?' open':'')+'><summary>'+J(heading)+'</summary><div class="starter-shortlist-grid">'+slugs.map(slug=>{
 const a=purchaseRows.find(x=>x.slug===slug);if(!a||!guideExists(slug,a.key))throw Error('Missing purchase guide '+slug);
 return '<article class="starter-shortlist buying-matrix-card" data-purchase-row="'+E(slug)+'"><h3>'+E(name(slug))+'</h3><dl><dt>'+L('まず手元を確認','Check what you own')+'</dt><dd>'+J(a.existing)+'</dd><dt>'+L('注文前の確認','Before ordering')+'</dt><dd>'+J(a.check)+'</dd><dt>'+L('最初の選択','First choice')+'</dt><dd>'+J(a.first)+'</dd><dt>'+L('後回しでよい','Can wait')+'</dt><dd>'+J(a.defer)+'</dd></dl><a class="starter-shortlist-compare" href="'+E(url('guides/'+slug+'/'+a.key+'/'))+'">'+L('道具の比較・選び方へ','Compare equipment in the guide')+' ↗</a></article>';
 }).join('')+'</div></details>').join('')+'<p class="starter-method">'+L('選び方の例であり、価格や在庫の一覧ではありません。商品ごとの付属品・規格・安全条件は購入先で確認しましょう。手持ち品が使える場合、購入は不要です。','These are editorial selection examples, not price or stock listings. Confirm contents, compatibility and safety conditions at the seller. No purchase is needed when suitable equipment is already owned.')+'</p></section>';

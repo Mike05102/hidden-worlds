@@ -67,3 +67,7 @@
 .buying-matrix-card dt{font-weight:750;font-size:.83rem;color:#28523b;margin:.65rem 0 .18rem}
 .buying-matrix-card dd{margin:0;line-height:1.55;font-size:.92rem;overflow-wrap:anywhere}
 .buying-matrix-card .starter-shortlist-compare{margin-top:auto}
+
+.buying-matrix-download{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .9rem;margin:1rem 0}
+.buying-matrix-download>a{display:inline-flex;align-items:center;min-height:44px;color:#1e5b49;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.buying-matrix-download>small{font-size:.85rem;line-height:1.5;color:#3c5a48}
