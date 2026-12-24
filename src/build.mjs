@@ -313,6 +313,10 @@ const guideGearMap={
  'loom-weaving':['choose-first-loom',[0,1]],'kumihimo':['disk-or-stand',[0,1]],
  'table-magic':['table-magic-first-props',[0,1]],'dorset-button':['choose-ring-and-thread',[0,1]],
  'memory-palace':['memory-palace-choosing',[0,1]],'perfumery':['perfumery-choosing',[0,1]],
+ 'bookbinding':['pamphlet-workshop',[0,2]],'leaf-printing':['first-rubbing',[0,1]],
+ 'quilling':['coil-basics',[0,1]],'rc-crawling':['first-obstacle',[1,3]],
+ 'tangram-design':['read-outline',[0,2]],'pressed-flower':['first-press',[0,1]],
+ 'miniature-landscape':['texture-scale',[0,4]],
  'calisthenics':['first-equipment',[0,3]],'street-dance':['dance-first-class',[0,1]],'surfing':['surf-lesson-equipment',[0,2]],
  'botanical-drawing':['first-leaf',[0,1]],'suminagashi':['first-rings',[0,1]],'letterpress':['paper-choice',[0,1]],
  'marbling':['kit-check',[0,2]],'motorcycle-gymkhana':['novice-event',[0,1]],
@@ -337,7 +341,7 @@ const extraGuideGear={
  'kaleidoscope-collecting':[0,2],'sundial-observation':[0,1],'fingerboarding':[0,3],'yo-yo-tricks':[0,1]
 };
 // Extra established routes keep their existing companion guide shortlists intact.
-const secondaryGuideGear={'suminagashi/paper-tested':[1,3],'letterpress/type-and-plates':[1,3]};
+const secondaryGuideGear={'suminagashi/paper-tested':[1,3],'letterpress/type-and-plates':[1,3],'bookbinding/accordion-layout':[3,4],'marbling/combed-patterns':[1,2]};
 function guideGearSection(l,s,key){
  const secondary=secondaryGuideGear[s+'/'+key];
  const mapped=secondary?[key,secondary]:guideGearMap[s]||(extraGuideGear[s]&&columnTopics[s]?[Object.keys(columnTopics[s].articles).at(-1),extraGuideGear[s]]:null);

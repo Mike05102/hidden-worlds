@@ -82,3 +82,7 @@ upgradeEquipmentDecisions(columnTopics);
 // Eight practical existing guides, including source-backed safety criteria.
 import {upgradePracticalChoice} from './field-notes/practical-choice.mjs';
 upgradePracticalChoice(columnTopics);
+
+// Existing hands-on beginner project guides, without new URLs.
+import {upgradeMakeAndLearn} from './field-notes/make-and-learn.mjs';
+upgradeMakeAndLearn(columnTopics);
