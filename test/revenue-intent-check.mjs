@@ -14,6 +14,7 @@ import {firstFixesGuides} from '../src/field-notes/first-fixes.mjs';
 import {corePrincipleGuides} from '../src/field-notes/core-principles.mjs';
 import {craftAdjustmentGuides} from '../src/field-notes/craft-adjustments.mjs';
 import {selectCareGuides} from '../src/field-notes/select-with-care.mjs';
+import {observeRecordGuides} from '../src/field-notes/observe-and-record.mjs';
 import {structureCultureGuides} from '../src/field-notes/structure-and-culture.mjs';
 import {readingObjectGuides} from '../src/field-notes/reading-objects.mjs';
 const specs=[
@@ -63,7 +64,8 @@ assert.equal(craftAdjustmentGuides.length,10);
 assert.equal(selectCareGuides.length,10);
 assert.equal(readingObjectGuides.length,10);
 assert.equal(structureCultureGuides.length,10);
-for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides,...creativeFirstPurchaseGuides,...equipmentDecisionGuides,...practicalChoiceGuides,...makeAndLearnGuides,...compareObserveGuides,...seeChooseGuides,...compareDetailsGuides,...firstFixesGuides,...corePrincipleGuides,...craftAdjustmentGuides,...selectCareGuides,...readingObjectGuides,...structureCultureGuides]){
+assert.equal(observeRecordGuides.length,10);
+for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides,...creativeFirstPurchaseGuides,...equipmentDecisionGuides,...practicalChoiceGuides,...makeAndLearnGuides,...compareObserveGuides,...seeChooseGuides,...compareDetailsGuides,...firstFixesGuides,...corePrincipleGuides,...craftAdjustmentGuides,...selectCareGuides,...readingObjectGuides,...structureCultureGuides,...observeRecordGuides]){
  const a=columnTopics[slug].articles[key];
  assert.equal(a.sections.length,5);
  assert.ok(a.sections.every(([h,b])=>h.length===2&&b.length===2&&b[0].length>=70&&b[1].length>=120),slug);
@@ -83,4 +85,4 @@ for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides,..
   assert.equal((h.match(/href="#guide-gear"/g)||[]).length,1,slug);
  }
 }
-console.log('PASS: one hundred and thirty-three active and practical guides, 266 bilingual routes, existing relevant equipment links, source links and specific preparation criteria.');
+console.log('PASS: one hundred and forty-three active and practical guides, 286 bilingual routes, existing relevant equipment links, source links and specific preparation criteria.');

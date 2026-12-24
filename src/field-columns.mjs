@@ -122,3 +122,7 @@ upgradeReadingObjects(columnTopics);
 // Structural comparisons and documented cultural context.
 import {upgradeStructureCulture} from './field-notes/structure-and-culture.mjs';
 upgradeStructureCulture(columnTopics);
+
+// Spectator literacy and documented cultural observations.
+import {upgradeObserveRecord} from './field-notes/observe-and-record.mjs';
+upgradeObserveRecord(columnTopics);
