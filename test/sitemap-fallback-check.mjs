@@ -13,6 +13,7 @@ if(robots.includes('Disallow: /')){
  assert.ok(robots.includes('Allow: /'));
  assert.deepEqual(robots.split('\n').filter(line=>line.startsWith('Sitemap: ')),[
   'Sitemap: '+primary+'/sitemap.xml',
+  'Sitemap: '+primary+'/sitemap.txt',
   'Sitemap: '+primary+'/sitemap-media.xml',
   'Sitemap: '+mirror
  ],'All sources must stay available in public robots.txt.');
@@ -29,3 +30,14 @@ if(robots.includes('Disallow: /')){
  assert.ok([...fs.readFileSync('dist/sitemap-media.xml','utf8').matchAll(/<url><loc>([^<]+)<\/loc>/g)].every(m=>urls.includes(m[1])));
  console.log('PASS: byte-identical repository sitemap mirror, original XML/TXT lists, media routes and robots discovery ('+urls.length+' URLs).');
 }
+
+const ownership=fs.readFileSync('src/indexnow-public-key.txt','utf8').trim();
+assert.match(ownership,/^[a-f0-9]{32}$/);
+if(robots.includes('Disallow: /'))assert.ok(!fs.existsSync('dist/'+ownership+'.txt'));
+else{
+ assert.equal(fs.readFileSync('dist/'+ownership+'.txt','utf8'),ownership+'\n');
+ assert.ok(!deployed.toString('utf8').includes(ownership));
+ assert.ok(!robots.includes(ownership));
+ assert.ok(fs.readFileSync('dist/_headers','utf8').includes('/'+ownership+'.txt\n  Content-Type: text/plain; charset=UTF-8\n  X-Robots-Tag: noindex'))
+}
+console.log('PASS: public IndexNow ownership file, no new indexable page; preview excludes ownership proof.');
