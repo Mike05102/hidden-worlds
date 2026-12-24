@@ -114,3 +114,7 @@ upgradeCraftAdjustments(columnTopics);
 // Established comparison and safety guides.
 import {upgradeSelectCare} from './field-notes/select-with-care.mjs';
 upgradeSelectCare(columnTopics);
+
+// Documented cultural observation and practical craft guides.
+import {upgradeReadingObjects} from './field-notes/reading-objects.mjs';
+upgradeReadingObjects(columnTopics);

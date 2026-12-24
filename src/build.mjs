@@ -364,7 +364,10 @@ const secondaryGuideGear={'suminagashi/paper-tested':[1,3],'letterpress/type-and
  'stereoscopy/depth-from-two-views':[0,2],'nalbinding/first-needle-yarn':[0,1],'nalbinding/tight-loops':[2,4],
  'visible-mending/patch-or-darn':[0,1],'loom-weaving/plain-weave-or-twill':[1,4],
  'temari/choose-base-thread':[0,1],'kumihimo/round-flat-square':[0,1],'sashiko/stitch-and-boro':[0,1],
- 'intaglio-drypoint/velvety-line':[1,3]};
+ 'intaglio-drypoint/velvety-line':[1,3],
+ 'world-mythology/mythology-objects-across-cultures':[1,3],'world-mythology/mythology-reading-symbols':[1,2],
+ 'ninja-history/iga-koka-regional-history':[1,2],'ninja-history/museum-reading-list':[0,3],
+ 'sashiko/puckering':[1,2],'temari/how-divisions-work':[2,4]};
 function guideGearSection(l,s,key){
  const secondary=secondaryGuideGear[s+'/'+key];
  const mapped=secondary?[key,secondary]:guideGearMap[s]||(extraGuideGear[s]&&columnTopics[s]?[Object.keys(columnTopics[s].articles).at(-1),extraGuideGear[s]]:null);
