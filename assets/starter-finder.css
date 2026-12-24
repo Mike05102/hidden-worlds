@@ -59,3 +59,11 @@
 .starter-shortlist{padding:clamp(14px,2vw,22px);min-width:0;background:#f8f6ed;color:#20392f;border:1px solid #cbd1c4;border-radius:9px;display:flex;flex-direction:column}
 .starter-shortlist h3{margin:0 0 .45em;font-size:1.2rem;line-height:1.35;color:#204333}.starter-shortlist p{margin:.3em 0;line-height:1.65;font-size:.9rem}.starter-shortlist ul{list-style:none;padding:0;margin:0 0 1rem}.starter-shortlist li{border-top:1px solid #d7dbcf;padding:.7em 0}.starter-shortlist li>a{display:inline-flex;align-items:center;min-height:44px;color:#1e5b49;font-weight:700;text-decoration:underline;text-underline-offset:3px}.starter-shortlist li .starter-shortlist-guide{font-size:.88rem;font-weight:500}.starter-shortlist-compare{color:#fff!important;background:#1d4638;border-radius:6px;display:flex;align-items:center;justify-content:center;text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:7px;margin-top:auto;text-align:center;font-weight:700}
 @media(max-width:680px){.starter-shortlist-grid{grid-template-columns:1fr}}
+/* Static first-equipment checklist: compact native expandable groups. */
+.first-buying-matrix{scroll-margin-top:80px}
+.buying-matrix-group{border-top:1px solid #c9d2c5;padding:.2rem 0}
+.buying-matrix-group>summary{cursor:pointer;min-height:44px;padding:.7rem 0;color:#244b39;font-size:1rem;font-weight:750}
+.buying-matrix-card dl{margin:.45rem 0 1rem}
+.buying-matrix-card dt{font-weight:750;font-size:.83rem;color:#28523b;margin:.65rem 0 .18rem}
+.buying-matrix-card dd{margin:0;line-height:1.55;font-size:.92rem;overflow-wrap:anywhere}
+.buying-matrix-card .starter-shortlist-compare{margin-top:auto}
