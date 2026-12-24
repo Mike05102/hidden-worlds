@@ -126,3 +126,7 @@ upgradeStructureCulture(columnTopics);
 // Spectator literacy and documented cultural observations.
 import {upgradeObserveRecord} from './field-notes/observe-and-record.mjs';
 upgradeObserveRecord(columnTopics);
+
+// Cultural history, spectator reading and conservative safety information.
+import {upgradeCultureSafety} from './field-notes/culture-and-safety.mjs';
+upgradeCultureSafety(columnTopics);
