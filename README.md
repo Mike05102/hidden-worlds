@@ -2,7 +2,20 @@
 
 [本番サイト](https://hidden-worlds-91b.pages.dev/) · [48趣味の初回体験比較・無料データ](https://hidden-worlds-91b.pages.dev/start/#starter-data) · [学びの索引](https://hidden-worlds-91b.pages.dev/learn/) · [映像図鑑](https://hidden-worlds-91b.pages.dev/watch/)
 
-132の趣味を日本語・英語で紹介する静的図鑑。個別展示264ページを含む1,106 URL。会員登録・データベース・有料API・ランタイム課金なし。
+132の趣味を日本語・英語で紹介する静的図鑑。個別展示264ページを含む1,112の公開URL。会員登録・データベース・有料API・ランタイム課金なし。
+
+## 無料の趣味比較・チェックリスト / Free hobby resources
+
+日本語・English。次の休日に試したい趣味を探したり、教材や記事を作るときの参考にできます。会員登録は不要です。  
+Find a first hobby experience, compare practical constraints, or save a checklist for later. No account needed.
+
+| 公開資料 / Resource | 日本語 | English | 内容 / Coverage |
+|---|---|---|---|
+| 132趣味チェックリスト / Hobby directory | [ウェブ](https://hidden-worlds-91b.pages.dev/learn/#hobby-checklist) · [PDF](https://hidden-worlds-91b.pages.dev/assets/hobby-discovery-checklist-ja.pdf) · [CSV](https://hidden-worlds-91b.pages.dev/assets/hobby-discovery-checklist-ja.csv) | [Web](https://hidden-worlds-91b.pages.dev/en/learn/#hobby-checklist) · [PDF](https://hidden-worlds-91b.pages.dev/assets/hobby-discovery-checklist-en.pdf) · [CSV](https://hidden-worlds-91b.pages.dev/assets/hobby-discovery-checklist-en.csv) | 趣味名・分類・目的・視点・各展示URL / 132 hobbies, categories, goals, perspectives and exhibit URLs |
+| 初回体験の比較データ / First-experience comparison | [ウェブ](https://hidden-worlds-91b.pages.dev/start/#starter-data) · [CSV](https://hidden-worlds-91b.pages.dev/assets/hobby-first-experiences-ja.csv) · [JSON](https://hidden-worlds-91b.pages.dev/assets/hobby-first-experiences-ja.json) | [Web](https://hidden-worlds-91b.pages.dev/en/start/#starter-data) · [CSV](https://hidden-worlds-91b.pages.dev/assets/hobby-first-experiences-en.csv) · [JSON](https://hidden-worlds-91b.pages.dev/assets/hobby-first-experiences-en.json) | 48テーマの場所・費用方式・時間・人数・初回体験・準備・関連ガイド / 48 curated experiences, setting, spending route, time, company and preparation |
+
+48件の比較表は編集版（2026-12-22）の体験提案です。料金・所要時間の実測値、利用者調査、人気ランキングではありません。地域・施設・個人の条件は提供元で確認してください。引用する場合は資料名、編集版、上記ウェブページを出典として記載してください。掲載写真等の素材利用条件は各展示に記載されています。  
+The comparison is a 2026-12-22 editorial edition of proposed first experiences, not a survey, price quotation, measured duration or popularity ranking. Cite the resource title, edition and its Web page; check individual exhibit credits for media rights.
 
 [全100テーマの展示監査](docs/exhibits.md) に各体験の内容と改修判定を記載。ビルド後に `python tools/mobile-check.py` で日英の全展示をスマホ相当の表示で検証できる。この追加検証のみ Python の Playwright と Chromium が必要。個別に調べる場合はスラッグを引数に渡す。
 
