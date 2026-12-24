@@ -70,3 +70,7 @@ upgradeActiveBuying(columnTopics);
 // Six source-backed first-experience decisions on existing guide routes.
 import {upgradeFirstExperience} from './field-notes/first-experience.mjs';
 upgradeFirstExperience(columnTopics);
+
+// Another cohort of established practical decision guides; no extra routes.
+import {upgradeCreativeFirstPurchase} from './field-notes/creative-first-purchase.mjs';
+upgradeCreativeFirstPurchase(columnTopics);

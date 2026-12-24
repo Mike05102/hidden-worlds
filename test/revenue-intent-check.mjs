@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import {columnTopics} from '../src/field-columns.mjs';
 import {activeBuyingGuides} from '../src/field-notes/active-buying.mjs';
 import {firstExperienceGuides} from '../src/field-notes/first-experience.mjs';
+import {creativeFirstPurchaseGuides} from '../src/field-notes/creative-first-purchase.mjs';
 const specs=[
  ['rc-crawling','ready-to-run',['1/24','1/18','1/10','RTR'],['指定充電器','manufacturer directs']],
  ['kintsugi','studio-or-kit',['金継ぎ','本漆','Kintsugi'],['食品接触','food-use suitability']],
@@ -37,7 +38,8 @@ const esc=x=>x.replaceAll('&','&amp;').replaceAll('"','&quot;');
 const preview=fs.readFileSync('dist/robots.txt','utf8').includes('Disallow: /');
 assert.equal(activeBuyingGuides.length,5);
 assert.equal(firstExperienceGuides.length,6);
-for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides]){
+assert.equal(creativeFirstPurchaseGuides.length,6);
+for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides,...creativeFirstPurchaseGuides]){
  const a=columnTopics[slug].articles[key];
  assert.equal(a.sections.length,5);
  assert.ok(a.sections.every(([h,b])=>h.length===2&&b.length===2&&b[0].length>=70&&b[1].length>=120),slug);
@@ -55,4 +57,4 @@ for(const [slug,key,picks] of [...activeBuyingGuides,...firstExperienceGuides]){
   assert.equal((h.match(/href="#guide-gear"/g)||[]).length,1,slug);
  }
 }
-console.log('PASS: eleven active and first-experience guides, 22 bilingual routes, existing two equipment links each, source links and specific preparation criteria.');
+console.log('PASS: seventeen active and first-experience guides, 34 bilingual routes, existing two equipment links each, source links and specific preparation criteria.');

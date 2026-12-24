@@ -308,7 +308,10 @@ const guideGearMap={
  'lunar-observing':['moon-binoculars-telescope',[0,1]],'insect-macro-photography':['insect-macro-first-gear',[0,1]],'fountain-pen-collecting':['first-fountain-pen-set',[0,1]],
  'visible-mending':['choose-material',[1,4]],'speedcubing':['speedcubing-buy-first-cube',[0,1]],'chess':['chess-choosing',[0,1]],
  'calisthenics':['first-equipment',[0,3]],'street-dance':['dance-first-class',[0,1]],'surfing':['surf-lesson-equipment',[0,2]],
- 'botanical-drawing':['first-leaf',[0,1]],'suminagashi':['first-rings',[0,1]],'letterpress':['paper-choice',[0,1]],'bouldering':['first-gym-shoes',[0,1]],
+ 'botanical-drawing':['first-leaf',[0,1]],'suminagashi':['first-rings',[0,1]],'letterpress':['paper-choice',[0,1]],
+ 'marbling':['kit-check',[0,2]],'motorcycle-gymkhana':['novice-event',[0,1]],
+ 'stamp-carving':['first-tools',[0,1]],'dip-pen-lettering':['first-nib-and-ink',[0,1]],
+ 'sashiko':['choose-needle-thread',[0,1]],'origami-tessellation':['choose-grid',[0,1]],'bouldering':['first-gym-shoes',[0,1]],
  'kettlebell-sport':['choose-a-bell',[0,1]],'hand-balancing':['getting-started',[0,1]],'slacklining':['getting-started',[0,1]]
 };
 const extraGuideGear={
