@@ -56,3 +56,11 @@ const a=purchaseRows.find(x=>x.slug===slug);if(!a||!guideExists(slug,a.key))thro
 return '<article class="starter-shortlist buying-matrix-card" data-purchase-row="'+E(slug)+'"><h3>'+E(name(slug))+'</h3><dl><dt>'+L('まず手元を確認','Check what you own')+'</dt><dd>'+J(a.existing)+'</dd><dt>'+L('注文前の確認','Before ordering')+'</dt><dd>'+J(a.check)+'</dd><dt>'+L('最初の選択','First choice')+'</dt><dd>'+J(a.first)+'</dd><dt>'+L('後回しでよい','Can wait')+'</dt><dd>'+J(a.defer)+'</dd></dl><a class="starter-shortlist-compare" href="'+E(url('guides/'+slug+'/'+a.key+'/'))+'">'+L('道具の比較・選び方へ','Compare equipment in the guide')+' ↗</a></article>';
 }).join('')+'</div></details>').join('')+'<p class="starter-method">'+L('選び方の例であり、価格や在庫の一覧ではありません。商品ごとの付属品・規格・安全条件は購入先で確認しましょう。手持ち品が使える場合、購入は不要です。','These are editorial selection examples, not price or stock listings. Confirm contents, compatibility and safety conditions at the seller. No purchase is needed when suitable equipment is already owned.')+'</p></section>';
 }
+
+// A compact reminder for readers arriving directly from a search result.
+// The same reviewed checklist is the single editorial source for both paths.
+export function firstBuyingGuideReminder(l,slug,key,url){
+ const row=purchaseRows.find(x=>x.slug===slug&&x.key===key);if(!row)return '';
+ const i=l==='ja'?0:1,L=(ja,en)=>E(i?en:ja);
+ return '<section class="field-column-choice" id="purchase-checklist-reminder"><h2>'+L('注文前に、ここだけ確認','Before ordering, check these essentials')+'</h2><p><strong>'+L('手元にあるもの：','What you may already own: ')+'</strong>'+E(row.existing[i])+'</p><p><strong>'+L('注文前の確認：','Verify before ordering: ')+'</strong>'+E(row.check[i])+'</p><p><strong>'+L('後回しでよい：','Can wait: ')+'</strong>'+E(row.defer[i])+'</p><p><a class="text-link" href="/assets/'+file(l)+'" download>'+L('購入チェック表を保存（CSV・14趣味）','Save the purchasing checklist (CSV, 14 hobbies)')+' ↓</a> · <a class="text-link" href="'+E(url('start/#before-buying'))+'">'+L('ほかの趣味の道具も比較','Compare first equipment for other hobbies')+' ↗</a></p></section>';
+}

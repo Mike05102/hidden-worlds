@@ -43,3 +43,20 @@ for(const l of ['ja','en']){
  }
 }
 console.log('PASS: bilingual CSV download from the purchase checklist, editable blank fields, localized headings, BOM, exact existing guide URLs, no affiliate links or new indexable pages.');
+
+for(const prefix of ['','en/']){
+ const i=prefix?1:0,lang=prefix?'en':'ja';
+ for(const row of purchaseRows){
+  const guide=read(prefix+'guides/'+row.slug+'/'+row.key+'/');
+  const reminder=guide.match(/<section class="field-column-choice" id="purchase-checklist-reminder"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(reminder,row.slug);
+  for(const k of ['existing','check','defer'])assert.ok(reminder.includes(esc(row[k][i])),row.slug+' '+k);
+  assert.ok(reminder.includes('href="/assets/hobby-first-equipment-'+lang+'.csv" download'));
+  assert.ok(reminder.includes('href="/'+prefix+'start/#before-buying"'));
+  assert.ok(guide.indexOf(reminder)<guide.indexOf('id="guide-gear"'));
+  assert.ok(!reminder.includes('rel="sponsored"'));
+ }
+ const unrelated=read(prefix+'guides/moss-terrarium/how-it-works/');
+ assert.ok(!unrelated.includes('purchase-checklist-reminder'));
+}
+console.log('PASS: 28 direct-search guide routes with compact pre-purchase checklist and localized downloads; no unrelated guide duplication.');
