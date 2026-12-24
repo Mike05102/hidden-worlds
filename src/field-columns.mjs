@@ -130,3 +130,7 @@ upgradeObserveRecord(columnTopics);
 // Cultural history, spectator reading and conservative safety information.
 import {upgradeCultureSafety} from './field-notes/culture-and-safety.mjs';
 upgradeCultureSafety(columnTopics);
+
+// Reading official competition records and safe conceptual comparisons.
+import {upgradeReadingCompetition} from './field-notes/reading-competition.mjs';
+upgradeReadingCompetition(columnTopics);
