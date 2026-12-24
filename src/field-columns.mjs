@@ -74,3 +74,7 @@ upgradeFirstExperience(columnTopics);
 // Another cohort of established practical decision guides; no extra routes.
 import {upgradeCreativeFirstPurchase} from './field-notes/creative-first-purchase.mjs';
 upgradeCreativeFirstPurchase(columnTopics);
+
+// Nine decision-focused equipment guides on canonical beginner URLs.
+import {upgradeEquipmentDecisions} from './field-notes/equipment-decisions.mjs';
+upgradeEquipmentDecisions(columnTopics);
