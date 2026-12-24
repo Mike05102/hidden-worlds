@@ -94,3 +94,7 @@ upgradeCompareObserve(columnTopics);
 // Existing sport observation, craft comparison and plant display guides.
 import {upgradeSeeChoose} from './field-notes/see-and-choose.mjs';
 upgradeSeeChoose(columnTopics);
+
+// Existing project and observation guides with source-backed comparisons.
+import {upgradeCompareDetails} from './field-notes/compare-details.mjs';
+upgradeCompareDetails(columnTopics);
