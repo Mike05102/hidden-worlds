@@ -43,7 +43,10 @@ for(const [slug,items] of Object.entries(gear))for(const [i,pre] of ['','en/'].e
 }
 for(const [slug,topic] of Object.entries(columnTopics))for(const k of Object.keys(topic.articles))for(const [i,pre] of ['','en/'].entries()){
  const html=read(pre+'guides/'+slug+'/'+k+'/'),box=html.match(/<section class="guide-gear"[\s\S]*?<\/section>/)?.[0];
+ const jumps=(html.match(/href="#guide-gear"/g)||[]).length;
+ assert.equal(jumps,box?1:0,slug+'/'+k+' '+pre+' comparison jump matches available gear');
  if(!box)continue;
+ assert.equal((html.match(/id="guide-gear"/g)||[]).length,1,slug+'/'+k+' '+pre+' unique gear target');
  for(const card of box.match(/<article>[\s\S]*?<\/article>/g)||[]){
   const heading=card.match(/<h3>(.*?)<\/h3>/)?.[1];assert.ok(heading,slug);
   const label=(i?'Compare on Rakuten Japan: ':'楽天市場で比較する：')+heading+(i?' (new tab)':'（新しいタブ）');
