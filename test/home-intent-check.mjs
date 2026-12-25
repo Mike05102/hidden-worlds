@@ -26,6 +26,11 @@ for(const pref of ['','en/']){
   assert.ok(html.includes('href="/'+pref+'guides/'+r.slug+'/'+r.guide+'/"'));
   assert.ok(fs.existsSync('dist/'+pref+'guides/'+r.slug+'/'+r.guide+'/index.html'));
  }
+ const choices=[['succulent-arranging','succulent-container-kit'],['bonsai','bonsai-first-tree-gear'],['orchid-display','orchid-first-pot-setup'],['crochet-amigurumi','amigurumi-beginner-kit'],['sashiko','choose-needle-thread'],['cross-stitch','cross-stitch-fabric-count-first-kit']];
+ assert.equal((html.match(/data-home-choice="/g)||[]).length,6);
+ for(const [slug,key] of choices){assert.ok(html.includes('data-home-choice="'+slug+'"'));assert.ok(html.includes('href="/'+pref+'guides/'+slug+'/'+key+'/"'));assert.ok(fs.existsSync('dist/'+pref+'guides/'+slug+'/'+key+'/index.html'));}
+ for(const anchor of ['indoor-plant-choice','needlework-choice']){assert.ok(html.includes('id="'+anchor+'"'));assert.ok(html.includes('href="#'+anchor+'"'));}
+ for(const source of ['https://www.rhs.org.uk/plants/types/cacti-succulents/houseplants/growing-guide','https://www.rhs.org.uk/plants/types/trees/bonsai','https://www.rhs.org.uk/plants/types/orchids/indoor','https://www.clover.co.jp/kyan/knit/amigurumi.shtml','https://clover.co.jp/everymonth/sashiko.html','https://www.dmc.com/US/en/explore-cross-stitch'])assert.ok(html.includes(source));
  for(const g of homeIntentGroups)assert.ok(html.includes('/'+pref+'start/#compare='+g.rows.map(r=>r.slug).join(',')));
  assert.ok(read(pref+'start/').includes('href="/'+route+'"'));
  assert.ok(read(pref+'learn/').includes('href="/'+route+'"'));
